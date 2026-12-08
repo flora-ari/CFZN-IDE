@@ -1,0 +1,53 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { test } from 'node:test';
+import { CORE_RULES } from '../registry.mjs';
+import { methodCatalog } from '../../core/index.mjs';
+import { builder } from '../fixtures/ir.mjs';
+import { generateProgram } from '../index.mjs';
+const hash = value => createHash('sha256').update(value).digest('hex');
+test('all 54 command/reporter ABIs are unique and 53 static definitions retain source identity', async () => {
+    const evidence = JSON.parse(await readFile(new URL('../evidence/source-abi.json', import.meta.url)));
+    assert.equal(evidence.staticDefinitions, 53);
+    assert.equal(evidence.coreInstanceMethods, 54);
+    const original = await readFile(new URL('../../../../' + evidence.source.path, import.meta.url));
+    assert.equal(hash(original), evidence.source.sha256);
+    const methods = Object.values(methodCatalog).flatMap(c => Object.keys(c.instance));
+    assert.equal(methods.length, 54);
+    assert.deepEqual(Object.keys(CORE_RULES).sort(), methods.sort());
+    assert.deepEqual(CORE_RULES.data_addtolist.inputs.ITEM.types, ['string']);
+    assert.deepEqual(CORE_RULES.operator_stringToNum.fields.TYPE.values, ['Integer', 'Decimal']);
+    assert.deepEqual(Object.keys(CORE_RULES.operator_map.inputs), ['VALUE', 'FROMLOW', 'FROMHIGH', 'TOLOW', 'TOHIGH']);
+});
+test('dynamic conditional count uses reviewed source indices and raw e flag', async () => {
+    const b = builder();
+    b.root(b.node('control_if_else_special', { fields: { COUNT: { value: '2e', sourceType: null } } }));
+    const result = await generateProgram(b.ir);
+    assert.equal(result.ok, true, JSON.stringify(result.diagnostics));
+    assert.match(result.files[0].content, /else if \(false\)/);
+});
+test('number-to-string list conversion must be explicit, with source list dependency retained', async () => {
+    const b = builder();
+    b.symbol('items', 'list-string', { kind: 'list', items: [] });
+    const numeric = b.number(7), push = b.node('data_addtolist', { symbolKey: 'items', inputs: { ITEM: b.input(numeric) } });
+    b.root(push);
+    assert.equal((await generateProgram(b.ir)).diagnostics[0].code, 'TYPE_MISMATCH');
+    const conversion = b.node('operator_numToString', { inputs: { NUM: b.input(numeric) } });
+    b.ir.nodes[push].inputs.ITEM = b.input(conversion);
+    const result = await generateProgram(b.ir);
+    assert.equal(result.ok, true, JSON.stringify(result.diagnostics));
+    assert.match(result.files[0].content, /push_back\(\(String\(7\)\)\);/);
+});
+test('async caller edits cannot alter the already captured snapshot', async () => {
+    const b = builder();
+    b.symbol('n', 'number', { kind: 'number', value: 1 });
+    const pending = generateProgram(b.ir);
+    b.ir.source.editVersion = 99;
+    b.ir.symbols[0].initialValue.value = 7;
+    const result = await pending;
+    assert.equal(result.ok, true);
+    assert.equal(result.source.editVersion, 0);
+    assert.match(result.files[0].content, / = 1;/);
+    assert.doesNotMatch(result.files[0].content, / = 7;/);
+});

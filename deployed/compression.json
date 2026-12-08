@@ -1,0 +1,12 @@
+{
+  "files": 291,
+  "originalBytes": 44556669,
+  "gzipBytes": 11487642,
+  "fastGui": [
+    {
+      "path": "/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js",
+      "originalBytes": 17568396,
+      "brotliBytes": 3749175
+    }
+  ]
+}

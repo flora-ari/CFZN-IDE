@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "status": "C2-core-frozen-candidate",
+  "scope": "Four independent original core classes only. C1/API/web unchanged by this work.",
+  "files": [
+    {
+      "path": "packages/mindplus-codegen/core/NOTICE.md",
+      "sizeBytes": 1161,
+      "sha256": "6b31f8ea8caacab637a2db8c2c882255413986cfca7d93d5b9f98794aa66057e"
+    },
+    {
+      "path": "packages/mindplus-codegen/core/README.md",
+      "sizeBytes": 3657,
+      "sha256": "6a0a2476ffba11b99fffeb0902a0d3da10df6045bc061277dd1f231f39b860dc"
+    },
+    {
+      "path": "packages/mindplus-codegen/core/TYPED-CONTEXT-PROPOSAL.md",
+      "sizeBytes": 7112,
+      "sha256": "f89838ed90b41dd86105baab2b12a0aab9fff133d002060c6be216a7599693fd"
+    },
+    {
+      "path": "packages/mindplus-codegen/core/build/generate.mjs",
+      "sizeBytes": 13808,
+      "sha256": "37bec1a3a5a927deb90441cd5e6200b6a5fdf066e7814ab1dd4eca02644fc1c7"
+    },
+    {
+      "path": "packages/mindplus-codegen/core/generated/catalog.mjs",
+      "sizeBytes": 10965,
+      "sha256": "a765451e3b3f133e1fada84c07efb73c53eadb164f9c7521a194fa2d8210389d"
+    },
+    {
+      "path": "packages/mindplus-codegen/core/generated/control.mjs",
+      "sizeBytes": 5153,
+      "sha256": "3c5c01ca3035895a5abafe70bb919d58c7e50455c32911be4e733c3287ee986c"
+    },
+    {
+      "path": "packages/mindplus-codegen/core/generated/data.mjs",
+      "sizeBytes": 5157,
+      "sha256": "a7ca9ef8a361f8f2cd8c18464564abb895b7aa4aa88312a92f3f55f23d9c1f98"
+    },
+    {
+      "path": "packages/mindplus-codegen/core/generated/operator.mjs",
+      "sizeBytes": 11960,
+      "sha256": "bbb44aa794cf4793305f157054bb07e24913f342f16949e660234990f9ff77dd"
+    },
+    {
+      "path": "packages/mindplus-codegen/core/generated/procedures.mjs",
+      "sizeBytes": 5251,
+      "sha256": "d91b4068d344af9e4867805ffea10fd86d1111f409197d31500649c4a458c537"
+    },
+    {
+      "path": "packages/mindplus-codegen/core/index.d.ts",
+      "sizeBytes": 2605,
+      "sha256": "5fec97fb88d1c6a2680203ce6218f68eb62c6059fe401f45f09c44ac2a200eee"
+    },
+    {
+      "path": "packages/mindplus-codegen/core/index.mjs",
+      "sizeBytes": 2208,
+      "sha256": "6b4db40cd7956015e999c45de48683686e171666c94096fb686a9d561345d89f"
+    },
+    {
+      "path": "packages/mindplus-codegen/core/manifest.json",
+      "sizeBytes": 76066,
+      "sha256": "75c2907ab0212737b81c9cc7c0c4c36799e94be6b0aa9ccc0b7d8ba14f52e4c1"
+    },
+    {
+      "path": "packages/mindplus-codegen/core/notices/mindplus-license_en.rtf",
+      "sizeBytes": 68849,
+      "sha256": "7dd9a76074105bc81e7e4145fedabc4fa3acec087772f840f754630e23299905"
+    },
+    {
+      "path": "packages/mindplus-codegen/core/notices/mindplus-license_zh_CN.rtf",
+      "sizeBytes": 73260,
+      "sha256": "762686be96dda8aa900d7eef07df0aebc1909a848ccf629e844a8340f32abc9d"
+    },
+    {
+      "path": "packages/mindplus-codegen/core/notices/mindplus-package.json",
+      "sizeBytes": 710,
+      "sha256": "59a6f89a35522573cb7ec9753cf293d5925faeb1893dc25f95aa274e164e0298"
+    },
+    {
+      "path": "packages/mindplus-codegen/core/package.json",
+      "sizeBytes": 471,
+      "sha256": "4f052270402d46ca27955b1dc5897ffc85d8273a6fb06776623b7f9e39e5730a"
+    },
+    {
+      "path": "packages/mindplus-codegen/core/source-lock.json",
+      "sizeBytes": 3586,
+      "sha256": "b67e7625250ea5617b9a7210893c4e17f2e025908bf61b9f86b6d7a461091312"
+    },
+    {
+      "path": "packages/mindplus-codegen/core/test/provenance.test.mjs",
+      "sizeBytes": 3698,
+      "sha256": "6d492c7aeec3b72e21bdd4de7bc65aed908928c7ed0940d03460aa6fcb119463"
+    },
+    {
+      "path": "packages/mindplus-codegen/core/test/semantics.test.mjs",
+      "sizeBytes": 8394,
+      "sha256": "0488d8c66633cce9fa62ea0b18dbaa13b7df22ddbe00e4c5caae11896334ec68"
+    }
+  ],
+  "checks": [
+    {
+      "command": "node packages/mindplus-codegen/core/build/generate.mjs --check",
+      "exitCode": 0,
+      "classes": 4,
+      "methods": 63,
+      "factoryExecution": false
+    },
+    {
+      "command": "node --test packages/mindplus-codegen/core/test/*.test.mjs",
+      "exitCode": 0,
+      "tests": 12,
+      "passed": 12,
+      "failed": 0
+    },
+    {
+      "command": "node apps/api/node_modules/typescript/bin/tsc --noEmit --strict --lib es2022 packages/mindplus-codegen/core/index.d.ts",
+      "exitCode": 0
+    }
+  ],
+  "coverage": [
+    "All 63 method parameters/bodies/static positions match pinned original source",
+    "Explicit free-dependency proof with native JS global allowlist",
+    "ASAR/source-unit/notice identity and reproducible output checks",
+    "Arithmetic including source priority quirks, empty/nonnumeric text, single expression occurrence",
+    "Board-family yield/random setup, string/list dependency registration, procedure argument signatures",
+    "Missing context before output and prototype names rejected",
+    "Constructor removal proves the only original constructor statement is Babel classCallCheck"
+  ],
+  "limitations": [
+    "Local test facade only; no GUI, full typed program traversal or native compiler certification",
+    "ASAR/source checks are static; no original factory/bootstrap or user archive executed",
+    "Typed program/context/IR proposal is pending root contract and is not implemented",
+    "Runtime classes are static browser-compatible ESM; source generation uses local pinned ASAR and existing API TypeScript dependency"
+  ]
+}

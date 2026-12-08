@@ -1,0 +1,89 @@
+{
+    "type": "object",
+    "properties": {
+        "schemaVersion": {
+            "const": "2"
+        },
+        "project": {
+            "oneOf": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "kind": {
+                            "const": "draft"
+                        }
+                    },
+                    "required": [
+                        "kind"
+                    ],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "properties": {
+                        "kind": {
+                            "const": "cloud"
+                        },
+                        "id": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 128
+                        },
+                        "baseRevision": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 9007199254740991
+                        }
+                    },
+                    "required": [
+                        "kind",
+                        "id",
+                        "baseRevision"
+                    ],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "editorInstanceId": {
+            "type": "string",
+            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+            "minLength": 36,
+            "maxLength": 36
+        },
+        "viewSeq": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+        },
+        "codeHash": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$",
+            "minLength": 64,
+            "maxLength": 64
+        },
+        "cacheKey": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$",
+            "minLength": 64,
+            "maxLength": 64
+        },
+        "event": {
+            "enum": [
+                "hide",
+                "invalidate"
+            ]
+        }
+    },
+    "required": [
+        "schemaVersion",
+        "project",
+        "editorInstanceId",
+        "viewSeq",
+        "codeHash",
+        "cacheKey",
+        "event"
+    ],
+    "additionalProperties": false,
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://flora-ari.github.io/CFZN-BlockSense/contracts/state-request.schema.json"
+}

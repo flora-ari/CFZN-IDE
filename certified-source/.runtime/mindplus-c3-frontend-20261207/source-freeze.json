@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "phase": "Real original-GUI external-definition component preflight PASS; root replacement build and final GUI pending",
+  "files": {
+    "apps/web/public/cfzn-extensions/module-loader.js": "fe795ad4d6eff5308a12fabb42553962a768318832059f42265ef7097f54072d",
+    "apps/web/scripts/cpp-definition-set.mjs": "458714e6172f9fb212eaceb7a33d21a573d7419d0b60f0d4d0a0fae56d49282d",
+    "apps/web/scripts/cpp-runtime-resources.mjs": "ba8c08a49d93312a4a31094fe5db8632f27a8d9ab41d3d6973ec219dfbd681ed",
+    "apps/web/scripts/openblock-hooks.mjs": "6d433b9e9ffc68102bf88deaa79bfbc5e49447c8d7f48a2a785cff7733105b47",
+    "apps/web/scripts/prepare-openblock.mjs": "d34e64b44ec6a208de8d6113fb5e330d559115b562a6ed4fc973d31fd0048589",
+    "apps/web/src/compat/cpp/board-emitters.ts": "e3b06f5cc541ee85576942d14b6df11e7f49bb64511c63f6c4270ec7ffc16bc6",
+    "apps/web/src/compat/cpp/graph-to-ir.ts": "43f3e1f1a070766a920eceb266807de7da5e1d86c9fc311c26830640a18cb87b",
+    "apps/web/src/compat/cpp/snapshot.ts": "e9cea640e4c91e427b4f61806d0eb18b664b611a0a837c7668396efc6df033a0",
+    "apps/web/src/compat/cpp/type-editor.ts": "d736b0fdb7da20ecbe878cea14eb7541b9a694b049428c99410dc478993cae6e",
+    "apps/web/src/compat/cpp/types.ts": "27858da154b817c456525a7da6ed50027c9b376de099216d23d8ffdc58278a77",
+    "apps/web/src/cpp-preview-controller.ts": "ce75f0b4551f4da609262114d7ec8de4bbe59c66598600916f1041a5b5707694",
+    "apps/web/src/engine/client.ts": "f0e33dafd667d2ec27fd9817cb0cef1ad8b00009e4f9c75d6d4e1c86329321aa",
+    "apps/web/src/engine/cpp-compilation.ts": "84af2f14603f64b009a4c0f0ccb4e7c07398a24f67c249699d454130d1f69aeb",
+    "apps/web/src/engine/cpp-work.ts": "b250e9b699aca28bed8e541a5283e85d0fe5a730d6d8ae94ac5fca4995c078f6",
+    "apps/web/src/extensions/adapter.ts": "e715276c26760bf460559516fe193bc402a6ef8f6672edf1f2228bee354c18ed",
+    "apps/web/src/extensions/builtin-resources.ts": "38d9a1ca9f1205573727eb87d5dc1c7e4c50b9d623edde12142ad246322895b7",
+    "apps/web/src/extensions/catalog.ts": "59c38b9f87b82fb11191a2100f587b9db376a1b97af428405ccf7225963f08e0",
+    "apps/web/src/hardware-controller.ts": "2125bdcf036082a40b6f9025fb62c132f11a3b788533ff0d969352ffb5a0ea37",
+    "apps/web/src/mindplus-document/session.ts": "b5d811e3531d5d7c0949eceb8d9e687e1c062dc881f9facaad63c67ec8e0f79b",
+    "apps/web/src/mindplus-project.ts": "97e413631b39e120d77ad157bd35bcb5c72fd993a496bf8f923302e10451acb7",
+    "apps/web/src/mode-controller.ts": "0d8f3bb26881c2ab3cba10796061a1add3c4dedd20a6d0279af2347d9b9a0257",
+    "apps/web/src/mode-ui.css": "3a6b215f501f7cc227c98f673b2137d885ef11830a9e7937728ea2b1a8da3612",
+    "apps/web/src/mode-ui.ts": "76838e56e07d6a6d6e66d48d9fce902a6490f30fe57583ec658e897f82c09b29",
+    "apps/web/src/openblock.ts": "b1f51aea2304287f51a01690be971de57ef67a179848e1f8342313d0f8db19c8",
+    "apps/web/src/workers/cpp-program.ts": "47eab584a50584ec401d22cbfd83f99adddc1e2d6e2658b432dca61b708b182a",
+    "apps/web/vendor/SOURCES.md": "051c38f588520dbbb13d9b8b247d2c555a3a23c95f68063fb7b1ed129c9d0602",
+    "apps/web/vendor/extensions/mindplusCppCore/blocks.js": "60c0f4a65da461039174ec4dc0c755c8375edc83151dbc8a8a9a97c507c750c4",
+    "apps/web/vendor/extensions/mindplusCppCore/toolbox.js": "9451e8a16a2229ecaf05b38fdc3f89ea9a04216a8e117362ffa775ad7a536fe9",
+    "apps/web/vendor/extensions/mindplusCppCore/translations.js": "82e4a9f94a4f6dea9d02d51de1ea56f3b541dd05f75ea0487fc291847d86c894",
+    "apps/web/vendor/mindplus/cpp-core-ui.json": "e489e8aaeaec7575b565074af38be25997204476d51322b8c386d0c832425f7a",
+    "apps/web/vendor/mindplus/cpp-definition-set.json": "75010891f24cd049978c63406c83af90b16f3bbe73edc750af117c604709fc57",
+    "apps/web/vendor/mindplus/cpp-runtime-resources.json": "95aac1561be9aab059e7ff6c826bec606b0d7d2d1a764b7dc96949a9fc2830a0",
+    "apps/web/vendor/mindplus/import-v1.1-definition-set.json": "48a49b4b738e4922610e3cd4172fab4ef19437e77cc912fb3e28f3dcd07d25dc"
+  },
+  "checks": {
+    "targeted": "33 PASS across cpp-graph/work/lifecycle, mindplus-document, editor-archive (lifecycle final 5 PASS)",
+    "moduleRegression": "9 PASS",
+    "typecheck": "PASS",
+    "fullSuite": "267 PASS / 3 old catalog assumptions failed / 2 SKIP; all 3 fixed and targeted reverified, no repeat full suite",
+    "identities": "cppDefinitions and frozen 5-file resource closure verified",
+    "afterGuiFix": "29 impacted PASS, then 18 document/lifecycle including actual cppKey boundary PASS; typecheck and definition/resource checks PASS",
+    "afterRevision3": "16 impacted cases PASS; typecheck; definition/resource checks PASS",
+    "componentPreflight": {
+      "path": "apps/web/evidence/mindplus-c3-20261207/revision3-component/gui-cpp.json",
+      "sha256": "44db200d1bf5e119c35cbd0a2490a715ddf3bc63804ca5ed85857965eadde3e4",
+      "candidateModuleSha256": "ca5308e932f7dafd3e80b4451dde26bf5451d688c49379cae4c28520c5b0196b",
+      "pageErrors": 0,
+      "hardwareOpens": 0,
+      "jobs": 0,
+      "scope": "Only site-owned blocks.mjs replaced in immutable 071124; original GUI/VM/Blockly and old production worker unchanged; actual interim GUI capture independently passed the new narrow cache graph rule. NOT final bundle PASS."
+    }
+  },
+  "boundary": "No build/prepare/dist/services/physical I/O; root exclusively certifies build and deploys. Original VM/Blockly factories and frozen codegen packages unmodified.",
+  "revision": 3,
+  "changedFromFirstFreeze": [
+    "apps/web/src/mindplus-document/session.ts",
+    "apps/web/src/openblock.ts",
+    "apps/web/vendor/extensions/mindplusCppCore/blocks.js",
+    "apps/web/vendor/mindplus/cpp-definition-set.json",
+    "apps/web/vendor/mindplus/import-v1.1-definition-set.json"
+  ],
+  "graphDefinitionSetSha256": "fffd229828733f6f12f7bbae634e44ac89a0f8da5158ae224a5e041bae36ea59",
+  "importDefinitionSetSha256": "95c7a19da5ad845b5818980aa292e7432fed405d5901f724715193aa93a944a3",
+  "supersedesUnpublishedBundle": "20261207T064720Z-653a6b31",
+  "guiFixes": [
+    "C3 branch mutation explicitly updates VM metadata; each new condition gets a real zero shadow matching reviewed false default",
+    "Reviewed Uno/Fire source keeps Worker ownership when host device is changed, producing unsupported diagnostics rather than native fallback; ordinary ESP32 and manual stay native"
+  ],
+  "changedFromRevision2": [
+    "apps/web/src/compat/cpp/graph-to-ir.ts",
+    "apps/web/vendor/extensions/mindplusCppCore/blocks.js",
+    "apps/web/vendor/mindplus/cpp-definition-set.json",
+    "apps/web/vendor/mindplus/import-v1.1-definition-set.json"
+  ],
+  "supersedesUnpublishedBundles": [
+    "20261207T064720Z-653a6b31",
+    "20261207T071124Z-653a6b31"
+  ],
+  "revision3Fixes": [
+    "Initial shadow subtree is included in the parent CREATE; child MOVE cannot precede parent registration",
+    "Automatic shadow creation/removal still reaches VM, but does not occupy independent undo steps; user child moves, mutation and field change share the menu action group",
+    "Original VM intentionally keeps obscured shadow caches. Read-only graph recognizes only count/mutation-consistent retired CONDITIONn=[3,null,[4,0]] and empty SUBSTACKn=[1,null], recording ignored locations. Connected/nonzero/unknown slots still reject, original captures stay unchanged."
+  ]
+}

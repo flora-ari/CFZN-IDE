@@ -1,0 +1,101 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "schemaVersion",
+        "requestId",
+        "project",
+        "editorInstanceId",
+        "viewSeq",
+        "cacheKey",
+        "reason"
+    ],
+    "properties": {
+        "schemaVersion": {
+            "const": "3"
+        },
+        "requestId": {
+            "type": "string",
+            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+            "minLength": 36,
+            "maxLength": 36
+        },
+        "project": {
+            "oneOf": [
+                {
+                    "type": "object",
+                    "properties": {
+                        "kind": {
+                            "const": "draft"
+                        }
+                    },
+                    "required": [
+                        "kind"
+                    ],
+                    "additionalProperties": false
+                },
+                {
+                    "type": "object",
+                    "properties": {
+                        "kind": {
+                            "const": "cloud"
+                        },
+                        "id": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 128
+                        },
+                        "baseRevision": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 9007199254740991
+                        }
+                    },
+                    "required": [
+                        "kind",
+                        "id",
+                        "baseRevision"
+                    ],
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "editorInstanceId": {
+            "type": "string",
+            "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+            "minLength": 36,
+            "maxLength": 36
+        },
+        "viewSeq": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 9007199254740991
+        },
+        "cacheKey": {
+            "anyOf": [
+                {
+                    "type": "string",
+                    "minLength": 64,
+                    "maxLength": 64,
+                    "pattern": "^[a-f0-9]{64}$"
+                },
+                {
+                    "type": "null"
+                }
+            ]
+        },
+        "reason": {
+            "enum": [
+                "input-replaced",
+                "cursor-changed",
+                "blur",
+                "mode-changed",
+                "project-changed",
+                "hidden",
+                "dismissed",
+                "disposed"
+            ]
+        }
+    }
+}

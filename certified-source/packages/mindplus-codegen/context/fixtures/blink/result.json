@@ -1,0 +1,139 @@
+{
+  "ok": true,
+  "snapshot": {
+    "documentId": 1,
+    "editVersion": 0,
+    "pageId": "page1",
+    "pageEditRevision": 0
+  },
+  "sourceBoard": "arduino",
+  "hostProfileId": null,
+  "sections": [
+    {
+      "kind": "prompts",
+      "text": ""
+    },
+    {
+      "kind": "labels",
+      "text": "/*!\n * MindPlus\n * uno\n * \n */\n"
+    },
+    {
+      "kind": "include",
+      "text": "#include <Arduino.h>\n"
+    },
+    {
+      "kind": "define",
+      "text": ""
+    },
+    {
+      "kind": "variables",
+      "text": ""
+    },
+    {
+      "kind": "declarations",
+      "text": ""
+    },
+    {
+      "kind": "threadDeclarations",
+      "text": ""
+    },
+    {
+      "kind": "constants",
+      "text": ""
+    },
+    {
+      "kind": "objects",
+      "text": ""
+    },
+    {
+      "kind": "setup",
+      "text": "\n\n// Main program start\nvoid setup() {\n\tpinMode(13, OUTPUT);\n}\n"
+    },
+    {
+      "kind": "loop",
+      "text": "void loop() {\n\tdigitalWrite(13, HIGH);\n\tdelay(500);\n\tdigitalWrite(13, LOW);\n\tdelay(500);\n}\n\n"
+    },
+    {
+      "kind": "threads",
+      "text": ""
+    },
+    {
+      "kind": "custom",
+      "text": ""
+    },
+    {
+      "kind": "events",
+      "text": ""
+    },
+    {
+      "kind": "constantFunctions",
+      "text": ""
+    }
+  ],
+  "fragments": [
+    {
+      "nodeId": "mode",
+      "operation": "addSetupMainTop",
+      "startUtf16": 0,
+      "endUtf16": 207,
+      "exact": false
+    },
+    {
+      "nodeId": "mode",
+      "operation": "addCode",
+      "startUtf16": 92,
+      "endUtf16": 112,
+      "exact": true
+    },
+    {
+      "nodeId": "led0",
+      "operation": "addSetupMainTop",
+      "startUtf16": 92,
+      "endUtf16": 112,
+      "exact": true
+    },
+    {
+      "nodeId": "led0",
+      "operation": "addCode",
+      "startUtf16": 130,
+      "endUtf16": 153,
+      "exact": true
+    },
+    {
+      "nodeId": "wait0",
+      "operation": "addCode",
+      "startUtf16": 0,
+      "endUtf16": 207,
+      "exact": false
+    },
+    {
+      "nodeId": "led1",
+      "operation": "addSetupMainTop",
+      "startUtf16": 92,
+      "endUtf16": 112,
+      "exact": true
+    },
+    {
+      "nodeId": "led1",
+      "operation": "addCode",
+      "startUtf16": 168,
+      "endUtf16": 190,
+      "exact": true
+    },
+    {
+      "nodeId": "wait1",
+      "operation": "addCode",
+      "startUtf16": 0,
+      "endUtf16": 207,
+      "exact": false
+    }
+  ],
+  "text": "/*!\n * MindPlus\n * uno\n * \n */\n#include <Arduino.h>\n\n\n// Main program start\nvoid setup() {\n\tpinMode(13, OUTPUT);\n}\nvoid loop() {\n\tdigitalWrite(13, HIGH);\n\tdelay(500);\n\tdigitalWrite(13, LOW);\n\tdelay(500);\n}\n\n",
+  "dependencies": [
+    {
+      "header": "Arduino.h",
+      "resolution": "unresolved"
+    }
+  ],
+  "diagnostics": []
+}

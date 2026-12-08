@@ -1,0 +1,766 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "urn:ccraft:mindplus-document:1",
+    "title": "CCraft Mind+ document v1",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "schemaVersion",
+        "engineId",
+        "activePageId",
+        "source",
+        "pages",
+        "files",
+        "packages"
+    ],
+    "properties": {
+        "schemaVersion": {
+            "enum": [
+                1
+            ]
+        },
+        "engineId": {
+            "enum": [
+                "mindplus-document"
+            ]
+        },
+        "activePageId": {
+            "$ref": "#/$defs/PageId"
+        },
+        "source": {
+            "$ref": "#/$defs/Source"
+        },
+        "pages": {
+            "type": "array",
+            "items": {
+                "$ref": "#/$defs/Page"
+            },
+            "maxItems": 3,
+            "minItems": 1
+        },
+        "files": {
+            "type": "array",
+            "items": {
+                "$ref": "#/$defs/FileRecord"
+            },
+            "maxItems": 10000,
+            "minItems": 1
+        },
+        "packages": {
+            "type": "array",
+            "items": {
+                "$ref": "#/$defs/Package"
+            },
+            "maxItems": 1024
+        }
+    },
+    "$defs": {
+        "Sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+        },
+        "FileId": {
+            "type": "string",
+            "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "PageId": {
+            "enum": [
+                "page0",
+                "page1",
+                "page2",
+                "project"
+            ]
+        },
+        "Binding": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "path",
+                "fileId"
+            ],
+            "properties": {
+                "path": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 1024,
+                    "x-maxUtf8Bytes": 1024
+                },
+                "fileId": {
+                    "$ref": "#/$defs/FileId"
+                }
+            }
+        },
+        "FileRecord": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "id",
+                "sha256",
+                "sizeBytes",
+                "storagePath",
+                "aliases",
+                "roles"
+            ],
+            "properties": {
+                "id": {
+                    "$ref": "#/$defs/FileId"
+                },
+                "sha256": {
+                    "$ref": "#/$defs/Sha256"
+                },
+                "sizeBytes": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                },
+                "storagePath": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 240,
+                    "x-maxUtf8Bytes": 240
+                },
+                "aliases": {
+                    "type": "array",
+                    "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 240,
+                        "x-maxUtf8Bytes": 240
+                    },
+                    "maxItems": 20000
+                },
+                "roles": {
+                    "type": "array",
+                    "items": {
+                        "enum": [
+                            "source-project",
+                            "source-config",
+                            "canonical-project",
+                            "editor-metadata",
+                            "media",
+                            "extension",
+                            "resource",
+                            "opaque"
+                        ]
+                    },
+                    "maxItems": 8,
+                    "minItems": 1,
+                    "uniqueItems": true
+                }
+            }
+        },
+        "Source": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "family",
+                "format",
+                "container",
+                "fileName",
+                "applicationVersion",
+                "versionTimestamp",
+                "archiveSha256",
+                "archiveSizeBytes",
+                "projectFileId",
+                "configFileId",
+                "originalActivePageId",
+                "entries",
+                "directories"
+            ],
+            "properties": {
+                "family": {
+                    "enum": [
+                        "mindplus1",
+                        "mindplus2"
+                    ]
+                },
+                "format": {
+                    "enum": [
+                        "mp",
+                        "sb3",
+                        "mpcode"
+                    ]
+                },
+                "container": {
+                    "enum": [
+                        "legacy-paged",
+                        "legacy-single",
+                        "mpcode-single"
+                    ]
+                },
+                "fileName": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 255,
+                    "x-maxUtf8Bytes": 255
+                },
+                "applicationVersion": {
+                    "anyOf": [
+                        {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 256,
+                            "x-maxUtf8Bytes": 256
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "versionTimestamp": {
+                    "anyOf": [
+                        {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 256,
+                            "x-maxUtf8Bytes": 256
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "archiveSha256": {
+                    "$ref": "#/$defs/Sha256"
+                },
+                "archiveSizeBytes": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 134217728
+                },
+                "projectFileId": {
+                    "$ref": "#/$defs/FileId"
+                },
+                "configFileId": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/FileId"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "originalActivePageId": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/PageId"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "entries": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/$defs/Binding"
+                    },
+                    "maxItems": 20000
+                },
+                "directories": {
+                    "type": "array",
+                    "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 1024,
+                        "x-maxUtf8Bytes": 1024
+                    },
+                    "maxItems": 20000
+                }
+            }
+        },
+        "Mode": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "kind",
+                "sourceMode",
+                "sourceLanguage",
+                "editorKind"
+            ],
+            "properties": {
+                "kind": {
+                    "enum": [
+                        "realtime",
+                        "cpp",
+                        "python",
+                        "micropython",
+                        "unknown"
+                    ]
+                },
+                "sourceMode": {
+                    "anyOf": [
+                        {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 256,
+                            "x-maxUtf8Bytes": 256
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "sourceLanguage": {
+                    "anyOf": [
+                        {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 256,
+                            "x-maxUtf8Bytes": 256
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "editorKind": {
+                    "enum": [
+                        "blocks",
+                        "code",
+                        "mixed",
+                        "unknown"
+                    ]
+                }
+            }
+        },
+        "VariableType": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "source",
+                "canonical"
+            ],
+            "properties": {
+                "source": {
+                    "anyOf": [
+                        {
+                            "type": "object",
+                            "additionalProperties": false,
+                            "required": [
+                                "targetIndex",
+                                "variableId",
+                                "table",
+                                "declaredType",
+                                "valueKind"
+                            ],
+                            "properties": {
+                                "targetIndex": {
+                                    "type": "integer",
+                                    "minimum": 0,
+                                    "maximum": 9007199254740991
+                                },
+                                "variableId": {
+                                    "type": "string",
+                                    "minLength": 1,
+                                    "maxLength": 1024,
+                                    "x-maxUtf8Bytes": 1024
+                                },
+                                "table": {
+                                    "enum": [
+                                        "variables",
+                                        "strings",
+                                        "mcvariables",
+                                        "lists"
+                                    ]
+                                },
+                                "declaredType": {
+                                    "anyOf": [
+                                        {
+                                            "type": "string",
+                                            "minLength": 1,
+                                            "maxLength": 256,
+                                            "x-maxUtf8Bytes": 256
+                                        },
+                                        {
+                                            "type": "null"
+                                        }
+                                    ]
+                                },
+                                "valueKind": {
+                                    "enum": [
+                                        "number",
+                                        "string",
+                                        "boolean",
+                                        "list",
+                                        "other"
+                                    ]
+                                }
+                            }
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "canonical": {
+                    "anyOf": [
+                        {
+                            "type": "object",
+                            "additionalProperties": false,
+                            "required": [
+                                "targetIndex",
+                                "variableId",
+                                "kind",
+                                "typeId"
+                            ],
+                            "properties": {
+                                "targetIndex": {
+                                    "type": "integer",
+                                    "minimum": 0,
+                                    "maximum": 9007199254740991
+                                },
+                                "variableId": {
+                                    "type": "string",
+                                    "minLength": 1,
+                                    "maxLength": 1024,
+                                    "x-maxUtf8Bytes": 1024
+                                },
+                                "kind": {
+                                    "enum": [
+                                        "scalar",
+                                        "list"
+                                    ]
+                                },
+                                "typeId": {
+                                    "anyOf": [
+                                        {
+                                            "type": "string",
+                                            "minLength": 1,
+                                            "maxLength": 256,
+                                            "x-maxUtf8Bytes": 256
+                                        },
+                                        {
+                                            "type": "null"
+                                        }
+                                    ]
+                                }
+                            }
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                }
+            }
+        },
+        "Canonical": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "kind",
+                "projectFileId",
+                "editorFileId",
+                "bindings",
+                "packageIds"
+            ],
+            "properties": {
+                "kind": {
+                    "enum": [
+                        "openblock-v1"
+                    ]
+                },
+                "projectFileId": {
+                    "$ref": "#/$defs/FileId"
+                },
+                "editorFileId": {
+                    "$ref": "#/$defs/FileId"
+                },
+                "bindings": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/$defs/Binding"
+                    },
+                    "maxItems": 20000
+                },
+                "packageIds": {
+                    "type": "array",
+                    "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 256,
+                        "x-maxUtf8Bytes": 256
+                    },
+                    "maxItems": 1024,
+                    "uniqueItems": true
+                }
+            }
+        },
+        "Migration": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "state",
+                "adapterId",
+                "adapterVersion",
+                "definitionSetSha256",
+                "steps",
+                "inverse"
+            ],
+            "properties": {
+                "state": {
+                    "enum": [
+                        "raw-only",
+                        "canonical"
+                    ]
+                },
+                "adapterId": {
+                    "anyOf": [
+                        {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 256,
+                            "x-maxUtf8Bytes": 256
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "adapterVersion": {
+                    "anyOf": [
+                        {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 256,
+                            "x-maxUtf8Bytes": 256
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "definitionSetSha256": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/Sha256"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "steps": {
+                    "type": "array",
+                    "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 256,
+                        "x-maxUtf8Bytes": 256
+                    },
+                    "maxItems": 256,
+                    "uniqueItems": true
+                },
+                "inverse": {
+                    "enum": [
+                        "unavailable"
+                    ]
+                }
+            }
+        },
+        "Page": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "id",
+                "mode",
+                "raw",
+                "canonical",
+                "variableTypes",
+                "packageIds",
+                "editRevision",
+                "migration"
+            ],
+            "properties": {
+                "id": {
+                    "$ref": "#/$defs/PageId"
+                },
+                "mode": {
+                    "$ref": "#/$defs/Mode"
+                },
+                "raw": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                        "projectFileId",
+                        "jsonPointer"
+                    ],
+                    "properties": {
+                        "projectFileId": {
+                            "$ref": "#/$defs/FileId"
+                        },
+                        "jsonPointer": {
+                            "enum": [
+                                "",
+                                "/page0",
+                                "/page1",
+                                "/page2"
+                            ]
+                        }
+                    }
+                },
+                "canonical": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/Canonical"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "variableTypes": {
+                    "anyOf": [
+                        {
+                            "type": "array",
+                            "items": {
+                                "$ref": "#/$defs/VariableType"
+                            },
+                            "maxItems": 100000
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "packageIds": {
+                    "type": "array",
+                    "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 256,
+                        "x-maxUtf8Bytes": 256
+                    },
+                    "maxItems": 1024,
+                    "uniqueItems": true
+                },
+                "editRevision": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                },
+                "migration": {
+                    "$ref": "#/$defs/Migration"
+                }
+            }
+        },
+        "Package": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "id",
+                "kind",
+                "origin",
+                "sourceId",
+                "version",
+                "language",
+                "files",
+                "contentSha256"
+            ],
+            "properties": {
+                "id": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 256,
+                    "x-maxUtf8Bytes": 256
+                },
+                "kind": {
+                    "enum": [
+                        "legacy-thirdex",
+                        "device",
+                        "extension"
+                    ]
+                },
+                "origin": {
+                    "enum": [
+                        "embedded",
+                        "reference"
+                    ]
+                },
+                "sourceId": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 256,
+                    "x-maxUtf8Bytes": 256
+                },
+                "version": {
+                    "anyOf": [
+                        {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 256,
+                            "x-maxUtf8Bytes": 256
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "language": {
+                    "anyOf": [
+                        {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 256,
+                            "x-maxUtf8Bytes": 256
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                },
+                "files": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/$defs/Binding"
+                    },
+                    "maxItems": 20000
+                },
+                "contentSha256": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/Sha256"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ]
+                }
+            }
+        }
+    },
+    "x-errors": {
+        "INVALID_MINDPLUS_DOCUMENT": {
+            "status": 422,
+            "meaning": "Invalid manifest, file identity, pointer, projection, referenced content or invariant"
+        },
+        "DOCUMENT_VERSION_UNSUPPORTED": {
+            "status": 422,
+            "meaning": "Unsupported document schema/engine/canonical kind; do not downgrade to plain OB"
+        },
+        "PAYLOAD_TOO_LARGE": {
+            "status": 413,
+            "meaning": "Existing archive limit or C1 metadata/per-page limit exceeded"
+        },
+        "DOCUMENT_DOWNGRADE_BLOCKED": {
+            "status": 409,
+            "meaning": "Existing C1 source/pages would be removed or replaced; checked under existing revision lock"
+        }
+    },
+    "x-invariants": [
+        "All objects closed; required null is not an omitted field; UTF-8 byte limits supplement character limits.",
+        "Every file id is sha256:<digest>; physical storagePath and aliases exist once, match digest and size; exact non-directory ZIP coverage except document.json.",
+        "Paths safe and unique; bindings unique after NFC; aliases only active root projection/editor/media/resource bindings; links and file-directory collisions rejected.",
+        "Source family/format/container combinations, source project/config entry bindings and actual JSON match; legacy page set/pointers complete and ordered.",
+        "source.projectFileId raw immutable bytes; canonical project/editor snapshots and all references verified; root project.json/cfzn/editor.json match active page exactly.",
+        "Unknown inactive pages raw-only; active canonical, correct mode and migration state; no execution of source content.",
+        "Source/canonical variable anchors valid, unique and complete when variableTypes is non-null; both endpoints may not be null.",
+        "Packages unique; reference package empty/no digest; embedded member tuple digest verified and references exist.",
+        "Every canonical media/textLayer/custom resource reference has exact binding; inactive page media validated in its virtual ZIP.",
+        "128MiB compressed/256MiB physical expansion; document and source project 5MiB; source config 1MiB; canonical each5MiB/sum15MiB; editor source1MiB/JSON6MiB+4096; unique metadata48MiB.",
+        "On content replace, auth/expected revision checked before downgrade guard under existing lock; old C1 source equality and raw payload identity preserved; ordinary OB remains existing branch.",
+        "raw-only requires canonical=null, all three adapter fields=null, steps=[], editRevision=0; enforce relationally, not only through annotations.",
+        "VariableType source/canonical variableId may use at most1024 UTF-8 bytes; other local IDs/steps/versions use256-byte rule."
+    ]
+}

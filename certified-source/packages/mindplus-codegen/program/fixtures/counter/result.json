@@ -1,0 +1,119 @@
+{
+  "ok": true,
+  "schemaVersion": 1,
+  "source": {
+    "documentId": 1,
+    "editVersion": 0,
+    "pageId": "page1",
+    "pageEditRevision": 0,
+    "adapterId": "ccraft-c3-fixed-fixture",
+    "definitionSetSha256": "1111111111111111111111111111111111111111111111111111111111111111"
+  },
+  "board": {
+    "sourceId": "arduino",
+    "profileId": "uno-avr",
+    "registryVersion": "mindplus-app585-c3-v1"
+  },
+  "namingRule": "ccraft-symbol-id-naming-v1",
+  "entryPoint": "sketch.ino",
+  "files": [
+    {
+      "path": "sketch.ino",
+      "language": "cpp",
+      "content": "#include <Arduino.h>\nvolatile float mind_n_symbol_5012291eee93452eb210 = 0;\nvoid setup() {\nmind_n_symbol_5012291eee93452eb210 = 1;\n}\nvoid loop() {\nmind_n_symbol_5012291eee93452eb210 += 1;\ndelay(100);\n}\n",
+      "sizeBytes": 202,
+      "sha256": "8f860d6893927b79c47a7f1ee9c16cce590cb8ad7af4d7ab367320137a6e0131"
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "arduino-core",
+      "version": null,
+      "sourceSha256": null,
+      "resolution": "unresolved",
+      "requiredBy": [
+        "profile:uno-avr"
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "DEPENDENCY_UNRESOLVED",
+      "message": "Native resource not resolved by this pure generator: arduino-core",
+      "dependencyId": "arduino-core"
+    }
+  ],
+  "nodeSpans": [
+    {
+      "nodeId": "node2",
+      "sourceOpcode": "data_setvariableto",
+      "startUtf16": 91,
+      "endUtf16": 130,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 4,
+      "lineEnd": 4
+    },
+    {
+      "nodeId": "node1",
+      "sourceOpcode": "math_number",
+      "startUtf16": 91,
+      "endUtf16": 130,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 4,
+      "lineEnd": 4
+    },
+    {
+      "nodeId": "node4",
+      "sourceOpcode": "data_changevariableby",
+      "startUtf16": 147,
+      "endUtf16": 187,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 7,
+      "lineEnd": 7
+    },
+    {
+      "nodeId": "node3",
+      "sourceOpcode": "math_number",
+      "startUtf16": 147,
+      "endUtf16": 187,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 7,
+      "lineEnd": 7
+    },
+    {
+      "nodeId": "node6",
+      "sourceOpcode": "control_wait",
+      "startUtf16": 188,
+      "endUtf16": 199,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 8,
+      "lineEnd": 8
+    },
+    {
+      "nodeId": "node5",
+      "sourceOpcode": "math_number",
+      "startUtf16": 188,
+      "endUtf16": 199,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 8,
+      "lineEnd": 8
+    }
+  ],
+  "symbols": [
+    {
+      "symbolKey": "counter",
+      "scopeId": "global",
+      "displayName": "计数器",
+      "typeId": "number",
+      "cppName": "mind_n_symbol_5012291eee93452eb210"
+    }
+  ],
+  "procedures": []
+}

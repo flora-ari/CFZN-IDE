@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "closureEvidence": {
+    "path": "docs/design/mindplus-cpp-core-closure-20261207.json",
+    "sha256": "c22e01ee03f71cae9e33d1e8025aed76a97569e69338e3b353968d63edd92c3f"
+  },
+  "asar": {
+    "path": "D:/Mind+/resources/app.asar",
+    "sha256": "48c783ff8b907f98728179b9abf8311b5e4d05db7a570165101147f9b0ee1f59"
+  },
+  "renderer": {
+    "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+    "sha256": "8474711b476369ea3b3ceec5e51df9f40930b88b40704f48632a22d50c2cb213"
+  },
+  "package": {
+    "name": "MindPlus",
+    "version": "1.8.1-202506121900",
+    "license": "BSD-3-Clause",
+    "packageJsonSha256": "59a6f89a35522573cb7ec9753cf293d5925faeb1893dc25f95aa274e164e0298"
+  },
+  "notices": [
+    {
+      "sourcePath": "license_en.rtf",
+      "outputPath": "notices/mindplus-license_en.rtf",
+      "sha256": "7dd9a76074105bc81e7e4145fedabc4fa3acec087772f840f754630e23299905"
+    },
+    {
+      "sourcePath": "license_zh_CN.rtf",
+      "outputPath": "notices/mindplus-license_zh_CN.rtf",
+      "sha256": "762686be96dda8aa900d7eef07df0aebc1909a848ccf629e844a8340f32abc9d"
+    },
+    {
+      "sourcePath": "package.json",
+      "outputPath": "notices/mindplus-package.json",
+      "sha256": "59a6f89a35522573cb7ec9753cf293d5925faeb1893dc25f95aa274e164e0298"
+    }
+  ],
+  "units": [
+    {
+      "family": "control",
+      "className": "Control",
+      "moduleId": 3036,
+      "realm": "app/webpackJsonp",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 42961054,
+      "factoryStartUtf16": 42961073,
+      "factoryEndUtf16": 42967559,
+      "factorySha256": "064519578cc87910dbdbc51290b6a1162eb88bf1254a603e524af1859b84c378",
+      "extractedPath": ".runtime/mindplus-full-20261207/units/cc87e3c60e663b1a7fbf.js",
+      "extractedSha256": "84f541e982cf7a1f42b84beac2ddeaa51f4368563a0c5cd977baf7cba82e0805"
+    },
+    {
+      "family": "operator",
+      "className": "Operator",
+      "moduleId": 3037,
+      "realm": "app/webpackJsonp",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 42967561,
+      "factoryStartUtf16": 42967580,
+      "factoryEndUtf16": 42983374,
+      "factorySha256": "e59224f1cffc687888ef462f73931f778bef6af41c906d84ef9eb6c2d73a5549",
+      "extractedPath": ".runtime/mindplus-full-20261207/units/80cb2de1fabc5075f225.js",
+      "extractedSha256": "1b9b0761394d37ca3df6e44d91a4e0ca2f909d17c19b4bc1fffa3495dc173482"
+    },
+    {
+      "family": "data",
+      "className": "Data",
+      "moduleId": 3038,
+      "realm": "app/webpackJsonp",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 42983376,
+      "factoryStartUtf16": 42983395,
+      "factoryEndUtf16": 42990903,
+      "factorySha256": "98bafae3ebb7a37b4eb1d0c8b67f4a700c48f83d6a5cb3f7a2f367b8d090ab0b",
+      "extractedPath": ".runtime/mindplus-full-20261207/units/faa51581c3d58d3bc9ad.js",
+      "extractedSha256": "426dc5d0d2c83f098d3562bc4f71963ba5333b76538360ff279e8cf9fa93a4bf"
+    },
+    {
+      "family": "procedures",
+      "className": "Procedures",
+      "moduleId": 3039,
+      "realm": "app/webpackJsonp",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 42990905,
+      "factoryStartUtf16": 42990924,
+      "factoryEndUtf16": 42997118,
+      "factorySha256": "ccf113eff16a4a1c7b4fb245f3986eb68da540e1489d18243edf8ea7531e5ee2",
+      "extractedPath": ".runtime/mindplus-full-20261207/units/4c77dde0ef65feb96780.js",
+      "extractedSha256": "99f8e671330dc54a33a2a43529a4ef1c490efbf8b0c3b845f09f896794379f57"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "status": "C3-program-frozen-candidate",
+  "scope": "packages/mindplus-codegen/program only; C2 core freeze verified unchanged. No API/web/service/hardware edits.",
+  "coreFreeze": {
+    "path": "packages/mindplus-codegen/core/verification.json",
+    "sha256": "572873d1bf9c7245b953b6234ad5fd616db301412b4864e48f0aad46a3b66c31",
+    "filesVerified": 19
+  },
+  "files": [
+    {
+      "path": "packages/mindplus-codegen/program/README.md",
+      "sizeBytes": 8830,
+      "sha256": "c36ca25a3e581de93d8306d2a9dbc708ad7ea28ebab977eb833c75970ec5d057"
+    },
+    {
+      "path": "packages/mindplus-codegen/program/evidence/semantics.json",
+      "sizeBytes": 7648,
+      "sha256": "ea274b1a02e377ceddbdef66c9df483636c7d409dac75790c7f89f2b17a4fc6a"
+    },
+    {
+      "path": "packages/mindplus-codegen/program/evidence/source-abi.json",
+      "sizeBytes": 26795,
+      "sha256": "c67f6db1124a81760dc8dc57503c41b01968ab6d454e8bd38709e8c466793b6c"
+    },
+    {
+      "path": "packages/mindplus-codegen/program/evidence/source-methods.json",
+      "sizeBytes": 5237,
+      "sha256": "53dd213990177e81d8baba1d857c600cf52efdaa13fe781dcdca32f312417a0d"
+    },
+    {
+      "path": "packages/mindplus-codegen/program/fixtures/counter/input.json",
+      "sizeBytes": 3140,
+      "sha256": "23450fa4faa059c74ae3201b39ba16c7b34498d43a10666f5b7bd57255784be4"
+    },
+    {
+      "path": "packages/mindplus-codegen/program/fixtures/counter/result.json",
+      "sizeBytes": 2881,
+      "sha256": "c4940c5ed1bdcec9199b9cba99f59ee8bbe1d3e2e54cf83c37d327ccbca761a7"
+    },
+    {
+      "path": "packages/mindplus-codegen/program/fixtures/counter/sketch.ino",
+      "sizeBytes": 202,
+      "sha256": "8f860d6893927b79c47a7f1ee9c16cce590cb8ad7af4d7ab367320137a6e0131"
+    },
+    {
+      "path": "packages/mindplus-codegen/program/fixtures/export.mjs",
+      "sizeBytes": 1113,
+      "sha256": "e6c5e82a7507dbfe3a0ee25b00f89cd32a9e038431528ea23760d77c9d9da61d"
+    },
+    {
+      "path": "packages/mindplus-codegen/program/fixtures/ir.mjs",
+      "sizeBytes": 2586,
+      "sha256": "b9ad671722d4f2afb47f64a018e2071aab899bf3fd133dd0ba2be2621b5debd9"
+    },
+    {
+      "path": "packages/mindplus-codegen/program/format.mjs",
+      "sizeBytes": 1211,
+      "sha256": "7eb8ff20bfc63f7c3da05e618f747533bf120f6f3d8d7fb896fcf78717fb59f5"
+    },
+    {
+      "path": "packages/mindplus-codegen/program/index.d.ts",
+      "sizeBytes": 7397,
+      "sha256": "b89b486b5a30ea99c98a7bbcb09df20bff0621abebc3cac1ebe0ebec694325a6"
+    },
+    {
+      "path": "packages/mindplus-codegen/program/index.mjs",
+      "sizeBytes": 23280,
+      "sha256": "faec1fd6d4694d11e2463ca560fc7312e0ba98b9f44feb44524ff0372b3dbe84"
+    },
+    {
+      "path": "packages/mindplus-codegen/program/package.json",
+      "sizeBytes": 319,
+      "sha256": "ffb8427ffe195f6e8ca4aa08586a36b278fc114b740f1847b7fd3b3aa9f7ae01"
+    },
+    {
+      "path": "packages/mindplus-codegen/program/registry.mjs",
+      "sizeBytes": 8078,
+      "sha256": "bb2fa8b75a7908f76a061258efbb3a31df886f0cdcd1e6d616c2114acba7c093"
+    },
+    {
+      "path": "packages/mindplus-codegen/program/source-abi.mjs",
+      "sizeBytes": 23632,
+      "sha256": "58fc4da55164adc113a3f0a284884209a99147f4c24e0352f78531b93d464213"
+    },
+    {
+      "path": "packages/mindplus-codegen/program/support.mjs",
+      "sizeBytes": 5636,
+      "sha256": "8b0ad887c84a60f67b81f7430fa0c2d2cdd2fc19f84fbe27f1cca547a163d3cf"
+    },
+    {
+      "path": "packages/mindplus-codegen/program/test/abi.test.mjs",
+      "sizeBytes": 3115,
+      "sha256": "7b77f74f3e7f50be931fc8083136df6306f9fbed2986408fbe6686686dea20fd"
+    },
+    {
+      "path": "packages/mindplus-codegen/program/test/program.test.mjs",
+      "sizeBytes": 13409,
+      "sha256": "790e1840596824f239dc3b747ce71af1da21a898e69329aaf33b95c905324adc"
+    },
+    {
+      "path": "packages/mindplus-codegen/program/tools/collect-source.mjs",
+      "sizeBytes": 10102,
+      "sha256": "a8b74d8752c2c856fb09767be9a121b652b3399e64b85aa480d1125946692a6e"
+    },
+    {
+      "path": "packages/mindplus-codegen/program/validate.mjs",
+      "sizeBytes": 21546,
+      "sha256": "eccddd524c1f7a7ba11a639104aa75139ac6d1bc7cbbd469518bd7e98c888594"
+    }
+  ],
+  "checks": [
+    {
+      "command": "node --test packages/mindplus-codegen/program/test/*.test.mjs",
+      "exitCode": 0,
+      "tests": 31,
+      "passed": 31,
+      "failed": 0
+    },
+    {
+      "command": "node packages/mindplus-codegen/program/tools/collect-source.mjs --check",
+      "exitCode": 0,
+      "staticDefinitions": 53,
+      "coreInstanceMethods": 54,
+      "contextMethods": 16,
+      "sourceExecution": false
+    },
+    {
+      "command": "node apps/api/node_modules/typescript/bin/tsc --noEmit --strict --lib es2022 packages/mindplus-codegen/program/index.d.ts",
+      "exitCode": 0
+    },
+    {
+      "command": "node packages/mindplus-codegen/program/fixtures/export.mjs",
+      "exitCode": 0
+    }
+  ],
+  "nativeCompile": {
+    "status": "awaiting-independent-Link-QA",
+    "entryPoint": "packages/mindplus-codegen/program/fixtures/counter/sketch.ino",
+    "sizeBytes": 202,
+    "sha256": "8f860d6893927b79c47a7f1ee9c16cce590cb8ad7af4d7ab367320137a6e0131",
+    "hardwareOpened": false
+  },
+  "coverage": [
+    "Captured JSON-only immutable typed IR and async caller-edit isolation",
+    "Scope/ID naming, Unicode typed values, volatile float globals, procedure locals/parameters",
+    "Forward void declarations and recursive calls without graph-cycle traversal",
+    "Source ABI order/menu/type sets; 53 static plus dynamic conditional rule provenance",
+    "Original parameter defaults/precedence/formatter and explicit section coverage replacement",
+    "Per-input expression generation, single ADC fixture occurrence and parameter mutation isolation",
+    "Setup/loop roots, dependencies, multi-file UTF-8 names/checksums/node provenance",
+    "Cycle/type/ownership/unknown/type-text/accessor/scope/signature and bounded-work failures"
+  ],
+  "limitations": [
+    "Fixed IR generation is complete for this C3 boundary; no canonical graph/GUI adapter yet",
+    "Three legacy source board identities only; Mind+ esp32 is the mpython source family, not generic ESP32 pin equivalence",
+    "Native core/library resources remain unresolved requirements; preview success is not compile/run success",
+    "Lists require string initializer/items, numeric items use explicit number-to-string reporter",
+    "Only target/global and procedure-local scopes; anchored block locals/returning procedures/additional modules require a new reviewed contract",
+    "Node ranges marked exact=false are container provenance, not claimed precise token mappings"
+  ]
+}

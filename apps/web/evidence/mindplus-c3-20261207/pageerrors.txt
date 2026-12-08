@@ -1,0 +1,10 @@
+2026-12-07T06:57:32.683Z
+TypeError: Cannot read properties of null (reading 'setEnabled')
+    at Blockly.Block.setEnabled (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:85214:314)
+    at Blockly.BlockSvg.setEnabled (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:85533:268)
+    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:85101:407
+    at Array.forEach (<anonymous>)
+    at Blockly.WorkspaceSvg.updateWorkspaceBlocksDisabledState (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:85101:142)
+    at Blockly.WorkspaceSvg.updateToolbox (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:85099:402)
+    at Blocks.updateToolbox (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:296614)
+    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:294941

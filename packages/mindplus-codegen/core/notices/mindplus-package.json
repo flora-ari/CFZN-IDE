@@ -1,0 +1,25 @@
+{
+    "author": "DFRobot <mindplus@dfrobot.com>",
+    "dependencies": {
+        "@electron/remote": "^2.0.8",
+        "node-pty": "^0.10.1",
+        "request": "^2.88.2",
+        "serialport": "^9.2.8",
+        "sudo-prompt": "^9.0.0",
+        "ws": "^8.16.0"
+    },
+    "homepage": "https://github.com/LLK/scratch-gui#readme",
+    "license": "BSD-3-Clause",
+    "main": "electron/main.js",
+    "name": "MindPlus",
+    "peerDependencies": {
+        "react": "^16.0.0",
+        "react-dom": "^16.0.0"
+    },
+    "release": "1.8.1 RC3.0",
+    "repository": {
+        "type": "git",
+        "url": "git+ssh://git@github.com/LLK/scratch-gui.git"
+    },
+    "version": "1.8.1-202506121900"
+}

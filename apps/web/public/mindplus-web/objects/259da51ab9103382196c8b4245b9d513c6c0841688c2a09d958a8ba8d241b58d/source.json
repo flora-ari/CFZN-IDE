@@ -1,0 +1,41 @@
+{
+  "id": "I2CIOExt",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "I2C-IO扩展器-V0.0.4",
+    "en": "I2C-IO_Expander-V0.0.4"
+  },
+  "description": {
+    "zh-cn": "YFROBOT I2C IO 扩展器：可扩展16 个 I/O 引脚；四个 I2C 地址，最多可扩展64个I/O引脚。",
+    "en": "YFROBOT I2C IO expander (can expand 16 I/O pins; four I2C addresses, can expand up to 64 I/O pins."
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1"
+  },
+  "compatibilityId": "yfrobot-yfrobot_i2cioext-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

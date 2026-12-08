@@ -1,0 +1,29 @@
+{
+  "id": "BlynkIoT",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "Blynk 物联网",
+    "en": "Blynk IoT"
+  },
+  "description": {
+    "zh-cn": "铁熊出品：简单好用的物联网开发平台，几分钟内为项目创建一个手机App",
+    "en": "Build a smartphone app for your project in minutes. Blynk allows creating IoT solutions easily."
+  },
+  "cover": "cover.png",
+  "author": "DFRobot",
+    "feature": [
+  ],  
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1"
+  },
+  "compatibilityId": "铁熊-blynk-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

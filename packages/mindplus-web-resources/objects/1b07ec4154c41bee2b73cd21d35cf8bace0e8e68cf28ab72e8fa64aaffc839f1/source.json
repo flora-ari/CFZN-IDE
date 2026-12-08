@@ -1,0 +1,34 @@
+{
+  "id": "BMP180",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "BMP180气压传感器",
+    "en": "BMP180气压传感器"
+  },
+  "description": {
+    "zh-cn": "一个高精度、超小体积的气压传感器",
+    "en": "一个高精度、超小体积的气压传感器"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "compatibilityId": "张亮-bmp180-thirdex",
+  "libraryConfig": [
+    "DFRobot_User_SFE_BMP180@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

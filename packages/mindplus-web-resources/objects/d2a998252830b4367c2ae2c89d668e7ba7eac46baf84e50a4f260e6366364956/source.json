@@ -1,0 +1,46 @@
+{
+    "category": { 
+        "name": "Category",
+        "order": 1, 
+        "checkbox": false, 
+        "items": [       
+            {
+                "label": "Tools", 
+                "value": "tool", 
+                "order": 1
+            },
+            {
+                "label": "Hardware", 
+                "value": "hardware", 
+                "order": 2
+            },
+            {
+                "label": "Interaction", 
+                "value": "interaction", 
+                "order": 3
+            },
+            {
+                "label": "Communication", 
+                "value": "Communication", 
+                "order": 4
+            },
+            {
+                "label": "AI", 
+                "value": "ai", 
+                "order": 5
+            },
+            {
+                "label": "IoT", 
+                "value": "iot", 
+                "order": 6
+            },
+            {
+                "label": "Others", 
+                "value": "other", 
+                "order": 7
+            }
+        ]
+
+    }
+
+}

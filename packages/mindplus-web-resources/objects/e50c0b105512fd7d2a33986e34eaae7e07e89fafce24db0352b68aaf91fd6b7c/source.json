@@ -1,0 +1,33 @@
+{
+  "id": "MBT0021",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "麦昆Plus",
+    "en": "Maqueen Plus"
+  },
+  "description": {
+    "zh-cn": "支持micro:bit和掌控两种主板的进阶款教育机器人",
+    "en": "The advanced educational robot that supports both micro:bit and mPython"
+  },
+  "cover": "_images/MBT0021.png",
+  "author": "DFRobot",
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_MaqueenPlus@1.0.1"
+  ],
+  "isDevice": false,
+  "isSupportStage": false,
+  "compatibilityId": "maqueenPlus",
+  "sku": "MBT0021",
+  "feature": [
+    "shield"
+  ],
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

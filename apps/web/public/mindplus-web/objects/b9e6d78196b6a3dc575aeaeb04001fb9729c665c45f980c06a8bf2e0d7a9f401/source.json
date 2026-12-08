@@ -1,0 +1,23 @@
+{
+    "id": "esp32",
+    "version": "0.0.6",
+    "name": {
+        "zh-cn": "通用扩展库",
+        "en": "Kubit suite dedicated extension"
+    },
+    "description": {
+        "zh-cn": "酷比特ESP32通用扩展",
+        "en": "Kubit suite dedicated extension"
+    },
+    "author": "kubit",
+    "cover": "cover.png",
+    "main": "main.js",
+    "mode": "upload",
+    "isDevice": false,
+    "compatibilityId": "kubit-esp32-thirdex",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32E": "^0.0.1"
+    }
+}

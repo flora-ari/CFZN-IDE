@@ -1,0 +1,39 @@
+{
+    "id": "arduinoUno",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "Arduino Uno",
+        "en": "Arduino Uno"
+    },
+    "description": {
+        "zh-cn": "Arduino Uno主控板控制的设备",
+        "en": "Arduino Uno main control board module"
+    },
+    "author": "DFRobot",
+    "cover": "./images/ArduinoUno.png",
+    "main": "main.js",
+    "boardConfig": {
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json",
+        "board": "mindplus:avr:uno",
+        "version": "0.0.1"
+    },
+    "firmware": {
+        "online": "./firmware/firmata.hex"
+    },
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64",
+        "macos-arm64"
+    ],
+    "isDevice": true,
+    "compatibilityId": "arduino",
+    "sku": "DFR0216",
+    "feature": [
+        "board"
+    ],
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

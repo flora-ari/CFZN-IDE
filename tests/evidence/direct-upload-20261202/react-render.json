@@ -1,0 +1,9 @@
+{
+  "result": "PASS",
+  "renderer": "actual exported renderUploadProgress / UploadProgressModel + React SSR",
+  "starts": 1,
+  "settings": "<div class=\"cfzn-hardware cfzn-upload-progress\" data-testid=\"hardware-progress\"><div class=\"cfzn-upload-body\"><section class=\"cfzn-local-service\" aria-label=\"本机编译服务\" data-status=\"online\"><strong role=\"status\">本机编译服务：在线</strong><button type=\"button\">重新检测</button><p>mock service</p></section><div class=\"cfzn-hardware-row\"><label>主控 / Profile <select><option value=\"\">请选择主控 Profile</option><option value=\"esp32\" selected=\"\">ESP32 · undefined</option></select></label><button>刷新烧录端口</button></div><label>本机烧录端口 <select><option value=\"\">请明确选择 OS 端口</option><option value=\"COM-MOCK-5\" selected=\"\">COM-MOCK-5</option></select></label></div><div class=\"cfzn-upload-actions\"><div class=\"cfzn-hardware-row\"><button>编译检查</button><button>编译并上传</button><button disabled=\"\">取消作业</button><button>关闭</button></div></div></div>",
+  "direct": "<div class=\"cfzn-hardware cfzn-upload-progress cfzn-upload-job-only\" data-testid=\"hardware-progress\"><div class=\"cfzn-upload-body\"><p role=\"status\">正在上传</p><div class=\"cfzn-hardware-error\" role=\"alert\">REAL-JOB-ERROR</div><p class=\"cfzn-hardware-error\">RESTORE-ERROR</p><pre class=\"cfzn-hardware-log\" role=\"log\">REAL-JOB-LOG</pre></div><div class=\"cfzn-upload-actions\"><div class=\"cfzn-hardware-row\"><button>取消作业</button><button>隐藏（作业继续）</button></div></div></div>",
+  "hardware": "controlled fake, no network/device",
+  "browserVisual": false
+}

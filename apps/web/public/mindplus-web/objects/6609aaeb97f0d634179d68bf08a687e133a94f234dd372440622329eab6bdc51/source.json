@@ -1,0 +1,50 @@
+{
+  "id": "SEN0517",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "ICP10111气压温度传感器",
+    "en": "ICP10111 pressure sensor"
+  },
+  "description": {
+    "zh-cn": "精度±1Pa，高精度高稳定性气压传感器",
+    "en": "Accuracy ±1Pa, high precision and high stability air pressure sensor"
+  },
+  "cover": "_images/SEN0517.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-handpyESP32S3": "^0.0.1",
+    "dev-DFRobot-Esp32": "^0.0.1",
+    "dev-DFRobot-Esp32C3": "^0.0.1",
+    "dev-DFRobot-Esp32S3": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_ICP10111@1.0.0"
+  ],
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "compatibilityId": "sen0517",
+  "isDevice": false,
+  "sku": "SEN0517",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

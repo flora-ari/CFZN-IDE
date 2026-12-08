@@ -1,0 +1,29 @@
+{
+  "id": "sdcard",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "行空板K10 TF卡",
+    "en": "UNIHIKER K10 TF"
+  },
+  "description": {
+    "zh-cn": "存储数据到TF卡，读TF卡数据 by:DouDad",
+    "en": "Read from TF card, write to TF card by:DouDad"
+  },
+  "author": "DouDad",
+  "compatibilityId": "doudad-sdcard-thirdex",
+  "cover": "cover.png",
+  "isDevice": false,
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [],
+  "supportDevices": {
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1"
+  },
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  }
+}

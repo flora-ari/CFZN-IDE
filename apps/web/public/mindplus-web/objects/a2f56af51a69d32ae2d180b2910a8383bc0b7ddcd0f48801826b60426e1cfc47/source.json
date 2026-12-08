@@ -1,0 +1,32 @@
+{
+  "id": "FMRADIO",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "FM收音机模块",
+    "en": "FM radio module "
+  },
+  "description": {
+    "zh-cn": "FM收音机模块--by:hockel",
+    "en": "FM radio module "
+  },
+  "cover": "cover.png",
+  "author": "hockel",
+  "feature": [],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "libraryConfig": [],
+  "compatibilityId": "hockel-fm_radio--thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

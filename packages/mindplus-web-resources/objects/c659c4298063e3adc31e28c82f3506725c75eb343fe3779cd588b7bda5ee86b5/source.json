@@ -1,0 +1,26 @@
+{
+  "id": "weather",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "获取天气",
+    "en": "Weather"
+  },
+  "description": {
+    "zh-cn": "获取天气信息，需与Wi-Fi模块一起使用",
+    "en": "Get weather information with a Wi-Fi module"
+  },
+  "author": "DouDad",
+  "isDevice": false,
+  "compatibilityId": "doudad-weather-thirdex",
+  "cover": "cover.png",
+  "sku": "",
+  "libraryConfig": [],
+  "supportDevices": {
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload"
+}

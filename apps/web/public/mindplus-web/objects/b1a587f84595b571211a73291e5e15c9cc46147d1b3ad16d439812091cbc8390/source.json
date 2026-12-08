@@ -1,0 +1,29 @@
+{
+    "id": "SiliconflowAPI",
+    "version": "0.1.2",
+    "name": {
+        "zh-cn": "大模型 API(硅基流动)",
+        "en": "Siliconflow API"
+    },
+    "description": {
+        "zh-cn": "使用硅基流动使用各类大模型",
+        "en": "Siliconflow API"
+    },
+    "cover": "cover.png",
+    "author": "DFRobot",
+    "compatibilityId": "张亮-siliconflowapi-thirdex",
+    "feature": [
+        "function"
+    ],
+    "isDevice": false,
+    "sku": "",
+    "main": "main.js",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-unihikerK10": "^0.0.1"
+    },
+    "mode": "upload",
+    "meta": {
+        "extVersion": "0.1"
+    }
+}

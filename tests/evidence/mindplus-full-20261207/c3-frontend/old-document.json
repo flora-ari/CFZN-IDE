@@ -1,0 +1,7 @@
+{
+  "result": "PASS",
+  "file": "apps/web/evidence/mindplus-document-c1-20261207/frontend-complete.ob",
+  "olderAdapter": "1.0.0",
+  "sourceAndPagesUnchanged": true,
+  "boundary": "Actual new session parser/export reading prior C1 full archive; not automatic semantic migration or GUI"
+}

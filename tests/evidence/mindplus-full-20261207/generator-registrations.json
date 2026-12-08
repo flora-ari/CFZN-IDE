@@ -1,0 +1,21 @@
+{
+  "result": "PASS two registry AST/bind/lib fallback",
+  "registries": [
+    {
+      "language": "cpp",
+      "bindings": 167,
+      "joined": 167,
+      "unresolved": 0
+    },
+    {
+      "language": "python-or-micropython",
+      "bindings": 75,
+      "joined": 75,
+      "unresolved": 0
+    }
+  ],
+  "bindNullId7": 238,
+  "libFallbackFactories": 11,
+  "libTableEntries": 3917,
+  "boundary": "Static registry delivery only, not242 new extensions, method ABI/generation/compiler/runtime. No target code execution."
+}

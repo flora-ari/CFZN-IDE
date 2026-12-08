@@ -1,0 +1,30 @@
+{
+	"id": "motorFaceFuture",
+	"version": "4.1.0",
+	"name": {
+		"zh-cn": "FACEFUTURE 电机控制",
+		"en": "FACEFUTURE-NANOBASE-MOTOR"
+	},
+	"description": {
+		"zh-cn": "用于控制带编码器的直流电机，支持转速闭环控制和PWM直接控制，支持编码器反馈，内置定时器管理和高级移动控制，包含PID闭环控制、直线移动、转向控制等功能。V2.0版本增强了同步控制和定时器管理，集成TickTwo库实现10ms精确定时控制",
+		"en": "Control DC motors with encoders, supporting closed-loop speed control, PWM direct control, encoder feedback, timer management and advanced movement control."
+	},
+	"cover": "cover.png",
+	"author": "DFRobot",
+	"compatibilityId": "facefuture-tsc-motor-thirdex",
+	"feature": [
+		"function"
+	],
+	"isDevice": false,
+	"sku": "",
+	"main": "main.js",
+	"libraryConfig": [],
+	"supportDevices": {
+		"dev-DFRobot-arduinoUno": "^0.0.1",
+		"dev-DFRobot-arduinoNano": "^0.0.1"
+	},
+	"mode": "upload",
+	"meta": {
+		"extVersion": "0.1"
+	}
+}

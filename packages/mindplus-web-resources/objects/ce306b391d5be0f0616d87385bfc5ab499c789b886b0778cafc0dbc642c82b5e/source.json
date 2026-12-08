@@ -1,0 +1,23 @@
+{
+  "id": "kimiAI",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "[张亮]Kimi 大模型",
+    "en": "[ZhangLiang] Kimi LLM"
+  },
+  "description": {
+    "zh-cn": "通过月之暗面 Moonshot API 调用 Kimi 大模型：单轮对话、多轮对话、角色设定、TF卡本地图片理解",
+    "en": "Call Kimi LLM via Moonshot API: chat, multi-turn chat, role setting, TF card image understanding"
+  },
+  "cover": "cover.png",
+  "author": "ZhangLiang",
+  "isDevice": false,
+  "compatibilityId": "",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [],
+  "supportDevices": {
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  }
+}

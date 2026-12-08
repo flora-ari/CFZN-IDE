@@ -15,13 +15,11 @@
 .cfzn-upload-progress { display: flex; flex-direction: column; flex: 1; min-height: 0; min-width: 0; padding: 0; overflow: hidden; }
 .cfzn-upload-body { flex: 1; min-height: 0; overflow: auto; padding: 16px 20px; overflow-wrap: anywhere; }
 .cfzn-upload-body .cfzn-hardware-log { height: clamp(96px, 25dvh, 230px); max-height: 230px; }
+.cfzn-upload-progress.cfzn-upload-job-only .cfzn-upload-body { display: flex; flex-direction: column; }
+.cfzn-upload-progress.cfzn-upload-job-only .cfzn-upload-body > :not(.cfzn-hardware-log) { flex-shrink: 0; }
+.cfzn-upload-progress.cfzn-upload-job-only .cfzn-hardware-log { box-sizing: border-box; flex: 1; min-width: 0; min-height: 0; height: auto; max-height: none; margin: 0; }
 .cfzn-upload-actions { flex-shrink: 0; padding: 12px 20px; border-top: 1px solid #e5e8ed; background: white; }
 .cfzn-upload-actions .cfzn-hardware-row { margin: 0; }
-.cfzn-upload-ready { margin: 0 0 8px; }
-.cfzn-upload-blocked { max-height: 4.5em; overflow: auto; margin: 0 0 8px; color: #a32925; overflow-wrap: anywhere; }
-.cfzn-upload-hint { margin: 0 0 8px; font-size: 12px; }
-.cfzn-upload-readiness { margin: 12px 0; }
-.cfzn-upload-readiness p { margin: 6px 0; }
 .cfzn-upload-progress button:focus-visible, .cfzn-upload-progress select:focus-visible { outline: 2px solid #287bdd; outline-offset: 2px; }
 .cfzn-hardware-modal.cfzn-connection-modal { box-sizing: border-box; width: min(900px, calc(100vw - 32px)); height: min(760px, calc(100dvh - 32px)); max-height: min(760px, calc(100dvh - 32px)); margin: 16px auto; display: flex; flex-direction: column; overflow: hidden; }
 .cfzn-connection-modal > div { display: flex; flex-direction: column; flex: 1; min-height: 0; min-width: 0; }

@@ -1,0 +1,19 @@
+{
+  "result": "PASS static registration graph audit",
+  "bindings": 308,
+  "constructorRanges": 308,
+  "joined": 307,
+  "unresolved": [
+    {
+      "id": "speechRecognition",
+      "chunks": [
+        2,
+        196
+      ],
+      "modules": [
+        851
+      ]
+    }
+  ],
+  "boundary": "AST loader IDs/offsets, actual chunk payload and constructor/getInfo ranges only; no code executed, not UI/language/runtime capability"
+}

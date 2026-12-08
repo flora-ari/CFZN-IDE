@@ -1,0 +1,36 @@
+{
+  "id": "midi",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "MIDI",
+    "en": "MIDI"
+  },
+  "description": {
+    "zh-cn": "MIDI播放器",
+    "en": "MIDI player"
+  },
+  "cover": "_images/MIDI.png",
+  "author": "DFRobot",
+  "feature": [
+    "communication"
+  ],
+  "isDevice": false,
+  "compatibilityId": "midi",
+  "sku": "",
+  "libraryConfig": [
+    "DFRobot_Mindplus_Midi@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

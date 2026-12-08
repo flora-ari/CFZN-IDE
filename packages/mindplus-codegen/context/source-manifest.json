@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "sourcePath": ".runtime/mindplus-sensor-20261207/modules/586-20773009.js",
+  "sourceSha256": "c9cddf62e99ccadf09852b2c24101b70a8a35a9302662a52df926c4b8210a2a0",
+  "rendererSha256": "8474711b476369ea3b3ceec5e51df9f40930b88b40704f48632a22d50c2cb213",
+  "realm": "app/webpackJsonp",
+  "generatorSha256": "ab8dfd892ade60911493ce38c29a83bd11d2895c16436b298db40c10b453a90f",
+  "compatibility": "Modern typeof shim replaces only Babel typeof helper; original collector functions retained.",
+  "methods": [
+    {
+      "name": "addObject",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20843916,
+      "endUtf16": 20844626,
+      "functionSha256": "1538759a419cb889c4ec145fcd4e60b958893e157adc88faf4428207ede0cdc9",
+      "bodySha256": "526f46140c53aaeabe9e7682374bde401bf7cd4b1b0d797d02a17cab369db932"
+    },
+    {
+      "name": "addSetup",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20849178,
+      "endUtf16": 20849802,
+      "functionSha256": "cdcde6eb83fe1546b25ccc01494fd5dc9bc2c9d37400075cb9f0a20c8538f925",
+      "bodySha256": "f94fc78fca9b267bb59b4fbf6f98baf3f1937860a144d99a746898ec0481a419"
+    },
+    {
+      "name": "addSetupTop",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20850858,
+      "endUtf16": 20851482,
+      "functionSha256": "6a11f3e8a74f8ebb98d2190364fd954032ef7ac85d4e3d354f10a15f18f08b13",
+      "bodySha256": "26071e3680c2ccf908e4aa1c34666e571cef8fa6c4c7e1bb7235eefb2f50be70"
+    },
+    {
+      "name": "addSetupMain",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20848678,
+      "endUtf16": 20849138,
+      "functionSha256": "c352a789bc42bc6966994b138423ba1291e7303a5d23ac22356f4f50935a5206",
+      "bodySha256": "5ca6866fa521622668d1fd3acad75b04f00d6dc0094f7696b3d6bef5d38f8c16"
+    },
+    {
+      "name": "addSetupMainTop",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20851529,
+      "endUtf16": 20851989,
+      "functionSha256": "b1ae52650c527853751d89f2314921b8484373f7ef836786b2a37d03ec430f0e",
+      "bodySha256": "8619d3b700823236cc87b5c84e5c799cd82a91310bf93a94ed70a1a030c6f816"
+    },
+    {
+      "name": "addEvent",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20847544,
+      "endUtf16": 20848192,
+      "functionSha256": "6333bad5b845f63d42dfb8b0c1b8abd6ee12ff42b8fceda31acbd726385ee311",
+      "bodySha256": "34a5d5cfa8d976995e8332de9561d61efec67c868e9e9b4c5f12e70c67cead56"
+    },
+    {
+      "name": "addFunction",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20846950,
+      "endUtf16": 20847504,
+      "functionSha256": "709ac27d380ea77f3e22533d4332e4b40bb91d8dbff49b35d8c46aedf7db1259",
+      "bodySha256": "06e78c08cf8ede6c712e4a9fa514cd474a6b4f3b2981d81674206ce6290624c7"
+    },
+    {
+      "name": "addConstant",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20848235,
+      "endUtf16": 20848634,
+      "functionSha256": "6ab6e5f1ce010cba03908f768fceba713a25542ea9f9ebb0146515d9a69ea63e",
+      "bodySha256": "2a03e118fda52b311bdc3292d27af69f8d4cf1e382b0f8fceab896053fb4e15c"
+    },
+    {
+      "name": "pushArray",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20853140,
+      "endUtf16": 20854255,
+      "functionSha256": "6065d1fe75e1266603d24fa77e92d49334e1058bfa251f6f66bc95695ee7e8c4",
+      "bodySha256": "fa6e5ead79093330262995a618a382273e0e14dff0f55b94ceba7f5005ae8c12"
+    },
+    {
+      "name": "getArray",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20855980,
+      "endUtf16": 20856723,
+      "functionSha256": "ac1d8097128191246c580f20c4905ada1528902c20d8664c85f9e23b07ccbd50",
+      "bodySha256": "32dcc27b0751cf25bd932a1235ef6201043df972d19128ff31072461be18b1ea"
+    },
+    {
+      "name": "removeRepeatArray",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20856772,
+      "endUtf16": 20856921,
+      "functionSha256": "7f4c2f634e39a2b0cb1f42c684c2925304853e3b9368ec0c2c6b6350339ff3da",
+      "bodySha256": "8a538861f21ca25d41d37b664c59f235f8c1d0c9af35870f039df9a2c8745995"
+    },
+    {
+      "name": "addInclude",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20843480,
+      "endUtf16": 20843875,
+      "functionSha256": "83e49d688c15750e93e74b7a3025ca1dcd4dba7a2950ece14f49ffac2741367e",
+      "bodySha256": "9db7060cf41ea260006ad50a310118bdb49d94162ab44bbcfa3029847540b3eb"
+    },
+    {
+      "name": "addCode",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20849841,
+      "endUtf16": 20850815,
+      "functionSha256": "18ed2b6d4627db2d7d69702e8c2b549159e03ed6a532291d20bd5a315c861db5",
+      "bodySha256": "01609f429962d33616d9beeeeacb4deffe2264564192967ed6cf97d38b5c57c4"
+    },
+    {
+      "name": "getBoardName",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20872710,
+      "endUtf16": 20873235,
+      "functionSha256": "658151fe03a5f6d378888198982aecaf7efaf459663081a94d1afa7f42fc1ff2",
+      "bodySha256": "fd976c6d12e7535ef18b5de5af14da84414bd19a9e4401ed72e0a139ec094883"
+    },
+    {
+      "name": "getPin",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20873273,
+      "endUtf16": 20877653,
+      "functionSha256": "847e9973882cfe7a39299a92d91dbcb8f59b84f9f587986a5463837633a49dbd",
+      "bodySha256": "e9be8bd78d1c5b2845ed6a82c5f0fdfc421d13c91fc610d84ad00cef6bef7e74"
+    },
+    {
+      "name": "getBoardSeries",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20862706,
+      "endUtf16": 20863361,
+      "functionSha256": "56446030353f698af8473e4be4736c4c2d70dd296d89b8cdfcc9f6a2933aedc8",
+      "bodySha256": "070323b71308a567f1545db163d15c2f0a479cc07368a615bd5b1566a7a305ed"
+    },
+    {
+      "name": "addVariable",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20844669,
+      "endUtf16": 20845338,
+      "functionSha256": "2ec5d9c034a269ad9c46c5446efa13d69c666ccf505cfb81bb1d5b16408a5b36",
+      "bodySha256": "cb49678fab8ce85db12878f93185417c60eef7cad0b413b495ddb366cbbb1abf"
+    },
+    {
+      "name": "addUserCustomFunction",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20845391,
+      "endUtf16": 20846417,
+      "functionSha256": "2e1898c6dec7590243e3e14630dedd5e85b7d12097ccd630863162d86e7356a2",
+      "bodySha256": "804f152b6dbf56d793cc1e4fb6e01f2bd8fa29aee286658baef4fc7dd973b366"
+    },
+    {
+      "name": "getUserCustomFunction",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20846470,
+      "endUtf16": 20846585,
+      "functionSha256": "05e39472f827880ba4cde87945e698673172048b9c78124b1fec37e61b123950",
+      "bodySha256": "540af18cd8156dde3f0394fcb1e782595c08783fb061060c9110f5516c4a3e68"
+    },
+    {
+      "name": "getFuncArgs",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20846628,
+      "endUtf16": 20846907,
+      "functionSha256": "a1b4b422b47b99c057c3c9e2c7fea0099fcbe58f731b669edaac6eb955f8a923",
+      "bodySha256": "8a38de4c37b3b23445947c73f495723923e0b675007b2d941d22c37e894a4ba0"
+    },
+    {
+      "name": "getSetupCode",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20837801,
+      "endUtf16": 20838797,
+      "functionSha256": "2ae165554fda58d90953949d5b66802bd8d45e231bad685c21d816b6788b68f0",
+      "bodySha256": "b418cc2a921c8f6f0b93f912fe6befb172a6d84cdd9ef6ede80a67679c3f0979"
+    },
+    {
+      "name": "getLoopCode",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20838840,
+      "endUtf16": 20839085,
+      "functionSha256": "a704b7b8fa69d52106c621441f19e9214b68682c349b06387d17034c4798d04b",
+      "bodySha256": "1040b6924b47454d198041088475279b24818a64ec4f4588496bd1fc52994ba1"
+    },
+    {
+      "name": "getCustomFuncCode",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20840408,
+      "endUtf16": 20841014,
+      "functionSha256": "498321136e8f1ce717ed7b46457e09513536a4bd76081f043b227d039d7c506e",
+      "bodySha256": "d5467da3e3dc6049aac3394171a01b47751575de4df5e4475dead494a198bd87"
+    },
+    {
+      "name": "getEventFuncCode",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20841062,
+      "endUtf16": 20841681,
+      "functionSha256": "1cc3c17f196b7a1a787ccb6a2b8db4b5d5ba5d94a1f389836a1257ee4eea0218",
+      "bodySha256": "7f8ce567187d2c51d389ddbf67cbe11c25cc7a0ddf10eb1dbb70cd6e0be41374"
+    },
+    {
+      "name": "getConstantFunctionCode",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20841736,
+      "endUtf16": 20842253,
+      "functionSha256": "2a3ab10834ad912535026a5129b883438f782bc6bb89adf40b8cb2a439738a36",
+      "bodySha256": "e8b8bf4ab0c5cbea687e34dfc3aa6455632c1fc01ed4d0b017418d73d8b6ad15"
+    },
+    {
+      "name": "getIncludeCode",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20831964,
+      "endUtf16": 20832376,
+      "functionSha256": "fa96583684c3853b2f9724ba284622e409d96f3d9b964530eba6026f5a3bfc17",
+      "bodySha256": "d2825504bd750a1165b30af336a37842a49758041b23337970177bbcd05e2590"
+    },
+    {
+      "name": "getDefineCode",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20832421,
+      "endUtf16": 20832708,
+      "functionSha256": "80422338ab4c6db73b9f9258f343a353fa095e6bd69e43c23733dc4f950b40e3",
+      "bodySha256": "56e2727afe120026e25c7098b6af774269370713df0e99bfb25ce2b0b69901b6"
+    },
+    {
+      "name": "getVariableCode",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20832755,
+      "endUtf16": 20834404,
+      "functionSha256": "5c9a31ad6d91a740936dbce9cd241a83cb7aa650e7685a219986a1f6d40cf8b0",
+      "bodySha256": "9cd5140f3f842039dc737f7f63759e4511d5c6bc7517bfd5020c139c928afb5a"
+    },
+    {
+      "name": "variableAlign",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20842298,
+      "endUtf16": 20843065,
+      "functionSha256": "3fdc2020a94f3079250a6359d095db3f31f89cb74d9ed9df8b9d4db070ae8505",
+      "bodySha256": "0f4dc332cda2d725111e9abede4ae4bc12b8d6560255adbac42e96ab8512fdfc"
+    },
+    {
+      "name": "codeAlign",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20834445,
+      "endUtf16": 20834949,
+      "functionSha256": "e2b6e6c9a9365e74f5456bd534a25264d4a335513248fb02c77daadbd3ea119f",
+      "bodySha256": "7bcb5c3d03e47a194318499f2c2619247927f1a3a82054b39ef2f01b32279bb8"
+    },
+    {
+      "name": "getFuncDeclarationCode",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20835003,
+      "endUtf16": 20835863,
+      "functionSha256": "0c3d9184d17cf44cd9fb705bbfc0b5fe35c1471b47f49d724487d3a3607f5bd9",
+      "bodySha256": "94df17525e349e95dbb55cf3c497c7b36da978ea00b9c6a0ea49401d6d4e837a"
+    },
+    {
+      "name": "getThreadDeclarationCode",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20835919,
+      "endUtf16": 20836274,
+      "functionSha256": "846bcf3e2e20619cb429d9e30a0e0b5e451a3fedfae4abdfa658020be4905215",
+      "bodySha256": "28c9894f89fadbbc2d5a3cf23ba20d38aacb168081c0e9d7a6b52658348455ed"
+    },
+    {
+      "name": "getThreadCode",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20839130,
+      "endUtf16": 20840359,
+      "functionSha256": "852bc1393a481a0d9ec5ce795a58ba68d8aefaaf3c477f3e13a686c2d9a3cb99",
+      "bodySha256": "abe0bc9abd3f185dd0cc29a300a48c7366fae366d6cc4f3c7fe4d506abf7d393"
+    },
+    {
+      "name": "getConstantCode",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20836321,
+      "endUtf16": 20836935,
+      "functionSha256": "0327f224102b438082440c81261f21518711b485aae84f85516ad34c6cb0292f",
+      "bodySha256": "c38c7c2faee35635c930939d9c01826db151cafbc0d822c91730f0767b66c709"
+    },
+    {
+      "name": "getObjectCode",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20836980,
+      "endUtf16": 20837757,
+      "functionSha256": "52c4beeff7793d4a5fd9388a943260e034e71eaceab894c63503e5b306ba3226",
+      "bodySha256": "5e3b9d1b5e7076ec7b411d05ee23585438148de3e07734b0d694e2512b112319"
+    },
+    {
+      "name": "getLableCode",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20831561,
+      "endUtf16": 20831918,
+      "functionSha256": "ba28998cf7a7eb0d552874e5c687d7ba80e462569b2fba0f04c5f633c82b6c51",
+      "bodySha256": "3c0457b032878f17c12e989f00d5a127afbbdc4a4df43326cf6b894703aa26fb"
+    },
+    {
+      "name": "prefixLines",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20843328,
+      "endUtf16": 20843438,
+      "functionSha256": "153464dcecb753d95e9b39d082f35b1ef59855c31eee5ff40756238f08174e08",
+      "bodySha256": "d3584e01e36d1e0e7e0c0f8b5a8d09377f100a04f0f7c706f28105adb328789a"
+    },
+    {
+      "name": "getPromptsCode",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "startUtf16": 20831245,
+      "endUtf16": 20831517,
+      "functionSha256": "eedee1560b941df664b2b36ed37d4e8bdfc44c985493c51c5aa795dbd1363c7d",
+      "bodySha256": "17d622a3baf2631846f22636733fee29b334c6d212a5137fab04644ffa45fa8b"
+    }
+  ],
+  "ownerMethods": [
+    {
+      "name": "init",
+      "startUtf16": 20807594,
+      "endUtf16": 20809607,
+      "functionSha256": "a6e8db23f2b5a5ea4c940cca99689c63803b4988fbc067ec85f5b92bd4d054f6",
+      "bodySha256": "2cbd9948ec687d71c6a194e5730d5f56d95f10b5441332cce8f96308fc98b11b"
+    },
+    {
+      "name": "finish",
+      "startUtf16": 20829445,
+      "endUtf16": 20831199,
+      "functionSha256": "2138bb580baf73b5728122964faf757986d40d73db7032d293ff43fa484ef26a",
+      "bodySha256": "98e59faf0a15e6cc9de73594059b4795cf817bd23b1c400a3195ba0d4d284da7"
+    }
+  ],
+  "series": {
+    "unoSeries": [
+      "arduino",
+      "vortex",
+      "romeo",
+      "arduinounor3",
+      "max"
+    ],
+    "microbitSeries": [
+      "microbit",
+      "maxbot",
+      "maqueen"
+    ],
+    "mpythonSeries": [
+      "esp32",
+      "firebeetleesp32",
+      "telloesp32",
+      "boson",
+      "pico",
+      "fireBeetleEsp32E",
+      "esp8266"
+    ],
+    "nanoSeries": [
+      "arduinonano"
+    ],
+    "leonardoSeries": [
+      "leonardo"
+    ],
+    "mega2560Series": [
+      "mega2560"
+    ]
+  },
+  "outputSha256": "3c8d0e34a674ec1ba63b6dfa478dc01722536fe23bd7931277494894d58a4555",
+  "initEvidence": {
+    "ChartWidgetID": 1,
+    "mqttEventIndex": {
+      "Topic_0": 0,
+      "Topic_1": 0,
+      "Topic_2": 0,
+      "Topic_3": 0,
+      "Topic_4": 0
+    }
+  }
+}

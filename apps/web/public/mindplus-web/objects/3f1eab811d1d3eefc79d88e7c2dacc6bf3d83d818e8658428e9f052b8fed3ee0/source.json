@@ -1,0 +1,37 @@
+{
+	"id": "dfplayerMini",
+	"version": "1.0.0",
+	"name": {
+		"zh-cn": "DFPlayer Mini 音频模块",
+		"en": "DFPlayer Mini Audio Module"
+	},
+	"description": {
+		"zh-cn": "控制 DFPlayer Mini 播放音频",
+		"en": "Control DFPlayer Mini to play audio"
+	},
+	"cover": "cover.png",
+	"author": "DFRobot",
+	"compatibilityId": "mp3-dfplayer_mini-thirdex",
+	"feature": [
+		"function"
+	],
+	"isDevice": false,
+	"sku": "",
+	"main": "main.js",
+	"libraryConfig": [],
+	"supportDevices": {
+		"dev-DFRobot-arduinoUno": "^0.0.1",
+		"dev-DFRobot-arduinoNano": "^0.0.1",
+		"dev-DFRobot-arduinoLeonardo": "^0.0.1",
+		"dev-DFRobot-arduinoMega2560": "^0.0.1",
+		"dev-DFRobot-microbitV2": "^0.0.1",
+		"dev-DFRobot-handpyEsp32": "^0.0.1",
+		"dev-DFRobot-firebeetleEsp32": "^0.0.1",
+		"dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+		"dev-DFRobot-telloEsp32": "^0.0.1"
+	},
+	"mode": "upload",
+	"meta": {
+		"extVersion": "0.1"
+	}
+}

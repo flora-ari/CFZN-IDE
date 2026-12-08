@@ -1,0 +1,50 @@
+{
+  "id": "sen0315",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "PAJ7620U2手势识别传感器",
+    "en": "PAJ7620U2 Gesture Sensor"
+  },
+  "description": {
+    "zh-cn": "IIC通信,在最远20cm范围内，可以识别的手势多达13种",
+    "en": "IIC communication,in the range of up to 20cm,can recognize up to 13 gestures"
+  },
+  "cover": "_images/SEN0315.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "isDevice": false,
+  "compatibilityId": "sen0315",
+  "sku": "SEN0315",
+  "libraryConfig": [
+    "DFRobot_Mindplus_PAJ7620U2_I2C@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1",
+    "dev-DFRobot-handpyESP32S3": "^0.0.1",
+    "dev-DFRobot-Esp32": "^0.0.1",
+    "dev-DFRobot-Esp32C3": "^0.0.1",
+    "dev-DFRobot-Esp32S3": "^0.0.1"
+  },
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

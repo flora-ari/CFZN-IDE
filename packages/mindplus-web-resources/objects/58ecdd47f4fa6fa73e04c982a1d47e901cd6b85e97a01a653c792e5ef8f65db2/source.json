@@ -1,0 +1,20 @@
+{
+    "id": "timeseriespattern",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "时序模式识别",
+        "en": "Temporal Pattern Recognition"
+    },
+    "description": {
+        "zh-cn": "训练能分析和识别时间序列数据规律（例如传感器随时间变化的数据）的模型",
+        "en": "Train a model to analyze and recognize temporal data patterns (such as sensor data changing with time)."
+    },
+    "author": "DFRobot",
+    "cover": "cover.png",
+    "isDevice": false,
+    "supportDevices": {
+		"dev-DFRobot-unihikerK10": "^0.0.1"
+    },
+    "main": "main.js",
+    "mode": "upload"
+}

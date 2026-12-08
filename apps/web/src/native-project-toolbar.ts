@@ -4,7 +4,7 @@ import { accountMenu } from './native-account-toolbar';
 import { guestProjectHint } from './ide-config';
 import './native-project-toolbar.css';
 
-interface EditorView { hidden: boolean; player: boolean; disabled: boolean }
+interface EditorView { hidden: boolean; player: boolean; disabled: boolean; documentPages?: boolean }
 interface FirmwareSlot { fallback: ReactNode; uploadFirmware?: () => void; firmwareLabel: ReactNode }
 export function nativeProjectToolbar(options: {
   editorView(): EditorView;
@@ -14,7 +14,7 @@ export function nativeProjectToolbar(options: {
   let view: ProjectToolbarState = { statusText: '正在启动…', statusKind: 'pending', documentActionsDisabled: true, drawer: null };
   const subscribers = new Set<() => void>();
   const refresh = () => subscribers.forEach(listener => listener());
-  const guestBlocks = (action: ProjectToolbarAction | 'import') => !!view.account?.guest && (action === 'projects' || action === 'save');
+  const guestBlocks = (action: ProjectToolbarAction | 'import') => !!view.account?.guest && (action === 'save' || action === 'projects' && !options.editorView().documentPages);
   const canRequest = (action: ProjectToolbarAction | 'import') => {
     const editor = options.editorView();
     if (editor.hidden || guestBlocks(action)) return false;

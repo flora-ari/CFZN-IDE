@@ -1,0 +1,41 @@
+{
+  "id": "xyxkcActuator",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "小荧星科创执行器（模块）",
+    "en": "XYXKC Actuator"
+  },
+  "description": {
+    "zh-cn": "小荧星科创执行类模块：LED模块、蜂鸣器、风扇模块、振动模块、继电器、交通灯模块、语音播报模块、音频播放模块、录放模块",
+    "en": "XYXKC actuator: LED module, buzzer, fan module, vibration module, relay, traffic light module, voice broadcasting module, audio broadcasting module, recording and playback module"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1"
+  },
+  "compatibilityId": "xyxkc-xyxkc_actuator-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

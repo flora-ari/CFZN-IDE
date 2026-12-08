@@ -42,6 +42,7 @@ export interface LocalServiceState {
   baseUrl: string; message: string;
 }
 export interface HardwareSnapshot {
+  web?:import('./web-hardware-strategy').WebHardwareView;
   deviceId: string | null; sessionId: string | null; connection: SerialStatus;
   use: 'idle' | 'terminal' | 'protocol' | 'preparing' | 'build' | 'releasing' | 'upload' | 'restoring';
   options: SerialOptions; browserPorts: BrowserPort[]; browserPortId: string | null;

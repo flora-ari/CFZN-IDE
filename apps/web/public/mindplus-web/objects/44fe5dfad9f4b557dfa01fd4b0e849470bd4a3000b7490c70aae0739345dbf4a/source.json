@@ -1,0 +1,35 @@
+{
+  "id": "LCD1602RGB",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "LCD1602RGB模块",
+    "en": "LCD1602RGB "
+  },
+  "description": {
+    "zh-cn": "液晶显示器，可显示2行，每行16个字符，可改变背景颜色",
+    "en": "LCD1602RGB "
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+		"dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "libraryConfig": [],
+  "compatibilityId": "nick-lcd1602rgb-thirdex",
+  "sku": "DFR0464",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

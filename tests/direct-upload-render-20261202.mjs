@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import React from '../apps/web/node_modules/react/index.js';
+import {renderToStaticMarkup} from '../apps/web/node_modules/react-dom/server.node.js';
+import {UploadProgressModel,renderUploadProgress} from '../apps/web/src/upload-progress.ts';
+const state={deviceId:'arduinoEsp32',profileId:'esp32',portId:'COM-MOCK-5',profiles:[{id:'esp32',deviceId:'arduinoEsp32',label:'ESP32',fqbn:'FQBN-MUST-NOT-RENDER',compileAvailable:true,uploadAvailable:true}],ports:[{portId:'COM-MOCK-5',displayName:'COM-MOCK-5'}],localService:{status:'online',message:'mock service'},toolchain:{busy:false,support:'available'},logs:[],busy:false,job:null};
+let starts=0;
+const hardware={snapshot:()=>state,subscribe:()=>()=>{},canAutoPrepareProfile:()=>false,startDisabledReason:()=>'',start:()=>{starts++;},configure(){},refreshUploadPorts(){},cancel(){}};
+const model=new UploadProgressModel(hardware);
+const render=()=>renderToStaticMarkup(renderUploadProgress(React,model,{start:u=>model.start(u),onClose(){}}));
+const settings=render();assert.match(settings,/<select/);assert.match(settings,/刷新烧录端口/);assert.match(settings,/编译检查/);
+assert.doesNotMatch(settings,/FQBN-MUST-NOT-RENDER|终端：|终端连接用于|编译：可用|上传：可用|当前配置已就绪|<pre|role="alert"/);
+model.start(true,true);assert.equal(starts,1);
+state.busy=true;state.use='upload';state.logs=[{text:'REAL-JOB-LOG'}];state.error='REAL-JOB-ERROR';state.restoreError='RESTORE-ERROR';
+const direct=render();assert.doesNotMatch(direct,/<select|刷新烧录端口|编译检查|编译并上传|FQBN-MUST-NOT-RENDER/);
+assert.match(direct,/REAL-JOB-LOG/);assert.match(direct,/REAL-JOB-ERROR/);assert.match(direct,/RESTORE-ERROR/);assert.match(direct,/正在上传/);assert.match(direct,/取消作业/);
+fs.mkdirSync('tests/evidence/direct-upload-20261202',{recursive:true});fs.writeFileSync('tests/evidence/direct-upload-20261202/react-render.json',JSON.stringify({result:'PASS',renderer:'actual exported renderUploadProgress / UploadProgressModel + React SSR',starts,settings,direct,hardware:'controlled fake, no network/device',browserVisual:false},null,2));
+console.log('PASS actual React settings/direct views: no removed text or empty diagnostics, no configuration in jobOnly, real errors/logs preserved.');

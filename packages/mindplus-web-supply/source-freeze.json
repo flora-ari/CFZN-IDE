@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "scope": "Self-contained fixed supply package, cache/content implementation and narrow API app wiring; no SDK archives",
+  "files": [
+    {
+      "path": "apps/api/src/app.ts",
+      "sizeBytes": 6129,
+      "sha256": "a36ad2b0d7bafa6242289a8b5587dd6706b0c70b6bc34638f11e3e18806ff271"
+    },
+    {
+      "path": "apps/api/src/mindplus-assets/controller.ts",
+      "sizeBytes": 4958,
+      "sha256": "f155777c79321a3c2b0be6ce5f611517396e30e1a57d240c2a64e167c3709365"
+    },
+    {
+      "path": "apps/api/src/mindplus-assets/store.ts",
+      "sizeBytes": 19434,
+      "sha256": "2db4252dfe29da0c614e96e4a6563af540f2a4624d632f96a013bc684a02b2d5"
+    },
+    {
+      "path": "packages/mindplus-web-supply/README.md",
+      "sizeBytes": 2480,
+      "sha256": "710d383b6f5852843828d5ee5d12edaba4db4831e3427551b9392875fd6ee29a"
+    },
+    {
+      "path": "packages/mindplus-web-supply/build.cjs",
+      "sizeBytes": 998,
+      "sha256": "a7581a6ceeb370f41b636c2cd4c254b3bd26f7ebe36736bf8ed7c8907e55ff54"
+    },
+    {
+      "path": "packages/mindplus-web-supply/construct.cjs",
+      "sizeBytes": 4226,
+      "sha256": "84c8abf102552ba9ef14482af234cda8031ccb36b9737d1f12b06ee20df774f3"
+    },
+    {
+      "path": "packages/mindplus-web-supply/index.cjs",
+      "sizeBytes": 832,
+      "sha256": "ec22287bd1bef609e3f073baa0d128e9a50ad0fb89b5f27622c06f223711a576"
+    },
+    {
+      "path": "packages/mindplus-web-supply/indexes/library_index.json",
+      "sizeBytes": 196202,
+      "sha256": "5629ccded4fd82bda7938b0c7e2ce6fc9a47a9d0af7b35608904263531181e36"
+    },
+    {
+      "path": "packages/mindplus-web-supply/indexes/package_mindplus_index.json",
+      "sizeBytes": 230595,
+      "sha256": "93d6fdd2e03565f362b16f8a0fa258ba5b63a41127fbb181e45fed6ae8fe1236"
+    },
+    {
+      "path": "packages/mindplus-web-supply/package.json",
+      "sizeBytes": 228,
+      "sha256": "207470032bff3a8314dc16ff4d83d4b987d0c6293d2e6a6bc4211a029240c833"
+    },
+    {
+      "path": "packages/mindplus-web-supply/provenance.json",
+      "sizeBytes": 1175,
+      "sha256": "8e81aff8ab179e4945fa305a08afe8bc9804c7a985b5044fa684707a64042c53"
+    },
+    {
+      "path": "packages/mindplus-web-supply/raw/library_index.json",
+      "sizeBytes": 143203,
+      "sha256": "23de10e08c9361b55a7fdf3725668301ed35f2dac089083edb4fa5620efdab06"
+    },
+    {
+      "path": "packages/mindplus-web-supply/raw/package_mindplus_index.json",
+      "sizeBytes": 269160,
+      "sha256": "ee348d3625650b884cabc6bc8c90ad9e41d78235d5f2124fea8f4eb449eacd1e"
+    },
+    {
+      "path": "packages/mindplus-web-supply/raw/source-map-proposal.json",
+      "sizeBytes": 344253,
+      "sha256": "7c23529287a40b639512a5c6f9c59cce81a879a0aab2bb4a92404efe89df3e12"
+    },
+    {
+      "path": "packages/mindplus-web-supply/supply-map.json",
+      "sizeBytes": 342558,
+      "sha256": "d33424ba86dacc9d04a70c91e371304d662f274579515d9bacdfcfbd4ee7e5a9"
+    }
+  ],
+  "tests": [
+    {
+      "path": "apps/api/test/mindplus-assets.test.cjs",
+      "sizeBytes": 14687,
+      "sha256": "bdea8b68291d25125fe8a7fd5444a0573718369deecfeb4d68bca6959174c06e"
+    },
+    {
+      "path": "packages/mindplus-web-supply/test/catalog.test.cjs",
+      "sizeBytes": 1395,
+      "sha256": "ee4de33ac97f353c89d7775c23be5b545c2b1e1ab26fcb5ae21d4247b4beb8a4"
+    }
+  ]
+}

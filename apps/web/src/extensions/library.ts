@@ -32,6 +32,7 @@ export function makeLibraryRenderer(getAdapter: () => ExtensionAdapter, getHardw
       const filter = filters[category];
       const [showAllModules, setShowAllModules] = R.useState(false);
       const [stageEntries, setStageEntries] = R.useState(stageCatalog);
+      const [webEntries,setWebEntries]=R.useState([] as any[]);
       const [, refresh] = R.useState(0);
       const [error, setError] = R.useState('');
       const [cardFeedback, setCardFeedback] = R.useState({ deviceId: '', message: '' });
@@ -69,6 +70,12 @@ export function makeLibraryRenderer(getAdapter: () => ExtensionAdapter, getHardw
         }
       };
       R.useEffect(() => adapter.subscribe(rerender), [adapter]);
+      R.useEffect(()=>{
+        let current=true;const web=adapter.web;
+        if(!web||category==='stage'){setWebEntries([]);return;}
+        void web.boardContext().then(board=>web.cards(mode,category==='controllers'?'device':'extension',board)).then(cards=>{if(current)setWebEntries(cards);},failure=>{if(current){setWebEntries([]);setError(failure instanceof Error?failure.message:String(failure));}});
+        const stop=web.subscribe(rerender);return()=>{current=false;stop();};
+      },[adapter,category,mode,loadedIds.join('|'),deviceId]);
       R.useEffect(() => {
         const stop = hardware?.subscribe(rerender);
         // A fresh library mount rehydrates existing tasks; it never submits a download.
@@ -144,7 +151,7 @@ export function makeLibraryRenderer(getAdapter: () => ExtensionAdapter, getHardw
         return Array.isArray(modes) && modes.includes(mode);
       }) : compatibleEntries;
       const filtered = filter.loadedOnly ? modeEntries.filter(isLoaded) : modeEntries;
-      const data = filtered.map((item: any) => {
+      const data = filtered.filter((item:any)=>!adapter.web?.resourceIds.includes(item.extensionId)).map((item: any) => {
         if (category === 'stage') return { ...item, rawURL: item.iconURL || '/branding/ccraft-icon.svg',
           isLoaded: isLoaded(item), disabled: busy || item.disabled };
         const kind = isControllers ? 'controller' : 'module', id = isControllers ? item.deviceId : item.extensionId, key = kind + '-' + id;
@@ -185,6 +192,19 @@ export function makeLibraryRenderer(getAdapter: () => ExtensionAdapter, getHardw
           cfznGroup: selected ? 'loaded' : canAdd ? 'available' : 'unavailable',
           cfznCard: { key, selected, select, footer, badge: preparation?.decoration || (compatibility && R.createElement('span', { className: 'cfzn-card-compatibility', title: support }, compatibility)) } };
       });
+      if(category!=='stage')for(const card of webEntries){
+        const selected=adapter.web?.resourceIds.includes(card.resourceId)??false;
+        if(filter.loadedOnly&&!selected||isModules&&!showAllModules&&!card.supported)continue;
+        const disabled=busy||card.disabled,key='web-'+card.resourceId;
+        const entry=adapter.web?.moduleEntry(card.resourceId),removal=isModules&&selected?adapter.removalState({kind:'module',id:card.resourceId}):null;
+        data.push({name:card.name,description:card.description,featured:true,rawURL:card.iconURL??'/branding/ccraft-icon.svg',tags:card.source.raw.tags??[],disabled,isLoaded:selected,
+          cfznGroup:selected?'loaded':card.disabled?'unavailable':'available',
+          cfznCard:{key,selected,select:R.createElement('button',{type:'button',className:'cfzn-card-select','aria-label':card.name,'aria-pressed':selected,disabled:busy,'aria-disabled':disabled,title:card.reason,onKeyDown:keyboardActivate,
+            onClick:()=>{if(!disabled)void act(()=>adapter.selectWebPackage(card.resourceId),key);}}),
+            footer:isModules?R.createElement('div',{className:'cfzn-card-footer'},R.createElement('div',{className:'cfzn-card-actions'},R.createElement('span',{className:'cfzn-card-state'},selected?'已添加':''),
+              removal&&R.createElement('button',{type:'button',className:'cfzn-card-remove',disabled:busy||!removal.allowed,onClick:(event:any)=>{event.stopPropagation();void act(()=>adapter.removeModule(card.resourceId),key);}},'移除')),
+              R.createElement('div',{className:'cfzn-card-info'},card.reason)):null}});
+      }
       const clearFilters = (clearSearch: () => void) => {
         const previous = document.activeElement;
         Object.assign(filter, defaultFilters);

@@ -1,0 +1,37 @@
+{
+  "id": "APDS9960",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "手势传感器 APDS-9960",
+    "en": "APDS-9960 RGB and Gesture Sensor"
+  },
+  "description": {
+    "zh-cn": "铁熊出品：可以识别向上、向下、向左、向右、靠近、远离等手势。",
+    "en": "This sensor offers ambient light and color measuring, proximity detection, and touchless gesture sensing."
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "compatibilityId": "铁熊-apds9960-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

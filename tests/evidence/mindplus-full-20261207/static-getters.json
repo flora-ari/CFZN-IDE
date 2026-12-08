@@ -1,0 +1,137 @@
+{
+  "result": "PASS static getter binding",
+  "resolved": 18,
+  "namespaceCount": 307,
+  "qualified": 2861,
+  "definitionKeys": 2858,
+  "unqualified": 895,
+  "rows": [
+    {
+      "unitId": "3654e75790c59cb3a581",
+      "expression": "Scratch3XfSpeech.EXTENSION_ID",
+      "namespace": "pyXfSpeech",
+      "callee": "(0, _createClass2.default)",
+      "value": "pyXfSpeech"
+    },
+    {
+      "unitId": "5804fc1a9467d4bc784e",
+      "expression": "Scratch3PyAutoGui.EXTENSION_ID",
+      "namespace": "pyAutoGui",
+      "callee": "(0, _createClass2.default)",
+      "value": "pyAutoGui"
+    },
+    {
+      "unitId": "be1713012b20c1d763dc",
+      "expression": "Scratch3Xlwt.EXTENSION_ID",
+      "namespace": "pyXlwt",
+      "callee": "(0, _createClass2.default)",
+      "value": "pyXlwt"
+    },
+    {
+      "unitId": "b6ccf318a1ac7424305e",
+      "expression": "Scratch3WeDo2Blocks.EXTENSION_ID",
+      "namespace": "legowedo2",
+      "callee": "(0, _createClass2.default)",
+      "value": "legowedo2"
+    },
+    {
+      "unitId": "d101221a559cc32251d6",
+      "expression": "Scratch3BoostBlocks.EXTENSION_ID",
+      "namespace": "legoboost",
+      "callee": "(0, _createClass2.default)",
+      "value": "legoboost"
+    },
+    {
+      "unitId": "4fc5f7967d31a4754506",
+      "expression": "Scratch3Ev3Blocks.EXTENSION_ID",
+      "namespace": "legoev3",
+      "callee": "(0, _createClass2.default)",
+      "value": "legoev3"
+    },
+    {
+      "unitId": "462bd4bb190d5c239cd4",
+      "expression": "Scratch3HuskyLensProBlocks.EXTENSION_ID",
+      "namespace": "huskyLensPro",
+      "callee": "(0, _createClass2.default)",
+      "value": "huskyLensPro"
+    },
+    {
+      "unitId": "807fcc0089a746155b82",
+      "expression": "Scratch3PyOpenCV.EXTENSION_ID",
+      "namespace": "pyOpenCV",
+      "callee": "(0, _createClass2.default)",
+      "value": "pyOpenCV"
+    },
+    {
+      "unitId": "26c0e1f5b4f491e3767c",
+      "expression": "Scratch3Requests.EXTENSION_ID",
+      "namespace": "pyJson",
+      "callee": "(0, _createClass2.default)",
+      "value": "pyJson"
+    },
+    {
+      "unitId": "e8b078be54fe2604c800",
+      "expression": "Scratch3Schedule.EXTENSION_ID",
+      "namespace": "pySchedule",
+      "callee": "(0, _createClass2.default)",
+      "value": "pySchedule"
+    },
+    {
+      "unitId": "49bb30f7f73355f3bc6c",
+      "expression": "scratch3PythonBoard.EXTENSION_ID",
+      "namespace": "unihiker",
+      "callee": "(0, _createClass2.default)",
+      "value": "unihiker"
+    },
+    {
+      "unitId": "dcadbd6b84d48dd37042",
+      "expression": "Scratch3Requests.EXTENSION_ID",
+      "namespace": "pyRequests",
+      "callee": "(0, _createClass2.default)",
+      "value": "pyRequests"
+    },
+    {
+      "unitId": "dd7ad88902cc538612f1",
+      "expression": "Scratch3PyserialPort.EXTENSION_ID",
+      "namespace": "pyserialPort",
+      "callee": "(0, _createClass2.default)",
+      "value": "pyserialPort"
+    },
+    {
+      "unitId": "918011abb4e125256215",
+      "expression": "Scratch3PyBaiDuAi.EXTENSION_ID",
+      "namespace": "pyBaiDuAi",
+      "callee": "(0, _createClass2.default)",
+      "value": "pyBaiDuAi"
+    },
+    {
+      "unitId": "13701033924009a1568b",
+      "expression": "Scratch3Xlrd.EXTENSION_ID",
+      "namespace": "pyXlrd",
+      "callee": "(0, _createClass2.default)",
+      "value": "pyXlrd"
+    },
+    {
+      "unitId": "288ea5a32fd13329314b",
+      "expression": "Scratch3PyBaiDuImage.EXTENSION_ID",
+      "namespace": "pyBaiDuImage",
+      "callee": "(0, _createClass2.default)",
+      "value": "pyBaiDuImage"
+    },
+    {
+      "unitId": "aef45fef3f2211f0023f",
+      "expression": "Scratch3ML5Blocks.EXTENSION_ID",
+      "namespace": "machinelearning",
+      "callee": "(0, _createClass2.default)",
+      "value": "machinelearning"
+    },
+    {
+      "unitId": "522e0534385b720acf30",
+      "expression": "Scratch3PyBaiDuSpeech.EXTENSION_ID",
+      "namespace": "pyBaiDuSpeech",
+      "callee": "(0, _createClass2.default)",
+      "value": "pyBaiDuSpeech"
+    }
+  ],
+  "boundary": "AST-only Class.EXTENSION_ID static literal getters; no target execution, active palette or version/language registration proof"
+}

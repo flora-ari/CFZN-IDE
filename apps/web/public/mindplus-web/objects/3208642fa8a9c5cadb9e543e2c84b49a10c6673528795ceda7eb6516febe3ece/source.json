@@ -1,0 +1,32 @@
+{
+  "id": "keyboardMouse",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "USB模拟键盘与鼠标",
+    "en": "USB analog keyboard and mouse"
+  },
+  "description": {
+    "zh-cn": "USB模拟键盘与鼠标功能：by:hockel",
+    "en": "USB simulation keyboard and mouse function: By: hockel"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1"
+  },
+  "compatibilityId": "hockel-keycoardmouse-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

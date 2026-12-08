@@ -1,0 +1,24 @@
+{
+  "result": "PASS",
+  "kind": "targeted-end-wire-compatibility",
+  "sourceFreezeSha256": "460bae9840e228732044182bb6094e9ff7876e496312943aa90030e28450913a",
+  "previousFreezeSha256": "c19f202208fa61c6f52bf130bd16ef04481e12c75a692181911f388248e0c36e",
+  "checks": [
+    {
+      "command": "node --test --test-name-pattern='synthetic legal end' packages/mindplus-link-client/test/client.test.mjs",
+      "passed": 1,
+      "failed": 0,
+      "exitCode": 0
+    },
+    {
+      "command": "node apps/web/node_modules/typescript/bin/tsc -p packages/mindplus-link-client/tsconfig.json",
+      "exitCode": 0
+    },
+    {
+      "command": "node packages/mindplus-link-client/tools/freeze.mjs --check",
+      "exitCode": 0
+    }
+  ],
+  "scope": "Synthetic status/event only; real current server emits no end. No real-server suite rerun, listener, CLI, SDK or serial action. Accept only end without own params, preserve cursor, do not imply confirmed completion.",
+  "history": "history/c19f202208fa61c6f52bf130bd16ef04481e12c75a692181911f388248e0c36e/"
+}

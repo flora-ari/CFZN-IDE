@@ -1,0 +1,32 @@
+{
+  "id": "BaiduTranslation",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "百度翻译",
+    "en": "Baidu Translation"
+  },
+  "description": {
+    "zh-cn": "使用百度翻译服务将文字翻译成其他语言。",
+    "en": "Use Baidu Translate service to translate text into other languages."
+  },
+  "cover": "_images/./translatebd.png",
+  "author": "DFRobot",
+  "feature": [
+    "internetService"
+  ],
+  "supportDevices": {},
+  "isSupportStage": true,
+  "compatibilityId": "translatebd",
+  "main": "main.js",
+  "isDevice": false,
+  "mode": "Scratch",
+  "supportMode": [
+    "online"
+  ],
+  "supportPlatforms": [
+    "win"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "SEN0304",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "I2C超声波测距传感器",
+    "en": "I2C ultrasonic ranging sensor"
+  },
+  "description": {
+    "zh-cn": "专为快速测距或避障应用设计的超声波传感器",
+    "en": "Ultrasonic sensors designed for rapid ranging or obstacle avoidance applications"
+  },
+  "cover": "_images/SEN0304.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_UltrasonicIIC@1.0.0"
+  ],
+  "compatibilityId": "sen0304",
+  "isDevice": false,
+  "sku": "SEN0304",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

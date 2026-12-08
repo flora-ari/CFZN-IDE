@@ -1,0 +1,41 @@
+{
+  "id": "SEN0160",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "Hx711重量传感器",
+    "en": "Hx711 weight sensor"
+  },
+  "description": {
+    "zh-cn": "测量重量（小于1kg）",
+    "en": "Measure the Hx711 weight sensor"
+  },
+  "cover": "_images/SEN0160.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_Hx711@1.0.0"
+  ],
+  "compatibilityId": "sen0160",
+  "isDevice": false,
+  "sku": "SEN0160",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

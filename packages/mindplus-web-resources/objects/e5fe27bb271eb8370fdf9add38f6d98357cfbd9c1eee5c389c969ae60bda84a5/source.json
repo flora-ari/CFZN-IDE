@@ -1,0 +1,25 @@
+{
+  "id": "unihikerK10Box",
+  "version": "0.1.7",
+  "name": {
+    "zh-cn": "行空板K10实验盒",
+    "en": "UNIHIKER K10 Box"
+  },
+  "description": {
+    "zh-cn": "以行空板K10为核心，集成丰富的传感器，满足人工智能项目、物联网项目、机器人项目、开源硬件项目的学习需求。",
+    "en": "Based on UNIHIKER K10, integrating rich sensors to meet the learning needs of AI projects, IoT projects, robot projects, and open source hardware projects."
+  },
+  "author": "zrz",
+  "cover": "cover.png",
+  "isDevice": false,
+  "compatibilityId": "zrz-unihiker_k10_box-thirdex",
+  "libraryConfig": [],
+  "supportDevices": {
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  }
+}

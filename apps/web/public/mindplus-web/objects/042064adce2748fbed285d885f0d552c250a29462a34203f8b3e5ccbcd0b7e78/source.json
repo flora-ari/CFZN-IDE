@@ -1,0 +1,31 @@
+{
+    "id": "mqttcenter",
+    "author": "LihoMqtt",
+    "version": "0.0.2",
+    "name": {
+        "zh-cn": "LIHO MQTT",
+        "en": "LIHO MQTT"
+    },
+    "description": {
+        "zh-cn": "连接MQTT服务器，实现订阅与发布，支持MQTT数据中心平台。",
+        "en": "Connect to MQTT server, subscribe and publish messages."
+    },
+    "cover": "cover.png",
+    "isDevice": false,
+    "sku": "",
+    "main": "main.js",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+        "dev-DFRobot-Esp32": "^0.0.1",
+        "dev-DFRobot-Esp32S3": "^0.0.1",
+        "dev-DFRobot-telloEsp32": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp8266": "^0.0.1",
+        "dev-DFRobot-unihikerK10": "^0.0.1"
+    },
+    "mode": "upload",
+    "meta": {
+        "runtimeVersion": "0.0.1"
+    }
+}

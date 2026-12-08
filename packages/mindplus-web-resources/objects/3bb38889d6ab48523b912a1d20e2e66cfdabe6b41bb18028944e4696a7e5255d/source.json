@@ -1,0 +1,48 @@
+{
+  "id": "DFR0117",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "I2C EEPROM数据存储模块",
+    "en": "Eeprom iic Sensor"
+  },
+  "description": {
+    "zh-cn": "容量32kb",
+    "en": "Data storage module,32kb"
+  },
+  "cover": "_images/DFR0117.png",
+  "author": "DFRobot",
+  "feature": [
+    "function"
+  ],
+  "isDevice": false,
+  "compatibilityId": "dfr0117",
+  "sku": "DFR0117",
+  "libraryConfig": [
+    "DFRobot_Mindplus_24LC256@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1"
+  },
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

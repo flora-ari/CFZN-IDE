@@ -1,0 +1,29 @@
+{
+    "id": "su03t02v2",
+    "version": "0.0.1",
+    "name": {
+        "zh-cn": "SU-03T ASR 小学 V2",
+        "en": "SU-03T ASR Primary V2"
+    },
+    "description": {
+        "zh-cn": "SU-03T 小学 V2 语音识别与语音播报积木",
+        "en": "SU-03T V2 speech recognition and speech playback blocks for primary projects."
+    },
+    "author": "asr",
+    "compatibilityId": "asr-su03t02v2-thirdex",
+    "cover": "cover.png",
+    "isDevice": false,
+    "sku": "",
+    "main": "main.js",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-microbitV2": "^0.0.1",
+        "dev-DFRobot-handpyEsp32": "^0.0.1",
+        "dev-DFRobot-arduinoNano": "^0.0.1",
+        "dev-DFRobot-arduinoUno": "^0.0.1"
+    },
+    "mode": "upload",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

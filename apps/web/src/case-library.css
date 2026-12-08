@@ -1,0 +1,22 @@
+.cfzn-case-status { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem; }
+div:has(> .cfzn-case-status) { height: auto; flex-wrap: wrap; padding-block: .5rem; }
+.cfzn-case-error { color: #a32925; overflow-wrap: anywhere; }
+[data-cfzn-library-card^="case-"] { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: 168px 100px 64px; align-items: stretch; min-width: 0; max-width: min(300px, calc(100% - 1rem)); }
+[data-cfzn-library-card^="case-"] > [class*="library-item_featured-image-container"] { box-sizing: border-box; width: 100%; height: 168px; min-width: 0; overflow: hidden; background: #f3f5f7; }
+[data-cfzn-library-card^="case-"] [class*="library-item_featured-image_"] { display: block; width: 100%; height: 100%; max-width: 100%; object-fit: contain; object-position: center; }
+[data-cfzn-library-card^="case-"] > [class*="library-item_featured-text_"] { box-sizing: border-box; width: 100%; min-width: 0; height: 100px; padding: 10px; text-align: left; overflow: hidden; }
+[data-cfzn-library-card^="case-"] [class*="library-item_library-item-name"] { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; width: 100%; height: 40px; margin: 0; font-size: 16px; line-height: 20px; overflow: hidden; overflow-wrap: anywhere; text-align: inherit; }
+[data-cfzn-library-card^="case-"] [class*="library-item_featured-text_"] > br { display: none; }
+[data-cfzn-library-card^="case-"] [class*="library-item_featured-description"] { box-sizing: border-box; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; height: 36px; margin-top: 4px; padding: 0; font-size: 12px; line-height: 18px; overflow: hidden; overflow-wrap: anywhere; }
+[data-cfzn-library-card^="case-"] > .cfzn-case-footer { box-sizing: border-box; display: grid; grid-template-rows: 28px 24px; gap: 4px; width: 100%; height: 64px; margin: 0; padding: 4px 10px; font-size: 12px; line-height: 1.5; overflow-wrap: anywhere; }
+.cfzn-case-versions { grid-row: 1; display: flex; align-items: center; gap: .5rem; margin: 0; }
+.cfzn-case-versions select { min-width: 0; max-width: 100%; height: 28px; font: inherit; }
+.cfzn-case-source { display: flex; flex-wrap: wrap; gap: .25rem .5rem; margin-top: .35rem; }
+.cfzn-case-source span { flex-basis: 100%; white-space: pre-wrap; }
+.cfzn-case-footer details { grid-row: 2; min-width: 0; }
+.cfzn-case-footer summary { box-sizing: border-box; min-height: 24px; cursor: pointer; }
+.cfzn-case-footer details[open] { position: absolute; z-index: 6; inset-inline: 8px; bottom: 4px; max-height: min(280px, calc(100dvh - 160px)); padding: 8px; border: 1px solid #c9d2df; border-radius: 4px; background: white; box-shadow: 0 2px 8px #0002; overflow: auto; overscroll-behavior: contain; }
+.cfzn-case-footer details[open] summary { position: sticky; top: -8px; margin: -8px -8px 6px; padding: 4px 8px; background: white; }
+.cfzn-case-full-title { display: block; margin-top: 4px; overflow-wrap: anywhere; }
+.cfzn-case-full-description { white-space: pre-wrap; }
+.cfzn-case-footer select:focus-visible, .cfzn-case-footer summary:focus-visible { outline: 2px solid #243958; outline-offset: 2px; }

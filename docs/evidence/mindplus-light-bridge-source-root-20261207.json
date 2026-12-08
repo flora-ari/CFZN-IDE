@@ -1,0 +1,37 @@
+{
+  "result": "PASS",
+  "sourceReadySha256": "63cf1450f8afa1d4403270837ba91949bd03314dea9674b0aa7c5f6f25927044",
+  "declaredSourceRoot": "D:\\CFZN\\CCraft Link\\.runtime\\qa\\light-bridge-baseline-20261207\\source",
+  "declaredFiles": 4504,
+  "bytes": 161817581,
+  "baseline": {
+    "originalFiles": 4465,
+    "unchangedFiles": 4462,
+    "changedFiles": [
+      {
+        "path": "src-tauri/resources/runtime/hardware-service/dist/hardware/app.js",
+        "baselineSha256": "0f26ac0739e3156413cf8b725b5b82cb1c05610cca90bbb75bccccd1175ac6c9",
+        "bytes": 10021,
+        "sha256": "8e106a74e6e16c35c1d98e114924345759b62df3321d9679b1d14e0cff15c4be"
+      },
+      {
+        "path": "src-tauri/resources/runtime/link-service.cjs",
+        "baselineSha256": "ca5476c4321db2cc77cf5519ebf74eb5c6818f92de414171618674c84b442c24",
+        "bytes": 7994,
+        "sha256": "d029a64861af647c728bd81d929404b1e49829562b7a6ff5f00b798ae0858bd6"
+      },
+      {
+        "path": "src-tauri/resources/runtime/mind-link-adapter.cjs",
+        "baselineSha256": "1f3bc70f5c61b31249225b0e3f0a14fba1ec4919c381578e8c3b3e56a4ff8cb2",
+        "bytes": 4846,
+        "sha256": "85a858c883987624de9d5d95fb01fa331e3a6fbb07b4e30bea3def393f94a192"
+      }
+    ]
+  },
+  "contracts": {
+    "specSha256": "0e3a061cf62190e4fe7744da4ab145766b447fc49db2fab7b6481bf42ebcf57c",
+    "mirrorPolicySha256": "d830283653865e16258cfcb776b6f40fa37b9f175e01c16ce70339dbcbcc35cb",
+    "mirrorMapSha256": "d33424ba86dacc9d04a70c91e371304d662f274579515d9bacdfcfbd4ee7e5a9"
+  },
+  "scope": "Root read-only rehash of every declared final source input; no Tauri build/install/CLI/service/hardware execution; software tests attributed to Native independent report"
+}

@@ -1,0 +1,19 @@
+{
+  "result": "PASS",
+  "pen": {
+    "diameter": 7,
+    "downAndUp": true
+  },
+  "music": {
+    "tempo": 150,
+    "beatDuration": 0.4,
+    "yieldsAt399ms": true,
+    "completesAt400ms": true
+  },
+  "touch": {
+    "predicateFalseTrue": true,
+    "hatThreads": 1
+  },
+  "networkCalls": 0,
+  "boundary": "Original bundled VM registered primitives, actual target state and hat thread creation; audio decode, timer elapsed and collision sensor controlled, no renderer pen pixels/audio playback or actual visual collision. No camera/microphone/network/hardware or full GUI."
+}

@@ -1,0 +1,24 @@
+{
+  "result": "PASS",
+  "sampleSha256": "394e08ba808adbb0fdd83728358391418728123ec6c2350cae656a2530d240cd",
+  "pages": [
+    {
+      "id": "page0",
+      "mode": "realtime",
+      "label": "实时模式"
+    },
+    {
+      "id": "page1",
+      "mode": "upload",
+      "label": "上传模式"
+    },
+    {
+      "id": "page2",
+      "mode": "python-block",
+      "label": "Python 模式"
+    }
+  ],
+  "selected": "page1",
+  "blocks": 7,
+  "boundary": "Original sample + actual converter + original VM save/reload. No renderer/audio playback/Blockly generator claim; generator requires separately captured actual C++."
+}

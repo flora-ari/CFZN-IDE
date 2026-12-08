@@ -1,0 +1,39 @@
+{
+  "id": "sen0696",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "10轴惯性运动传感器",
+    "en": "10 DOF IMU Sensor"
+  },
+  "description": {
+    "zh-cn": "通过 I2C 读取 SEN0696 惯性运动与气压数据",
+    "en": "Read motion and pressure from SEN0696 over I2C"
+  },
+  "author": "Hinar",
+  "compatibilityId": "",
+  "cover": "cover.png",
+  "isDevice": false,
+  "sku": "SEN0696",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [],
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  },
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-handpyESP32S3": "^0.0.1",
+    "dev-DFRobot-Esp32": "^0.0.1",
+    "dev-DFRobot-Esp32C3": "^0.0.1",
+    "dev-DFRobot-Esp32S3": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  }
+}

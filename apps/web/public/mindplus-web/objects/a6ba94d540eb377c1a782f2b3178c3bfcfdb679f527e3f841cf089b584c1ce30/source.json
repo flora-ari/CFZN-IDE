@@ -1,0 +1,29 @@
+{
+  "id": "xxrs485",
+  "author": "Fengyouyang",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "RS485 土壤传感器",
+    "en": "RS485 Soil Sensor"
+  },
+  "description": {
+    "zh-cn": "配合 TTL 转 RS485 模块，用 Modbus RTU 读取土壤湿度、温度、电导率、pH 等参数，也可读写任意寄存器",
+    "en": "Read soil moisture, temperature, EC and pH from an RS485 Modbus sensor through a TTL-RS485 module; also supports raw register access"
+  },
+  "cover": "cover.png",
+  "isDevice": false,
+  "mode": "upload",
+  "main": "main.js",
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-handpyESP32S3": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  },
+  "sku": "",
+  "libraryConfig": [],
+  "compatibilityId": ""
+}

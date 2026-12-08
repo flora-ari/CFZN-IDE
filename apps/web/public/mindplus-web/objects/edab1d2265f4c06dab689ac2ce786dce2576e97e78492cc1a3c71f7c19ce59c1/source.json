@@ -1,0 +1,29 @@
+{
+	"id": "sen0691",
+	"author": "Hinar",
+	"version": "0.0.1",
+	"name": {
+		"zh-cn": "C4002毫米波运动与存在检测",
+		"en": "C4002 mmWave Motion and Presence"
+	},
+	"description": {
+		"zh-cn": "基于24GHz FMCW毫米波雷达的SEN0691 C4002模块，可同时检测运动人体与静止（微动）人体，输出目标距离、运动速度、运动方向与环境光照，支持探测范围调节与环境底噪校准。",
+		"en": "SEN0691 C4002 24GHz FMCW mmWave radar module that detects both moving and static (micro-motion) humans, reporting distance, speed, motion direction and ambient light, with an adjustable detection range and environmental noise calibration."
+	},
+	"cover": "cover.png",
+	"isDevice": false,
+	"sku": "SEN0691",
+	"main": "main.js",
+	"mode": "upload",
+	"libraryConfig": [],
+	"meta": {
+		"runtimeVersion": "0.0.2"
+	},
+	"supportDevices": {
+		"dev-DFRobot-handpyEsp32": "^0.0.3",
+		"dev-DFRobot-firebeetleEsp32": "^0.0.3",
+		"dev-DFRobot-firebeetleEsp32E": "^0.0.3",
+		"dev-DFRobot-unihikerK10": "^0.0.7"
+	},
+	"compatibilityId": ""
+}

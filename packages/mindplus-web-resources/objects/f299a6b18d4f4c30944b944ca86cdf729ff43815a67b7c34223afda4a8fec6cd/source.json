@@ -1,0 +1,34 @@
+{
+  "id": "ROB0148",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "麦昆扩展板",
+    "en": "maqueen extension"
+  },
+  "description": {
+    "zh-cn": "使用掌控板搭配的入门级迷你机器人小车",
+    "en": "An entry-level minicar based on the control version"
+  },
+  "cover": "_images/ROB0148.png",
+  "author": "DFRobot",
+  "supportDevices": {
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "isDevice": false,
+  "compatibilityId": "spreadmaqueen",
+  "sku": "ROB0148",
+  "libraryConfig": [
+    "DFRobot_Mindplus_Maqueen_Motor@1.0.0",
+    "DFRobot_Mindplus_NeoPixel@1.0.1",
+    "DFRobot_Mindplus_IRremote@1.0.0",
+    "DFRobot_Mindplus_URM10@1.0.1"
+  ],
+  "feature": [
+    "shield"
+  ],
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

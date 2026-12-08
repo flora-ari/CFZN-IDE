@@ -1,0 +1,30 @@
+{
+	"id": "TCSColorSensor",
+	"version": "1.0.0",
+	"name": {
+		"zh-cn": "TCS34725 RGB颜色传感器",
+		"en": "TCS34725 RGB Color Sensor"
+	},
+	"description": {
+		"zh-cn": "基于TCS34725芯片的RGB颜色传感器，可精确测量环境光的红、绿、蓝、清光值，支持色温和亮度计算",
+		"en": "RGB color sensor based on TCS34725 chip, accurately measures red, green, blue, and clear light values with color temperature and lux calculation"
+	},
+	"cover": "cover.png",
+	"author": "DFRobot",
+	"compatibilityId": "nick-tcs34725_colorsensor-thirdex",
+	"feature": [
+		"function"
+	],
+	"isDevice": false,
+	"sku": "",
+	"main": "main.js",
+	"libraryConfig": [],
+	"supportDevices": {
+		"dev-DFRobot-arduinoUno": "^0.0.1",
+		"dev-DFRobot-arduinoNano": "^0.0.1"
+	},
+	"mode": "upload",
+	"meta": {
+		"extVersion": "0.1"
+	}
+}

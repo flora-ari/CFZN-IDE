@@ -1,0 +1,32 @@
+{
+  "id": "speechRecognition",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "语音识别",
+    "en": "Speech Recognition"
+  },
+  "description": {
+    "zh-cn": "语音识别.",
+    "en": "Speech Recognition."
+  },
+  "cover": "_images/speech.png",
+  "author": "DFRobot",
+  "feature": [
+    "internetService"
+  ],
+  "supportDevices": {},
+  "isSupportStage": true,
+  "compatibilityId": "speechRecognition",
+  "main": "main.js",
+  "isDevice": false,
+  "mode": "Scratch",
+  "supportMode": [
+    "online"
+  ],
+  "supportPlatforms": [
+    "win"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

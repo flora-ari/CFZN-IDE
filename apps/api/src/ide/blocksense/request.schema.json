@@ -1,0 +1,473 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flora-ari.github.io/CFZN-BlockSense/contracts/request.schema.json",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": "2"
+    },
+    "requestId": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+      "minLength": 36,
+      "maxLength": 36
+    },
+    "project": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "draft"
+            }
+          },
+          "required": [
+            "kind"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "cloud"
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128
+            },
+            "baseRevision": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            }
+          },
+          "required": [
+            "kind",
+            "id",
+            "baseRevision"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "snapshot": {
+      "type": "object",
+      "properties": {
+        "editorInstanceId": {
+          "type": "string",
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "minLength": 36,
+          "maxLength": 36
+        },
+        "documentId": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "editVersion": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "contextEpoch": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "contextHash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$",
+          "minLength": 64,
+          "maxLength": 64
+        }
+      },
+      "required": [
+        "editorInstanceId",
+        "documentId",
+        "editVersion",
+        "contextEpoch",
+        "contextHash"
+      ],
+      "additionalProperties": false
+    },
+    "context": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "editorMode": {
+              "enum": [
+                "programming",
+                "upload"
+              ]
+            },
+            "codeMode": {
+              "enum": [
+                "generated",
+                "manual"
+              ]
+            },
+            "locale": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 16
+            },
+            "boardId": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "kind": {
+              "const": "blocks"
+            },
+            "targetId": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128
+            },
+            "selectedBlockId": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "blocks": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 128
+                  },
+                  "type": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 160
+                  },
+                  "parentId": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 128
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "nextId": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 128
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "label": {
+                    "type": "string",
+                    "minLength": 0,
+                    "maxLength": 512
+                  },
+                  "fields": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "name": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 128
+                        },
+                        "value": {
+                          "type": "string",
+                          "minLength": 0,
+                          "maxLength": 256
+                        }
+                      },
+                      "required": [
+                        "name",
+                        "value"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "maxItems": 16
+                  },
+                  "inputs": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "name": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 128
+                        },
+                        "blockId": {
+                          "anyOf": [
+                            {
+                              "type": "string",
+                              "minLength": 1,
+                              "maxLength": 128
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ]
+                        },
+                        "shadowId": {
+                          "anyOf": [
+                            {
+                              "type": "string",
+                              "minLength": 1,
+                              "maxLength": 128
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ]
+                        }
+                      },
+                      "required": [
+                        "name",
+                        "blockId",
+                        "shadowId"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "maxItems": 16
+                  },
+                  "mutationHash": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "pattern": "^[a-f0-9]{64}$",
+                        "minLength": 64,
+                        "maxLength": 64
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "id",
+                  "type",
+                  "parentId",
+                  "nextId",
+                  "label",
+                  "fields",
+                  "inputs",
+                  "mutationHash"
+                ],
+                "additionalProperties": false
+              },
+              "maxItems": 80
+            },
+            "templates": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-f0-9]{64}$",
+                    "minLength": 64,
+                    "maxLength": 64
+                  },
+                  "type": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 160
+                  },
+                  "label": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 256
+                  },
+                  "category": {
+                    "type": "string",
+                    "minLength": 0,
+                    "maxLength": 128
+                  },
+                  "shape": {
+                    "enum": [
+                      "hat",
+                      "statement",
+                      "reporter",
+                      "boolean"
+                    ]
+                  }
+                },
+                "required": [
+                  "id",
+                  "type",
+                  "label",
+                  "category",
+                  "shape"
+                ],
+                "additionalProperties": false
+              },
+              "maxItems": 128
+            },
+            "truncated": {
+              "type": "boolean"
+            },
+            "anchor": {
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "const": "next"
+                },
+                "blockId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128
+                }
+              },
+              "required": [
+                "kind",
+                "blockId"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "editorMode",
+            "codeMode",
+            "locale",
+            "boardId",
+            "kind",
+            "targetId",
+            "selectedBlockId",
+            "blocks",
+            "templates",
+            "truncated",
+            "anchor"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "editorMode": {
+              "const": "upload"
+            },
+            "codeMode": {
+              "const": "manual"
+            },
+            "locale": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 16
+            },
+            "boardId": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "kind": {
+              "const": "text"
+            },
+            "language": {
+              "const": "cpp"
+            },
+            "prefix": {
+              "type": "string",
+              "minLength": 0,
+              "maxLength": 8000
+            },
+            "suffix": {
+              "type": "string",
+              "minLength": 0,
+              "maxLength": 2000
+            },
+            "cursorOffset": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "sourceHash": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$",
+              "minLength": 64,
+              "maxLength": 64
+            }
+          },
+          "required": [
+            "editorMode",
+            "codeMode",
+            "locale",
+            "boardId",
+            "kind",
+            "language",
+            "prefix",
+            "suffix",
+            "cursorOffset",
+            "sourceHash"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "cache": {
+      "type": "object",
+      "properties": {
+        "codeHash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$",
+          "minLength": 64,
+          "maxLength": 64
+        },
+        "viewSeq": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      },
+      "required": [
+        "codeHash",
+        "viewSeq"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "requestId",
+    "project",
+    "snapshot",
+    "context",
+    "cache"
+  ],
+  "additionalProperties": false
+}

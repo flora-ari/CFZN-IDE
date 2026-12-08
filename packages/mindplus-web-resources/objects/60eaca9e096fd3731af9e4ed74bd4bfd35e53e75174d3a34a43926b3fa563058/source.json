@@ -1,0 +1,29 @@
+{
+    "id": "su03t01",
+    "version": "0.0.1",
+    "name": {
+        "zh-cn": "SU-03T ASR 初中",
+        "en": "SU-03T ASR Junior"
+    },
+    "description": {
+        "zh-cn": "SU-03T 初中语音识别与语音播报积木",
+        "en": "SU-03T speech recognition and speech playback blocks for junior projects."
+    },
+    "author": "asr",
+    "compatibilityId": "asr-su03t01-thirdex",
+    "cover": "cover.png",
+    "isDevice": false,
+    "sku": "",
+    "main": "main.js",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-microbitV2": "^0.0.1",
+        "dev-DFRobot-handpyEsp32": "^0.0.1",
+        "dev-DFRobot-arduinoNano": "^0.0.1",
+        "dev-DFRobot-arduinoUno": "^0.0.1"
+    },
+    "mode": "upload",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

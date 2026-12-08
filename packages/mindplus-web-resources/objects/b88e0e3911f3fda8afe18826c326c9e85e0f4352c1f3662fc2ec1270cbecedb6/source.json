@@ -1,0 +1,23 @@
+{
+  "id": "yeezb",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "K10webcam",
+    "en": "K10webcam"
+  },
+  "description": {
+    "zh-cn": "行空板K10网络摄像头库",
+    "en": "UNIHIKER K10 webcam library"
+  },
+  "author": "DFRobot",
+  "cover": "cover.png",
+  "isDevice": false,
+  "compatibilityId": "drobot_yeezb-yeezb-thirdex",
+  "sku": "",
+  "libraryConfig": [  ],
+  "supportDevices": {
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload"
+}

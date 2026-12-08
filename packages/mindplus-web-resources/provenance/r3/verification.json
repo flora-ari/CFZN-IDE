@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "result": "PASS",
+  "planSha256": "1bbf5947d33a0ccc2c777514d7a7d8537045c15b2db3833d3d06a52af10834bc",
+  "resultSha256": "d9a4d90fd443c193523a07882a030b7c1d03b1ce4283324730add712d8c09df3",
+  "checks": {
+    "exactOriginalBodies": 523,
+    "exactDeduplicatedObjects": 417,
+    "independentPngIhdrOrJpegSofDimensions": 523,
+    "configAndRawAssociations": 523,
+    "frozenActiveResourceFiles": 1096,
+    "networkRequestsInVerifier": 0,
+    "imageRewrites": 0
+  },
+  "counts": {
+    "totalOriginalBodyBytes": 85492907,
+    "uniqueBodyBytes": 70324043,
+    "uniquePng": 376,
+    "uniqueJpeg": 41,
+    "pngUrls": 475,
+    "jpegUrls": 48,
+    "mimeOrSuffixConflicts": 11,
+    "invalidMedia": 0
+  },
+  "dimensionsByUniqueObject": {
+    "600x372": 268,
+    "6000x4000": 1,
+    "600x373": 2,
+    "903x561": 1,
+    "601x373": 5,
+    "346x533": 1,
+    "1323x734": 1,
+    "600x374": 12,
+    "600x322": 9,
+    "600x327": 9,
+    "600x343": 1,
+    "600x371": 4,
+    "596x370": 1,
+    "709x441": 1,
+    "286x176": 1,
+    "282x230": 3,
+    "708x439": 1,
+    "400x311": 1,
+    "594x395": 1,
+    "375x145": 1,
+    "1178x730": 1,
+    "348x193": 2,
+    "400x300": 1,
+    "600x311": 1,
+    "329x200": 1,
+    "2500x1550": 1,
+    "600x337": 5,
+    "708x441": 1,
+    "666x412": 1,
+    "1447x632": 1,
+    "600x397": 1,
+    "601x374": 1,
+    "607x374": 1,
+    "548x441": 1,
+    "609x371": 1,
+    "1051x651": 1,
+    "121x75": 1,
+    "529x362": 1,
+    "598x375": 1,
+    "300x220": 1,
+    "599x380": 1,
+    "661x423": 1,
+    "371x259": 2,
+    "375x151": 1,
+    "228x134": 1,
+    "229x138": 1,
+    "407x264": 1,
+    "600x318": 2,
+    "1300x908": 1,
+    "388x180": 1,
+    "302x182": 1,
+    "600x510": 1,
+    "413x237": 2,
+    "293x112": 1,
+    "414x274": 1,
+    "1539x1025": 1,
+    "293x292": 1,
+    "424x332": 1,
+    "356x284": 1,
+    "1200x900": 1,
+    "173x100": 1,
+    "650x497": 1,
+    "217x135": 1,
+    "582x365": 1,
+    "384x279": 1,
+    "396x288": 1,
+    "599x287": 2,
+    "621x381": 1,
+    "599x445": 1,
+    "2560x1938": 1,
+    "214x133": 2,
+    "1406x980": 1,
+    "601x381": 1,
+    "368x218": 1,
+    "640x360": 4,
+    "512x384": 1,
+    "800x800": 1,
+    "300x186": 1,
+    "4025x2303": 1,
+    "603x395": 1,
+    "573x511": 1,
+    "4958x3072": 1,
+    "640x320": 1,
+    "600x375": 1,
+    "800x400": 1,
+    "486x485": 1,
+    "604x396": 1,
+    "833x535": 1,
+    "1328x800": 1,
+    "2624x1632": 1,
+    "813x711": 1,
+    "793x632": 1,
+    "600x320": 1,
+    "1009x710": 1,
+    "520x292": 1,
+    "401x215": 1,
+    "301x172": 1,
+    "452x245": 1,
+    "400x229": 1,
+    "1890x1417": 1
+  },
+  "conflicts": [
+    {
+      "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-16ServoPCA9685@0.0.4/cover.png",
+      "resourceIds": [
+        "upload/ext-DFRobot-16ServoPCA9685@0.0.4"
+      ],
+      "httpMime": "image/png",
+      "urlFileExtension": "png",
+      "actualMime": "image/jpeg",
+      "actualExtension": "jpg",
+      "bodyUnchanged": true,
+      "admission": "valid PNG/JPEG by magic and independent dimensions; naming/MIME conflicts retained"
+    },
+    {
+      "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-Actuator@0.1.9/cover.png",
+      "resourceIds": [
+        "upload/ext-DFRobot-Actuator@0.1.9"
+      ],
+      "httpMime": "image/png",
+      "urlFileExtension": "png",
+      "actualMime": "image/jpeg",
+      "actualExtension": "jpg",
+      "bodyUnchanged": true,
+      "admission": "valid PNG/JPEG by magic and independent dimensions; naming/MIME conflicts retained"
+    },
+    {
+      "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-AS7341@0.0.2/_images/AS7341.png",
+      "resourceIds": [
+        "upload/ext-DFRobot-AS7341@0.0.2"
+      ],
+      "httpMime": "image/png",
+      "urlFileExtension": "png",
+      "actualMime": "image/jpeg",
+      "actualExtension": "jpg",
+      "bodyUnchanged": true,
+      "admission": "valid PNG/JPEG by magic and independent dimensions; naming/MIME conflicts retained"
+    },
+    {
+      "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-json@0.0.3/_images/featured.png",
+      "resourceIds": [
+        "upload/ext-DFRobot-json@0.0.3"
+      ],
+      "httpMime": "image/png",
+      "urlFileExtension": "png",
+      "actualMime": "image/jpeg",
+      "actualExtension": "jpg",
+      "bodyUnchanged": true,
+      "admission": "valid PNG/JPEG by magic and independent dimensions; naming/MIME conflicts retained"
+    },
+    {
+      "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-O2Concentration@0.0.1/_images/O2Concentration.png",
+      "resourceIds": [
+        "upload/ext-DFRobot-O2Concentration@0.0.1"
+      ],
+      "httpMime": "image/png",
+      "urlFileExtension": "png",
+      "actualMime": "image/jpeg",
+      "actualExtension": "jpg",
+      "bodyUnchanged": true,
+      "admission": "valid PNG/JPEG by magic and independent dimensions; naming/MIME conflicts retained"
+    },
+    {
+      "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-TCSColorSensor@1.0.0/cover.png",
+      "resourceIds": [
+        "upload/ext-DFRobot-TCSColorSensor@1.0.0"
+      ],
+      "httpMime": "image/png",
+      "urlFileExtension": "png",
+      "actualMime": "image/jpeg",
+      "actualExtension": "jpg",
+      "bodyUnchanged": true,
+      "admission": "valid PNG/JPEG by magic and independent dimensions; naming/MIME conflicts retained"
+    },
+    {
+      "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-ZDJH@0.0.2/_images/ZDJH.png",
+      "resourceIds": [
+        "upload/ext-DFRobot-ZDJH@0.0.2"
+      ],
+      "httpMime": "image/png",
+      "urlFileExtension": "png",
+      "actualMime": "image/jpeg",
+      "actualExtension": "jpg",
+      "bodyUnchanged": true,
+      "admission": "valid PNG/JPEG by magic and independent dimensions; naming/MIME conflicts retained"
+    },
+    {
+      "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-Emakefun-EmakefunEmPs3Thirdex@0.0.4/cover.png",
+      "resourceIds": [
+        "upload/ext-Emakefun-EmakefunEmPs3Thirdex@0.0.4"
+      ],
+      "httpMime": "image/png",
+      "urlFileExtension": "png",
+      "actualMime": "image/jpeg",
+      "actualExtension": "jpg",
+      "bodyUnchanged": true,
+      "admission": "valid PNG/JPEG by magic and independent dimensions; naming/MIME conflicts retained"
+    },
+    {
+      "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-JNCKSongShu-hss77pl@0.0.1/cover.png",
+      "resourceIds": [
+        "upload/ext-JNCKSongShu-hss77pl@0.0.1"
+      ],
+      "httpMime": "image/png",
+      "urlFileExtension": "png",
+      "actualMime": "image/jpeg",
+      "actualExtension": "jpg",
+      "bodyUnchanged": true,
+      "admission": "valid PNG/JPEG by magic and independent dimensions; naming/MIME conflicts retained"
+    },
+    {
+      "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-mg-mgai@2.1.0/cover.png",
+      "resourceIds": [
+        "upload/ext-mg-mgai@2.1.0"
+      ],
+      "httpMime": "image/png",
+      "urlFileExtension": "png",
+      "actualMime": "image/jpeg",
+      "actualExtension": "jpg",
+      "bodyUnchanged": true,
+      "admission": "valid PNG/JPEG by magic and independent dimensions; naming/MIME conflicts retained"
+    },
+    {
+      "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-yfrobot-yfrobotlinefollowsensori2c@1.0.0/cover.png",
+      "resourceIds": [
+        "upload/ext-yfrobot-yfrobotlinefollowsensori2c@1.0.0"
+      ],
+      "httpMime": "image/png",
+      "urlFileExtension": "png",
+      "actualMime": "image/jpeg",
+      "actualExtension": "jpg",
+      "bodyUnchanged": true,
+      "admission": "valid PNG/JPEG by magic and independent dimensions; naming/MIME conflicts retained"
+    }
+  ],
+  "budgetNotice": {
+    "currentSourceSetBytes": 38917775,
+    "uniqueCoverBytes": 70324043,
+    "combinedBytes": 109241818,
+    "current96MiBLimit": 100663296,
+    "exceedsCurrentTotal": true,
+    "action": "Root must freeze R3 image/total budget. No budget or schema changed here."
+  }
+}

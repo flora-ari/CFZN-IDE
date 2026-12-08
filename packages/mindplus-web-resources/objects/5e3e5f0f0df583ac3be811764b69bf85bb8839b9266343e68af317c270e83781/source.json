@@ -1,0 +1,38 @@
+{
+  "id": "ValonArduino",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "Valon-I A V0.0.5",
+    "en": "Valon-I A V0.0.5"
+  },
+  "description": {
+    "zh-cn": "V0.0.5-YFROBOT Valon-I 智能编程小车（Arduino）",
+    "en": "V0.0.5-YFROBOT Valon-I Smart Programming Car（Arduino）"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "libraryConfig": [
+    "DFRobot_Mindplus_URM10@1.0.0",
+    "DFRobot_Mindplus_Libraries@1.0.0",
+    "DFRobot_Mindplus_SSD1306@1.0.1",
+    "DFRobot_Mindplus_DHT@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1"
+  },
+  "compatibilityId": "yfrobot-yfrobot_valon_arduino-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

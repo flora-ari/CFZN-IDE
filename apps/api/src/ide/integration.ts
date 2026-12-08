@@ -8,6 +8,7 @@ import { MinioProjectObjects, type ProjectObjects } from './objects';
 import { MinioProjects } from './projects';
 import { IDE_PROJECTS, IdeHealthController, IdeProjectsController } from './projects.controller';
 import { openIdeState } from './state';
+import { createBlockSenseGateway, readGatewayConfig } from './blocksense/gateway';
 
 export interface IdeIntegrationOptions {
   config: IdeConfig;
@@ -89,5 +90,9 @@ export async function prepareIde(options: IdeIntegrationOptions) {
     authParser: parseIdeJson('16kb'),
     nameParser: parseIdeJson('8kb'),
     authorizeProject,
+    blocksense: createBlockSenseGateway({
+      publicOrigin: config.publicOrigin, principal: request => auth.principal(request),
+      assertEligible: assertWritable, readProject: (owner, id) => projects.read(owner, id), config: readGatewayConfig(),
+    }),
   };
 }

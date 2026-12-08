@@ -1,0 +1,45 @@
+{
+  "id": "SEN0018",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "人体红外热释电运动传感器",
+    "en": "Digital Infrared Motion Sensor"
+  },
+  "description": {
+    "zh-cn": "检测运动的人、动物发出的热红外线",
+    "en": "Dectect infrared released forom moving human or animal"
+  },
+  "cover": "_images/SEN0018.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "isDevice": false,
+  "compatibilityId": "sen0018",
+  "sku": "SEN0018",
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1"
+  },
+  "supportArch": [
+    "all"
+  ],
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

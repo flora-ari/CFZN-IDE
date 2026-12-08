@@ -1,0 +1,26 @@
+{
+  "id": "xxsensords",
+  "author": "Fengyouyang",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "WS2812 RGB 灯带",
+    "en": "WS2812 RGB LED Strip"
+  },
+  "description": {
+    "zh-cn": "行空板K10 专用：灯带固定 P0、麦克风固定 P1，内存缓冲 + 统一刷新，内置读数/频段能量/频谱与音乐律动",
+    "en": "For UNIHIKER K10 only: strip on P0, microphone on P1, RAM buffer with one-call refresh, built-in volume, band energy and spectrum"
+  },
+  "cover": "cover.png",
+  "isDevice": false,
+  "mode": "upload",
+  "main": "main.js",
+  "supportDevices": {
+    "dev-DFRobot-unihikerK10": "^0.0.7"
+  },
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  },
+  "sku": "",
+  "libraryConfig": [],
+  "compatibilityId": ""
+}

@@ -1,0 +1,24 @@
+{
+  "archives": 250,
+  "hits": [
+    {
+      "path": "D:/Mind+/examples/microbit/Scratch/09.帮助女巫.sb3",
+      "page": "page0",
+      "opcodes": [
+        "videoSensing.whenMotionGreaterThan",
+        "videoSensing.videoOn",
+        "videoSensing.menu.ATTRIBUTE",
+        "videoSensing.menu.SUBJECT",
+        "videoSensing.videoToggle",
+        "videoSensing.menu.VIDEO_STATE",
+        "videoSensing.setVideoTransparency"
+      ],
+      "extensions": [
+        "microbit",
+        "videoSensing"
+      ]
+    }
+  ],
+  "errors": [],
+  "boundary": "Read-only project.json scan, no project execution; filenames alone do not establish stage engine"
+}

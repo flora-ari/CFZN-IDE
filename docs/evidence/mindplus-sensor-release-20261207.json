@@ -1,0 +1,92 @@
+{
+  "result": "PASS",
+  "release": "20261207T033354Z-653a6b31",
+  "archiveSha256": "f24fe5711ef6472e3c0dc64d80fb751546cf90dcc68a1d79f759db5f68b7dddc",
+  "verifiedAt": "2026-12-07T03:43:16.187Z",
+  "assets": [
+    {
+      "path": "/assets/app-DkmjiuIY.js",
+      "size": 45568,
+      "sha256": "a385a2437bd88437818dee643fac0f8fbbbf0175ad011a73aef291936c48e024"
+    },
+    {
+      "path": "/assets/editor-CkPJtFin.css",
+      "size": 44722,
+      "sha256": "c036444304e23ed8e688fca28c7acc2b5997285324a6ed6d76f4f80c4c325a41"
+    },
+    {
+      "path": "/assets/editor-DEehiPlr.js",
+      "size": 326894,
+      "sha256": "e32f6258aca6258e57f07b9b751333fa461e686825b1edd6a194a29a36bd86ca"
+    },
+    {
+      "path": "/assets/project-import-BZ7IR7Ay.js",
+      "size": 91161,
+      "sha256": "d38a375b1515ccb1955a08a14507c5397fe147dd7c10acbd44684a44b74513e3"
+    },
+    {
+      "path": "/cfzn-extensions/module-loader.js",
+      "size": 2537,
+      "sha256": "0e8c3fccb0e04ba5a10f6cfe580433c80be78b50299a90d37affde23d9479cb7"
+    },
+    {
+      "path": "/cfzn-extensions/extensions/mindplusCompat/blocks.mjs",
+      "size": 1055,
+      "sha256": "d361208bf4ac2b58728f9006ed69f35a0541d2f05e8dbbef6101118826d0f703"
+    },
+    {
+      "path": "/cfzn-extensions/extensions/mindplusCompat/generator.mjs",
+      "size": 1444,
+      "sha256": "b19f254a5e26060380c300633db153cefa6d5ea9a1cf1d4470c154c52e1a0270"
+    },
+    {
+      "path": "/cfzn-extensions/extensions/mindplusCompat/toolbox.mjs",
+      "size": 565,
+      "sha256": "4e2486a8f9f4d39357d0c5a492190966fba00626745b7f4c13b48f665501e243"
+    },
+    {
+      "path": "/cfzn-extensions/extensions/mindplusCompat/translations.mjs",
+      "size": 495,
+      "sha256": "5978639b764cb9e7625312fe728ac9edeb3624ef5caf283a11501f8feb324638"
+    },
+    {
+      "path": "/openblock-vendor/manifest.json",
+      "size": 32306,
+      "sha256": "cf453818bda72583b1a8fb48c8da8f9738e315a24602b2c0d05ce7c58b1cd548"
+    }
+  ],
+  "htmlChecks": [
+    {
+      "path": "/index.html",
+      "scripts": [
+        "/assets/app-DkmjiuIY.js"
+      ],
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/openblock.html",
+      "scripts": [
+        "/assets/editor-DEehiPlr.js"
+      ],
+      "cacheControl": "no-cache"
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "storage": "minio",
+    "auth": "maker"
+  },
+  "caseCount": 223,
+  "caseVersion": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0",
+  "scope": "Public full bytes and HTML references for App/editor/converter/CSS, all four Mind+ compatibility resources, loader and pinned manifest; health and existing case catalog. Physical hardware not exercised.",
+  "installationExitCode": 0,
+  "apiPort": 9113,
+  "sourceFreeze": ".runtime/mindplus-sensor-20261207/source-freeze.json",
+  "packageVerification": ".runtime/mindplus-sensor-20261207/package-verification.json",
+  "apiFilesUnchanged": 63,
+  "protectedFilesUnchanged": 9,
+  "guiBytesUnchanged": true,
+  "independentReport": "tests/MINDPLUS-SENSOR-20261207-REPORT.md",
+  "guiEvidence": "apps/web/evidence/mindplus-sensor-20261207/gui-sensor.json",
+  "cppSha256": "c158b107bc27b6841973fc3fdb57f81936c14aad2c79afc2039f8d3deb2d13bf"
+}

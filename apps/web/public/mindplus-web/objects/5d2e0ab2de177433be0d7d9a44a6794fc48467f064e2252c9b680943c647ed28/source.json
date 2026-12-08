@@ -1,0 +1,33 @@
+{
+  "id": "BOS0055",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "micro:bit&掌控扩展板",
+    "en": "micro:bit & mPython expansion board"
+  },
+  "description": {
+    "zh-cn": "使用micro:bit和掌控板搭配的I/O扩展板（带电机驱动）",
+    "en": "I/O expansion board with micro:bit and control board (with motor driver)"
+  },
+  "cover": "_images/BOS0055.png",
+  "author": "DFRobot",
+  "feature": [
+    "shield"
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_IOBOX_Motor@1.0.0"
+  ],
+  "compatibilityId": "spreadboson",
+  "sku": "BOS0055",
+  "idDevice": false,
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

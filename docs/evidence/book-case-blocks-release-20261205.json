@@ -1,0 +1,35 @@
+{
+  "result": "PASS",
+  "verifiedAt": "2026-12-05T06:36:31.234Z",
+  "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0",
+  "publicProjectionDeepEqual": true,
+  "totalCases": 223,
+  "localCards": 117,
+  "samples": [
+    {
+      "id": "book-1-1-1",
+      "variantId": "answer",
+      "bytes": 94663,
+      "sha256": "3dda5a50dd65284a66b85631af83caa6c44cc9b31c9507fbf3a0107d8fe5a9ab"
+    },
+    {
+      "id": "book-1-xiti1-exercise-4",
+      "variantId": "exercise-4",
+      "bytes": 15051,
+      "sha256": "cd3a02eb5273d461feac5372ae9d40cc940b5440eaa0f3aa2c116c4bd8c907c6"
+    },
+    {
+      "id": "book-7-7-1-normal",
+      "variantId": "normal",
+      "bytes": 100228,
+      "sha256": "0192802c34a33f05285c60cdbc4304d7bdab217b2fae70ac9deefd4793c0ed69"
+    }
+  ],
+  "staleVersionStatus": 409,
+  "excludedBlankStatus": 404,
+  "exploreTotal": 100,
+  "healthStatus": 200,
+  "webRelease": "20261205T060347Z-653a6b31",
+  "editorAssetUnchanged": true,
+  "catalogCacheControl": "no-cache"
+}

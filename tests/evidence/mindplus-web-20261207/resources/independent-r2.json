@@ -1,0 +1,11 @@
+{
+  "result": "PASS incremental",
+  "freeze": "dc984469ef24595106753a5f6099d77aa1e12429eea0f476055a709b6bc3fea3",
+  "rows": 1059,
+  "changedVersions": 59,
+  "addedBodyRefs": 118,
+  "oldCatalogBytesUnchanged": true,
+  "b521HistoryFiles": 488,
+  "tests": 11,
+  "boundary": "static supply only; original captured body correspondence and missing-isDevice covered by directed tests"
+}

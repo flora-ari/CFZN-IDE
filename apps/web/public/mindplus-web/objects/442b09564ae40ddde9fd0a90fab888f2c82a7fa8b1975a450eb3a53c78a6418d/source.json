@@ -1,0 +1,39 @@
+{
+    "id": "calliopeMini3",
+    "version": "0.0.4",
+    "name": {
+        "zh-cn": "CALLIOPE mini3",
+        "en": "CALLIOPE mini3"
+    },
+    "description": {
+        "zh-cn": "可能性更大, 更方便。",
+        "en": "Greater possibilities, more convenience."
+    },
+    "author": "DFRobot",
+    "cover": "./images/colliope.png",
+    "main": "main.js",
+    "boardConfig": {
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json",
+        "board": "mindplus:nRF52:CalliopeMini3",
+        "version": "0.0.1"
+    },
+    "firmware": {
+        "online": "./firmware/firmata.hex"
+    },
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64",
+        "macos-arm64"
+    ],
+    "isDevice": true,
+    "compatibilityId": "calliopemini3",
+    "sku": "DFR0840",
+    "feature": [
+        "board"
+    ],
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

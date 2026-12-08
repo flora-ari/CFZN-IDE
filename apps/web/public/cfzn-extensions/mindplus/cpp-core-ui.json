@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 1,
+  "registry": "mindplus-app585-c3-v1",
+  "blocks": [
+    {
+      "opcode": "control_if_else_special",
+      "label": "条件分支",
+      "shape": "statement",
+      "symbolField": null,
+      "inputs": {},
+      "fields": {}
+    },
+    {
+      "opcode": "control_loop",
+      "label": "重复执行",
+      "shape": "statement",
+      "symbolField": null,
+      "inputs": {
+        "SUBSTACK": {
+          "kind": "statement",
+          "types": [],
+          "default": "empty"
+        }
+      },
+      "fields": {}
+    },
+    {
+      "opcode": "operator_lt_equals",
+      "label": "≤",
+      "shape": "boolean",
+      "symbolField": null,
+      "inputs": {
+        "OPERAND1": {
+          "kind": "value",
+          "types": [
+            "number",
+            "boolean",
+            "string"
+          ],
+          "default": null
+        },
+        "OPERAND2": {
+          "kind": "value",
+          "types": [
+            "number",
+            "boolean",
+            "string"
+          ],
+          "default": null
+        }
+      },
+      "fields": {}
+    },
+    {
+      "opcode": "operator_gt_equals",
+      "label": "≥",
+      "shape": "boolean",
+      "symbolField": null,
+      "inputs": {
+        "OPERAND1": {
+          "kind": "value",
+          "types": [
+            "number",
+            "boolean",
+            "string"
+          ],
+          "default": null
+        },
+        "OPERAND2": {
+          "kind": "value",
+          "types": [
+            "number",
+            "boolean",
+            "string"
+          ],
+          "default": null
+        }
+      },
+      "fields": {}
+    },
+    {
+      "opcode": "operator_textsrobotseven",
+      "label": "截取文本",
+      "shape": "string",
+      "symbolField": null,
+      "inputs": {
+        "STRING1": {
+          "kind": "value",
+          "types": [
+            "string"
+          ],
+          "default": null
+        },
+        "STRING2": {
+          "kind": "value",
+          "types": [
+            "number",
+            "boolean"
+          ],
+          "default": null
+        },
+        "STRING3": {
+          "kind": "value",
+          "types": [
+            "number",
+            "boolean"
+          ],
+          "default": null
+        }
+      },
+      "fields": {
+        "LIST1": {
+          "values": [
+            "first",
+            "last"
+          ]
+        },
+        "LIST2": {
+          "values": [
+            "first",
+            "last"
+          ]
+        }
+      }
+    },
+    {
+      "opcode": "operator_textsrobotsevenNew",
+      "label": "在文本中查找",
+      "shape": "number",
+      "symbolField": null,
+      "inputs": {
+        "STRING1": {
+          "kind": "value",
+          "types": [
+            "number",
+            "boolean",
+            "string"
+          ],
+          "default": null
+        },
+        "STRING2": {
+          "kind": "value",
+          "types": [
+            "number",
+            "boolean",
+            "string"
+          ],
+          "default": null
+        }
+      },
+      "fields": {
+        "LIST1": {
+          "values": [
+            "first",
+            "last"
+          ]
+        }
+      }
+    },
+    {
+      "opcode": "operator_stringToNum",
+      "label": "文本转数值",
+      "shape": "number",
+      "symbolField": null,
+      "inputs": {
+        "STRING": {
+          "kind": "value",
+          "types": [
+            "number",
+            "boolean",
+            "string"
+          ],
+          "default": null
+        }
+      },
+      "fields": {
+        "TYPE": {
+          "values": [
+            "Integer",
+            "Decimal"
+          ]
+        }
+      }
+    },
+    {
+      "opcode": "operator_numToASCII",
+      "label": "数值转 ASCII 字符",
+      "shape": "string",
+      "symbolField": null,
+      "inputs": {
+        "NUM": {
+          "kind": "value",
+          "types": [
+            "number",
+            "boolean"
+          ],
+          "default": null
+        }
+      },
+      "fields": {}
+    },
+    {
+      "opcode": "operator_stringToASCII",
+      "label": "文本转 ASCII 数值",
+      "shape": "number",
+      "symbolField": null,
+      "inputs": {
+        "STRING": {
+          "kind": "value",
+          "types": [
+            "number",
+            "string"
+          ],
+          "default": null
+        }
+      },
+      "fields": {}
+    },
+    {
+      "opcode": "operator_numToString",
+      "label": "数值转文本",
+      "shape": "string",
+      "symbolField": null,
+      "inputs": {
+        "NUM": {
+          "kind": "value",
+          "types": [
+            "number",
+            "boolean"
+          ],
+          "default": null
+        }
+      },
+      "fields": {}
+    },
+    {
+      "opcode": "operator_map",
+      "label": "映射数值",
+      "shape": "number",
+      "symbolField": null,
+      "inputs": {
+        "VALUE": {
+          "kind": "value",
+          "types": [
+            "number",
+            "boolean"
+          ],
+          "default": null
+        },
+        "FROMLOW": {
+          "kind": "value",
+          "types": [
+            "number",
+            "boolean"
+          ],
+          "default": null
+        },
+        "FROMHIGH": {
+          "kind": "value",
+          "types": [
+            "number",
+            "boolean"
+          ],
+          "default": null
+        },
+        "TOLOW": {
+          "kind": "value",
+          "types": [
+            "number",
+            "boolean"
+          ],
+          "default": null
+        },
+        "TOHIGH": {
+          "kind": "value",
+          "types": [
+            "number",
+            "boolean"
+          ],
+          "default": null
+        }
+      },
+      "fields": {}
+    },
+    {
+      "opcode": "operator_constrain",
+      "label": "约束数值",
+      "shape": "number",
+      "symbolField": null,
+      "inputs": {
+        "VALUE": {
+          "kind": "value",
+          "types": [
+            "number",
+            "boolean"
+          ],
+          "default": null
+        },
+        "MIN": {
+          "kind": "value",
+          "types": [
+            "number",
+            "boolean"
+          ],
+          "default": null
+        },
+        "MAX": {
+          "kind": "value",
+          "types": [
+            "number",
+            "boolean"
+          ],
+          "default": null
+        }
+      },
+      "fields": {}
+    },
+    {
+      "opcode": "data_string",
+      "label": "字符串",
+      "shape": "string",
+      "symbolField": "STRING",
+      "inputs": {},
+      "fields": {}
+    },
+    {
+      "opcode": "data_setStringto",
+      "label": "设置字符串",
+      "shape": "statement",
+      "symbolField": "STRING",
+      "inputs": {
+        "VALUE": {
+          "kind": "value",
+          "types": [
+            "number",
+            "string"
+          ],
+          "default": null
+        }
+      },
+      "fields": {}
+    },
+    {
+      "opcode": "data_stringStartWith",
+      "label": "字符串开头匹配",
+      "shape": "boolean",
+      "symbolField": "STRING",
+      "inputs": {
+        "VALUE": {
+          "kind": "value",
+          "types": [
+            "number",
+            "string"
+          ],
+          "default": null
+        }
+      },
+      "fields": {}
+    }
+  ]
+}

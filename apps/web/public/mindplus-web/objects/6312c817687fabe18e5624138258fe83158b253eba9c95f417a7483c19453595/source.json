@@ -1,0 +1,37 @@
+{
+	"id": "SEN0638",
+    "version": "0.2.7",
+	"name": {
+		"zh-cn": "HUSKYLENS 2 AI摄像头",
+		"en": "HUSKYLENS 2 AI Camera"
+	},
+	"description": {
+		"zh-cn": "二哈识图 2，提供了人脸识别、目标检测、颜色识别等多种AI视觉功能",
+		"en": "HUSKYLENS 2, provides various AI vision functions such as face recognition, object detection, and color recognition."
+	},
+	"cover": "cover.png",
+	"author": "DFRobot",
+	"isDevice": false,
+	"compatibilityId": "dfrobot-huskylensv2-thirdex",
+	"sku": "SEN0638|SEN0638-TF|SEN0735",
+	"libraryConfig": [
+		"DFRobot_Mindplus_ArduinoJson@1.0.0"
+	],
+	"supportDevices": {
+		"dev-DFRobot-microbitV2": "^0.0.1",
+		"dev-DFRobot-handpyEsp32": "^0.0.1",
+		"dev-DFRobot-arduinoUno": "^0.0.1",
+		"dev-DFRobot-unihikerK10": "^0.0.1",
+		"dev-DFRobot-arduinoNano": "^0.0.1",
+		"dev-DFRobot-arduinoLeonardo": "^0.0.1",
+		"dev-DFRobot-arduinoMega2560": "^0.0.1",
+		"dev-DFRobot-firebeetleEsp32": "^0.0.1",
+		"dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+		"dev-DFRobot-firebeetleEsp8266": "^0.0.1"
+	},
+	"main": "main.js",
+	"mode": "upload",
+	"meta": {
+		"runtimeVersion": "0.0.1"
+	}
+}

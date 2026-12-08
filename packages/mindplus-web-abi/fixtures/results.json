@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "file": "uno-serial.ino",
+      "identity": {
+        "mode": "upload",
+        "resourceId": "dev-DFRobot-arduinoUno@0.0.7",
+        "mainSha256": "9a4d36443ae75d929f8d9e30dcd56a38b17a48cfbd85442887753db524f283b6",
+        "configSha256": "5a987a6e2e4ffdc90e03682806b651d71fd50b2127ea537b64fa68b6aa13390a"
+      },
+      "bytes": 178,
+      "sha256": "1808c11c55650f527af0e2f783c5adc64d47f9be45825ce417c9ed5bdd34e278",
+      "scope": "Actual fixed source generator and collector, controlled BlockLike graph; not GUI/native compilation"
+    },
+    {
+      "file": "firebeetle-serial.ino",
+      "identity": {
+        "mode": "upload",
+        "resourceId": "dev-DFRobot-firebeetleEsp32E@0.0.7",
+        "mainSha256": "c762c960e9d9ebc81c8832c1e62adb2b538a199f85f3d7a0eaec7510f176f4ae",
+        "configSha256": "5d6ba55db646d689b68c9dbdf47f410c89034266b5db0bad414e98c85f9f1f93"
+      },
+      "bytes": 184,
+      "sha256": "a4259487615025dffb0fcc2a616bfd3b9a0252ceeb838f88e90aedd88aff5162",
+      "scope": "Actual fixed source generator and collector, controlled BlockLike graph; not GUI/native compilation"
+    },
+    {
+      "file": "dfr0027-event.ino",
+      "identities": [
+        {
+          "mode": "upload",
+          "resourceId": "dev-DFRobot-arduinoUno@0.0.7",
+          "mainSha256": "9a4d36443ae75d929f8d9e30dcd56a38b17a48cfbd85442887753db524f283b6",
+          "configSha256": "5a987a6e2e4ffdc90e03682806b651d71fd50b2127ea537b64fa68b6aa13390a"
+        },
+        {
+          "mode": "upload",
+          "resourceId": "ext-DFRobot-DFR0027@0.0.3",
+          "mainSha256": "6fbf2fa1c1a301f527aac455eb808843f685ae11a09370d4818cfa1061bfb6c8",
+          "configSha256": "c9b6cb6b53c40268679abd5b7d5d194d49206a8f0d82d803b8a0d867e8270992"
+        }
+      ],
+      "bytes": 325,
+      "sha256": "39560c87ddb778ae4cd30dc3846417e20585e3115f97038d2458409f2006342f",
+      "scope": "Actual non-main source HAT, next body and full collector; native libraries unresolved"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "DFR0126",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "频谱分析模块",
+    "en": "Spectrum Analyzer Module"
+  },
+  "description": {
+    "zh-cn": "分析声音的7个频率",
+    "en": "Keep track of the sound frequency"
+  },
+  "cover": "_images/DFR0126.png",
+  "author": "DFRobot",
+  "feature": [
+    "function"
+  ],
+  "isDevice": false,
+  "compatibilityId": "dfr0126",
+  "sku": "DFR0126",
+  "libraryConfig": [
+    "DFRobot_Mindplus_AudioAnalyzer@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

@@ -50,15 +50,16 @@ const posts = <T extends { method: string }>(calls: T[]) => calls.filter(call =>
 
 test('missing port feedback clears through the rendered selector and only explicit retry builds and uploads once', async () => {
   const { model, hardware, calls, view } = await fixture();
-  assert.throws(() => model.start(true), /明确选择/);
-  assert.match(text(view()), /上次上传未开始：请先明确选择/);
+  assert.throws(() => model.start(true), /串口未选择/);
+  assert.match(text(view()), /上次上传未开始：串口未选择/);
   assert.equal(posts(calls).length, 0);
   const selector = elements(view()).find(node => node.type === 'select' && node.props.value === '')!;
   selector.props.onChange({ target: { value: 'COM-MOCK' } });
   assert.equal(hardware.portId, 'COM-MOCK');
   const ready = view();
   assert.equal(model.message, '');
-  assert.match(text(ready), /当前配置已就绪，点击“编译并上传”/);
+  assert.doesNotMatch(text(ready), /当前配置已就绪|终端：|终端连接用于|编译：可用|esp32:esp32:esp32|无需先保存/);
+  assert.equal(elements(ready).some(node => node.props.role === 'log' || node.props.role === 'alert'), false, 'idle settings have no empty diagnostics');
   assert.equal(button(ready, '编译并上传').props.disabled, false);
   assert.equal(posts(calls).length, 0);
   const [body, footer] = ready.children as Element[];
@@ -75,17 +76,17 @@ test('missing port feedback clears through the rendered selector and only explic
 
 test('external connection configuration, profile changes and board changes invalidate old feedback even while closed', async () => {
   const { model, hardware, current, calls, view } = await fixture();
-  assert.throws(() => model.start(true), /明确选择/);
-  assert.match(model.message, /明确选择/); // Reopening with unchanged configuration retains the relevant cause.
+  assert.throws(() => model.start(true), /串口未选择/);
+  assert.match(model.message, /串口未选择/); // Reopening with unchanged configuration retains the relevant cause.
   hardware.configure('esp32', 'COM-MOCK'); // Same controller path as the separate connection modal.
   assert.equal(model.message, '');
   assert.doesNotMatch(text(view()), /上次上传未开始/);
   model.configure('esp32', '');
-  assert.throws(() => model.start(true), /明确选择/);
+  assert.throws(() => model.start(true), /串口未选择/);
   hardware.configure('esp32-alt', '');
   hardware.configure('esp32', '');
   assert.equal(model.message, '', 'returning to an earlier configuration cannot resurrect feedback');
-  assert.throws(() => model.start(true), /明确选择/);
+  assert.throws(() => model.start(true), /串口未选择/);
   current.deviceId = 'arduinoUno'; hardware.changed();
   current.deviceId = 'arduinoEsp32'; hardware.changed();
   assert.equal(model.message, '');
@@ -94,14 +95,15 @@ test('external connection configuration, profile changes and board changes inval
 
 test('invalid configuration and retry show one latest cause while capability recovery clears a resolved startup failure', async () => {
   const { model, hardware, current, profiles, calls, view } = await fixture();
-  assert.throws(() => model.start(true), /明确选择/);
+  assert.throws(() => model.start(true), /串口未选择/);
   assert.throws(() => model.configure('esp32', 'removed-port'), /已消失/);
   assert.equal(hardware.portId, '');
   assert.match(model.message, /^设置未完成：.*已消失/);
   current.generationError = '代码生成失败：mock';
+  model.configure('esp32', 'COM-MOCK');
   assert.throws(() => model.start(true), /代码生成失败/);
   assert.match(model.message, /^上次上传未开始：代码生成失败：mock$/);
-  assert.doesNotMatch(text(view()), /已消失|明确选择本机烧录端口/);
+  assert.doesNotMatch(text(view()), /已消失|串口未选择/);
   current.generationError = '';
   hardware.configure('esp32', 'COM-MOCK');
   profiles[0].compileAvailable = false; profiles[0].reason = 'No toolchain configured for this profile.';
@@ -111,7 +113,35 @@ test('invalid configuration and retry show one latest cause while capability rec
   profiles[0].compileAvailable = true; delete profiles[0].reason;
   await hardware.refresh();
   assert.equal(model.message, '');
-  assert.match(text(view()), /当前配置已就绪/);
+  assert.equal(button(view(), '编译并上传').props.disabled, false);
+  assert.equal(posts(calls).length, 0);
+});
+
+test('direct upload submits once and presents job information without configuration or a second upload button', async () => {
+  const { model, hardware, calls, view } = await fixture();
+  hardware.configure('esp32', 'COM-MOCK');
+  model.start(true, true);
+  const running = view();
+  assert.equal(elements(running).some(node => node.type === 'select'), false);
+  assert.equal(button(running, '编译并上传'), undefined);
+  assert.equal(button(running, '编译检查'), undefined);
+  assert.equal(button(running, '取消作业').props.disabled, false);
+  assert.match(text(running), /正在编译/);
+  await until(() => !hardware.busy);
+  assert.deepEqual(posts(calls).map(call => call.path), ['/api/builds', '/api/uploads']);
+  assert.match(text(view()), /上传：succeeded|保留作业日志/);
+  model.showSettings();
+  assert.equal(elements(view()).filter(node => node.type === 'select').length, 2);
+  assert.equal(button(view(), '编译并上传').props.disabled, false);
+});
+
+test('a direct upload preflight failure remains visible without opening settings or submitting work', async () => {
+  const { model, calls, view } = await fixture();
+  assert.throws(() => model.start(true, true), /串口未选择/);
+  const failure = view();
+  assert.match(text(failure), /上次上传未开始：串口未选择/);
+  assert.equal(elements(failure).some(node => node.type === 'select' || node.props.role === 'log'), false);
+  assert.equal(button(failure, '编译并上传'), undefined);
   assert.equal(posts(calls).length, 0);
 });
 

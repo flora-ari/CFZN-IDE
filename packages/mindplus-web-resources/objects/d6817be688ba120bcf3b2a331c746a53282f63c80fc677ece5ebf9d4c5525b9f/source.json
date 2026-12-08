@@ -1,0 +1,47 @@
+{
+  "id": "dfrobotKitRob0147",
+  "version": "0.0.6",
+  "name": {
+    "zh-cn": "Max:bot小车",
+    "en": "Max:bot"
+  },
+  "description": {
+    "zh-cn": "基于micro:bit平台的机器人小车",
+    "en": "Max:bot Robot based on micro:bit"
+  },
+  "author": "DFRobot",
+  "cover": "./_images/maxbot.png",
+  "main": "main.js",
+  "boardConfig": {
+    "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json",
+    "board": "mindplus:nRF52:microbitnew",
+    "fqbn": "",
+    "version": "0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_URM10@1.0.1",
+    "DFRobot_Mindplus_SimpleList@1.0.0",
+    "DFRobot_Mindplus_DFString@1.0.0",
+    "DFRobot_Mindplus_Libraries@1.0.0",
+    "DFRobot_Microbit_Sound@1.0.0",
+    "DFRobot_Microbit_Matrix@1.0.0",
+    "DFRobot_Microbit_Radio@1.0.0",
+    "DFRobot_Microbit_Sensors@1.0.0",
+    "DFRobot_Microbit_Microphone@1.0.0"
+  ],
+  "supportPlatforms": [
+    "win",
+    "web",
+    "macos-x64",
+    "macos-arm64",
+    "linux-x64",
+    "linux-arm64"
+  ],
+  "isDevice": true,
+  "compatibilityId": "maxbot",
+  "sku": "ROB0147",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

@@ -4,12 +4,14 @@ import { deviceRegistration, deviceDescriptions } from './device-registration';
 import { BuiltinResources } from './builtin-resources';
 import type { BuiltinFunctions } from './builtin-resources';
 import type { ToolboxPresentation } from './toolbox-presentation';
-import { archiveWithoutController } from '../editor-archive';
+import { archiveWithoutController, assertProjectArchive } from '../editor-archive';
 import { extensionReferences, removalMessage } from './removal';
 import type { RemovalTarget, RemovalState } from './removal';
 import { CUSTOM_MODULE_ID, type CustomModuleRecord } from './custom-module-definition';
 import { customModuleEntry, customModuleParts, customModulePinFields } from './custom-module-runtime';
 import { customModulesApi } from './custom-modules-api';
+import type { WebProjectHost } from './mindplus-web/project-host';
+import { MindplusDocumentSession } from '../mindplus-document/session';
 
 // The pinned React 16/VM bundle has no TypeScript declarations. Keep this boundary local.
 export type NativeVm = any;
@@ -63,22 +65,30 @@ function toolboxForDevice(xml: string, Blockly: any) {
 export function installExtensionAdapter(vm: NativeVm, devices: any[], options: {
   getStore(): any;
   getBlockly?(): any;
+  modeChangeIssue?(realtime: boolean): string;
   onChanged(): void;
   isProjectLoading(): boolean;
   isHardwareBusy?(): boolean;
   operationBlockedReason?(): string;
   clearBlockedReason?(): string;
   presentation: ToolboxPresentation;
-  archiveSave?(archive: Promise<Blob>): Promise<Blob>;
+  archiveSave?(savePage: () => Promise<Blob>): Promise<Blob>;
+  withoutControllerArchive?(archive: ArrayBuffer): Promise<ArrayBuffer>;
+  c3Ready?(): boolean;
+  c3DocumentActive?(): boolean;
+  web?: WebProjectHost;
+  prepareArchive?(bytes:ArrayBuffer):Promise<unknown>;
 }) {
   const runtime = vm.runtime;
   const manager = vm.extensionManager;
   const rawDevice = deviceRegistration(vm, manager.loadDeviceURL.bind(manager));
   const nativeSave = vm.saveProjectSb3.bind(vm);
-  const rawSave = () => options.archiveSave ? options.archiveSave(nativeSave()) : nativeSave();
+  const rawSave = () => options.archiveSave ? options.archiveSave(nativeSave) : nativeSave();
   const rawDeserialize = vm.deserializeProject.bind(vm);
   const rawUnload = manager.unloadDeviceExtension.bind(manager);
   const rawMode = runtime.setRealtimeMode.bind(runtime);
+  let newProjectDevice: any;
+  let newProjectDepth = 0;
   let descriptions: Record<string, any[]> = {};
   const descriptionsReady = deviceDescriptions().then(value => { descriptions = value; });
   const boardDescription = (id: string) => capabilitiesFromInfo(descriptions[id], 'arduino', id);
@@ -91,16 +101,33 @@ export function installExtensionAdapter(vm: NativeVm, devices: any[], options: {
   const listeners = new Set<() => void>();
   const publish = () => listeners.forEach(listener => listener());
   const currentDevice = () => runtime.getDevice().deviceId as string | null;
-  const loaded = (): string[] => runtime.getLoadedDeviceExtension();
+  const loaded = (): string[] => runtime.getLoadedDeviceExtension().filter((id:string)=>!options.web?.isBoard(id));
   const changed = () => { if (!restoring && !options.isProjectLoading()) options.onChanged(); publish(); };
+  async function withNewProjectDevice<T>(run: () => Promise<T>): Promise<T> {
+    if (newProjectDepth) return run();
+    const clearDevice = manager.clearDevice;
+    const device = runtime.getDevice();
+    newProjectDepth++;
+    // New-document replacement disposes targets and old extensions, while the
+    // already selected device and its peripheral remain the same live instances.
+    if (device?.deviceId) {
+      newProjectDevice = { ...device };
+      manager.clearDevice = () => {
+        runtime.clearMonitor(); manager.clearExtensions(); manager.clearDeviceExtension();
+      };
+    }
+    try { return await run(); }
+    finally { manager.clearDevice = clearDevice; newProjectDevice = undefined; newProjectDepth--; }
+  }
   const customRecords = new Map<string, CustomModuleRecord>();
   let visibleCustomIds: string[] = [];
   let catalogRequest = 0;
   const moduleEntry = (id: string) => {
+    const web = options.web?.moduleEntry(id); if (web) return web;
     const record = customRecords.get(id);
     return record ? customModuleEntry(record) : modules.find(entry => entry.extensionId === id);
   };
-  const moduleCatalog = () => [...modules, ...[...new Set([...visibleCustomIds, ...loaded()])]
+  const moduleCatalog = () => [...(options.web?.resourceIds.filter(id=>!options.web?.isBoard(id)).flatMap(id=>options.web?.moduleEntry(id)??[])??[]), ...modules.filter(entry=>entry.codegen!=='mindplus-c3'||options.c3DocumentActive?.()||loaded().includes(entry.extensionId)), ...[...new Set([...visibleCustomIds, ...loaded()])]
     .flatMap(id => {
       const record = customRecords.get(id);
       return record ? [customModuleEntry(record)] : [];
@@ -156,7 +183,8 @@ export function installExtensionAdapter(vm: NativeVm, devices: any[], options: {
     try {
       const prepared = await prepare?.();
       validate?.();
-      backup = await (await rawSave()).arrayBuffer();
+      const captured: ArrayBuffer = await (await rawSave()).arrayBuffer();
+      assertProjectArchive(captured); backup = captured;
       validate?.();
       internal++; entered = true;
       vm.stopAll();
@@ -217,7 +245,7 @@ export function installExtensionAdapter(vm: NativeVm, devices: any[], options: {
     if (!requireRemoval(target).selected) return;
     await transaction(`移除模块 ${moduleName(id)}`, async () => {
       const keep = categoryIds(), category = moduleEntry(id)!.categoryId; keep.delete(category);
-      rawUnload(id); options.presentation.removeModule(id); vm.emitWorkspaceUpdate();
+      if(options.web?.resourceIds.includes(id))await options.web.remove(id);else rawUnload(id); options.presentation.removeModule(id); vm.emitWorkspaceUpdate();
       await until(() => !loaded().includes(id) && !categoryIds().has(category) && [...keep].every(category => categoryIds().has(category)), '模块分类未能完整更新。');
     }, undefined, () => { requireRemoval(target, true); });
   }
@@ -226,7 +254,7 @@ export function installExtensionAdapter(vm: NativeVm, devices: any[], options: {
     if (!requireRemoval(target).selected) return;
     await transaction('移除主控', async (_prepared, backup) => {
       const realtime = runtime.isRealtimeMode();
-      await vm.loadProject(archiveWithoutController(backup));
+      await vm.loadProject(options.withoutControllerArchive ? await options.withoutControllerArchive(backup) : archiveWithoutController(backup));
       rawMode(realtime); vm.emitWorkspaceUpdate();
       // Keep queued native Blockly reconstruction events inside this one editing transaction.
       await pause();
@@ -253,6 +281,7 @@ export function installExtensionAdapter(vm: NativeVm, devices: any[], options: {
   }
 
   async function registerModule(id: string, prepared?: BuiltinFunctions) {
+    if (options.web?.resourceIds.includes(id)) return options.web.registerModule(id);
     const entry = moduleEntry(id);
     if (!entry) throw new Error(`此网站没有模块实现：${id}`);
     if (!supportsModule(entry, currentDevice())) throw new Error(`${entry.name}不支持当前主控，请先选择兼容的 Arduino 主控。`);
@@ -260,9 +289,11 @@ export function installExtensionAdapter(vm: NativeVm, devices: any[], options: {
     const parts = prepared ?? await prepareModule(id);
     for (const part of Object.values(parts)) if (typeof part !== 'function') throw new Error(`${entry.name}缺少注册函数。`);
     const Blockly = await deviceReady(currentDevice()!);
+    if(entry.codegen==='mindplus-c3'&&(!options.c3Ready?.()||!options.c3DocumentActive?.()))throw new Error('C3 完整工程生成入口未就绪。');
+    if(entry.codegen!=='mindplus-c3'&&typeof parts.generator!=='function')throw new Error(`${entry.name}缺少原生生成器。`);
     const xml = toolboxForDevice(parts.toolbox(), Blockly);
-    runtime.emit('DEVICE_EXTENSION_ADDED', { defineMessages: parts.translations, defineGenerators: parts.generator, defineBlocks: parts.blocks });
-    await until(() => entry.opcodes.every(opcode => Blockly.Blocks[opcode] && typeof Blockly.Arduino[opcode] === 'function'), `${entry.name}的积木或生成器未能注册。`);
+    runtime.emit('DEVICE_EXTENSION_ADDED', { defineMessages: parts.translations, ...(parts.generator?{defineGenerators:parts.generator}:{}), defineBlocks: parts.blocks });
+    await until(() => entry.opcodes.every(opcode => Blockly.Blocks[opcode] && (entry.codegen==='mindplus-c3'?options.c3Ready?.():typeof Blockly.Arduino[opcode] === 'function')), `${entry.name}的积木或生成器未能注册。`);
     options.presentation.setModule(id, xml, entry);
     runtime.addDeviceExtension(id, xml, undefined);
     vm.emitWorkspaceUpdate();
@@ -271,6 +302,10 @@ export function installExtensionAdapter(vm: NativeVm, devices: any[], options: {
 
   async function loadDevice(device: any, requireToolbox = true) {
     const id = normalizeDeviceId(device.deviceId);
+    if (newProjectDevice && currentDevice() === id && manager.isDeviceLoaded(id)) {
+      await manager.refreshBlocks();
+      return;
+    }
     options.presentation.reset();
     if (id === 'null') { await rawDevice(device); return; }
     if (!devices.some(item => item.deviceId === id)) throw new Error(`此网站没有主控实现：${id}`);
@@ -314,6 +349,23 @@ export function installExtensionAdapter(vm: NativeVm, devices: any[], options: {
     }, async () => new Map(await Promise.all(retain.map(async moduleId => [moduleId, await prepareModule(moduleId)] as const))));
   }
 
+  async function selectWebPackage(id:string) {
+    if(!options.web)throw new Error('网页包服务尚未就绪。');
+    const host=options.web,mode=runtime.isRealtimeMode()?'realtime':'upload';
+    if(host.resourceIds.includes(id))return;
+    await transaction('选择网页扩展',async bytes=>{await vm.loadProject(bytes);},async()=>{
+      const saved=await(await rawSave()).arrayBuffer(),document=await MindplusDocumentSession.parse(saved);
+      const projection=document?await document.projection():saved;
+      const changed=await host.addToArchive(projection,id,mode);
+      // Package bytes must be inside the canonical archive before C1 writes
+      // exact member bindings. The real iframe preflight owns hydration.
+      const prepared=await host.archive(changed,mode);if(!prepared)throw new Error('网页包候选未生成。');
+      const canonical=host.pack(prepared);await host.reject(prepared);
+      const bytes=document?await(await document.replaceProjection(canonical)).export():canonical;
+      await options.prepareArchive?.(bytes);return bytes;
+    });
+  }
+
   async function loadModule(id: string) {
     assertIdle();
     if (manager.isDeviceExtensionLoaded(id)) return;
@@ -341,18 +393,22 @@ export function installExtensionAdapter(vm: NativeVm, devices: any[], options: {
       status = { ...status, error: '主控或模块正在更新，请稍后切换模式。' };
       publish(); return;
     }
-    if (runtime.isRealtimeMode() !== realtime) { rawMode(realtime); changed(); }
+    if (runtime.isRealtimeMode() !== realtime) {
+      if (options.modeChangeIssue?.(realtime)) return;
+      rawMode(realtime); changed();
+    }
   };
   vm.saveProjectSb3 = () => { assertIdle(); return rawSave(); };
   vm.deserializeProject = async (project: any, zip: any) => {
     await descriptionsReady;
     await resolveCustomModules(project.deviceExtensions);
-    const projectModules = [...modules, ...(Array.isArray(project.deviceExtensions) ? project.deviceExtensions : [])
+    const projectModules = [...moduleCatalog(), ...(options.web?.resourceIds.flatMap(id=>options.web?.moduleEntry(id)??[])??[]), ...(Array.isArray(project.deviceExtensions) ? project.deviceExtensions : [])
       .flatMap((id: string) => {
         const record = customRecords.get(id);
         return record ? [customModuleEntry(record)] : [];
       })];
-    const normalized = validateProjectExtensions(project, devices.map(device => device.deviceId), true, projectModules);
+    const normalized = validateProjectExtensions(newProjectDevice ? { ...project, device: { ...newProjectDevice } } : project,
+      devices.map(device => device.deviceId), true, projectModules);
     const stageIds = normalized.extensions ?? [];
     for (const id of Array.isArray(stageIds) ? stageIds : []) {
       if (!['pen', 'music', 'text2speech', 'translate', 'videoSensing', 'makeymakey', 'coreExample'].includes(id)) {
@@ -404,9 +460,12 @@ export function installExtensionAdapter(vm: NativeVm, devices: any[], options: {
   };
 
   return {
-    assertIdle, selectController, loadModule, currentDevice, loaded, removeModule, clearController, removalState, refreshViews: publish,
+    assertIdle, selectController, loadModule, currentDevice, loaded, removeModule, clearController, removalState, refreshViews: publish, web: options.web, selectWebPackage,
     moduleCatalog, reloadCustomModules, projectArduinoLibraries,
     prepareCustomProject: (ids: unknown) => resolveCustomModules(ids, true),
+    withNewProjectDevice,
+    get creatingNewProject() { return newProjectDepth > 0; },
+    get preservingNewProject() { return !!newProjectDevice; },
     get blocks() { return options.getBlockly?.() ?? blocks; },
     get suppressChanges() { return status.busy || restoring > 0; },
     get deferWorkspaceUpdate() { return deferredWorkspace > 0; },

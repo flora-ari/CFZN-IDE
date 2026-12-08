@@ -1,0 +1,36 @@
+{
+    "id": "BOS0019",
+    "version": "0.0.4",
+    "name": {
+        "zh-cn": "彩色灯带",
+        "en": "LED String Light"
+    },
+    "description": {
+        "zh-cn": "七彩灯带，灯带长3米，颜色不能改变",
+        "en": "Colorful light strip, the length of the light strip is 3 meters, the color cannot be changed."
+    },
+    "cover": "images/69e05e42f635290ac4695bfedee39b8d.jpg",
+    "author": "DFRobot",
+    "feature": [
+        "display"
+    ],
+    "supportDevices": {
+        "dev-DFRobot-calliopeMini": "^0.0.1",
+        "dev-DFRobot-calliopeMini3": "^0.0.1"
+    },
+    "isSupportStage": false,
+    "compatibilityId": "bos0019",
+    "sku": "BOS0019",
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64",
+        "macos-arm64"
+    ],
+    "isDevice": false,
+    "main": "main.js",
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

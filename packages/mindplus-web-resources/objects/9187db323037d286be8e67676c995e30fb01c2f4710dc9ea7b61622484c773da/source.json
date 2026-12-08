@@ -1,0 +1,31 @@
+{
+	"id": "remoteControl",
+	"version": "0.0.1",
+	"name": {
+		"zh-cn": "一对一免对码遥控器",
+		"en": "One-to-one code-free remote controller"
+	},
+	"description": {
+		"zh-cn": "一对一不串频,不串码 需使用串口,理想最大遥控距离100m",
+		"en": "Serial port is required for eight channels"
+	},
+	"cover": "cover.png",
+	"author": "DFRobot",
+	"compatibilityId": "bvydmss-remotecontrol01-thirdex",
+	"feature": [
+		"function"
+	],
+	"isDevice": false,
+	"sku": "",
+	"main": "main.js",
+	"libraryConfig": [],
+	"supportDevices": {
+		"dev-DFRobot-arduinoNano": "^0.0.1",
+		"dev-DFRobot-handpyEsp32": "^0.0.1",
+		"dev-DFRobot-microbitV2": "^0.0.1"
+	},
+	"mode": "upload",
+	"meta": {
+		"extVersion": "0.1"
+	}
+}

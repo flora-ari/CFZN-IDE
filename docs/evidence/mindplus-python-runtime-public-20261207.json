@@ -1,0 +1,34 @@
+{
+  "result": "PASS",
+  "verifiedAt": "2026-12-07T05:36:22.380Z",
+  "runtimeId": "mindplus-python385-win-x64-v1",
+  "resourceManifestSha256": "1f99993e2afcfb5a7483117f6710c2822d2ab220d58e02ca87dcc0d5d30c2155",
+  "bootstrapSha256": "8dabbf8a1bb804469d81a68c824dccf97b39cdfed5ebddc3eae3a5cd21f87c3b",
+  "files": [
+    {
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/python/3.8.5/win-x64/4e980fa41d930f793c400dbeb7577e65a28138c54c4f8c2c8329b56571d836fe.zip",
+      "bytes": 124766816,
+      "sha256": "4e980fa41d930f793c400dbeb7577e65a28138c54c4f8c2c8329b56571d836fe",
+      "elapsedMs": 182515,
+      "cacheControl": "max-age=31536000, public, immutable",
+      "contentType": "application/zip"
+    },
+    {
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/python/3.8.5/win-x64/1f99993e2afcfb5a7483117f6710c2822d2ab220d58e02ca87dcc0d5d30c2155.manifest.json",
+      "bytes": 1854549,
+      "sha256": "1f99993e2afcfb5a7483117f6710c2822d2ab220d58e02ca87dcc0d5d30c2155",
+      "elapsedMs": 4824,
+      "cacheControl": "max-age=31536000, public, immutable",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/python/3.8.5/win-x64/b2b7465f0af476ebf614b90861107b6720594bdd84bc4b937c7b794c34744c2b.notices.zip",
+      "bytes": 189168,
+      "sha256": "b2b7465f0af476ebf614b90861107b6720594bdd84bc4b937c7b794c34744c2b",
+      "elapsedMs": 382,
+      "cacheControl": "max-age=31536000, public, immutable",
+      "contentType": "application/zip"
+    }
+  ],
+  "boundary": "Complete production HTTPS downloads hashed; runtime installation/execution verification belongs to independent Link QA."
+}

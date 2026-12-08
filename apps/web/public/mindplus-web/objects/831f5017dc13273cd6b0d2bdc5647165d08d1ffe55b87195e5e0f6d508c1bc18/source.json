@@ -1,0 +1,43 @@
+{
+  "id": "yunque",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "云雀气象仪",
+    "en": "yunque"
+  },
+  "description": {
+    "zh-cn": "体积小巧的气象仪，可测量风速、风向、温度、湿度、气压",
+    "en": "yunque"
+  },
+  "cover": "_images/yunque.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+		"dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_User_Atmospherlum@1.0.0"
+  ],
+  "compatibilityId": "liliang-yunque-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

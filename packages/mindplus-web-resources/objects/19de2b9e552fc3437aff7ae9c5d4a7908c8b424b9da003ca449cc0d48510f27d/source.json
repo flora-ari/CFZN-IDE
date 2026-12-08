@@ -1,0 +1,37 @@
+{
+  "id": "yfrobotps2uart",
+  "version": "0.0.9",
+  "name": {
+    "zh-cn": "PS2UART",
+    "en": "PS2UART"
+  },
+  "description": {
+    "zh-cn": "V0.0.9-YFROBOT UART串口通讯 PS2手柄接收器",
+    "en": "V0.0.9-YFROBOT UART Serial Port PS2 Controller Receiver"
+  },
+  "author": "YFROBOT",
+  "compatibilityId": "yfrobot-yfrobot_ps2uart-thirdex",
+  "cover": "cover.png",
+  "isDevice": false,
+  "sku": "YFROBOT",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [],
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.3",
+    "dev-DFRobot-arduinoNano": "^0.0.3",
+    "dev-DFRobot-arduinoMega2560": "^0.0.3",
+    "dev-DFRobot-microbitV2": "^0.0.4",
+    "dev-DFRobot-handpyEsp32": "^0.0.3",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.3",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.3",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.3",
+    "dev-DFRobot-unihikerK10": "^0.0.7", 
+    "dev-DFRobot-Esp32": "^0.0.2",
+    "dev-DFRobot-Esp32S3": "^0.0.2",
+    "dev-DFRobot-handpyESP32S3": "^0.0.2"
+  },
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

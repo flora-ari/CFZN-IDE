@@ -1,0 +1,18 @@
+{
+  "result": "PASS",
+  "freeze": {
+    "apps/web/src/compat/native-stage-catalog.ts": "0c482ed92246b026449a5ee5020ab055cb940e1f7d14057cb50c92b3f8585351",
+    "apps/web/src/mindplus-project.ts": "709412cd09a592edde854399d0dc8985bfb508e82f5583e05fcd8ec1ad2f06c9",
+    "apps/web/src/extensions/catalog.ts": "f6ecb13287ecc3da863cbaa3198cc2a085b162ebbc7e16f2ae3978faa1e870cd",
+    "apps/web/vendor/extensions/mindplusCompat/blocks.js": "0858f5ff05cb428070e615b1051bc7cb0c08e6cd05dbe1703eb61943db7daec4",
+    "apps/web/vendor/extensions/mindplusCompat/generator.js": "4f918450d82384d1450d6a4d45fcc6084ee9983a476026dda69439d1dcc0f316",
+    "apps/web/vendor/extensions/mindplusCompat/toolbox.js": "b23445bd150b7a13c2ac9c93900a37041b86238f4c22d885e83c3ad46b9b74f8",
+    "apps/web/vendor/SOURCES.md": "98bc014eeb045c71ded1db45ab91d86be0b7cd29a23a6684394cf7acf546e62e"
+  },
+  "stageTests": 5,
+  "comparisonTests": 1,
+  "sourceMapping": 40,
+  "realVideoBlocks": 17,
+  "realVideoWholeProject": "microbit rejected as expected",
+  "boundary": "Independent run of existing focused tests and standalone real VM primitive probe. TTS/translate/video network/devices not executed; GUI pending frontend final artifact."
+}

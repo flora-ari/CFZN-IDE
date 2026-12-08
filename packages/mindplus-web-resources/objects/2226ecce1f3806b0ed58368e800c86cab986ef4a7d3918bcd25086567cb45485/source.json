@@ -1,0 +1,26 @@
+{
+  "id": "k10gamepad",
+  "version": "1.5.2",
+  "name": {
+    "zh-cn": "DFRobot GamePad",
+    "en": "DFRobot GamePad"
+  },
+  "description": {
+    "zh-cn": "支持UNIHIKER K10的DFRobot GamePad蓝牙游戏手柄，通过6位定制序列号快速连接，读取摇杆、扳机、按键（含背键M1/M2）数据，支持震动控制",
+    "en": "Support DFRobot GamePad Bluetooth for UNIHIKER K10, quick connect via 6-digit serial number, read joystick/trigger/button (incl. back buttons M1/M2) data, support vibration control"
+  },
+  "author": "ZRZ",
+  "compatibilityId": "zrz-k10gamepad-thirdex",
+  "cover": "cover.png",
+  "isDevice": false,
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [],
+  "supportDevices": {
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  }
+}

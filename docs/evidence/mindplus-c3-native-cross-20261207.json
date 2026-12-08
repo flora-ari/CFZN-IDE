@@ -1,0 +1,44 @@
+{
+  "result": "PASS",
+  "release": "20261207T073659Z-653a6b31",
+  "nativeEvidence": "D:/CFZN/CCraft Link/docs/evidence/engine016-gui795-root.json",
+  "nativeEvidenceSha256": "e2492bf8c33576264b1262733813443d123e5aeda20f6f1f20395f360a204839",
+  "jobId": "7e341cb2-f79d-4972-9ec1-cd9dbf7753d0",
+  "buildId": "830c38df-8514-49f8-b15b-34364a811369",
+  "source": {
+    "bytes": 795,
+    "sha256": "a07686818b1940e98f3ae0e1bad5e0586b42b32547df35c0fdf5c6e534305d0c"
+  },
+  "sourceFiles": [
+    "D:/CCL016G-VQTOus/engines/jobs/7e341cb2-f79d-4972-9ec1-cd9dbf7753d0/workspace/sketch/sketch.ino",
+    "D:/CCL016G-VQTOus/h/jobs/830c38df-8514-49f8-b15b-34364a811369/sketch/sketch.ino"
+  ],
+  "profile": {
+    "id": "uno-avr",
+    "deviceId": "arduinoUno",
+    "fqbn": "arduino:avr:uno",
+    "coreVersion": "1.8.6",
+    "identitySha256": "e5b37bc1a9c28a2b4eceee9de7dcd5cc0c869bf5bc47e93798a9948c90aa0d2b",
+    "state": "ready",
+    "reason": null
+  },
+  "artifacts": [
+    {
+      "name": "sketch.ino.hex",
+      "sizeBytes": 10499,
+      "sha256": "a12c1969a77edc8d5fb83d3c2cae3a4cd4824fb6a864cbfc4e9b565b02ddb4cc",
+      "paths": [
+        "D:\\CCL016G-VQTOus\\h\\jobs\\830c38df-8514-49f8-b15b-34364a811369\\build\\sketch.ino.hex"
+      ]
+    },
+    {
+      "name": "sketch.ino.elf",
+      "sizeBytes": 35884,
+      "sha256": "73d4f2ceb4c03227045801ddf7d2a9536cb5989a22b1d90ceebeb16a25393b5f",
+      "paths": [
+        "D:\\CCL016G-VQTOus\\h\\jobs\\830c38df-8514-49f8-b15b-34364a811369\\build\\sketch.ino.elf"
+      ]
+    }
+  ],
+  "boundary": "Root read-only verification of real formal .16 job and on-disk source/artifacts. Compilation performed by Native master once; independent native review follows separately. No physical hardware operated."
+}

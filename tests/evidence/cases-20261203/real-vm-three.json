@@ -1,0 +1,49 @@
+{
+  "result": "PASS",
+  "rows": [
+    {
+      "path": "book-1-1-1/1-1.sb3",
+      "bytes": 94171,
+      "sha256": "85c8ebebe07ea05deac91ec70256062a83e657562358bc449d0de137a43aa58b",
+      "inputTargets": 3,
+      "loadedTargets": 3,
+      "stageCount": 1,
+      "mediaReferences": 8,
+      "loadedAssets": 8,
+      "deviceFieldPresent": false,
+      "cfznMetadata": [],
+      "threads": 0,
+      "sourceUnchanged": true
+    },
+    {
+      "path": "github-catching/catching.sb3",
+      "bytes": 377891,
+      "sha256": "16b83f193aebe808aa35b6f7377749b56c1fb49b00192c9fe46174d13b788117",
+      "inputTargets": 3,
+      "loadedTargets": 3,
+      "stageCount": 1,
+      "mediaReferences": 7,
+      "loadedAssets": 7,
+      "deviceFieldPresent": false,
+      "cfznMetadata": [],
+      "threads": 0,
+      "sourceUnchanged": true
+    },
+    {
+      "path": "scratch-19340179/project.sb3",
+      "bytes": 191817,
+      "sha256": "de6704ea0091bf860fe465e9b1b4011bbdbb03ab54449da7d768a58b49257d7c",
+      "inputTargets": 3,
+      "loadedTargets": 3,
+      "stageCount": 1,
+      "mediaReferences": 12,
+      "loadedAssets": 12,
+      "deviceFieldPresent": true,
+      "cfznMetadata": [],
+      "threads": 0,
+      "sourceUnchanged": true
+    }
+  ],
+  "implementation": "unmodified bundled VM/GUIStorage factories; bootstrap exposure only",
+  "coverage": "actual archive loading and media assets; no renderer/audio decoding/green flag/browser/runtime execution/network/MinIO"
+}

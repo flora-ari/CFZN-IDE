@@ -1,0 +1,7 @@
+{
+  "name": "@cfzn-ide/mindplus-web-supply",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.cjs",
+  "scripts": { "build": "node build.cjs", "check": "node build.cjs --check", "test": "node --test test/*.test.cjs" }
+}

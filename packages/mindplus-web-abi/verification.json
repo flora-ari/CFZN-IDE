@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "revision": "web-package-abi-v1-code-provenance",
+  "baselineFreezeSha256": "b521efbf549ec0c1773aa120a8278e4ebccabdd06db0902ca87375068d4b549d",
+  "resourceSourceLockSha256": "3ba0a3f57a0917f70d39f39916ee62c2fae2d663a4cadf65045491863fbeff0a",
+  "contract": "docs/design/mindplus-web-package-v1-contract-20261207.md",
+  "checks": [
+    {
+      "command": "node packages/mindplus-web-abi/tools/build.mjs --check",
+      "result": "PASS",
+      "input": "active R2 code lock",
+      "packages": 523,
+      "transformed": 520,
+      "blocked": 3
+    },
+    {
+      "command": "node packages/mindplus-web-abi/tools/build.mjs --check --resources-root .runtime/qa/mindplus-web-resources-r3/package",
+      "result": "PASS",
+      "input": "independent R3 covers candidate; same fixed code bytes",
+      "packages": 523,
+      "transformed": 520,
+      "blocked": 3
+    },
+    {
+      "command": "node --test packages/mindplus-web-abi/test/code-input.test.mjs packages/mindplus-web-abi/test/revision.test.mjs",
+      "result": "PASS",
+      "tests": 2
+    },
+    {
+      "command": "node apps/web/node_modules/typescript/bin/tsc --noEmit --strict --lib es2022 packages/mindplus-web-abi/index.d.ts",
+      "result": "PASS"
+    },
+    {
+      "command": "node packages/mindplus-web-abi/tools/freeze.mjs --check",
+      "result": "PASS"
+    }
+  ],
+  "controlledSamples": [
+    "upload/dev-DFRobot-arduinoUno@0.0.7",
+    "upload/dev-DFRobot-firebeetleEsp32E@0.0.7",
+    "upload/ext-DFRobot-DFR0027@0.0.3",
+    "realtime/dev-DFRobot-arduinoUno@0.0.3"
+  ],
+  "sourceChecks": [
+    "14 sole-literal-eval factory bodies decoded statically with original strict prologues",
+    "Only two exact approved Function helper bodies lowered; every source span and replacement digest recorded",
+    "All 520 transformed package references imported without bootstrap or global helper execution",
+    "Literal dynamic import-function table emitted for Vite chunk discovery",
+    "58 Xc source method bodies retain exact digest",
+    "Original raw getInfo categories retained; authoritative frontend opcode mapping left empty",
+    "Four no-getDevice original prototype chains inspected without synthesized device"
+  ],
+  "blocked": [
+    "realtime/ext-DFRobot-HuskyLensPro@0.0.4",
+    "realtime/ext-DFRobot-machinelearning@0.0.6",
+    "upload/dev-DFRobot-unihikerK10@0.0.11"
+  ],
+  "remaining": [
+    "14 exact package browser/dynamic-helper/AI host closures remain unobserved at definition level; all-definition observations are separate from complete metadata/field projection and generation/runtime semantics",
+    "Actual frontend Blockly projection, original VM registration and Vite browser integration",
+    "Native assets, libraries, firmware, SDK compilation and physical operation",
+    "Controlled realtime protocol-state fixture is not a complete Firmata handshake",
+    "Fresh per-generation module cache is not a browser-global sandbox"
+  ],
+  "previousFreezeSha256": "116b3bf704c11dc9e5bb208aa5688c80cae03412861dbd9cd9bdd3731ffc5e63",
+  "historicalResourceFreezeSha256": "dc984469ef24595106753a5f6099d77aa1e12429eea0f476055a709b6bc3fea3",
+  "inheritedChecks": {
+    "freezeSha256": "116b3bf704c11dc9e5bb208aa5688c80cae03412861dbd9cd9bdd3731ffc5e63",
+    "verificationSha256": "394fa494969c78590e1b6d30255b2a20de442b99081d5e00d84a471fd9229c69",
+    "checks": [
+      {
+        "command": "node packages/mindplus-web-abi/tools/build.mjs --check",
+        "result": "PASS",
+        "packages": 523,
+        "transformed": 520,
+        "blocked": 3,
+        "sourceMethods": 58,
+        "closureDefinitions": 86,
+        "unknownCollectorDependencies": 0
+      },
+      {
+        "command": "node --test packages/mindplus-web-abi/test/*.test.mjs",
+        "result": "PASS",
+        "tests": 16,
+        "failures": 0
+      },
+      {
+        "command": "node apps/web/node_modules/typescript/bin/tsc --noEmit --strict --lib es2022 packages/mindplus-web-abi/index.d.ts",
+        "result": "PASS"
+      },
+      {
+        "command": "node packages/mindplus-web-abi/tools/revision.mjs",
+        "result": "PASS",
+        "r1RegistryRecordsUnchanged": 464,
+        "r1EmittedPackagesUnchanged": 461,
+        "sharedFilesUnchanged": 9,
+        "observedDefinitions": 509
+      },
+      {
+        "command": "node .runtime/mindplus-web-definition-ledger-r2-20261207/run.mjs",
+        "result": "PASS",
+        "newIdentities": 59,
+        "newDefinitions": 59,
+        "scope": "Controlled definition/provider presence; no generator semantic execution"
+      },
+      {
+        "command": "node .runtime/mindplus-web-definition-ledger-r2-20261207/provenance.mjs",
+        "result": "PASS",
+        "declaredSlots": 459,
+        "functionBodiesLocated": 459,
+        "missingSlots": 0,
+        "directDeprecatedCollectorCalls": 0
+      },
+      {
+        "command": "node packages/mindplus-web-abi/tools/freeze.mjs --check",
+        "result": "PASS",
+        "manifest": "source-freeze.json"
+      }
+    ]
+  }
+}

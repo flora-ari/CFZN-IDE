@@ -1,0 +1,394 @@
+{
+  "ext-DFRobot-BOS0001": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "switches"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-BOS0002": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "switches"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-BOS0003": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "switches"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-BOS0004": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-BOS0006": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "liquid"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-BOS0007": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-BOS0008": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "switches"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-BOS0009": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "sound"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-BOS0010": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-BOS0012": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "switches"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-BOS0013": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "switches"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-BOS0016": {
+    "actuatorTypes": [
+      "led"
+    ],
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "actuator"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-BOS0017": {
+    "actuatorTypes": [
+      "led"
+    ],
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "actuator"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-BOS0019": {
+    "actuatorTypes": [
+      "led"
+    ],
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "actuator"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-BOS0021": {
+    "actuatorTypes": [
+      "motor"
+    ],
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "actuator"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-BOS0022": {
+    "actuatorTypes": [
+      "player"
+    ],
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "actuator"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-BOS0038": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "liquid"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-BOS0045": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "distance"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-BOS0055": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "shield"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-IICScan": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-MBT0014": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "shield"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-Mp3": {
+    "actuatorTypes": [
+      "player"
+    ],
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "actuator"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0001": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "distance"
+    ],
+    "weights": 99
+  },
+  "ext-DFRobot-SEN0137": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "temperatureHumidity"
+    ],
+    "weights": 98
+  },
+  "ext-DFRobot-SEN0226": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "temperatureHumidity"
+    ],
+    "weights": 90
+  },
+  "ext-DFRobot-SEN0497": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "temperatureHumidity"
+    ],
+    "weights": 95
+  },
+  "ext-DFRobot-Steer": {
+    "actuatorTypes": [
+      "servo"
+    ],
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "actuator"
+    ],
+    "weights": 98
+  },
+  "ext-DFRobot-dfr0024": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "temperatureHumidity"
+    ],
+    "weights": 90
+  },
+  "ext-DFRobot-dfr0063": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "lcd"
+    ],
+    "weights": 90
+  },
+  "ext-DFRobot-dfr0486": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "oled"
+    ],
+    "weights": 90
+  },
+  "ext-DFRobot-dfr0548": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "shield"
+    ],
+    "weights": 90
+  },
+  "ext-DFRobot-dfr0645": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "digitalTube"
+    ],
+    "weights": 90
+  },
+  "ext-wyh-TTSLive": {
+    "actuatorTypes": [
+      "player"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-wyh-UmiOCRLive": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-wyh-VoiceSnapLive": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "sound"
+    ]
+  }
+}

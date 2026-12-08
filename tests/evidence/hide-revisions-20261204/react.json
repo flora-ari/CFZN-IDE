@@ -1,0 +1,21 @@
+{
+  "result": "PASS",
+  "actualExport": "ProjectDrawer",
+  "renderer": "React static rendering, not browser",
+  "revisions": [
+    15,
+    1
+  ],
+  "versionLabelsAbsent": true,
+  "currentMarker": 1,
+  "dateRows": 2,
+  "productHashesBefore": {
+    "apps/web/src/editor-protocol.ts": "11dda3cef17b791b2289fb89b67b86ef299bad0d6707f4df5d954ae2120e5058",
+    "apps/web/src/ProjectDrawer.tsx": "108dbf5d56d023bb3bd80b8ba67755c6f890b112dc67c2e8f4161dfb0a0de023"
+  },
+  "productHashesAfter": {
+    "apps/web/src/editor-protocol.ts": "11dda3cef17b791b2289fb89b67b86ef299bad0d6707f4df5d954ae2120e5058",
+    "apps/web/src/ProjectDrawer.tsx": "108dbf5d56d023bb3bd80b8ba67755c6f890b112dc67c2e8f4161dfb0a0de023"
+  },
+  "html": "<aside class=\"drawer\" aria-labelledby=\"project-drawer-title\" data-testid=\"project-panel\" aria-busy=\"false\"><div class=\"drawer-header\"><h2 id=\"project-drawer-title\">我的项目</h2><button type=\"button\" class=\"icon-button\" aria-label=\"关闭项目列表\">×</button></div><div class=\"current-project-row\"><div><span>当前项目</span><strong>Current work</strong></div><button type=\"button\" class=\"button\">重命名当前项目</button></div><div class=\"projects-heading\"><div><h3>已保存项目</h3><p class=\"drawer-copy\">当前创客账号</p></div><button type=\"button\" class=\"button quiet\">刷新列表</button></div><div class=\"project-batch-bar\" role=\"group\" aria-label=\"批量操作\"><div class=\"project-selection\"><label class=\"project-check project-select-all\"><input type=\"checkbox\" aria-checked=\"false\"/>全选</label><span class=\"project-selection-count\" aria-live=\"polite\">已选 0 / 2</span></div><div class=\"project-batch-actions\"><button type=\"button\" class=\"button primary\" disabled=\"\">导出所选</button><button type=\"button\" class=\"button danger\" disabled=\"\">删除所选</button></div></div><ul class=\"project-list\" data-testid=\"project-list\"><li class=\"project-row current\" data-testid=\"project-row\" data-project-id=\"one\"><label class=\"project-check\"><input type=\"checkbox\" aria-label=\"选择项目 Alpha\"/></label><div class=\"project-row-details\"><strong>Alpha</strong><small><span class=\"project-current-label\">当前</span>12月4日 09:23</small></div><div class=\"project-actions\"><button type=\"button\" class=\"button\">打开</button><button type=\"button\" class=\"button\">重命名</button><button type=\"button\" class=\"button danger\">删除</button></div></li><li class=\"project-row\" data-testid=\"project-row\" data-project-id=\"two\"><label class=\"project-check\"><input type=\"checkbox\" aria-label=\"选择项目 Beta\"/></label><div class=\"project-row-details\"><strong>Beta</strong><small>12月4日 09:23</small></div><div class=\"project-actions\"><button type=\"button\" class=\"button\">打开</button><button type=\"button\" class=\"button\">重命名</button><button type=\"button\" class=\"button danger\">删除</button></div></li></ul></aside>"
+}

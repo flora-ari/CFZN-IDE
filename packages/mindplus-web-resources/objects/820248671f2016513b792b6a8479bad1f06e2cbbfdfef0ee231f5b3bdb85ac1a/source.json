@@ -1,0 +1,34 @@
+{
+  "id": "CreatorEnlightenment",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "创造侠：启蒙",
+    "en": "Intelligent Hardware: Enlightenment"
+  },
+  "description": {
+    "zh-cn": "第一学年（V0.2.5）",
+    "en": "First school year"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1"
+  },
+  "compatibilityId": "乐博星球-创造侠：启蒙-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

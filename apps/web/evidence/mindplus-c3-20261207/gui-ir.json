@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "documentId": 2,
+    "editVersion": 18,
+    "pageId": "page1",
+    "pageEditRevision": 1,
+    "adapterId": "ccraft-mindplus-cpp-canonical",
+    "definitionSetSha256": "0870c46c8661d5d1b603765a0940af6d3fa70163f07157bf3397376832a035a9"
+  },
+  "board": {
+    "sourceId": "arduino",
+    "profileId": "uno-avr",
+    "registryVersion": "mindplus-app585-c3-v1"
+  },
+  "scopes": [
+    {
+      "id": "global",
+      "parentId": null,
+      "ownerTargetId": null
+    },
+    {
+      "id": "target:0",
+      "parentId": "global",
+      "ownerTargetId": "target:0"
+    },
+    {
+      "id": "target:1",
+      "parentId": "global",
+      "ownerTargetId": "target:1"
+    },
+    {
+      "id": "procedure:p:d0dd1005651b6a95a44e3d7efa9c79d7e61a23df9b26d4f1ed1b6792cf934981",
+      "parentId": "target:1",
+      "ownerTargetId": "target:1"
+    }
+  ],
+  "symbols": [
+    {
+      "key": "s:1b675fca6b662feed5569b7f293cf0c773ec549bb174c3402a066e4d3ca8b8cb",
+      "scopeId": "global",
+      "sourceVariableId": "c3-count",
+      "sourceTable": "variables",
+      "displayName": "计数",
+      "type": {
+        "id": "string"
+      },
+      "initialValue": {
+        "kind": "string",
+        "value": ""
+      }
+    },
+    {
+      "key": "s:610de685daa78a3b13c436f802e29ddf3a6a183c069eadf2191636754aa03280",
+      "scopeId": "global",
+      "sourceVariableId": "c3-msg",
+      "sourceTable": "strings",
+      "displayName": "消息",
+      "type": {
+        "id": "string"
+      },
+      "initialValue": {
+        "kind": "string",
+        "value": ""
+      }
+    },
+    {
+      "key": "s:644faa38dba5ac2488e22dfb002462667cebb050ee15b29301365472956336ae",
+      "scopeId": "global",
+      "sourceVariableId": "c3-items",
+      "sourceTable": "lists",
+      "displayName": "项目列表",
+      "type": {
+        "id": "list-string"
+      },
+      "initialValue": {
+        "kind": "list",
+        "items": []
+      }
+    },
+    {
+      "key": "a:85725e5b75d4dd6c951dcc7c0a5623b9a0ff58b9bf8ad6f9cb311b72dee48f84",
+      "scopeId": "procedure:p:d0dd1005651b6a95a44e3d7efa9c79d7e61a23df9b26d4f1ed1b6792cf934981",
+      "sourceVariableId": "c3-arg",
+      "sourceTable": "derived",
+      "displayName": "内容",
+      "type": {
+        "id": "string"
+      },
+      "initialValue": null
+    }
+  ],
+  "nodes": {
+    "n:1f853cd82351ef35c0354950ec88c5c476364f8ee4884bfa3a4c16551fa539f6": {
+      "id": "n:1f853cd82351ef35c0354950ec88c5c476364f8ee4884bfa3a4c16551fa539f6",
+      "sourceOpcode": "text",
+      "reviewedRuleId": "c3:text:v1",
+      "fields": {
+        "TEXT": {
+          "value": "hello",
+          "sourceType": "text"
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "target:1"
+    },
+    "n:22448d19849f1602ccf324f18e1330987765ebaf435ca7de0766b371c57f8ed9": {
+      "id": "n:22448d19849f1602ccf324f18e1330987765ebaf435ca7de0766b371c57f8ed9",
+      "sourceOpcode": "math_number",
+      "reviewedRuleId": "c3:math_number:v1",
+      "fields": {
+        "NUM": {
+          "value": "1",
+          "sourceType": "math_number"
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "target:1"
+    },
+    "n:8d13815c58ae589eaa9df28d477f4a24ab4c3c50d14a5e63637eb82b2dde4c9d": {
+      "id": "n:8d13815c58ae589eaa9df28d477f4a24ab4c3c50d14a5e63637eb82b2dde4c9d",
+      "sourceOpcode": "math_number",
+      "reviewedRuleId": "c3:math_number:v1",
+      "fields": {
+        "NUM": {
+          "value": "3",
+          "sourceType": "math_number"
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "target:1"
+    },
+    "n:b8d10fba3d544e7772d354780b2a2a6a09d81367a3117a5b2d3259b408c3c553": {
+      "id": "n:b8d10fba3d544e7772d354780b2a2a6a09d81367a3117a5b2d3259b408c3c553",
+      "sourceOpcode": "operator_textsrobotseven",
+      "reviewedRuleId": "c3:operator_textsrobotseven:v1",
+      "fields": {
+        "LIST1": {
+          "value": "first",
+          "sourceType": "string"
+        },
+        "LIST2": {
+          "value": "first",
+          "sourceType": "string"
+        }
+      },
+      "inputs": {
+        "STRING1": {
+          "valueId": null,
+          "shadowId": "n:1f853cd82351ef35c0354950ec88c5c476364f8ee4884bfa3a4c16551fa539f6",
+          "kind": "value",
+          "expectedTypeIds": [
+            "string"
+          ]
+        },
+        "STRING2": {
+          "valueId": null,
+          "shadowId": "n:22448d19849f1602ccf324f18e1330987765ebaf435ca7de0766b371c57f8ed9",
+          "kind": "value",
+          "expectedTypeIds": [
+            "number",
+            "boolean"
+          ]
+        },
+        "STRING3": {
+          "valueId": null,
+          "shadowId": "n:8d13815c58ae589eaa9df28d477f4a24ab4c3c50d14a5e63637eb82b2dde4c9d",
+          "kind": "value",
+          "expectedTypeIds": [
+            "number",
+            "boolean"
+          ]
+        }
+      },
+      "nextId": null,
+      "scopeId": "target:1"
+    },
+    "n:9e2f9f523f269e9975ee1aad90e7b9d5ff14297d964c8faa48d2cde563ae182f": {
+      "id": "n:9e2f9f523f269e9975ee1aad90e7b9d5ff14297d964c8faa48d2cde563ae182f",
+      "sourceOpcode": "text",
+      "reviewedRuleId": "c3:text:v1",
+      "fields": {
+        "TEXT": {
+          "value": "hello",
+          "sourceType": "text"
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "target:1"
+    },
+    "n:eaf12581ccdae49cbf00aaa3b234f06f8d76aa18602e2f1d82f2b699a424d8eb": {
+      "id": "n:eaf12581ccdae49cbf00aaa3b234f06f8d76aa18602e2f1d82f2b699a424d8eb",
+      "sourceOpcode": "data_string",
+      "reviewedRuleId": "c3:data_string:v1",
+      "fields": {},
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "target:1",
+      "symbolKey": "s:610de685daa78a3b13c436f802e29ddf3a6a183c069eadf2191636754aa03280"
+    },
+    "n:5a42cf4d69b099c1d6b80fbc19bb6956528f29f42caeda43e25fb8e67740e5eb": {
+      "id": "n:5a42cf4d69b099c1d6b80fbc19bb6956528f29f42caeda43e25fb8e67740e5eb",
+      "sourceOpcode": "text",
+      "reviewedRuleId": "c3:text:v1",
+      "fields": {
+        "TEXT": {
+          "value": "",
+          "sourceType": "text"
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "target:1"
+    },
+    "n:eed47f662b8d66a9ff497ffead16bd3f751acd7a829588e697d3bc16445b9440": {
+      "id": "n:eed47f662b8d66a9ff497ffead16bd3f751acd7a829588e697d3bc16445b9440",
+      "sourceOpcode": "data_lengthoflist",
+      "reviewedRuleId": "c3:data_lengthoflist:v1",
+      "fields": {},
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "target:1",
+      "symbolKey": "s:644faa38dba5ac2488e22dfb002462667cebb050ee15b29301365472956336ae"
+    },
+    "n:1383dcafe9b5d2a9b8a7fe1228c1c8cdc00f3afa64d5dc6b5e553412cb754310": {
+      "id": "n:1383dcafe9b5d2a9b8a7fe1228c1c8cdc00f3afa64d5dc6b5e553412cb754310",
+      "sourceOpcode": "math_number",
+      "reviewedRuleId": "c3:math_number:v1",
+      "fields": {
+        "NUM": {
+          "value": "0",
+          "sourceType": "math_number"
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "target:1"
+    },
+    "n:748ca3de7235530f37f32b7fade442bde52c13efb8e89015e2923a9dbdf65897": {
+      "id": "n:748ca3de7235530f37f32b7fade442bde52c13efb8e89015e2923a9dbdf65897",
+      "sourceOpcode": "text",
+      "reviewedRuleId": "c3:text:v1",
+      "fields": {
+        "TEXT": {
+          "value": "中文",
+          "sourceType": "text"
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "target:1"
+    },
+    "n:0659219ee568314de5c0af4bd88cdf94959402f965a0759d3aef1280ed1e59a7": {
+      "id": "n:0659219ee568314de5c0af4bd88cdf94959402f965a0759d3aef1280ed1e59a7",
+      "sourceOpcode": "procedures_call",
+      "reviewedRuleId": "c3:procedures_call:v1",
+      "fields": {},
+      "inputs": {
+        "ARG0": {
+          "valueId": null,
+          "shadowId": "n:748ca3de7235530f37f32b7fade442bde52c13efb8e89015e2923a9dbdf65897",
+          "kind": "value",
+          "expectedTypeIds": [
+            "string"
+          ]
+        }
+      },
+      "nextId": null,
+      "scopeId": "target:1",
+      "procedureKey": "p:d0dd1005651b6a95a44e3d7efa9c79d7e61a23df9b26d4f1ed1b6792cf934981"
+    },
+    "n:59513896c41a27b7ab201278609e0d9a7ecc32d253d9eb6fded22a15916554e3": {
+      "id": "n:59513896c41a27b7ab201278609e0d9a7ecc32d253d9eb6fded22a15916554e3",
+      "sourceOpcode": "data_setStringto",
+      "reviewedRuleId": "c3:data_setStringto:v1",
+      "fields": {},
+      "inputs": {
+        "VALUE": {
+          "valueId": "n:eed47f662b8d66a9ff497ffead16bd3f751acd7a829588e697d3bc16445b9440",
+          "shadowId": "n:1383dcafe9b5d2a9b8a7fe1228c1c8cdc00f3afa64d5dc6b5e553412cb754310",
+          "kind": "value",
+          "expectedTypeIds": [
+            "number",
+            "string"
+          ]
+        }
+      },
+      "nextId": "n:0659219ee568314de5c0af4bd88cdf94959402f965a0759d3aef1280ed1e59a7",
+      "scopeId": "target:1",
+      "symbolKey": "s:1b675fca6b662feed5569b7f293cf0c773ec549bb174c3402a066e4d3ca8b8cb"
+    },
+    "n:75e770d4594d4594aea65599cc3c23149de25891699080bf58844d6fbfce2b57": {
+      "id": "n:75e770d4594d4594aea65599cc3c23149de25891699080bf58844d6fbfce2b57",
+      "sourceOpcode": "data_addtolist",
+      "reviewedRuleId": "c3:data_addtolist:v1",
+      "fields": {},
+      "inputs": {
+        "ITEM": {
+          "valueId": "n:eaf12581ccdae49cbf00aaa3b234f06f8d76aa18602e2f1d82f2b699a424d8eb",
+          "shadowId": "n:5a42cf4d69b099c1d6b80fbc19bb6956528f29f42caeda43e25fb8e67740e5eb",
+          "kind": "value",
+          "expectedTypeIds": [
+            "string"
+          ]
+        }
+      },
+      "nextId": "n:59513896c41a27b7ab201278609e0d9a7ecc32d253d9eb6fded22a15916554e3",
+      "scopeId": "target:1",
+      "symbolKey": "s:644faa38dba5ac2488e22dfb002462667cebb050ee15b29301365472956336ae"
+    },
+    "n:8eaf4442e344dfcf4c743d3973ae0bf9ae845bdcbc371e97e286e760af248f47": {
+      "id": "n:8eaf4442e344dfcf4c743d3973ae0bf9ae845bdcbc371e97e286e760af248f47",
+      "sourceOpcode": "data_setStringto",
+      "reviewedRuleId": "c3:data_setStringto:v1",
+      "fields": {},
+      "inputs": {
+        "VALUE": {
+          "valueId": "n:b8d10fba3d544e7772d354780b2a2a6a09d81367a3117a5b2d3259b408c3c553",
+          "shadowId": "n:9e2f9f523f269e9975ee1aad90e7b9d5ff14297d964c8faa48d2cde563ae182f",
+          "kind": "value",
+          "expectedTypeIds": [
+            "number",
+            "string"
+          ]
+        }
+      },
+      "nextId": "n:75e770d4594d4594aea65599cc3c23149de25891699080bf58844d6fbfce2b57",
+      "scopeId": "target:1",
+      "symbolKey": "s:610de685daa78a3b13c436f802e29ddf3a6a183c069eadf2191636754aa03280"
+    },
+    "n:7b1fd177081a20d34158b084a89ca35759f6dc5ce7c7899d1af85e885198d460": {
+      "id": "n:7b1fd177081a20d34158b084a89ca35759f6dc5ce7c7899d1af85e885198d460",
+      "sourceOpcode": "arduino_serial_serialBegin",
+      "reviewedRuleId": "c3:arduino_serial_serialBegin:v1",
+      "fields": {
+        "VALUE": {
+          "value": "9600",
+          "sourceType": "string"
+        }
+      },
+      "inputs": {},
+      "nextId": "n:8eaf4442e344dfcf4c743d3973ae0bf9ae845bdcbc371e97e286e760af248f47",
+      "scopeId": "target:1"
+    },
+    "n:d0dd1005651b6a95a44e3d7efa9c79d7e61a23df9b26d4f1ed1b6792cf934981": {
+      "id": "n:d0dd1005651b6a95a44e3d7efa9c79d7e61a23df9b26d4f1ed1b6792cf934981",
+      "sourceOpcode": "procedures_definition",
+      "reviewedRuleId": "c3:procedures_definition:v1",
+      "fields": {},
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "procedure:p:d0dd1005651b6a95a44e3d7efa9c79d7e61a23df9b26d4f1ed1b6792cf934981",
+      "procedureKey": "p:d0dd1005651b6a95a44e3d7efa9c79d7e61a23df9b26d4f1ed1b6792cf934981"
+    },
+    "n:c638d5d09f6e2e33c99a8bfb843d75eb0978e470aa9da74610e7c278e465d201": {
+      "id": "n:c638d5d09f6e2e33c99a8bfb843d75eb0978e470aa9da74610e7c278e465d201",
+      "sourceOpcode": "argument_reporter_string_number",
+      "reviewedRuleId": "c3:argument_reporter_string_number:v1",
+      "fields": {},
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "procedure:p:d0dd1005651b6a95a44e3d7efa9c79d7e61a23df9b26d4f1ed1b6792cf934981",
+      "symbolKey": "a:85725e5b75d4dd6c951dcc7c0a5623b9a0ff58b9bf8ad6f9cb311b72dee48f84"
+    },
+    "n:f4409d7cb9355de2ad3fe16e2b6599f17defd58e213df73ee87b618a1bcd7753": {
+      "id": "n:f4409d7cb9355de2ad3fe16e2b6599f17defd58e213df73ee87b618a1bcd7753",
+      "sourceOpcode": "text",
+      "reviewedRuleId": "c3:text:v1",
+      "fields": {
+        "TEXT": {
+          "value": "",
+          "sourceType": "text"
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "procedure:p:d0dd1005651b6a95a44e3d7efa9c79d7e61a23df9b26d4f1ed1b6792cf934981"
+    },
+    "n:d253393cd547edbd86894825630556958a8d942cf383610817d603cb6a3adf4b": {
+      "id": "n:d253393cd547edbd86894825630556958a8d942cf383610817d603cb6a3adf4b",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "reviewedRuleId": "c3:arduino_serial_serialPrint:v1",
+      "fields": {
+        "EOL": {
+          "value": "warp",
+          "sourceType": "string"
+        }
+      },
+      "inputs": {
+        "VALUE": {
+          "valueId": "n:c638d5d09f6e2e33c99a8bfb843d75eb0978e470aa9da74610e7c278e465d201",
+          "shadowId": "n:f4409d7cb9355de2ad3fe16e2b6599f17defd58e213df73ee87b618a1bcd7753",
+          "kind": "value",
+          "expectedTypeIds": [
+            "number",
+            "string",
+            "boolean"
+          ]
+        }
+      },
+      "nextId": null,
+      "scopeId": "procedure:p:d0dd1005651b6a95a44e3d7efa9c79d7e61a23df9b26d4f1ed1b6792cf934981"
+    }
+  },
+  "procedures": [
+    {
+      "key": "p:d0dd1005651b6a95a44e3d7efa9c79d7e61a23df9b26d4f1ed1b6792cf934981",
+      "scopeId": "procedure:p:d0dd1005651b6a95a44e3d7efa9c79d7e61a23df9b26d4f1ed1b6792cf934981",
+      "displayName": "显示 %s",
+      "sourceProcCode": "显示 %s",
+      "arguments": [
+        {
+          "symbolKey": "a:85725e5b75d4dd6c951dcc7c0a5623b9a0ff58b9bf8ad6f9cb311b72dee48f84",
+          "type": {
+            "id": "string"
+          }
+        }
+      ],
+      "returnType": null,
+      "bodyId": "n:d253393cd547edbd86894825630556958a8d942cf383610817d603cb6a3adf4b"
+    }
+  ],
+  "roots": [
+    {
+      "nodeId": "n:7b1fd177081a20d34158b084a89ca35759f6dc5ce7c7899d1af85e885198d460",
+      "phase": "setup",
+      "order": 0
+    },
+    {
+      "nodeId": "n:d0dd1005651b6a95a44e3d7efa9c79d7e61a23df9b26d4f1ed1b6792cf934981",
+      "phase": "procedure",
+      "order": 2
+    }
+  ],
+  "packages": [
+    {
+      "sourceId": "arduino",
+      "version": null,
+      "sourceSha256": null,
+      "reviewedRegistryId": "0870c46c8661d5d1b603765a0940af6d3fa70163f07157bf3397376832a035a9"
+    },
+    {
+      "sourceId": "mindplusCppCore",
+      "version": null,
+      "sourceSha256": null,
+      "reviewedRegistryId": "0870c46c8661d5d1b603765a0940af6d3fa70163f07157bf3397376832a035a9"
+    }
+  ]
+}

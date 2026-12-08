@@ -1,0 +1,32 @@
+{
+  "id": "kljmi2cconnect",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "快乐江米I2C通信",
+    "en": "I2C communication"
+  },
+  "description": {
+    "zh-cn": "使用I2C协议进行通信",
+    "en": "Communication using the I2C protocol"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1"
+  },
+  "compatibilityId": "快乐江米-kljmi2cconnect-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

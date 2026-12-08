@@ -1,0 +1,618 @@
+{
+  "error": "TimeoutError: frame.waitForFunction: Timeout 30000ms exceeded.",
+  "capturedAssets": [
+    {
+      "name": "/assets/app-Cl0tdqyo.js",
+      "sha256": "d0c99b377325bc06e0540544bde639b467f5a6e0cbd7f4a37c6fcd69d691c10a"
+    },
+    {
+      "name": "/assets/cpp-program-rRYYdQGB.js",
+      "sha256": "29ac28240e54ac56bf2860f7d7af8d120a43171228569618d0cd111966da5a44"
+    },
+    {
+      "name": "/assets/editor-CC7HsChq.js",
+      "sha256": "87dce8961fdece1ef1f056d26fee85440553d5671856f3458d2c69a069f6e2f5"
+    }
+  ],
+  "errors": [],
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/ports"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/hardware/serial/clients"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/serial/devices"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/ports"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    }
+  ],
+  "dialogs": [
+    "此 Mind+ 文件包含多个页面，选择要打开的页面，其余页面将完整保全。请输入编号：\n1. 实时模式\n2. 上传模式\n3. Python 模式"
+  ],
+  "messages": [
+    {
+      "type": "READY",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "18c4008c-b742-4919-96d5-275879058d36",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "3fefa3b8-7d82-4563-bdb3-d27e73288c29",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "09a9ea3d-2629-4183-8963-40edb79f2730",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "106eb373-76fb-4768-aa29-e8877670f1b6",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "81f4f75b-c684-473b-941c-1ac0a21b8731",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "51bac35f-e791-49b8-960f-cdf6e52b762e",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "a0afb17f-79ba-45fc-9798-dbd26b1125b4",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "edb82846-09d2-4942-ac9c-a7ee90bd01c5",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "derived-uno-sensor-shell",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 1,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "3c2d18e3-c471-4ea1-a27d-0bc598320c63",
+      "payload": {
+        "title": "derived-uno-sensor-shell",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 1,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "3a4e9c69-65ce-4986-a4d8-0951e6cc7cec",
+      "payload": {
+        "title": "derived-uno-sensor-shell",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 1,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "f8090d8b-13b3-4ead-ba2f-6817fc57aa6f",
+      "payload": {
+        "title": "derived-uno-sensor-shell",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 1,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "derived-uno-sensor-shell",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 2,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "derived-uno-sensor-shell",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 66,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "derived-uno-sensor-shell",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 67,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "derived-uno-sensor-shell",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 131,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "derived-uno-sensor-shell",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 132,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "derived-uno-sensor-shell",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 196,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "frameMessages": [],
+  "trace": [
+    {
+      "method": "loadProject",
+      "args": [
+        "{\"targets\":[{\"isStage\":true,\"name\":\"Stage\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"cd21514d0531fdffb22204e0ec5ed84a\",\"name\":\"背景1\",\"md5ext\":\"cd21514d0531fdffb22204e0ec5ed84a.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":240,\"rotationCenterY\":180}],\"sounds\":[{\"assetId\":\"83a9787d4cb6f3b7632b4ddfebf74367\",\"name\":\"啵\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":11025,\"sampleCount\":258,\"md5ext\":\"83a9787d4cb6f3b7632b4ddfebf74367.wav\"}],\"volume\":100},{\"isStage\":false,\"name\":\"角色1\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"5de48e72637db4d7fc7f6bb526354114\",\"name\":\"造型1\",\"bitmapResolution\":1,\"md5ext\":\"5de48e72637db4d7fc7f6bb526354114.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80},{\"assetId\":\"48bbc82a10af3d0e0b7d5c677097df0e\",\"name\":\"造型2\",\"bitmapResolution\":1,\"md5ext\":\"48bbc82a10af3d0e0b7d5c677097df0e.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80}],\"sounds\":[{\"assetId\":\"4e080acae1c3dc65eef30f07c2b0d4a5\",\"name\":\"啁啾\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":22050,\"sampleCount\":18688,\"md5ext\":\"4e080acae1c3dc65eef30f07c2b0d4a5.wav\"}],\"volume\":100,\"visible\":true,\"x\":0,\"y\":0,\"size\":100,\"direction\":90,\"draggable\":false,\"rotationStyle\":\"all around\"}],\"meta\":{\"semver\":\"3.0.0\",\"vm\":\"0.1.0\",\"agent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36\"}}"
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at t (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:38:20474)\n    at r (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:38:20830)\n    at Bc.G.loadProject (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:38:21081)\n    at VMManager.loadProject (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:105604)\n    at VMManager.wrapper [as loadProject] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)\n    at VMManager.componentDidUpdate (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:105426)\n    at oj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:127:150)\n    at Aj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:160:448)\n    at unstable_runWithPriority (http://127.0.0.1:51999/openblock-vendor/react-16.min.js:25:260)"
+    },
+    {
+      "method": "saveProjectSb3",
+      "args": [],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at Object.Lc [as archiveSave] (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:38:14593)\n    at a (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:2:2379)\n    at Gr.n.saveProjectSb3 (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:2:10470)\n    at Object.zc [as onProjectLoaded] (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:38:24480)"
+    },
+    {
+      "method": "saveProjectSb3",
+      "args": [],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at Object.Lc [as archiveSave] (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:38:14593)\n    at a (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:2:2379)\n    at Gr.n.saveProjectSb3 (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:2:10470)\n    at Qt (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:38:25769)"
+    },
+    {
+      "method": "loadProject",
+      "args": [
+        "object"
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at t (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:38:20474)\n    at r (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:38:20830)\n    at Bc.G.loadProject (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:38:21081)\n    at Qt (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:38:25809)"
+    },
+    {
+      "method": "setRealtimeMode",
+      "args": [
+        false
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at Gr.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:2:10234)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51946:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51874:29\n    at async Gr.n.deserializeProject (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:2:11017)\n    at async t (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:38:20468)\n    at async r (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:38:20824)\n    at async Qt (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:38:25801)"
+    },
+    {
+      "method": "setRealtimeMode",
+      "args": [
+        false
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at Gr.n.deserializeProject (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:2:11143)\n    at async t (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:38:20468)\n    at async r (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:38:20824)\n    at async Qt (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:38:25801)"
+    },
+    {
+      "method": "saveProjectSb3",
+      "args": [],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at At.capture (http://127.0.0.1:51999/assets/session-aVpffcgp.js:72:42215)\n    at Object.Lc [as archiveSave] (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:38:14627)\n    at a (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:2:2379)\n    at se (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:2:4499)\n    at async Object.le [as loadModule] (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:2:9893)\n    at async ee (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:12:40003)"
+    },
+    {
+      "method": "saveProjectSb3",
+      "args": [],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at At.capture (http://127.0.0.1:51999/assets/session-aVpffcgp.js:72:42215)\n    at Object.Lc [as archiveSave] (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:38:14627)\n    at a (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:2:2379)\n    at se (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:2:4499)\n    at async Object.le [as loadModule] (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:2:9893)\n    at async ee (http://127.0.0.1:51999/assets/editor-CC7HsChq.js:12:40003)"
+    }
+  ],
+  "codeState": {
+    "codeEditorValue": "/*!\n * MindPlus\n * uno\n * \n */\n#include <Arduino.h>\n#include <DFString.h>\n#include <SimpleList.h>\n\n// Dynamic variables\nString mind_s_symbol_801df57b8349a46c4df0;\nSimpleList<String> mind_l_symbol_283414ad3a43851da706;\n// Function declaration\nvoid DF_s_3b90bb878a233403a7fd(String mind_s_symbol_ced7feba0b6327144272);\n\n\n// Main program start\nvoid setup() {\n\tmind_s_symbol_801df57b8349a46c4df0 = \"\";\n\tSerial.begin(9600);\nmind_s_symbol_801df57b8349a46c4df0 = (dfstring.substring(\"hello\",0,1,0,3));\nmind_l_symbol_283414ad3a43851da706.push_back(mind_s_symbol_801df57b8349a46c4df0);\nDF_s_3b90bb878a233403a7fd(\"中文\");\nSerial.println(\"0\");\nSerial.println(\"0\");\nSerial.println(\"0\");\nSerial.println(\"0\");\nSerial.println(\"0\");\nSerial.println(\"0\");\n}\nvoid loop() {\t\n\n}\n\n// Custom function\nvoid DF_s_3b90bb878a233403a7fd(String mind_s_symbol_ced7feba0b6327144272) {\n\tSerial.println(mind_s_symbol_ced7feba0b6327144272);\n}\n",
+    "isCodeEditorLocked": true
+  },
+  "text": "English\nРусский\n简体中文\n繁體中文\n编辑\nArduino Uno\n没有连接\n项目\n新建\n导入\n导出\n保存\n未保存的更改\n官网\n案例\n游客\n编程模式\n上传模式\n代码\n事件\n控制\n运算\n变量\n自制积木\nArduino Uno\nC++ 核心\n模拟灰度传感器\n土壤湿度传感器\n火焰传感器\nhello\n1\n3\n截取文本 LIST1\n开头\nLIST2\n开头\nSTRING1\nSTRING2\nSTRING3\n字符串 STRING\n消息\n输出\n中文\n0\n0\n0\n0\n0\n0\n串口打印\n换行\n串口打印\n换行\n串口打印\n换行\n串口打印\n换行\n串口打印\n换行\n串口打印\n换行\n将\n加入\n记录\n设置字符串 STRING\n消息\nVALUE\n串口启动波特率\n9600\n当 Arduino 启动\n输出\n内容\n内容\n串口打印\n换行\n定义\n当 Arduino 启动\n1\n等待\n秒\n10\n重复执行\n次\n重复执行\n如果\n那么\n如果\n那么\n否则\n等待\n重复执行直到\n0\n0\n+\n0\n0\n-\n0\n0\n*\n0\n0\n/\n1\n10\n在\n和\n之间取随机数\n \n50\n>\n \n50\n<\n \n50\n=\n与\n或\n不成立\n苹果\n香蕉\n连接\n和\n1\n苹果\n的第\n个字符\n苹果\n的字符数\n苹果\n果\n包含\n?\n0\n0\n除以\n的余数\n0\n四舍五入\n0\n绝对值\n消息\na\nmy variable\n0\n将\n消息\n设为\n1\n将\n消息\n增加\n记录\n东西\n将\n加入\n记录\n1\n删除\n记录\n的第\n项\n删除\n记录\n的全部项目\n1\n东西\n在\n记录\n的第\n项前插入\n1\n东西\n将\n记录\n的第\n项替换为\n1\n记录\n的第\n项\n东西\n记录\n中第一个\n的编号\n记录\n的项目数\n东西\n记录\n包含\n?\n \n输出\n设置引脚\n0\n模式\n输入\n高\n设置引脚\n0\n输出为\n255\n设置引脚\n3\npwm为\n读取数字引脚\n0\n读取模拟引脚\nA0\n90\n设置舵机引脚\n3\n输出\n设置中断引脚\n3\n模式\n上升沿\n执行\n取消中断引脚\n3\n串口启动波特率\n9600\nHello OpenBlock\n串口打印\n换行\n串口可读取字节数\n串口读取1个字节\n50\n1\n100\n1\n1000\n映射\n从 (\n,\n) 到 (\n,\n)\n50\n1\n100\n约束\n介于 (\n,\n)\n123\n转换\n为\n整数\n97\n转换\n为 ASCII 字符\na\n转换\n为 ASCII 编码\n0\n条件分支\n1 个条件\n如果\n那么\n重复执行 SUBSTACK\n \n \n≤ OPERAND1\nOPERAND2\n \n \n≥ OPERAND1\nOPERAND2\n \n0\n0\n截取文本 LIST1\n开头\nLIST2\n开头\nSTRING1\nSTRING2\nSTRING3\n \n \n在文本中查找 LIST1\n开头\nSTRING1\nSTRING2\n \n文本转数值 TYPE\n整数\nSTRING\n0\n数值转 ASCII 字符 NUM\n \n文本转 ASCII 数值 STRING\n0\n数值转文本 NUM\n0\n0\n0\n0\n0\n映射数值 VALUE\nFROMLOW\nFROMHIGH\nTOLOW\nTOHIGH\n0\n0\n0\n约束数值 VALUE\nMIN\nMAX\n字符串 STRING\n文本\n \n设置字符串 STRING\n文本\nVALUE\n \n字符串开头匹配 STRING\n文本\nVALUE\n模拟灰度传感器 引脚\nA0\n土壤湿度传感器 引脚\nA0\n火焰传感器 引脚\nA0\n事件\n控制\n运算\n变量\n建立一个变量\n建立一个列表\n自制积木\n制作新的积木\nArduino Uno\n引脚\n串口\n数据\nC++ 核心\n模拟灰度传感器\n土壤湿度传感器\n火焰传感器\n搜索\n角色\nx\ny\n显示\n大小\n方向\nMind+\n复制\n导出\n删除\n舞台\n背景\n1\n↑ 上传到设备\n设置 / 编译\n▣ 代码区\n自动生成\n手动编辑\n生成文件 \nsketch.ino\n变量类型\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n/*!\n * MindPlus\n * uno\n * \n */\n#include <Arduino.h>\n#include <DFString.h>\n#include <SimpleList.h>\n \n// Dynamic variables\nString mind_s_symbol_801df57b8349a46c4df0;\nSimpleList<String> mind_l_symbol_283414ad3a43851da706;\n// Function declaration\nvoid DF_s_3b90bb878a233403a7fd(String mind_s_symbol_ced7feba0b6327144272);\n \n \n// Main program start\nvoid setup() {\n    mind_s_symbol_801df57b8349a46c4df0 = \"\";\n    Serial.begin(9600);\nmind_s_symbol_801df57b8349a46c4df0 = (dfstring.substring(\"hello\",0,1,0,3));\nmind_l_symbol_283414ad3a43851da706.push_back(mind_s_symbol_801df57b8349a46c4df0);\nDF_s_3b90bb878a233403a7fd(\"中文\");\nSerial.println(\"0\");\n串口终端\n未连接\n连接串口\n暂停\n清空\n波特率 \n应用\n接收 \n文本\nHEX\n文本\nHEX\n无行尾\nLF\nCR\nCRLF\n发送"
+}

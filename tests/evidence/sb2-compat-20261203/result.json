@@ -1,0 +1,230 @@
+{
+  "result": "PASS",
+  "sourceProjectId": 159330855,
+  "inputFormat": "scratch2-json objName",
+  "inputBytes": 22114,
+  "inputSha256": "6ab90fab52a0aec6d0be0391491c9ef51c6cdee46704c5eeb8f23f227c209318",
+  "media": [
+    {
+      "name": "e3eabcc19f49dd5371f9da6df82a63be.wav",
+      "bytes": 2070588,
+      "sha256": "54e6b78ead37fe4d1a2f44e08f944ef6df260c0bfbc3ae5221b3b9e156734fe0"
+    },
+    {
+      "name": "ded49ea4aad312d2339ec5366ba770bb.svg",
+      "bytes": 50005,
+      "sha256": "68da336957c1a63f37ed8159d8874d0ed1ed245d588965e369552281911b9dec"
+    },
+    {
+      "name": "5c81a336fab8be57adc039a8a2b33ca9.png",
+      "bytes": 1263,
+      "sha256": "b05394b2d4af91cf07ec21235c5ae302278b236034de3067b3d7d214653843ca"
+    },
+    {
+      "name": "83a9787d4cb6f3b7632b4ddfebf74367.wav",
+      "bytes": 560,
+      "sha256": "fb8c18242813d8763cccf5f6077daf44b672d0088f5d3688cca29d621b4959cc"
+    },
+    {
+      "name": "49dd10766f7dd3590b083d4f02ed3e44.svg",
+      "bytes": 52174,
+      "sha256": "904113d08097753d1966542ef194dbfa569e25ce0c4de3680bc1c8ff3246b282"
+    },
+    {
+      "name": "30347055a0d947e4d4d238cadb67e091.svg",
+      "bytes": 694,
+      "sha256": "fa4ab90188120b95549e484fcd3188ce1551c0c8700549fdd23208a7f337d3a1"
+    },
+    {
+      "name": "1ec3e639574601a797718b11c4b62675.svg",
+      "bytes": 694,
+      "sha256": "c1f423aa31d09d906b8ea66b30ab9220777c4d36d2243c702dc7bfed14c99f8e"
+    },
+    {
+      "name": "c0645545ee313c3236509504459de201.svg",
+      "bytes": 693,
+      "sha256": "cb2e94507aa5956f1a99a571ac7459e9c0ad235bf8e2ed98fa9bba4b5f0fd31c"
+    },
+    {
+      "name": "1f5ac85c28a1f5283d94707d1bf1aaf3.svg",
+      "bytes": 696,
+      "sha256": "7811161c38936daf77a72f3208c0039c53a0e0ff842cef0d36f8f7d90a7dc6d3"
+    },
+    {
+      "name": "eae1ff5645bf2b929dfc18e15e2f4964.svg",
+      "bytes": 696,
+      "sha256": "bf8595806ccba6e23ca7c85ac091411d332fda36837ce9654101ac87a7c5a396"
+    },
+    {
+      "name": "861c1863109242eccf83fa4823957fa5.svg",
+      "bytes": 695,
+      "sha256": "17289320cb699f174f51bdd37c1c687c885457b61cbedc709f0fe2ea758f77d4"
+    },
+    {
+      "name": "85175bbe222556d63d3d2384240468eb.svg",
+      "bytes": 696,
+      "sha256": "c1ec839e646819883f666dc619e192f22593024835a15371ae5c7a27810d2b88"
+    },
+    {
+      "name": "62e1888952117d89c7e734b9edbc9af8.svg",
+      "bytes": 694,
+      "sha256": "a145160f32c62af986bd1e8774e088628a4a109a4bd0db0138cdc8ab8d8abe86"
+    },
+    {
+      "name": "a890defe79da5ae6727a2cd7764cc62c.svg",
+      "bytes": 705,
+      "sha256": "43badb859b63a83b87e2c49964f1a73b6033eef8c824b430d4b30aa12c8271db"
+    },
+    {
+      "name": "1f30690603f4ebe283e55e25af31e21e.svg",
+      "bytes": 729,
+      "sha256": "023a32fd02fc12de770d734a6e40ec4083972c9086f4f4ac3555bfffe44d095c"
+    },
+    {
+      "name": "69427985611342589fab0b4c8b8dc3b7.svg",
+      "bytes": 721,
+      "sha256": "ac4f4f1913c99a55561469751339e3cab0511ea2e2439ef2aef2b9686d7f8e40"
+    },
+    {
+      "name": "e62debcf0d9890f29f4fdb1b356cbe61.svg",
+      "bytes": 713,
+      "sha256": "ca4e62743e53ecdd930afff0a0a94f401e35c3729c66093ac538945f8b7c126b"
+    },
+    {
+      "name": "7800e217c523f72c15b40fc2cc7b9038.svg",
+      "bytes": 703,
+      "sha256": "7419ffaf48fdc93eb020c43c7d8fb1cf513c7fac817eb7cee67fe06e3a3a6607"
+    },
+    {
+      "name": "f425888d49d158f69a910ce5ca2227c1.svg",
+      "bytes": 1805,
+      "sha256": "b9952b15a66afb59a8eea15febce1865132117890bc0d686cccbd6e9e8f8b39d"
+    },
+    {
+      "name": "e68995f11c747281bfa7494589922c52.svg",
+      "bytes": 3263,
+      "sha256": "888ebcbf85b2940e2c0d8f3e16b4fc98ff76ebdbcb2c5cfd4240007a43303cc5"
+    },
+    {
+      "name": "4e005d7bd693d2d6bf1177ace05782f6.svg",
+      "bytes": 763,
+      "sha256": "7c618c7051cb2780c85a35421b8a4d8349c8e98533cd0485cdacb1ea89b7c88c"
+    },
+    {
+      "name": "d1d3ea5abc88cb619dfa7403590a1729.svg",
+      "bytes": 113362,
+      "sha256": "d61a56aff05a5d26bd2306c066317eeff67adb3656ade65564e8eda3122bf2b7"
+    },
+    {
+      "name": "4c169fe08eaf00afcf9f891629a57171.svg",
+      "bytes": 35613,
+      "sha256": "5232deb421b894b717fa6d186a31b7a3f96242804fabe8af7e02de9b4499af0f"
+    },
+    {
+      "name": "c7804298ad3f2de2b5e727928fd7ec5e.svg",
+      "bytes": 2858,
+      "sha256": "10ce4746bf094baadbafc657204d510fc455af875bbbae1af5f41f55a1bb60be"
+    },
+    {
+      "name": "4ad5fe527e7811b864caaabc16a19f6f.svg",
+      "bytes": 7839,
+      "sha256": "6a2cdf3ddc54165e13b64c56aeaaa5cffde92a7379fc4b733a7e3985d9c1b53a"
+    },
+    {
+      "name": "af7b9ee3ac1105a58a6236bb5fc8e330.svg",
+      "bytes": 7836,
+      "sha256": "031a1c17fa419c7377b802fe9b6f83e43eebab378791d74fad06d400d7489b8e"
+    },
+    {
+      "name": "93c20251104e6decf651a74c803617d2.svg",
+      "bytes": 7801,
+      "sha256": "fd295ac434ab13393db25120a3a6e7195ac2ba0de877988ae0c8a0ebe2d53561"
+    },
+    {
+      "name": "99dd7029d67158a858bdf000ddbc13c8.svg",
+      "bytes": 7792,
+      "sha256": "f378524d16b1143d77fff49fdd94f5bbaae2b67411e73546199cea9b09afb0d9"
+    },
+    {
+      "name": "82b0555decb8655004acad5d5d82ce92.svg",
+      "bytes": 7841,
+      "sha256": "8c9cc49e0ab6b62caefd4acad2b0e27e8be2dd289e9e6ca597d987b7372d9bde"
+    },
+    {
+      "name": "afa3c072b60e487f531cce3e415ee9af.svg",
+      "bytes": 14934,
+      "sha256": "543e222ecc75b7ecbdef4e0b635243801d45d31649f7633683ed73a4dce624a4"
+    },
+    {
+      "name": "e6bcb159d674348a96850d7403ebc059.svg",
+      "bytes": 30897,
+      "sha256": "b576a2ec3faf57017ac10b6b56bef39e6eb3fa96fbd480bd5702fbd0d65d5d4c"
+    }
+  ],
+  "originalTargets": [
+    {
+      "name": "Stage",
+      "isStage": true,
+      "costumes": 1,
+      "sounds": 1
+    },
+    {
+      "name": "Thumbnail",
+      "isStage": false,
+      "costumes": 3,
+      "sounds": 1
+    },
+    {
+      "name": "Bird",
+      "isStage": false,
+      "costumes": 5,
+      "sounds": 1
+    },
+    {
+      "name": "Text",
+      "isStage": false,
+      "costumes": 13,
+      "sounds": 1
+    },
+    {
+      "name": "Background",
+      "isStage": false,
+      "costumes": 1,
+      "sounds": 1
+    },
+    {
+      "name": "Scoreboard",
+      "isStage": false,
+      "costumes": 1,
+      "sounds": 1
+    },
+    {
+      "name": "Sticks & Hay",
+      "isStage": false,
+      "costumes": 2,
+      "sounds": 1
+    },
+    {
+      "name": "Rocks",
+      "isStage": false,
+      "costumes": 1,
+      "sounds": 1
+    },
+    {
+      "name": "Game Over",
+      "isStage": false,
+      "costumes": 1,
+      "sounds": 1
+    }
+  ],
+  "outputFormat": "self-contained sb3 ZIP",
+  "outputBytes": 1819435,
+  "outputSha256": "d55c7998ffe5730a6c0fe6b6b4ae1b33aa34f9e85c3d1ff0a4acd089d3a3cf76",
+  "outputTargets": 9,
+  "assetReferences": 37,
+  "zipEntries": 31,
+  "missingAssets": [],
+  "greenFlag": false,
+  "engineStarted": false,
+  "scope": "Actual unmodified bundled VM and GUIStorage factories, bootstrap entry exposure only; media preloaded in GUIStorage from official MD5 endpoints; no renderer/audio engine/native/browser/service/MinIO"
+}

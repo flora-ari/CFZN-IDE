@@ -1,0 +1,40 @@
+{
+  "id": "yfroboti2cmotordriver",
+  "version": "0.0.8",
+  "name": {
+    "zh-cn": "IIC电机驱动",
+    "en": "IIC MotorDriver"
+  },
+  "description": {
+    "zh-cn": "V0.0.8 YFROBOT I2C电机驱动模块，I2C通信，驱动4路电机；支持 Arduino / micro:bit / Pico / ESP32 全系 / 掌控板 / 行空板K10 等 15 款主板。",
+    "en": "V0.0.8 YFROBOT I2C Motor drive module (tb6612 chip), I2C communication mode, can drive 4-way motors; supports 15 boards including Arduino / micro:bit / Pico / ESP32 family / handpy / unihiker K10."
+  },
+  "author": "YFROBOT",
+  "compatibilityId": "yfrobot-yfrobot_i2cmotordriver-thirdex",
+  "cover": "cover.png",
+  "isDevice": false,
+  "sku": "YFROBOT",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [],
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-Esp32": "^0.0.1",
+    "dev-DFRobot-Esp32C3": "^0.0.1",
+    "dev-DFRobot-Esp32S3": "^0.0.1",
+    "dev-DFRobot-handpyESP32S3": "^0.0.1"
+  },
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  }
+}

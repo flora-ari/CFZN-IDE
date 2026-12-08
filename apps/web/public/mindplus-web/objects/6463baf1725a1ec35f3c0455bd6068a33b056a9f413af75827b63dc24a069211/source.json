@@ -1,0 +1,40 @@
+{
+  "id": "TB6612",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "TB6612FNG 微型电机驱动",
+    "en": "TB6612 Motor"
+  },
+  "description": {
+    "zh-cn": "TB6612FNG 微型电机驱动",
+    "en": " TB6612 Miniature motor drive "
+  },
+  "cover": "_images/TB6612.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_User_TB6612FNG@1.0.0"
+  ],
+  "compatibilityId": "nick-tb6612fng-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

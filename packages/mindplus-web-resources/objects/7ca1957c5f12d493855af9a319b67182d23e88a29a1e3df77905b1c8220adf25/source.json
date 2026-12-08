@@ -1,0 +1,27 @@
+{
+    "id": "ttscontroller",
+    "version": "0.0.2",
+    "name": {
+        "zh-cn": "语音合成V2",
+        "en": "TTS Controller V2"
+    },
+    "description": {
+        "zh-cn": "语音合成V2模块，支持I2C与串口播报",
+        "en": "Speech synthesis TTS controller with I2C and UART"
+    },
+    "author": "zt",
+    "cover": "cover.png",
+    "main": "main.js",
+    "mode": "upload",
+    "isDevice": false,
+    "compatibilityId": "zt-ttscontroller-thirdex",
+    "sku": "",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-arduinoNano": "^0.0.1",
+        "dev-DFRobot-handpyEsp32": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32E": "^0.0.1"
+    }
+}

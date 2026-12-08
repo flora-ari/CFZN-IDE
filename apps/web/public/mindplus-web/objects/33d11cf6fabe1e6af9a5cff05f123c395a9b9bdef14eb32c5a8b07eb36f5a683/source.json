@@ -1,0 +1,46 @@
+{
+  "id": "DFR0061",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "JoyStick摇杆模块",
+    "en": "Joystick Module"
+  },
+  "description": {
+    "zh-cn": "可制作遥控器，2轴模拟输出，1路数字输出",
+    "en": "(X,Y) analog output, (Z) 1 digital output and it can be used as romote controller"
+  },
+  "cover": "_images/DFR0061.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1"
+  },
+  "supportArch": [
+    "all"
+  ],
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "compatibilityId": "dfr0061",
+  "isDevice": false,
+  "sku": "DFR0061",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

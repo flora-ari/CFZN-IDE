@@ -1,0 +1,26 @@
+{
+  "id": "xiaozhimcp",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "玄极工坊小智 MCP 客户端",
+    "en": "Xiaozhi MCP Client"
+  },
+  "description": {
+    "zh-cn": "小智MCP客户端：WiFi/MCP/远程唤醒与对话、K10图片工具；与百度库可同工程使用（WiFi积木勿混用）",
+    "en": "Xiaozhi MCP for K10: WiFi, MCP tools, remote wake/chat, image jobs; shareable with Baidu ext (do not mix WiFi blocks)"
+  },
+  "author": "DeepXuan",
+  "compatibilityId": "deepxuan-xiaozhimcp-thirdex",
+  "cover": "cover.png",
+  "isDevice": false,
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [],
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  },
+  "supportDevices": {
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  }
+}

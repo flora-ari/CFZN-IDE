@@ -1,0 +1,36 @@
+{
+  "id": "NTP",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "NTP",
+    "en": "NTP"
+  },
+  "description": {
+    "zh-cn": "让设备获取网络时间",
+    "en": "Enable the device get local time"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    "internet"
+  ],
+  "compatibilityId": "ntp",
+  "sku": "",
+  "isDevice": false,
+  "libraryConfig": [
+    "DFRobot_MPython_NtpTime@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

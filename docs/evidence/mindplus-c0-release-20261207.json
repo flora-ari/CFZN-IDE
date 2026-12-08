@@ -1,0 +1,82 @@
+{
+  "result": "PASS",
+  "release": "20261207T041826Z-653a6b31",
+  "archiveSha256": "8a45d13cdae5e27d429d57d64018abda9feafc09eccee074167c37b6a61a8df7",
+  "verifiedAt": "2026-12-07T04:24:20.500Z",
+  "assets": [
+    {
+      "path": "/assets/app-Bi9LC_tT.js",
+      "size": 45568,
+      "sha256": "3c34f8ee74101d29b99d20f64c25e1e7478fe7f356ccc5536854f04646c3c91b"
+    },
+    {
+      "path": "/assets/editor-B881AQp9.js",
+      "size": 326921,
+      "sha256": "30b5286f01b0be47f8e552a8af8e18a9c57c873bca1e456458d412c81578215c"
+    },
+    {
+      "path": "/assets/editor-CkPJtFin.css",
+      "size": 44722,
+      "sha256": "c036444304e23ed8e688fca28c7acc2b5997285324a6ed6d76f4f80c4c325a41"
+    },
+    {
+      "path": "/assets/project-import-C5pzVJbD.js",
+      "size": 98583,
+      "sha256": "ae1af440348e365798f862aa7add28d4e742183e1e1f8fe12c7d60a26aaeb746"
+    },
+    {
+      "path": "/cfzn-extensions/module-loader.js",
+      "size": 2537,
+      "sha256": "0e8c3fccb0e04ba5a10f6cfe580433c80be78b50299a90d37affde23d9479cb7"
+    },
+    {
+      "path": "/cfzn-extensions/extensions/mindplusCompat/blocks.mjs",
+      "size": 1370,
+      "sha256": "c4de037b5ef9240f5123042cfea445432c53f4baa0c848b7db48fbceae5364c7"
+    },
+    {
+      "path": "/cfzn-extensions/extensions/mindplusCompat/generator.mjs",
+      "size": 1601,
+      "sha256": "b57fd961f5f347ca64a10e46830e203cc5091fdb41b07b78648b70d0193b629e"
+    },
+    {
+      "path": "/cfzn-extensions/extensions/mindplusCompat/toolbox.mjs",
+      "size": 801,
+      "sha256": "8d9daf7fad6ead77c77db008fa84a7d4cf0e6fdad161c1dde39419af7ada8fd6"
+    },
+    {
+      "path": "/cfzn-extensions/extensions/mindplusCompat/translations.mjs",
+      "size": 495,
+      "sha256": "5978639b764cb9e7625312fe728ac9edeb3624ef5caf283a11501f8feb324638"
+    },
+    {
+      "path": "/openblock-vendor/manifest.json",
+      "size": 32306,
+      "sha256": "5f1b1e2dd7dd3fe1e7a7304af214eb82fe35722313386c44750702c3ad047b7f"
+    }
+  ],
+  "htmlChecks": [
+    {
+      "path": "/index.html",
+      "scripts": [
+        "/assets/app-Bi9LC_tT.js"
+      ],
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/openblock.html",
+      "scripts": [
+        "/assets/editor-B881AQp9.js"
+      ],
+      "cacheControl": "no-cache"
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "storage": "minio",
+    "auth": "maker"
+  },
+  "caseCount": 223,
+  "caseVersion": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0",
+  "scope": "Public full bytes and HTML references for App/editor/converter/CSS, all four Mind+ compatibility resources, loader and pinned manifest; health and existing case catalog. Physical hardware not exercised."
+}

@@ -1,0 +1,46 @@
+{
+  "id": "SEN0121",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "水分传感器",
+    "en": "Steam Sensor"
+  },
+  "description": {
+    "zh-cn": "检测雨水，雾水，水蒸气",
+    "en": "Detect rainwater,steam and water mist"
+  },
+  "cover": "_images/SEN0121.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "isDevice": false,
+  "compatibilityId": "sen0121",
+  "sku": "SEN0121",
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1"
+  },
+  "supportArch": [
+    "all"
+  ],
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

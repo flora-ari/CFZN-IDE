@@ -1,0 +1,135 @@
+{
+  "result": "PASS",
+  "at": "2026-12-03T07:23:31.527Z",
+  "release": "20261203T065757Z-653a6b31",
+  "checks": [
+    {
+      "check": "catalog",
+      "version": "38835ef447056b82a013c884790c57abb4ff1a744e81fd5572535b88e985b463",
+      "cards": 192,
+      "variants": 298,
+      "kinds": {
+        "local": 86,
+        "github": 5,
+        "scratch": 101
+      },
+      "categories": [
+        "数学",
+        "语文",
+        "科学",
+        "音乐",
+        "游戏",
+        "动画"
+      ]
+    },
+    {
+      "check": "explore",
+      "total": 100,
+      "categoryPagination": true
+    },
+    {
+      "check": "deployed-asset",
+      "path": "/assets/editor-CfFrhJj0.js",
+      "bytes": 233120,
+      "sha256": "1aef0996243318471f776794f984339a622b7fc4b3aa1203a27d0dd6a519b06d"
+    },
+    {
+      "check": "deployed-asset",
+      "path": "/assets/editor-Bikbv0Mn.css",
+      "bytes": 41888,
+      "sha256": "b8b1edb1e6fb4bc1028c920670f4a75dcd212e77df9cf3369a51fd0a837e1d7b"
+    },
+    {
+      "check": "deployed-asset",
+      "path": "/assets/app-CAYLl7y8.js",
+      "bytes": 28146,
+      "sha256": "b9adaa257be0be79cb8f089ec5ca8a930c6450abbab8369a1e49bf60b3008345"
+    },
+    {
+      "check": "deployed-asset",
+      "path": "/assets/cases-api-Bz6zfBsi.js",
+      "bytes": 5144,
+      "sha256": "39453aee5938a61241376e2831178d94ed05cf6ebd4551399f00da16adbff568"
+    },
+    {
+      "check": "deployed-asset",
+      "path": "/assets/ide-config-B0V37jTd.js",
+      "bytes": 1468,
+      "sha256": "2982d66843fe45aa3eb72dcd28db74979d955a805230bc09b7be4706361cafd5"
+    },
+    {
+      "check": "deployed-asset",
+      "path": "/openblock-vendor/openblock-gui.1d0908f09172148b.js",
+      "bytes": 17568003,
+      "sha256": "1d0908f09172148b7a4fdb4949b871c9393ae60422ecb28c1610503edbba1fbd"
+    },
+    {
+      "check": "project-download",
+      "caseId": "book-1-1-1",
+      "variantId": "normal",
+      "bytes": 94171,
+      "sha256": "85c8ebebe07ea05deac91ec70256062a83e657562358bc449d0de137a43aa58b"
+    },
+    {
+      "check": "project-download",
+      "caseId": "book-1-1-1",
+      "variantId": "answer",
+      "bytes": 94663,
+      "sha256": "3dda5a50dd65284a66b85631af83caa6c44cc9b31c9507fbf3a0107d8fe5a9ab"
+    },
+    {
+      "check": "project-download",
+      "caseId": "github-catching",
+      "variantId": "main",
+      "bytes": 377891,
+      "sha256": "16b83f193aebe808aa35b6f7377749b56c1fb49b00192c9fe46174d13b788117"
+    },
+    {
+      "check": "project-download",
+      "caseId": "scratch-159330855",
+      "variantId": "main",
+      "bytes": 1819443,
+      "sha256": "fc83e9b09ffccbca614da4872e1d71d760639f3e777076f6e25734d850345501"
+    },
+    {
+      "check": "project-download",
+      "caseId": "scratch-15200040",
+      "variantId": "main",
+      "bytes": 2248955,
+      "sha256": "7ba0dcafc8e7059feda1918721f36348300cd007dcb0109927de1db5d8ef8913"
+    },
+    {
+      "check": "project-download",
+      "caseId": "scratch-942962737",
+      "variantId": "main",
+      "bytes": 91678905,
+      "sha256": "65ce82ccaa124d6c95f1c22e09e339f9fa3424e8b30c9d5b7d68d80cf8cc167c"
+    },
+    {
+      "check": "cover",
+      "caseId": "book-1-1-1",
+      "bytes": 8306,
+      "contentType": "image/png"
+    },
+    {
+      "check": "cover",
+      "caseId": "scratch-159330855",
+      "bytes": 33351,
+      "contentType": "image/png"
+    },
+    {
+      "check": "removed-tutorial-chunk",
+      "status": 404
+    },
+    {
+      "check": "account-projects-auth",
+      "status": 401
+    },
+    {
+      "check": "health",
+      "status": "ok",
+      "storage": "minio",
+      "auth": "maker"
+    }
+  ]
+}

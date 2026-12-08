@@ -1,0 +1,22 @@
+{
+    "id": "yfrobotlegoduino",
+    "version": "0.0.1",
+    "name": {
+        "zh-cn": "LegoDuinoPro",
+        "en": "LegoDuinoPro"
+    },
+    "description": {
+        "zh-cn": "LegoDuinoPro 主控板",
+        "en": "LegoDuinoPro main control board"
+    },
+    "author": "yfrobot",
+    "cover": "cover.png",
+    "main": "main.js",
+    "mode": "upload",
+    "isDevice": false,
+    "compatibilityId": "yfrobot-yfrobot_legoduino-thirdex",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-arduinoUno": "^0.0.1"
+    }
+}

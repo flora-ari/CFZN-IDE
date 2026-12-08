@@ -1,0 +1,36 @@
+{
+  "capturedAssets": [
+    {
+      "name": "/assets/app-CbMmE7z3.js",
+      "sha256": "b4ac0d7ac53417a9a781019a6b78f84176cf55c4346136740ce8cfdc6effcea8"
+    },
+    {
+      "name": "/assets/editor-CocHydll.js",
+      "sha256": "84ed8743db54326378f018e0439e95df4e449ad178381974bc141c9a4c6010e7"
+    }
+  ],
+  "sourceHashes": {
+    "src/App.tsx": "300685226b1dca24e666de6b932d6c88a7c16c0d4c0da0c8f4c6208b5147bf2a",
+    "src/project-import.ts": "b01e019394105f0d1e8a0fe2fd61c581411e39c84830ce70a4f716a35c4b478e",
+    "src/mindplus-project.ts": "5810d9d09ece5411f3a0e2ef3153686dbd8806dafd5d21ac63ff60af2657f420",
+    "src/mode-controller.ts": "926275087858a823aeaf5b63f5ff33d9c389b01e0c52849ab918b156d1ab34d8",
+    "src/mode-ui.ts": "a49901f89d4ea44c26f42c2649061f5411ceb7998951f4d8817a8296b0ed7ff3",
+    "src/extensions/adapter.ts": "51412c3259c035e51562b24201a15df54e3228455f7666e7f9a945b487da1056",
+    "src/extensions/toolbox-presentation.ts": "012337ac8f679b36bfc8746b66c785197aac7c2c1ffc3bcff298075439b42004",
+    "src/extensions/controller-compatibility.ts": "eff3b3a95a0810afab3b3a9aaedbe4a72fd0ab3fca050a1d9c1c0389a8a3d729",
+    "src/editor-archive.ts": "c1c0f77be65eafb2a17ee2ab9c15b063fcfdcba96835dc3c072b69bef9d57815",
+    "src/openblock.ts": "15bd18001bd901bf96408728ff8b34886827bbc4892177554dbfc5d1c870a837",
+    "src/hardware-controller.ts": "14627d47d7d6b5c327d80d6119ab2c9ba4874ed704969cfab5acf374efcf254c",
+    "src/native-hardware.ts": "db14d039f35929dee2306b8ad196e6b477081e3dca3f5c0b4f9685ecb4ced11d",
+    "src/upload-progress.ts": "afcd16b2be3dfc35f7217d6d1ebce1f2fa9d7677e798d0697714504a9932a1cc",
+    "scripts/openblock-hooks.mjs": "5ef444feec3c52be46d0d8033b4945c6ce96109bb42f1ea1fb3bd69b9981daf1"
+  },
+  "input": {
+    "accept": ".ob,.sb3,.mp,.mpcode",
+    "testid": "project-file-input",
+    "html": "<input type=\"file\" accept=\".ob,.sb3,.mp,.mpcode\" hidden=\"\" data-testid=\"project-file-input\">",
+    "url": "http://127.0.0.1:51999/openblock.html"
+  },
+  "errors": [],
+  "boundary": "Actual 020124 App in guest mode; actual toolbar FileChooser element read without importing or running a file."
+}

@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "rows": [
+    {
+      "identity": {
+        "mode": "upload",
+        "resourceId": "dev-DFRobot-telloEsp32@0.0.6",
+        "mainSha256": "592d88e5a33a9411847bb450860064c3a32211a4ecec24b2390537bb94faaad5",
+        "configSha256": "a80b0b1cb58b282b1d0d45d10fa826cf923a3c0b4fdd98841fba1199a30f0612"
+      },
+      "getDevice": "undefined",
+      "chain": [
+        {
+          "constructor": "e",
+          "ownGetDevice": false
+        },
+        {
+          "constructor": "e",
+          "ownGetDevice": false
+        },
+        {
+          "constructor": "Object",
+          "ownGetDevice": false
+        }
+      ],
+      "categories": 1,
+      "serialCalls": 0,
+      "scope": "Controlled constructor/getInfo/prototype inspection; no native work; no fabricated device getter"
+    },
+    {
+      "identity": {
+        "mode": "upload",
+        "resourceId": "dev-DFRobot-dfrobotKitRob0116@0.0.5",
+        "mainSha256": "548390a116f8595b3baca6e8fe0d1b8f8de1f845ac4afa9a60299744b59dc0d2",
+        "configSha256": "de3e3d8015d3ba0ae6f7673a5f7428c2eba7c782eb258f75a687db302c6f9494"
+      },
+      "getDevice": "undefined",
+      "chain": [
+        {
+          "constructor": "t",
+          "ownGetDevice": false
+        },
+        {
+          "constructor": "t",
+          "ownGetDevice": false
+        },
+        {
+          "constructor": "Object",
+          "ownGetDevice": false
+        }
+      ],
+      "categories": 1,
+      "serialCalls": 0,
+      "scope": "Controlled constructor/getInfo/prototype inspection; no native work; no fabricated device getter"
+    },
+    {
+      "identity": {
+        "mode": "upload",
+        "resourceId": "dev-DFRobot-dfrobotKitEdu0047@0.0.6",
+        "mainSha256": "c5bc9ffd71ad9c017ade1d8c6547a3e1613609952bbb3c9780008397d06547ab",
+        "configSha256": "0e978190194ba1cc6f3057eb9a786ea76de24c711fd23a227c1219c84309418f"
+      },
+      "getDevice": "undefined",
+      "chain": [
+        {
+          "constructor": "o",
+          "ownGetDevice": false
+        },
+        {
+          "constructor": "o",
+          "ownGetDevice": false
+        },
+        {
+          "constructor": "Object",
+          "ownGetDevice": false
+        }
+      ],
+      "categories": 1,
+      "serialCalls": 0,
+      "scope": "Controlled constructor/getInfo/prototype inspection; no native work; no fabricated device getter"
+    },
+    {
+      "identity": {
+        "mode": "upload",
+        "resourceId": "dev-DFRobot-dfrobotKitRobt0137@0.0.6",
+        "mainSha256": "6ddef32e77b2f549784a2cc42671ffee26da15406081c04eaa30e31ac629bbb4",
+        "configSha256": "d73c1f72017d4dc53cecdd69383023db5040398e0697db61803669a7c197551e"
+      },
+      "getDevice": "undefined",
+      "chain": [
+        {
+          "constructor": "e",
+          "ownGetDevice": false
+        },
+        {
+          "constructor": "e",
+          "ownGetDevice": false
+        },
+        {
+          "constructor": "Object",
+          "ownGetDevice": false
+        }
+      ],
+      "categories": 1,
+      "serialCalls": 0,
+      "scope": "Controlled constructor/getInfo/prototype inspection; no native work; no fabricated device getter"
+    }
+  ]
+}

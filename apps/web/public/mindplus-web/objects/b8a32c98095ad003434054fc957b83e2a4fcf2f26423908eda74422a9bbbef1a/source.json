@@ -1,0 +1,41 @@
+{
+  "id": "DigitalTube",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "4位数码管",
+    "en": "4 digital tube"
+  },
+  "description": {
+    "zh-cn": "YFROBOT 4位数码管模块-V0.0.3",
+    "en": "YFROBOT 4 digital tube-V0.0.3"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1"
+  },
+  "compatibilityId": "yfrobot-yfrobot_tube-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

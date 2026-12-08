@@ -1,0 +1,1438 @@
+{
+  "schemaVersion": 1,
+  "sourceVersion": "ecf7d0ff7410647fad1c2324e714996a7a867377e2d21bda95f97cee056d9587",
+  "sourceManifestSha256": "d0a74efb3021fd4efd72d43beb3a652e9ddc9d290a03f7e82eb4c8b98765bddf",
+  "statistics": {
+    "sourceLocalCards": 86,
+    "sourceLocalVariants": 192,
+    "included": 117,
+    "excluded": 75,
+    "onlyShadow": 1,
+    "zeroAllBlocks": 74,
+    "expectedCaseCount": 223,
+    "expectedVariantCount": 223
+  },
+  "items": [
+    {
+      "sourceCaseId": "book-1-1-1",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-1-1-1",
+      "title": "案例 1-1",
+      "archiveSha256": "3dda5a50dd65284a66b85631af83caa6c44cc9b31c9507fbf3a0107d8fe5a9ab"
+    },
+    {
+      "sourceCaseId": "book-1-1-2",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-1-1-2",
+      "title": "案例 1-2",
+      "archiveSha256": "5a42c973244a5879c4f420206cfbf5a3b679e044134e00178d522606f7995e24"
+    },
+    {
+      "sourceCaseId": "book-1-1-3",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-1-1-3",
+      "title": "案例 1-3",
+      "archiveSha256": "3689088cd54d8fb0bbf9ff921cdfbd80cebdd5db064aa46cd716eac041d86c2d"
+    },
+    {
+      "sourceCaseId": "book-1-1-4",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-1-1-4",
+      "title": "案例 1-4",
+      "archiveSha256": "a5b9151f181952a9f835563a98231bb4a0aac91518430ab381a5260519b84d7d"
+    },
+    {
+      "sourceCaseId": "book-1-1-5",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-1-1-5",
+      "title": "案例 1-5",
+      "archiveSha256": "0245fed8b6d42e2afc4380fbe3248954401caef6aa27a87ae357960ba2e83c65"
+    },
+    {
+      "sourceCaseId": "book-1-1-6",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-1-1-6",
+      "title": "案例 1-6",
+      "archiveSha256": "a8ab9c58d0f1a8a44459a347a1da25c5ee2d13595249bf11ba34a48ba203c577"
+    },
+    {
+      "sourceCaseId": "book-1-1-7",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-1-1-7",
+      "title": "案例 1-7",
+      "archiveSha256": "58279279322bb1ccd9ee02b230f7cad38a3faceeaccbed0cd91ee5d16bb65079"
+    },
+    {
+      "sourceCaseId": "book-1-xiti1",
+      "sourceVariantId": "exercise-1",
+      "outputCaseId": "book-1-xiti1",
+      "title": "第 1 章习题 1",
+      "archiveSha256": "de8a5c8bfbcdb8fd5051af23ecf38191bd377eca11fb474e5a3a240d588edeab"
+    },
+    {
+      "sourceCaseId": "book-1-xiti1",
+      "sourceVariantId": "exercise-2",
+      "outputCaseId": "book-1-xiti1-exercise-2",
+      "title": "第 1 章习题 2",
+      "archiveSha256": "ad2ec2b25c2fe575bc5f99dd8a5a7b5f9e9327d5099d57d2383836df209843c0"
+    },
+    {
+      "sourceCaseId": "book-1-xiti1",
+      "sourceVariantId": "exercise-3",
+      "outputCaseId": "book-1-xiti1-exercise-3",
+      "title": "第 1 章习题 3",
+      "archiveSha256": "d4a6a921c50ff1bd718fbce3e48b33198a45910c3455a5084cf0ab78dba7e81c"
+    },
+    {
+      "sourceCaseId": "book-1-xiti1",
+      "sourceVariantId": "exercise-4",
+      "outputCaseId": "book-1-xiti1-exercise-4",
+      "title": "第 1 章习题 4",
+      "archiveSha256": "cd3a02eb5273d461feac5372ae9d40cc940b5440eaa0f3aa2c116c4bd8c907c6"
+    },
+    {
+      "sourceCaseId": "book-2-2-1",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-2-2-1",
+      "title": "案例 2-1",
+      "archiveSha256": "1c79086af6fbdd7dfda6b6e801ace124778c2af76890dd1f4e6c29b5c733d539"
+    },
+    {
+      "sourceCaseId": "book-2-2-2",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-2-2-2",
+      "title": "案例 2-2",
+      "archiveSha256": "76889b9473b2e312b669f5d06f3107253a13f9ad6d16b69b1aeeb6d0b7b6dff0"
+    },
+    {
+      "sourceCaseId": "book-2-2-3",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-2-2-3",
+      "title": "案例 2-3",
+      "archiveSha256": "b02f0ae0817824fbaa5896e19f9eacfbe48a7ee9874f78da64fe7dd67fb387ce"
+    },
+    {
+      "sourceCaseId": "book-2-2-4",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-2-2-4",
+      "title": "案例 2-4",
+      "archiveSha256": "44e5d9e2d4e17d6d4d8a132afbe31f590df838db7087ae5610789e8eeab6d8dd"
+    },
+    {
+      "sourceCaseId": "book-2-2-5",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-2-2-5",
+      "title": "案例 2-5",
+      "archiveSha256": "20705a3723703e490324b4a3c470324951ac74e2234b32c3a6f72a4b4ec7eaa7"
+    },
+    {
+      "sourceCaseId": "book-2-2-6",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-2-2-6",
+      "title": "案例 2-6",
+      "archiveSha256": "cc9750c9ef087f626d342d3c4cd2ef18f8227af05fcda7c519a5fc6610db954e"
+    },
+    {
+      "sourceCaseId": "book-2-2-7",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-2-2-7",
+      "title": "案例 2-7",
+      "archiveSha256": "3f4067dcea9ae87a9b2c96d1117d16e79c797a9b03628cad0693028ef665fe3b"
+    },
+    {
+      "sourceCaseId": "book-2-2-8",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-2-2-8",
+      "title": "案例 2-8",
+      "archiveSha256": "2cd290e466ebbacba699ebcafe08094afd240d37872558605fc7281164c69cae"
+    },
+    {
+      "sourceCaseId": "book-2-xiti2",
+      "sourceVariantId": "exercise-1",
+      "outputCaseId": "book-2-xiti2",
+      "title": "第 2 章习题 1",
+      "archiveSha256": "f8eb84afeb1a17aea47ad9e9c3a46eb0866902e10eb4c930d58e05a203bd995b"
+    },
+    {
+      "sourceCaseId": "book-2-xiti2",
+      "sourceVariantId": "exercise-2",
+      "outputCaseId": "book-2-xiti2-exercise-2",
+      "title": "第 2 章习题 2",
+      "archiveSha256": "f5df342467fd89c79be489b92911d1eb1621212366e8396ad352234f08f589ae"
+    },
+    {
+      "sourceCaseId": "book-2-xiti2",
+      "sourceVariantId": "exercise-3",
+      "outputCaseId": "book-2-xiti2-exercise-3",
+      "title": "第 2 章习题 3",
+      "archiveSha256": "86f8228b0d9446a1223950820af1bd4eebe92c7779da353a40139f261037ff39"
+    },
+    {
+      "sourceCaseId": "book-2-xiti2",
+      "sourceVariantId": "exercise-4",
+      "outputCaseId": "book-2-xiti2-exercise-4",
+      "title": "第 2 章习题 4",
+      "archiveSha256": "3384c08aa00af385ba48fb0ffa78cce4893b4c977f0210b7394bd83d4542fe1a"
+    },
+    {
+      "sourceCaseId": "book-3-3-1",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-3-3-1",
+      "title": "案例 3-1",
+      "archiveSha256": "c10c87462cda9b6bc4cb8d649e2e003acc0560036ee8bc37cea455b09ef262f6"
+    },
+    {
+      "sourceCaseId": "book-3-3-2",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-3-3-2",
+      "title": "案例 3-2",
+      "archiveSha256": "056c221ac03b57718ce4cd5bebee13d42fa5eefb3603b907864bbd42b583de7d"
+    },
+    {
+      "sourceCaseId": "book-3-3-3",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-3-3-3",
+      "title": "案例 3-3",
+      "archiveSha256": "c7326cadd9996279abd36469438289f020414b88271643083d9d80740c83b4a7"
+    },
+    {
+      "sourceCaseId": "book-3-3-4",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-3-3-4",
+      "title": "案例 3-4",
+      "archiveSha256": "db0f3170c4eb94f1017dcfd318628b5f43daa2990bbef3fbf27ac94786282fa4"
+    },
+    {
+      "sourceCaseId": "book-3-3-5",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-3-3-5",
+      "title": "案例 3-5",
+      "archiveSha256": "a2dc0c32f8812afac2770092ba924792959c40d3f687daae5ecdbcea7194c0ac"
+    },
+    {
+      "sourceCaseId": "book-3-3-6",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-3-3-6",
+      "title": "案例 3-6",
+      "archiveSha256": "7844ea2900972ac28ed34fbfcb099a9d3800d33dca4e7efebf6f945069d440fb"
+    },
+    {
+      "sourceCaseId": "book-3-3-7",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-3-3-7",
+      "title": "案例 3-7",
+      "archiveSha256": "4d08a3ced89694d09fed3ab752dd725b477ca5e235bd83a94fb93cd0e0a67cb1"
+    },
+    {
+      "sourceCaseId": "book-3-3-8",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-3-3-8",
+      "title": "案例 3-8",
+      "archiveSha256": "4a2e27b594229e86444d4562a03a9a107e0004821acced58f26420ef7ad3e8eb"
+    },
+    {
+      "sourceCaseId": "book-3-3-9",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-3-3-9",
+      "title": "案例 3-9",
+      "archiveSha256": "72d3dc54145d5a09cba46548b7e4cdb1f997a4373d0747f5aecc227116c32f6b"
+    },
+    {
+      "sourceCaseId": "book-3-xiti3",
+      "sourceVariantId": "exercise-1",
+      "outputCaseId": "book-3-xiti3",
+      "title": "第 3 章习题 1",
+      "archiveSha256": "412548eacf0c7b97650ff0a97c8e01ae73215153ebc1b4e82d9c7f1a38c7650c"
+    },
+    {
+      "sourceCaseId": "book-3-xiti3",
+      "sourceVariantId": "exercise-2",
+      "outputCaseId": "book-3-xiti3-exercise-2",
+      "title": "第 3 章习题 2",
+      "archiveSha256": "186234905c340731596d4505decdd249e5eb1f9be1ec99a3c4236d5065051ba2"
+    },
+    {
+      "sourceCaseId": "book-3-xiti3",
+      "sourceVariantId": "exercise-3",
+      "outputCaseId": "book-3-xiti3-exercise-3",
+      "title": "第 3 章习题 3",
+      "archiveSha256": "1293f6f5f926ddb2313e3fe6cc7bdf475dcac1d57e8d3d3aa2526055b7a90f91"
+    },
+    {
+      "sourceCaseId": "book-3-xiti3",
+      "sourceVariantId": "exercise-4",
+      "outputCaseId": "book-3-xiti3-exercise-4",
+      "title": "第 3 章习题 4",
+      "archiveSha256": "f9b1b33285f11237727841622c43d84578a8ea05685e15bf571e14b77624d851"
+    },
+    {
+      "sourceCaseId": "book-4-4-1",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-4-4-1",
+      "title": "案例 4-1",
+      "archiveSha256": "b7d0e7759270531e2940eabc7558c8138e94569eaf74f0bedd2549c257491c48"
+    },
+    {
+      "sourceCaseId": "book-4-4-2",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-4-4-2",
+      "title": "案例 4-2",
+      "archiveSha256": "052ecabecae20c23bdd80c57c542df31e63260545941c15e5f650a8b817458fe"
+    },
+    {
+      "sourceCaseId": "book-4-4-3",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-4-4-3",
+      "title": "案例 4-3",
+      "archiveSha256": "7b037438c98d9feb9ecc34df29e7df92ced417892b2e05857db6639f0dda51b5"
+    },
+    {
+      "sourceCaseId": "book-4-4-4",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-4-4-4",
+      "title": "案例 4-4",
+      "archiveSha256": "ebe30056009299a031b4b4936db2a97234f4a7523830d7e5f3370fc3835ee2d1"
+    },
+    {
+      "sourceCaseId": "book-4-4-5",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-4-4-5",
+      "title": "案例 4-5",
+      "archiveSha256": "570eb5351cf422fd932518c3ea035f3ba9c4de95cbf176840bbdc6ecabba44a1"
+    },
+    {
+      "sourceCaseId": "book-4-4-6",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-4-4-6",
+      "title": "案例 4-6",
+      "archiveSha256": "d864e3df43d8119be2f864ca3dc0ce1f35e3d537966a2980b95e497bec397473"
+    },
+    {
+      "sourceCaseId": "book-4-4-7",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-4-4-7",
+      "title": "案例 4-7",
+      "archiveSha256": "fa3d3fd58dfac5dcf5cf4200a681067d4c040647b2839c92eeed031364d46233"
+    },
+    {
+      "sourceCaseId": "book-4-xiti4",
+      "sourceVariantId": "exercise-1",
+      "outputCaseId": "book-4-xiti4",
+      "title": "第 4 章习题 1",
+      "archiveSha256": "56eccc67051937d2f8e0964674e5b210adcb8faaea2168f17cd6c58479da7da0"
+    },
+    {
+      "sourceCaseId": "book-4-xiti4",
+      "sourceVariantId": "exercise-2",
+      "outputCaseId": "book-4-xiti4-exercise-2",
+      "title": "第 4 章习题 2",
+      "archiveSha256": "0b44646905cf926bd16174a27ed62d130da76fd1d147e81ab44336b8bde90382"
+    },
+    {
+      "sourceCaseId": "book-4-xiti4",
+      "sourceVariantId": "exercise-3",
+      "outputCaseId": "book-4-xiti4-exercise-3",
+      "title": "第 4 章习题 3",
+      "archiveSha256": "f4601346753a4a6465ab933b4e867d8bf330a18aadc34515214ac655e6d715a1"
+    },
+    {
+      "sourceCaseId": "book-4-xiti4",
+      "sourceVariantId": "exercise-4",
+      "outputCaseId": "book-4-xiti4-exercise-4",
+      "title": "第 4 章习题 4",
+      "archiveSha256": "43c378c1bd0dccc49f18ad64fecc7619331af546429b9496a9f0f7c0963463bb"
+    },
+    {
+      "sourceCaseId": "book-5-5-1",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-5-5-1",
+      "title": "案例 5-1",
+      "archiveSha256": "f61ea7c434a26b3f428f77314476800256b691123c2cc0831d41c5faaf1f3971"
+    },
+    {
+      "sourceCaseId": "book-5-5-2",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-5-5-2",
+      "title": "案例 5-2",
+      "archiveSha256": "6a7e6b9b704787bd41937f7cba37a9807820429f2dd927ad464fec2b6cba59c5"
+    },
+    {
+      "sourceCaseId": "book-5-5-3",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-5-5-3",
+      "title": "案例 5-3",
+      "archiveSha256": "4d96c74e0f1275397c5da6528a23cf1c9bf26098be8d0484860bf703a3ce3cc3"
+    },
+    {
+      "sourceCaseId": "book-5-5-4",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-5-5-4",
+      "title": "案例 5-4",
+      "archiveSha256": "09540978495ce6ba8c177862922d367d92318c5b557151cbb28025eadfaede9a"
+    },
+    {
+      "sourceCaseId": "book-5-5-5",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-5-5-5",
+      "title": "案例 5-5",
+      "archiveSha256": "7238bf2f21a817769aeca03d980720d2b62e9929200caadeb0aaa20875de339a"
+    },
+    {
+      "sourceCaseId": "book-5-5-6",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-5-5-6",
+      "title": "案例 5-6",
+      "archiveSha256": "9c5084fbe1e4161f0f6282c52d173473d31ef29a469d3b1fc9e587ebcb3b6fe8"
+    },
+    {
+      "sourceCaseId": "book-5-5-7",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-5-5-7",
+      "title": "案例 5-7",
+      "archiveSha256": "0e2988ca630a2cb44d84b24b38030e917a24ea6832aa1d283f638d205620d3b7"
+    },
+    {
+      "sourceCaseId": "book-5-5-8",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-5-5-8",
+      "title": "案例 5-8",
+      "archiveSha256": "b405a505db67c0ce0f0983a831ca3c34ae46e89ec8f6b12c81195f79a6ec1ffa"
+    },
+    {
+      "sourceCaseId": "book-5-xiti5",
+      "sourceVariantId": "exercise-1",
+      "outputCaseId": "book-5-xiti5",
+      "title": "第 5 章习题 1",
+      "archiveSha256": "810e4a237b9542490d0519b0ed0550015001169613823eec9a9b673f5470a02c"
+    },
+    {
+      "sourceCaseId": "book-5-xiti5",
+      "sourceVariantId": "exercise-2",
+      "outputCaseId": "book-5-xiti5-exercise-2",
+      "title": "第 5 章习题 2",
+      "archiveSha256": "a43370638a6f6acb940ca633a64f6730fb814273c26cebf34f2bed097b5dc540"
+    },
+    {
+      "sourceCaseId": "book-5-xiti5",
+      "sourceVariantId": "exercise-3",
+      "outputCaseId": "book-5-xiti5-exercise-3",
+      "title": "第 5 章习题 3",
+      "archiveSha256": "52c27c05f3b66073a66ee57199f3696a52eb7afee30fa3c9f6dd911377894165"
+    },
+    {
+      "sourceCaseId": "book-5-xiti5",
+      "sourceVariantId": "exercise-4",
+      "outputCaseId": "book-5-xiti5-exercise-4",
+      "title": "第 5 章习题 4",
+      "archiveSha256": "c7c3aed3f0c417e7dc758781f55cbb750eb2384eaaa3b2a39cc6d55b87cc64d6"
+    },
+    {
+      "sourceCaseId": "book-6-6-1",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-6-6-1",
+      "title": "案例 6-1",
+      "archiveSha256": "c7e95ab349e91c1c9d5ecbe7acb910f5f330eea4d23e00add6866642bc8ce2c5"
+    },
+    {
+      "sourceCaseId": "book-6-6-2",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-6-6-2",
+      "title": "案例 6-2",
+      "archiveSha256": "f12585410e6debcb5850f2487cdcc9422393fe41d41f33e4b008cabae59fb007"
+    },
+    {
+      "sourceCaseId": "book-6-6-3",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-6-6-3",
+      "title": "案例 6-3",
+      "archiveSha256": "1adad24cb56167e122af6285f46d463be9ddb049b806c3306f2432eb565ffb4c"
+    },
+    {
+      "sourceCaseId": "book-6-6-4",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-6-6-4",
+      "title": "案例 6-4",
+      "archiveSha256": "47d6785a5fed6ad650bad2393d12486dfdc06008cc71ee5f1b741557f9014e7c"
+    },
+    {
+      "sourceCaseId": "book-6-6-5",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-6-6-5",
+      "title": "案例 6-5",
+      "archiveSha256": "a63d04a2de28c22adf985df5a34eaaa7e4c08cbf4efe15494f66a0a70d62ee16"
+    },
+    {
+      "sourceCaseId": "book-6-6-6",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-6-6-6",
+      "title": "案例 6-6",
+      "archiveSha256": "cee7d11e1477938f6dc7bdc73970c68cc75c4d242b5586472309a34ad0408db3"
+    },
+    {
+      "sourceCaseId": "book-6-6-7",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-6-6-7",
+      "title": "案例 6-7",
+      "archiveSha256": "5081ed8dbaa30892dbae86c11dc130716d90e6a34e9034f4f5a8811a3d45ea78"
+    },
+    {
+      "sourceCaseId": "book-6-xiti6",
+      "sourceVariantId": "exercise-1",
+      "outputCaseId": "book-6-xiti6",
+      "title": "第 6 章习题 1",
+      "archiveSha256": "e6291ce462421cd54434311fcd4fab443b72daf5e4214c4ced1e9b33a8cf6e2b"
+    },
+    {
+      "sourceCaseId": "book-6-xiti6",
+      "sourceVariantId": "exercise-2",
+      "outputCaseId": "book-6-xiti6-exercise-2",
+      "title": "第 6 章习题 2",
+      "archiveSha256": "ff162188724b4e665259658d3d00d35a0a197bd0416419140ea5fbef26fbca5c"
+    },
+    {
+      "sourceCaseId": "book-6-xiti6",
+      "sourceVariantId": "exercise-3",
+      "outputCaseId": "book-6-xiti6-exercise-3",
+      "title": "第 6 章习题 3",
+      "archiveSha256": "c9d5292e5bb26d96b64551d573756548bf279ec41ddc2fa62ccf49406f8be559"
+    },
+    {
+      "sourceCaseId": "book-6-xiti6",
+      "sourceVariantId": "exercise-4",
+      "outputCaseId": "book-6-xiti6-exercise-4",
+      "title": "第 6 章习题 4",
+      "archiveSha256": "346db9863c1ce904b39bd27d96451dce389f58002b1e16e44ebfca34d4a83e87"
+    },
+    {
+      "sourceCaseId": "book-7-7-1",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-7-7-1",
+      "title": "案例 7-1",
+      "archiveSha256": "aeb1e9504f345d6886fac1fe81341ca1656c6351e4035fe0d62a0bbda5ee3eda"
+    },
+    {
+      "sourceCaseId": "book-7-7-1",
+      "sourceVariantId": "normal",
+      "outputCaseId": "book-7-7-1-normal",
+      "title": "案例 7-1（补充）",
+      "archiveSha256": "0192802c34a33f05285c60cdbc4304d7bdab217b2fae70ac9deefd4793c0ed69"
+    },
+    {
+      "sourceCaseId": "book-7-7-2",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-7-7-2",
+      "title": "案例 7-2",
+      "archiveSha256": "e8158c97d74cfa49efba6c0de3698d1bcf4f605bb1583eb3c2cb4d3365e259b0"
+    },
+    {
+      "sourceCaseId": "book-7-7-3",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-7-7-3",
+      "title": "案例 7-3",
+      "archiveSha256": "5db452a8e1d6d89510cb0ace08cee2120a2cf8939ee4dee068cef2c32e0e4e5e"
+    },
+    {
+      "sourceCaseId": "book-7-7-4",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-7-7-4",
+      "title": "案例 7-4",
+      "archiveSha256": "7445e65773ed3224209a3cc1749d08ae5fd69a11086893f760be98e8ed5204a8"
+    },
+    {
+      "sourceCaseId": "book-7-7-5",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-7-7-5",
+      "title": "案例 7-5",
+      "archiveSha256": "9c265e358499a7ee05ccf25ea8e833205ac53ea242a2ab7cd3977bb2dcea1f3e"
+    },
+    {
+      "sourceCaseId": "book-7-7-6",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-7-7-6",
+      "title": "案例 7-6",
+      "archiveSha256": "1adacfa8a1c4388065a1b2cf9529e7ec36f5b9ec99a8c7aab1ab83a9ac20bd79"
+    },
+    {
+      "sourceCaseId": "book-7-7-7",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-7-7-7",
+      "title": "案例 7-7",
+      "archiveSha256": "95ef2c47760028842d25b50da1cb34d7fe8409a48bdca28b9af73d459312a767"
+    },
+    {
+      "sourceCaseId": "book-7-7-8",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-7-7-8",
+      "title": "案例 7-8",
+      "archiveSha256": "9e75ab1a4c76d74e2b9b31540dd250f30ca9e4333059de5425930ba79dd6bdbb"
+    },
+    {
+      "sourceCaseId": "book-7-xiti7",
+      "sourceVariantId": "exercise-1",
+      "outputCaseId": "book-7-xiti7",
+      "title": "第 7 章习题 1",
+      "archiveSha256": "0be86ae0c1a956ca6b8e84993906072116da96753bb479b5047aa44429b229b3"
+    },
+    {
+      "sourceCaseId": "book-7-xiti7",
+      "sourceVariantId": "exercise-2",
+      "outputCaseId": "book-7-xiti7-exercise-2",
+      "title": "第 7 章习题 2",
+      "archiveSha256": "14f76d30456f8b2437e41073dcaa683f5c9123268dc2fd3960f85016f2582684"
+    },
+    {
+      "sourceCaseId": "book-7-xiti7",
+      "sourceVariantId": "exercise-3",
+      "outputCaseId": "book-7-xiti7-exercise-3",
+      "title": "第 7 章习题 3",
+      "archiveSha256": "adfe70b28a7f5a15eb7bdcd403d3154f7ca349ad7b4b58813c7a27022038b79c"
+    },
+    {
+      "sourceCaseId": "book-7-xiti7",
+      "sourceVariantId": "exercise-4",
+      "outputCaseId": "book-7-xiti7-exercise-4",
+      "title": "第 7 章习题 4",
+      "archiveSha256": "77fdc9f6a38295d431b774298cdb9983a3b4de86dba4b093650830dd86f51f97"
+    },
+    {
+      "sourceCaseId": "book-8-8-1",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-8-8-1",
+      "title": "案例 8-1",
+      "archiveSha256": "d14b54c7b85dfd6acaafcfe0d5c9cc8d20ba896c71d7a5fa8fcb8d014e806932"
+    },
+    {
+      "sourceCaseId": "book-8-8-2",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-8-8-2",
+      "title": "案例 8-2",
+      "archiveSha256": "3ff31277403725b33117154ccad2a9f01b1346d212879fffc730a852892a2d4b"
+    },
+    {
+      "sourceCaseId": "book-8-8-3",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-8-8-3",
+      "title": "案例 8-3",
+      "archiveSha256": "aa715bd22fe23ff13a7b7abb091a09f97115cee17198adc0c76118f778632401"
+    },
+    {
+      "sourceCaseId": "book-8-8-4",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-8-8-4",
+      "title": "案例 8-4",
+      "archiveSha256": "88b02bce0bf0e6d3f91b21cb05145055c7c1f91149e17ed5c016b8a0562e6380"
+    },
+    {
+      "sourceCaseId": "book-8-8-5",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-8-8-5",
+      "title": "案例 8-5",
+      "archiveSha256": "85070248d10c9940f070f998bccfb4bf1ee54079ee6d965a79594050a8aad133"
+    },
+    {
+      "sourceCaseId": "book-8-8-6",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-8-8-6",
+      "title": "案例 8-6",
+      "archiveSha256": "fb5f6b239751f3b73129b0ccc33f27d80c6e8803019a803423bb30ea82832828"
+    },
+    {
+      "sourceCaseId": "book-8-8-7",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-8-8-7",
+      "title": "案例 8-7",
+      "archiveSha256": "b24ddddbad7a9784edaae51d1c629097e0317338a331494a441f25bb11595373"
+    },
+    {
+      "sourceCaseId": "book-8-xiti8",
+      "sourceVariantId": "exercise-1",
+      "outputCaseId": "book-8-xiti8",
+      "title": "第 8 章习题 1",
+      "archiveSha256": "93acd022f4605b68d04b6eaea553540dda86d0a0762375ecb88154f4eebc7923"
+    },
+    {
+      "sourceCaseId": "book-8-xiti8",
+      "sourceVariantId": "exercise-2",
+      "outputCaseId": "book-8-xiti8-exercise-2",
+      "title": "第 8 章习题 2",
+      "archiveSha256": "e984fa135df7c825af02b3ec902b6bbc7ad7e83e867adadc6b52601adffc5611"
+    },
+    {
+      "sourceCaseId": "book-8-xiti8",
+      "sourceVariantId": "exercise-3",
+      "outputCaseId": "book-8-xiti8-exercise-3",
+      "title": "第 8 章习题 3",
+      "archiveSha256": "ec8adbf9b6a5b025ae004371af5a0219a4677a432bc7bfc7933a033766ed31c0"
+    },
+    {
+      "sourceCaseId": "book-8-xiti8",
+      "sourceVariantId": "exercise-4",
+      "outputCaseId": "book-8-xiti8-exercise-4",
+      "title": "第 8 章习题 4",
+      "archiveSha256": "2b7742509ca2f562ea0d5d2bd2b1ec421f581887cac3c98d8f8c8a5dcf480c97"
+    },
+    {
+      "sourceCaseId": "book-9-9-1",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-9-9-1",
+      "title": "案例 9-1",
+      "archiveSha256": "a362bb27cf15ea47d5d4370e0f24fc419884a1aa543f3b5051e1a2e200842ab6"
+    },
+    {
+      "sourceCaseId": "book-9-9-2",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-9-9-2",
+      "title": "案例 9-2",
+      "archiveSha256": "17ee06a8aba46bf3bc171dadf2650462e5c11caa9bdbc4a9a297e6f70b8d04f2"
+    },
+    {
+      "sourceCaseId": "book-9-9-3",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-9-9-3",
+      "title": "案例 9-3",
+      "archiveSha256": "e1e363048d501ae57c895b81570827b9df3998cae2e28cbb3470b1263ea8d19a"
+    },
+    {
+      "sourceCaseId": "book-9-9-4",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-9-9-4",
+      "title": "案例 9-4",
+      "archiveSha256": "7a54d2810af27f9c7905c9548dde7a8add372c418372a16a4eb5fec123f08a60"
+    },
+    {
+      "sourceCaseId": "book-9-9-5",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-9-9-5",
+      "title": "案例 9-5",
+      "archiveSha256": "ec9b5da82f3f2d16f8462d03e0062ee6410dc86481e76f68638a074c9c993aa2"
+    },
+    {
+      "sourceCaseId": "book-9-9-6",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-9-9-6",
+      "title": "案例 9-6",
+      "archiveSha256": "153acaea022b627474d28b21006b4f67e7196d023ac6508063ac6e7101febac6"
+    },
+    {
+      "sourceCaseId": "book-9-9-7",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-9-9-7",
+      "title": "案例 9-7",
+      "archiveSha256": "7ffdfb786307dd5f02c7b62d4174adf0446a650c1dcfe02598e17b56d05a1bac"
+    },
+    {
+      "sourceCaseId": "book-9-9-8",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-9-9-8",
+      "title": "案例 9-8",
+      "archiveSha256": "8ea84164757d857faa544285b6a62453e7cf5a209768fcd03e8662f153de5d66"
+    },
+    {
+      "sourceCaseId": "book-9-xiti9",
+      "sourceVariantId": "exercise-1",
+      "outputCaseId": "book-9-xiti9",
+      "title": "第 9 章习题 1",
+      "archiveSha256": "e43dd1a0ee604b58a86749b01ea5b1bc2009ac8bfa5b2936361178bfd3823428"
+    },
+    {
+      "sourceCaseId": "book-9-xiti9",
+      "sourceVariantId": "exercise-2",
+      "outputCaseId": "book-9-xiti9-exercise-2",
+      "title": "第 9 章习题 2",
+      "archiveSha256": "5716f462ea9fff9ab041c2a1b85866f47b57b14202a29b6412bc5f398d651ef6"
+    },
+    {
+      "sourceCaseId": "book-9-xiti9",
+      "sourceVariantId": "exercise-3",
+      "outputCaseId": "book-9-xiti9-exercise-3",
+      "title": "第 9 章习题 3",
+      "archiveSha256": "295a9ce06aa1833ffc8e2711b4eefcbc96f840ae9ec94e512607acd829b8519b"
+    },
+    {
+      "sourceCaseId": "book-9-xiti9",
+      "sourceVariantId": "exercise-4",
+      "outputCaseId": "book-9-xiti9-exercise-4",
+      "title": "第 9 章习题 4",
+      "archiveSha256": "7d8c260ee78b017eb1a335f95684524557fc74d6a10ce5c8aad6092348285bd3"
+    },
+    {
+      "sourceCaseId": "book-10-10-1",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-10-10-1",
+      "title": "案例 10-1",
+      "archiveSha256": "a67d6947a92c38bacc4a0fafdb16cb5f174745d796d77c1f63cd50fb8fb84b27"
+    },
+    {
+      "sourceCaseId": "book-10-10-2",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-10-10-2",
+      "title": "案例 10-2",
+      "archiveSha256": "40c607bd121941c2aafed473644b71912c7f629fdc3f5dd2b5128d62347b0380"
+    },
+    {
+      "sourceCaseId": "book-10-10-3",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-10-10-3",
+      "title": "案例 10-3",
+      "archiveSha256": "b44bd02629e8356e8002445e6bee01f94ec81cf4164810e860e3978a65c2f571"
+    },
+    {
+      "sourceCaseId": "book-10-10-4",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-10-10-4",
+      "title": "案例 10-4",
+      "archiveSha256": "77b99461f9bbf7adbcbd647ad5f1c0d6026345a95f7a9848794a51c553af6a46"
+    },
+    {
+      "sourceCaseId": "book-10-10-5",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-10-10-5",
+      "title": "案例 10-5",
+      "archiveSha256": "127ef38f48cc8f584c5389e743dcb0266a451acbc3f6be5756552a79d0b91ff2"
+    },
+    {
+      "sourceCaseId": "book-10-10-6",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-10-10-6",
+      "title": "案例 10-6",
+      "archiveSha256": "e161e959a6e0242af4619f18db9e65913c1d48c445750a2ba4b6eb65ef268f8e"
+    },
+    {
+      "sourceCaseId": "book-10-10-7",
+      "sourceVariantId": "answer",
+      "outputCaseId": "book-10-10-7",
+      "title": "案例 10-7",
+      "archiveSha256": "ee8e25a71d0b3b17de8a54b9adeb82f50e221211194c0ab660b706c465f9c6d1"
+    },
+    {
+      "sourceCaseId": "book-10-xiti10",
+      "sourceVariantId": "exercise-1",
+      "outputCaseId": "book-10-xiti10",
+      "title": "第 10 章习题 1",
+      "archiveSha256": "1440e5cb67cc40c051c5786486934144f262b8f1675951f193ef19a7f285e526"
+    },
+    {
+      "sourceCaseId": "book-10-xiti10",
+      "sourceVariantId": "exercise-2",
+      "outputCaseId": "book-10-xiti10-exercise-2",
+      "title": "第 10 章习题 2",
+      "archiveSha256": "50af9d78e79f3c6fef8dcb034ff60bc7122ee3abe7c2f59a7bb8bfac2c54d7f7"
+    },
+    {
+      "sourceCaseId": "book-10-xiti10",
+      "sourceVariantId": "exercise-3",
+      "outputCaseId": "book-10-xiti10-exercise-3",
+      "title": "第 10 章习题 3",
+      "archiveSha256": "a7e50111beef692ccd7ea5f036c3eb52b0a3acf7e52b180ad74826f96ea1f1b6"
+    },
+    {
+      "sourceCaseId": "book-10-xiti10",
+      "sourceVariantId": "exercise-4",
+      "outputCaseId": "book-10-xiti10-exercise-4",
+      "title": "第 10 章习题 4",
+      "archiveSha256": "e66706abc429c16edd07c48da01b359ed6e4a91d7739331d994e8916d561ca5d"
+    }
+  ],
+  "excluded": [
+    {
+      "sourceCaseId": "book-1-1-1",
+      "sourceVariantId": "normal",
+      "archiveSha256": "85c8ebebe07ea05deac91ec70256062a83e657562358bc449d0de137a43aa58b",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-1-1-2",
+      "sourceVariantId": "normal",
+      "archiveSha256": "5975c6e3806e93eaababa44f5c7004e49fee85d884df5529ba58867b88f7c1ed",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-1-1-3",
+      "sourceVariantId": "normal",
+      "archiveSha256": "8adb577744142f291012fbc8dcd4904b73d2d902136236a97ff99382b705895c",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-1-1-4",
+      "sourceVariantId": "normal",
+      "archiveSha256": "de0e47fe5cbb7c4ee1a2dd1760271ff09e394558834341356586dfee6fb176b1",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-1-1-5",
+      "sourceVariantId": "normal",
+      "archiveSha256": "d5e6eeeb5b6be2df85e8dd19d2d040a4c172ee6dd56f3af6d80e2177c1bbb47b",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-1-1-6",
+      "sourceVariantId": "normal",
+      "archiveSha256": "6d3af426419e5127eafde8d03d6a63b60438c0cc9a601dc2936ae50bc5d2db2f",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-1-1-7",
+      "sourceVariantId": "normal",
+      "archiveSha256": "ed8a85b9a1ca38ec93117e4c7762cb522b81fe87b9e46cb6c504beba1f22f6c4",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-2-2-1",
+      "sourceVariantId": "normal",
+      "archiveSha256": "ba9139415ccd23878b41f0e8d87b22960e4281f85b1a30d4745cc6125bf8d538",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-2-2-2",
+      "sourceVariantId": "normal",
+      "archiveSha256": "4f8aded4e71a45e87ae6a4c8afebed33de7fee47e6024c311da6d8eb5cfe9ef8",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-2-2-3",
+      "sourceVariantId": "normal",
+      "archiveSha256": "71684573bb90c0dbecd1fd2323114bcf17c81cda134ee24199b7e3ed0885ba79",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-2-2-4",
+      "sourceVariantId": "normal",
+      "archiveSha256": "2897dbf739b8ddbe4c9c69ecc9675c87b2395c62710629e4aafce7baf8da3b70",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-2-2-5",
+      "sourceVariantId": "normal",
+      "archiveSha256": "ff32d8e08a166c07e66c7157f05681674c14cda18950b44866143b098ab79061",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-2-2-6",
+      "sourceVariantId": "normal",
+      "archiveSha256": "774046dafc9222d7d6f1f7f88ef96666acd9e5abbd744bebb4fffc45c572c545",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-2-2-7",
+      "sourceVariantId": "normal",
+      "archiveSha256": "930fcb1778ea75fe9e4e23ad8d8b792727cb3f9ea314423e6227c05b008e2b70",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-2-2-8",
+      "sourceVariantId": "normal",
+      "archiveSha256": "dfc6791fe8c9ac6b2f44ac502a915443a24dce98ae681109333152ee7031045a",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-3-3-1",
+      "sourceVariantId": "normal",
+      "archiveSha256": "33c153e2febcc39dbe927edbf3de31007e1a4ecc3cefd71d981d36adf5f30f6a",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-3-3-2",
+      "sourceVariantId": "normal",
+      "archiveSha256": "9b01f59f0a7b637d9fe17c12d4fae46e0cffb31e5b3c68df5a9465901a739710",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-3-3-3",
+      "sourceVariantId": "normal",
+      "archiveSha256": "8df17a0f0b194164752b611e5b9d2aecdbb56e695fe4a1cedc325f7bb22c8c77",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-3-3-4",
+      "sourceVariantId": "normal",
+      "archiveSha256": "0e5052673101deafa93792cf83afe5c626f5def1b005688299d8b17c5fbc06f0",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-3-3-5",
+      "sourceVariantId": "normal",
+      "archiveSha256": "89730950a9f8d8c828e90611dc9091f7e89ea1e370f85cfc6a9b55eda54e898a",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-3-3-6",
+      "sourceVariantId": "normal",
+      "archiveSha256": "0dceeb92f384a1cabfc420ca78e67362b78ab9ee940763b7f524c3a17775aabc",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-3-3-7",
+      "sourceVariantId": "normal",
+      "archiveSha256": "2525f5a2903119b969dac9e5f991fcf89d07aa240cb9181e95b0c4882824ff0c",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-3-3-8",
+      "sourceVariantId": "normal",
+      "archiveSha256": "c8b7e58b50ea37e03bc0c623a0b2d484d2ff51aa469aeb12d129293caa28705d",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-3-3-9",
+      "sourceVariantId": "normal",
+      "archiveSha256": "cfe94e752cea3603e571cca1055e4b7f3bcd4b851ecf70c2befb03ded058aa68",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-4-4-1",
+      "sourceVariantId": "normal",
+      "archiveSha256": "d60e1d141b13e2302fb58b5f83e02f8ba878b279d4d0475f7597009b720d07ac",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-4-4-2",
+      "sourceVariantId": "normal",
+      "archiveSha256": "4c969eaaeeb5e018a19944d45b7130bd0f159a920ee3691fb6d7d17c97131cba",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-4-4-3",
+      "sourceVariantId": "normal",
+      "archiveSha256": "4954dfb288f3f3a93cf5a036a7f6a746a3f24aff8bb620e1b5cdb707ed785967",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-4-4-4",
+      "sourceVariantId": "normal",
+      "archiveSha256": "1448090b4d4e145dab5f6188eec5dbe88c86a81c4c81af09aa2705beb9ce3aef",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-4-4-5",
+      "sourceVariantId": "normal",
+      "archiveSha256": "ddf3468878c274dace1c02a17ff58fbe2ef13158559b1cce5309b7ce3f4aea76",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-4-4-6",
+      "sourceVariantId": "normal",
+      "archiveSha256": "b462d2e8f0a0d19f528ad6398fcd04b1331b008460e576615bb8794790113654",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-4-4-7",
+      "sourceVariantId": "normal",
+      "archiveSha256": "53b6163b4fe13b2705f193f0c952f1cb66384b79819253c95a11b1d53f62f54f",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-5-5-1",
+      "sourceVariantId": "normal",
+      "archiveSha256": "070777e4507330678f4b2731ff2d9b5a0480abbcf2c2344f9e6719c98b0e6d8c",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-5-5-2",
+      "sourceVariantId": "normal",
+      "archiveSha256": "d1ec3818598f99f98fa66c3588536daaa34a378b158c46857f551c55c1c06db2",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-5-5-3",
+      "sourceVariantId": "normal",
+      "archiveSha256": "8283e27a2bfc3ffb68909658b41b4ce2310dab8abf0c5b739ee4abaa88cfb208",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-5-5-4",
+      "sourceVariantId": "normal",
+      "archiveSha256": "f744a21889ee7588fb6c7874a22afb1dbcc88bb04cb69ccf8c4a1f4f17a8c4a2",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-5-5-5",
+      "sourceVariantId": "normal",
+      "archiveSha256": "0ac5ea6849f9d6bf6711881583e0499daf4ec021e4847f5853c55d27ced8100a",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-5-5-6",
+      "sourceVariantId": "normal",
+      "archiveSha256": "c9ef98787c39443358d736c6857412777cb64271b6b1492d8f8ac5ea3d62aa1c",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-5-5-7",
+      "sourceVariantId": "normal",
+      "archiveSha256": "0b2a330da05e3086015889982abb7f68d77c586e1acbdf2d6c9944c7afac978a",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-5-5-8",
+      "sourceVariantId": "normal",
+      "archiveSha256": "59b24c38d13412443c12758d0ac087a05383f7e5c09a5f94657b912da17aa5b4",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-6-6-1",
+      "sourceVariantId": "normal",
+      "archiveSha256": "671b3984226f7693ccff11e642a153875c1c3c05f24cf4df5d34d0d48285164e",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-6-6-2",
+      "sourceVariantId": "normal",
+      "archiveSha256": "67478ed6a86147260ca36e4d119a6249e7f1f66b44fffe0462ac1dfe694fab91",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-6-6-3",
+      "sourceVariantId": "normal",
+      "archiveSha256": "7ab17b55d4e05415f5f62030a88e2eca4576e4a6d79eb6150e9e7010203285fd",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-6-6-4",
+      "sourceVariantId": "normal",
+      "archiveSha256": "187afbeae81c7291f7902d8adafc16521980c973dc0c516470adbec66a601927",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-6-6-5",
+      "sourceVariantId": "normal",
+      "archiveSha256": "458b879003837f2c9a7aee9848bd3567c48cdc71fc61dd7c73c30ea53f45d1c6",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-6-6-6",
+      "sourceVariantId": "normal",
+      "archiveSha256": "30a1a5901a5d3c7c96383db82796c4eb644fda8810f316c6da355aa8fa988aff",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-6-6-7",
+      "sourceVariantId": "normal",
+      "archiveSha256": "68068160e25438486d306519f67adafa9d8dcbc1d26949543784710fa0718a22",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 6
+    },
+    {
+      "sourceCaseId": "book-7-7-2",
+      "sourceVariantId": "normal",
+      "archiveSha256": "31324ad3a715824430dbe7b360edb8ab22955116c52038bf41c4461aa2b97e25",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-7-7-3",
+      "sourceVariantId": "normal",
+      "archiveSha256": "849fc0e0c54bda61ccf4749394091bd4ed4c9ddf19213045b43cd69158adaa9d",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-7-7-4",
+      "sourceVariantId": "normal",
+      "archiveSha256": "9192955c5143c7c070fcba4774dbe355a8f8d0ea1c6102c9975a5db00a7f0c65",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-7-7-5",
+      "sourceVariantId": "normal",
+      "archiveSha256": "cdeb52729c429feb055297bb7d13cf6c6565ab85a3ef120887b105370f78bb8d",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-7-7-6",
+      "sourceVariantId": "normal",
+      "archiveSha256": "e65a25c7cca82fe14ad29842b40b6de36d65784e08eda5f967b79a4bc008ec82",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-7-7-7",
+      "sourceVariantId": "normal",
+      "archiveSha256": "8fe51d1b6bd2c525a6c3008940bd623349cc3843299c3ad11973a3be7b977766",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-7-7-8",
+      "sourceVariantId": "normal",
+      "archiveSha256": "d76dba92c04f61cb7d74d4f6dd0f0785184b88b574df2701cb01d8d61a4e81b2",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-8-8-1",
+      "sourceVariantId": "normal",
+      "archiveSha256": "79041398e669bb21c63fcb707a2ac70d39e51827d0c265ad278099ed6d17200d",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-8-8-2",
+      "sourceVariantId": "normal",
+      "archiveSha256": "d2453396738c6fb7633c59b045440e6e18750afd2f05a4c861387343983210b9",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-8-8-3",
+      "sourceVariantId": "normal",
+      "archiveSha256": "9cd41c4d96262a1ead462a9e22695d5badb6636fbcf675fd51498c731674ada2",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-8-8-4",
+      "sourceVariantId": "normal",
+      "archiveSha256": "1305fdd3c526a4cc416bacbb49c3256f5e39e4ddcd26666d6e5f41cfecbdd638",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-8-8-5",
+      "sourceVariantId": "normal",
+      "archiveSha256": "9c22a4b114803ffd8676c83fab3dc14bbe55d13e80ee9870de2eebd2d3b2042f",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-8-8-6",
+      "sourceVariantId": "normal",
+      "archiveSha256": "bfdd6695e953792f52b9b53a17f0781d04e648081f3ed1e39d8577982967a484",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-8-8-7",
+      "sourceVariantId": "normal",
+      "archiveSha256": "ce9416d691ac11792a18bbc101d0fc17b96c4049988be06240e325de44980f24",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-9-9-1",
+      "sourceVariantId": "normal",
+      "archiveSha256": "d293d52b7320f414e7bf0474144126c674f2a70ace92d56cc3b7da2db7f25359",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-9-9-2",
+      "sourceVariantId": "normal",
+      "archiveSha256": "8bdc6b3b9c63540b824135dd6b1fab4563f6d3b5b5084061c6d23e9f6e62463d",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-9-9-3",
+      "sourceVariantId": "normal",
+      "archiveSha256": "10fb9a55cc87b746228b21f3b0a582da979323f5233e02eb929bc1a303c2bbcb",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-9-9-4",
+      "sourceVariantId": "normal",
+      "archiveSha256": "0888598467639445333348deb5bab7407dd85ea96c952e694f0737191dc3970b",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-9-9-5",
+      "sourceVariantId": "normal",
+      "archiveSha256": "b0dd2483d65cb722986cf29014eb5da6084481216e316c3d6a351f2e622b6a0d",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-9-9-6",
+      "sourceVariantId": "normal",
+      "archiveSha256": "855fc82297392ed58741ab00c0633f6c9add4a2d377c28747bc837488f8156ba",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-9-9-7",
+      "sourceVariantId": "normal",
+      "archiveSha256": "373e444e480b5fab16a3eee54570f7a78853e5c868cb0e744faf83b85bead706",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-9-9-8",
+      "sourceVariantId": "normal",
+      "archiveSha256": "4c443e0f0e93c5aeab40857d96a7bde7d9a9e59a27dea6cfe60d9cac65c806a4",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-10-10-1",
+      "sourceVariantId": "normal",
+      "archiveSha256": "db3747a33c49629563af833cea128ee403e120c49328ae3d4bfde70c4e0c1174",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-10-10-2",
+      "sourceVariantId": "normal",
+      "archiveSha256": "317a5ef5793e25b13f10adbe1521111bca06678b73e89b084cd525e6fb4695c6",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-10-10-3",
+      "sourceVariantId": "normal",
+      "archiveSha256": "689cf5e2de738219e646b60c2093c8343c322f0b399a476e88908957c87cf1bc",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-10-10-4",
+      "sourceVariantId": "normal",
+      "archiveSha256": "cf4b9609cde972d06acde4c63ca5d3f05faa2688fd5ff5db2ae2481685dc4fb9",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-10-10-5",
+      "sourceVariantId": "normal",
+      "archiveSha256": "f42ea2280439a7a2645ca4007cd7a98db9d470cc6d4e17c6a88cc336f50b46f4",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-10-10-6",
+      "sourceVariantId": "normal",
+      "archiveSha256": "81879d85169ec7ee522c426984190414a9c821fd0c2d772e588665f00b58d2b6",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    },
+    {
+      "sourceCaseId": "book-10-10-7",
+      "sourceVariantId": "normal",
+      "archiveSha256": "ba8bf198c1433fd4423f159efa42df25bec8623100b69abe34d0be551e206dae",
+      "nonShadowBlocks": 0,
+      "topLevelScripts": 0,
+      "shadowBlocks": 0
+    }
+  ]
+}

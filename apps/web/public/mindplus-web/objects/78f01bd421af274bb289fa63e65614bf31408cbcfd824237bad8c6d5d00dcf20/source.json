@@ -1,0 +1,31 @@
+{
+  "id": "lekeOpenUvIndex",
+  "version": "0.1.2",
+  "name": {
+    "zh-cn": "Gravity: 240370紫外线指数传感器",
+    "en": "Gravity: UV Index 240370 Sensor"
+  },
+  "description": {
+    "zh-cn": "针对行空板优化的Gravity 240370紫外线指数传感器扩展，支持PinPong库和I2C通信。",
+    "en": "Gravity: UV Index 240370 Sensor optimized for UniHiker with PinPong library and I2C support."
+  },
+  "cover": "cover.png",
+  "author": "DFRobot",
+  "compatibilityId": "rockts-lekeopen-uvindex240370sensor-thirdex",
+  "isDevice": false,
+  "main": "main.js",
+  "libraryConfig": [],
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  }
+}

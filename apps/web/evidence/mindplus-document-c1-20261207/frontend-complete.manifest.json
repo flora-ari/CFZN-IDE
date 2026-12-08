@@ -1,0 +1,330 @@
+{
+  "schemaVersion": 1,
+  "engineId": "mindplus-document",
+  "activePageId": "page1",
+  "source": {
+    "family": "mindplus1",
+    "format": "mp",
+    "container": "legacy-paged",
+    "fileName": "community-uno-blink.mp",
+    "applicationVersion": null,
+    "versionTimestamp": null,
+    "archiveSha256": "394e08ba808adbb0fdd83728358391418728123ec6c2350cae656a2530d240cd",
+    "archiveSizeBytes": 173676,
+    "projectFileId": "sha256:c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3",
+    "configFileId": null,
+    "originalActivePageId": "page1",
+    "entries": [
+      {
+        "path": "project.json",
+        "fileId": "sha256:c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3"
+      },
+      {
+        "path": "83a9787d4cb6f3b7632b4ddfebf74367.wav",
+        "fileId": "sha256:fb8c18242813d8763cccf5f6077daf44b672d0088f5d3688cca29d621b4959cc"
+      },
+      {
+        "path": "cd21514d0531fdffb22204e0ec5ed84a.svg",
+        "fileId": "sha256:f324f56a520764d11b172e216356b1fc6fd06ef862f2da45de2afdad8d89eb1e"
+      },
+      {
+        "path": "83c36d806dc92327b9e7049a565c6bff.wav",
+        "fileId": "sha256:427afe9d62874d41401d01558d48bec98f26d675e4480b073835576ed1ff499d"
+      },
+      {
+        "path": "09dc888b0b7df19f70d81588ae73420f.svg",
+        "fileId": "sha256:f6deeaaa44f5718606a0143a268cca63257bfd2814c5533cd64e21ef44ac1634"
+      },
+      {
+        "path": "09dc888b0b7df19f70d81588ae73420a.svg",
+        "fileId": "sha256:825d34f9e0512a76c5c898a3189b4e017d82db59a9f611cc7a301204db0fc48d"
+      },
+      {
+        "path": "09dc888b0b7df19f70d81588ae73420b.svg",
+        "fileId": "sha256:b7fddbaf99d68a8e717e50c7b1321f6d3a4960d3ed6462ee5c0582ee79f29c8f"
+      },
+      {
+        "path": "09dc888b0b7df19f70d81588ae73420d.svg",
+        "fileId": "sha256:75e3c1bf7d5301080ce9ff8475bedf489d100f57c07b5ed1b4e68451700d8763"
+      }
+    ],
+    "directories": []
+  },
+  "pages": [
+    {
+      "id": "page0",
+      "mode": {
+        "kind": "realtime",
+        "sourceMode": null,
+        "sourceLanguage": null,
+        "editorKind": "blocks"
+      },
+      "raw": {
+        "projectFileId": "sha256:c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3",
+        "jsonPointer": "/page0"
+      },
+      "canonical": null,
+      "variableTypes": null,
+      "packageIds": [],
+      "editRevision": 0,
+      "migration": {
+        "state": "raw-only",
+        "adapterId": null,
+        "adapterVersion": null,
+        "definitionSetSha256": null,
+        "steps": [],
+        "inverse": "unavailable"
+      }
+    },
+    {
+      "id": "page1",
+      "mode": {
+        "kind": "cpp",
+        "sourceMode": "1",
+        "sourceLanguage": "cpp",
+        "editorKind": "blocks"
+      },
+      "raw": {
+        "projectFileId": "sha256:c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3",
+        "jsonPointer": "/page1"
+      },
+      "canonical": {
+        "kind": "openblock-v1",
+        "projectFileId": "sha256:c8c672688721d6090be945043bc3f6f9a0d047f9560f285448a03c4083095c3b",
+        "editorFileId": "sha256:59ae8f691dae19870536e0d65dcbe0030d70af4e1274367735cfd67ca69b4b23",
+        "bindings": [
+          {
+            "path": "cd21514d0531fdffb22204e0ec5ed84a.svg",
+            "fileId": "sha256:f324f56a520764d11b172e216356b1fc6fd06ef862f2da45de2afdad8d89eb1e"
+          },
+          {
+            "path": "83a9787d4cb6f3b7632b4ddfebf74367.wav",
+            "fileId": "sha256:fb8c18242813d8763cccf5f6077daf44b672d0088f5d3688cca29d621b4959cc"
+          },
+          {
+            "path": "09dc888b0b7df19f70d81588ae73420f.svg",
+            "fileId": "sha256:f6deeaaa44f5718606a0143a268cca63257bfd2814c5533cd64e21ef44ac1634"
+          },
+          {
+            "path": "09dc888b0b7df19f70d81588ae73420a.svg",
+            "fileId": "sha256:825d34f9e0512a76c5c898a3189b4e017d82db59a9f611cc7a301204db0fc48d"
+          },
+          {
+            "path": "09dc888b0b7df19f70d81588ae73420b.svg",
+            "fileId": "sha256:b7fddbaf99d68a8e717e50c7b1321f6d3a4960d3ed6462ee5c0582ee79f29c8f"
+          },
+          {
+            "path": "83c36d806dc92327b9e7049a565c6bff.wav",
+            "fileId": "sha256:427afe9d62874d41401d01558d48bec98f26d675e4480b073835576ed1ff499d"
+          }
+        ],
+        "packageIds": [
+          "pkg-869adc4a726f0885e40abf93ab5b5e3b8a443520cc55de320ea2d43ff50c6b3e"
+        ]
+      },
+      "variableTypes": [
+        {
+          "source": {
+            "targetIndex": 0,
+            "variableId": "`jEk@4|i[#Fk?(8x)AV.-my variable",
+            "table": "variables",
+            "declaredType": null,
+            "valueKind": "number"
+          },
+          "canonical": {
+            "targetIndex": 0,
+            "variableId": "`jEk@4|i[#Fk?(8x)AV.-my variable",
+            "kind": "scalar",
+            "typeId": null
+          }
+        },
+        {
+          "source": {
+            "targetIndex": 0,
+            "variableId": "6uDiw7^l/C*S6T#}3[=H",
+            "table": "variables",
+            "declaredType": null,
+            "valueKind": "number"
+          },
+          "canonical": {
+            "targetIndex": 0,
+            "variableId": "6uDiw7^l/C*S6T#}3[=H",
+            "kind": "scalar",
+            "typeId": null
+          }
+        }
+      ],
+      "packageIds": [
+        "pkg-5f2231beb4bd06caf7738f4d3c0a7d75a4902d382245752f8db27dd78ad8789d"
+      ],
+      "editRevision": 0,
+      "migration": {
+        "state": "canonical",
+        "adapterId": "ccraft-mindplus-import",
+        "adapterVersion": "1.0.0",
+        "definitionSetSha256": "413531e7f390dbd97990123b01d2b914528b8d4b40894964efbf5cdc23f1e6e4",
+        "steps": [
+          "mindplus1.pages.v1",
+          "mindplus.blocks-reviewed.v1",
+          "mindplus.media.v1"
+        ],
+        "inverse": "unavailable"
+      }
+    },
+    {
+      "id": "page2",
+      "mode": {
+        "kind": "python",
+        "sourceMode": null,
+        "sourceLanguage": null,
+        "editorKind": "blocks"
+      },
+      "raw": {
+        "projectFileId": "sha256:c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3",
+        "jsonPointer": "/page2"
+      },
+      "canonical": null,
+      "variableTypes": null,
+      "packageIds": [],
+      "editRevision": 0,
+      "migration": {
+        "state": "raw-only",
+        "adapterId": null,
+        "adapterVersion": null,
+        "definitionSetSha256": null,
+        "steps": [],
+        "inverse": "unavailable"
+      }
+    }
+  ],
+  "files": [
+    {
+      "id": "sha256:c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3",
+      "sha256": "c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3",
+      "sizeBytes": 21572,
+      "storagePath": "cfzn/mindplus/files/c9/c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3",
+      "aliases": [],
+      "roles": [
+        "source-project"
+      ]
+    },
+    {
+      "id": "sha256:fb8c18242813d8763cccf5f6077daf44b672d0088f5d3688cca29d621b4959cc",
+      "sha256": "fb8c18242813d8763cccf5f6077daf44b672d0088f5d3688cca29d621b4959cc",
+      "sizeBytes": 560,
+      "storagePath": "83a9787d4cb6f3b7632b4ddfebf74367.wav",
+      "aliases": [],
+      "roles": [
+        "opaque",
+        "media"
+      ]
+    },
+    {
+      "id": "sha256:f324f56a520764d11b172e216356b1fc6fd06ef862f2da45de2afdad8d89eb1e",
+      "sha256": "f324f56a520764d11b172e216356b1fc6fd06ef862f2da45de2afdad8d89eb1e",
+      "sizeBytes": 204,
+      "storagePath": "cd21514d0531fdffb22204e0ec5ed84a.svg",
+      "aliases": [],
+      "roles": [
+        "opaque",
+        "media"
+      ]
+    },
+    {
+      "id": "sha256:427afe9d62874d41401d01558d48bec98f26d675e4480b073835576ed1ff499d",
+      "sha256": "427afe9d62874d41401d01558d48bec98f26d675e4480b073835576ed1ff499d",
+      "sizeBytes": 37420,
+      "storagePath": "83c36d806dc92327b9e7049a565c6bff.wav",
+      "aliases": [],
+      "roles": [
+        "opaque",
+        "media"
+      ]
+    },
+    {
+      "id": "sha256:f6deeaaa44f5718606a0143a268cca63257bfd2814c5533cd64e21ef44ac1634",
+      "sha256": "f6deeaaa44f5718606a0143a268cca63257bfd2814c5533cd64e21ef44ac1634",
+      "sizeBytes": 79446,
+      "storagePath": "09dc888b0b7df19f70d81588ae73420f.svg",
+      "aliases": [],
+      "roles": [
+        "opaque",
+        "media"
+      ]
+    },
+    {
+      "id": "sha256:825d34f9e0512a76c5c898a3189b4e017d82db59a9f611cc7a301204db0fc48d",
+      "sha256": "825d34f9e0512a76c5c898a3189b4e017d82db59a9f611cc7a301204db0fc48d",
+      "sizeBytes": 109451,
+      "storagePath": "09dc888b0b7df19f70d81588ae73420a.svg",
+      "aliases": [],
+      "roles": [
+        "opaque",
+        "media"
+      ]
+    },
+    {
+      "id": "sha256:b7fddbaf99d68a8e717e50c7b1321f6d3a4960d3ed6462ee5c0582ee79f29c8f",
+      "sha256": "b7fddbaf99d68a8e717e50c7b1321f6d3a4960d3ed6462ee5c0582ee79f29c8f",
+      "sizeBytes": 120613,
+      "storagePath": "09dc888b0b7df19f70d81588ae73420b.svg",
+      "aliases": [],
+      "roles": [
+        "opaque",
+        "media"
+      ]
+    },
+    {
+      "id": "sha256:75e3c1bf7d5301080ce9ff8475bedf489d100f57c07b5ed1b4e68451700d8763",
+      "sha256": "75e3c1bf7d5301080ce9ff8475bedf489d100f57c07b5ed1b4e68451700d8763",
+      "sizeBytes": 100763,
+      "storagePath": "cfzn/mindplus/files/75/75e3c1bf7d5301080ce9ff8475bedf489d100f57c07b5ed1b4e68451700d8763",
+      "aliases": [],
+      "roles": [
+        "opaque"
+      ]
+    },
+    {
+      "id": "sha256:c8c672688721d6090be945043bc3f6f9a0d047f9560f285448a03c4083095c3b",
+      "sha256": "c8c672688721d6090be945043bc3f6f9a0d047f9560f285448a03c4083095c3b",
+      "sizeBytes": 16293,
+      "storagePath": "project.json",
+      "aliases": [],
+      "roles": [
+        "canonical-project"
+      ]
+    },
+    {
+      "id": "sha256:59ae8f691dae19870536e0d65dcbe0030d70af4e1274367735cfd67ca69b4b23",
+      "sha256": "59ae8f691dae19870536e0d65dcbe0030d70af4e1274367735cfd67ca69b4b23",
+      "sizeBytes": 36,
+      "storagePath": "cfzn/editor.json",
+      "aliases": [],
+      "roles": [
+        "editor-metadata"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "id": "pkg-5f2231beb4bd06caf7738f4d3c0a7d75a4902d382245752f8db27dd78ad8789d",
+      "kind": "device",
+      "origin": "reference",
+      "sourceId": "arduino",
+      "version": null,
+      "language": "cpp",
+      "files": [],
+      "contentSha256": null
+    },
+    {
+      "id": "pkg-869adc4a726f0885e40abf93ab5b5e3b8a443520cc55de320ea2d43ff50c6b3e",
+      "kind": "device",
+      "origin": "reference",
+      "sourceId": "arduinoUno",
+      "version": null,
+      "language": "cpp",
+      "files": [],
+      "contentSha256": null
+    }
+  ]
+}

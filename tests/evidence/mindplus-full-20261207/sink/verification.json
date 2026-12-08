@@ -1,0 +1,69 @@
+{
+  "result": "PASS isolated promotion candidate",
+  "candidateVerificationSha256": "9b4e32b8167b277d7f7559240a8f368f83dce6a2c4a37703e403f4ea8803cabd",
+  "candidateFiles": 239,
+  "productBaselineFiles": 200,
+  "productFilesChanged": 0,
+  "tests": 46,
+  "strictNoEmit": true,
+  "defaultCompleteResultEqual": 4,
+  "outputs": [
+    {
+      "opcode": "dfr0022_readGrayscale",
+      "pin": "A0",
+      "bytes": 275,
+      "sha256": "cdc1a755baa1789a6e6057e775775c211628e8ad96a94f62be1d32441214a00a"
+    },
+    {
+      "opcode": "sen0114_readMoisture",
+      "pin": "A1",
+      "bytes": 275,
+      "sha256": "e2d736d0b0b064a302eab25ce0db3db715d2915c75fb08e9ca91f1d2bde94384"
+    },
+    {
+      "opcode": "dfr0076_readFlameSensor",
+      "pin": "A2",
+      "bytes": 275,
+      "sha256": "19c1e0e8a51bb4513768752284e5384702053ff7e5994be17a0f979f80bec996"
+    }
+  ],
+  "promotion": [
+    {
+      "path": "program/index.mjs",
+      "sha256": "796005d06526ac2ef1f7e5965cdf49d0275ba4bdf10cb42d8cd49ef8b4a0f05d"
+    },
+    {
+      "path": "program/index.d.ts",
+      "sha256": "dcb0da6a5a0fe6c9cf36918cabed5eaf28e16e0da3ec55d6a9714323a4444956"
+    },
+    {
+      "path": "program/package.json",
+      "sha256": "f56c782cfe6de44c3d0bf976a0f694e9c7622a1a8260e40ea28d38af9a65e37e"
+    },
+    {
+      "path": "program/source-bridge.mjs",
+      "sha256": "c50cda4cb99753c25191a97ed86bdfa496c1dfaa09c27dbcd57b82a53f94c25d"
+    },
+    {
+      "path": "program/sensor-bindings.mjs",
+      "sha256": "d8b10846dc8470ad125900b00a30ff126c57d02f7e092f9d6dda64feb3ce8fb8"
+    },
+    {
+      "path": "program/sensor-bindings.d.ts",
+      "sha256": "c4c3d5738ad79251282b29a5bb6ca27b49dddc21e987ca117afcdbcf956bd391"
+    },
+    {
+      "path": "context/program-sink.mjs",
+      "sha256": "7c47b7f994d02b4d00d263e40f5b690cdaae6eecdef2b6baf777ac54124ab2ab"
+    },
+    {
+      "path": "context/program-sink.d.ts",
+      "sha256": "5cff789f2cb4e97f4f092fc9c2c02309c7c72952850fe08648130159cb3b38f0"
+    },
+    {
+      "path": "context/package.json",
+      "sha256": "9467d5be116294e16aeaac852f653ac2c8ed128cf75e1507f7c3a96d120efcaf"
+    }
+  ],
+  "boundary": "Isolated component only; no promotion/program-source context GUI/real compiler/SDK or hardware evidence. verify.mjs export skipped to avoid rewriting frozen verification."
+}

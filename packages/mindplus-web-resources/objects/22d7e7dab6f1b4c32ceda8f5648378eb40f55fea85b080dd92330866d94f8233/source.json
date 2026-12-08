@@ -1,0 +1,31 @@
+{
+  "id": "sensorcollection",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "少年芯传感器合集",
+    "en": "Sensorcollection"
+  },
+  "description": {
+    "zh-cn": "少年芯传感器合集",
+    "en": "Sensorcollection"
+  },
+  "author": "qidian",
+  "compatibilityId": "奇点-sensorcollection-thirdex",
+  "cover": "cover.png",
+  "isDevice": false,
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [],
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  },
+  "supportDevices": {
+    "dev-DFRobot-handpyEsp32": "^0.0.3",
+    "dev-DFRobot-arduinoUno": "^0.0.3",
+    "dev-DFRobot-arduinoNano": "^0.0.3",
+    "dev-DFRobot-arduinoMega2560": "^0.0.3",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.3",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.3"
+  }
+}

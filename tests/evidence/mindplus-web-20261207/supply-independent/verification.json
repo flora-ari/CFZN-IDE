@@ -1,0 +1,10 @@
+{
+  "result": "PASS",
+  "sourceFreeze": "534560ca76ed5da71478266db5087dc01639613405198d65cd50cd5a336d8fbe",
+  "products": 15,
+  "tests": 2,
+  "executedTests": 10,
+  "isolatedSourceCompilation": true,
+  "deterministic": true,
+  "boundary": "actual Nest/store with fake download, ephemeral loopback only; no SDK/CLI/network/hardware"
+}

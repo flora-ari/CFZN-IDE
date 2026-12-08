@@ -1,0 +1,1530 @@
+[
+    {
+        "compatibilityId": "maqueen", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:nRF52:microbitnew", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportMode": [
+            "online"
+        ], 
+        "description": {
+            "zh-cn": "\u57fa\u4e8emicro:bit\u5e73\u53f0\u7684\u5165\u95e8\u7ea7\u8ff7\u4f60\u673a\u5668\u4eba\u5c0f\u8f66", 
+            "en": "micro:Maqueen robot based on micro:bit"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./_images/maqueen.png", 
+        "feature": [
+            "kit"
+        ], 
+        "version": "0.0.1", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "sku": "ROB0148", 
+        "main": "main.js", 
+        "id": "dfrobotKitRob0148", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "micro:Maqueen\uff08\u9ea6\u6606\uff09", 
+            "en": "Maqueen"
+        }
+    }, 
+    {
+        "compatibilityId": "firebeetleesp32", 
+        "boardConfig": {
+            "version": "0.0.2", 
+            "board": "mindplus:esp32:fireBeetleEsp32", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportPlatforms": [
+            "win", 
+            "web", 
+            "macos-x64", 
+            "macos-arm64"
+        ], 
+        "description": {
+            "zh-cn": "FireBeetle ESP32 \u4e3b\u63a7\u677f\u63a7\u5236\u7684\u8bbe\u5907", 
+            "en": "Device controlled by FireBeetle ESP32."
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.bin"
+        }, 
+        "cover": "./images/esp32.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.3", 
+        "meta": {
+            "runtimeVersion": "0.0.2"
+        }, 
+        "mode": "realtime", 
+        "sku": "DFR0478", 
+        "main": "main.js", 
+        "id": "firebeetleEsp32", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "FireBeetle ESP32", 
+            "en": "FireBeetle ESP32"
+        }
+    }, 
+    {
+        "compatibilityId": "vortex", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:avr:uno", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportPlatforms": [
+            "win", 
+            "web", 
+            "macos-x64", 
+            "macos-arm64"
+        ], 
+        "description": {
+            "zh-cn": "DFRobot\u51fa\u54c1\u7684Vortex\u6559\u80b2\u673a\u5668\u4eba", 
+            "en": "Vortex educational robot from DFRobot"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./images/vortex.png", 
+        "feature": [
+            "kit"
+        ], 
+        "version": "0.0.3", 
+        "meta": {
+            "runtimeVersion": "0.0.2"
+        }, 
+        "mode": "realtime", 
+        "sku": "ROB0116", 
+        "main": "main.js", 
+        "id": "dfrobotKitRob0116", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "Vortex", 
+            "en": "Vortex"
+        }
+    }, 
+    {
+        "compatibilityId": "pico", 
+        "boardConfig": {
+            "version": "3.9.3", 
+            "board": "mindplus:rp2040:rpipico", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportPlatforms": [
+            "win", 
+            "web", 
+            "macos-x64", 
+            "macos-arm64"
+        ], 
+        "description": {
+            "zh-cn": "Raspberry Pi Pico\u4e3b\u63a7\u677f\u63a7\u5236\u7684\u8bbe\u5907", 
+            "en": "Raspberry Pi Pico main control board"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.uf2"
+        }, 
+        "cover": "./images/pico.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.3", 
+        "meta": {
+            "runtimeVersion": "0.0.2"
+        }, 
+        "mode": "realtime", 
+        "sku": "DFR0817", 
+        "main": "main.js", 
+        "id": "piPico", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "Raspberry Pi Pico", 
+            "en": "Raspberry Pi Pico"
+        }
+    }, 
+    {
+        "compatibilityId": "esp32", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:esp32:mpython", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportMode": [
+            "online"
+        ], 
+        "description": {
+            "zh-cn": "\u57fa\u4e8eESP32\u7684\u4e3b\u63a7\u677f", 
+            "en": "Main control board based on ESP32"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.bin"
+        }, 
+        "cover": "./_images/esp32.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.3", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "sku": "DFR0608", 
+        "main": "main.js", 
+        "id": "handpyEsp32", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "\u638c\u63a7\u677f", 
+            "en": "handpy"
+        }
+    }, 
+    {
+        "compatibilityId": "maqueen", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:nRF52:microbitnew", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportMode": [
+            "online"
+        ], 
+        "description": {
+            "zh-cn": "\u57fa\u4e8emicro:bit\u5e73\u53f0\u7684\u5165\u95e8\u7ea7\u8ff7\u4f60\u673a\u5668\u4eba\u5c0f\u8f66", 
+            "en": "micro:Maqueen robot based on micro:bit"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./_images/maqueen.png", 
+        "feature": [
+            "kit"
+        ], 
+        "version": "0.0.3", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "sku": "ROB0148", 
+        "main": "main.js", 
+        "id": "dfrobotKitRob0148", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "micro:Maqueen\uff08\u9ea6\u6606\uff09", 
+            "en": "Maqueen"
+        }
+    }, 
+    {
+        "compatibilityId": "maqueen", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:nRF52:microbitnew", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportPlatforms": [
+            "win", 
+            "web", 
+            "macos-x64", 
+            "macos-arm64"
+        ], 
+        "description": {
+            "zh-cn": "\u57fa\u4e8emicro:bit\u5e73\u53f0\u7684\u5165\u95e8\u7ea7\u8ff7\u4f60\u673a\u5668\u4eba\u5c0f\u8f66", 
+            "en": "micro:Maqueen robot based on micro:bit"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./images/maqueen.png", 
+        "feature": [
+            "kit"
+        ], 
+        "version": "0.0.5", 
+        "meta": {
+            "runtimeVersion": "0.0.2"
+        }, 
+        "mode": "realtime", 
+        "sku": "ROB0148", 
+        "main": "main.js", 
+        "id": "dfrobotKitRob0148", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "micro:Maqueen\uff08\u9ea6\u6606\uff09", 
+            "en": "Maqueen"
+        }
+    }, 
+    {
+        "compatibilityId": "microbit", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:nRF52:microbitnew", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportPlatforms": [
+            "win", 
+            "web", 
+            "macos-x64", 
+            "macos-arm64"
+        ], 
+        "protocol": "serial", 
+        "description": {
+            "zh-cn": "\u628a\u4f5c\u54c1\u8fde\u63a5\u5230\u5b9e\u4f53\u4e16\u754c\u3002", 
+            "en": "Connect your projects with the physical world."
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "default": "./firmware/firmata.hex", 
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./images/df57d35dbc475841ff8982a2637a1dd2.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.5", 
+        "meta": {
+            "runtimeVersion": "0.0.2"
+        }, 
+        "mode": "realtime", 
+        "sku": "DFR0497", 
+        "main": "main.js", 
+        "id": "microbitV2", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "micro:bit V2", 
+            "en": "micro:bit V2"
+        }
+    }, 
+    {
+        "compatibilityId": "maqueen", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:nRF52:microbitnew", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportMode": [
+            "online"
+        ], 
+        "description": {
+            "zh-cn": "\u57fa\u4e8emicro:bit\u5e73\u53f0\u7684\u5165\u95e8\u7ea7\u8ff7\u4f60\u673a\u5668\u4eba\u5c0f\u8f66", 
+            "en": "micro:Maqueen robot based on micro:bit"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./_images/maqueen.png", 
+        "feature": [
+            "kit"
+        ], 
+        "version": "0.0.2", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "sku": "ROB0148", 
+        "main": "main.js", 
+        "id": "dfrobotKitRob0148", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "micro:Maqueen\uff08\u9ea6\u6606\uff09", 
+            "en": "Maqueen"
+        }
+    }, 
+    {
+        "compatibilityId": "esp32", 
+        "boardConfig": {
+            "version": "0.0.2", 
+            "board": "mindplus:esp32:mpython", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportPlatforms": [
+            "win", 
+            "web", 
+            "macos-x64", 
+            "macos-arm64"
+        ], 
+        "description": {
+            "zh-cn": "\u57fa\u4e8eESP32\u7684\u4e3b\u63a7\u677f", 
+            "en": "Main control board based on ESP32"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.bin"
+        }, 
+        "cover": "./images/esp32.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.6", 
+        "meta": {
+            "runtimeVersion": "0.0.2"
+        }, 
+        "mode": "realtime", 
+        "sku": "DFR0608", 
+        "main": "main.js", 
+        "id": "handpyEsp32", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "\u638c\u63a7\u677f", 
+            "en": "handpy"
+        }
+    }, 
+    {
+        "sku": "DFR0221", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:avr:leonardo", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "compatibilityId": "leonardo", 
+        "supportMode": [
+            "online"
+        ], 
+        "description": {
+            "zh-cn": "Leonardo\u4e3b\u63a7\u677f\u63a7\u5236\u7684\u8bbe\u5907", 
+            "en": "Device controlled by Leonardo"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./_images/leonardo.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.1", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "main": "main.js", 
+        "id": "arduinoLeonardo", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "Leonardo", 
+            "en": "Leonardo"
+        }
+    }, 
+    {
+        "compatibilityId": "vortex", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:avr:uno", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportMode": [
+            "online"
+        ], 
+        "description": {
+            "zh-cn": "DFRobot\u51fa\u54c1\u7684Vortex\u6559\u80b2\u673a\u5668\u4eba", 
+            "en": "Vortex educational robot from DFRobot"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./_images/vortex.png", 
+        "feature": [
+            "kit"
+        ], 
+        "version": "0.0.1", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "sku": "ROB0116", 
+        "main": "main.js", 
+        "id": "dfrobotKitRob0116", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "Vortex", 
+            "en": "Vortex"
+        }
+    }, 
+    {
+        "compatibilityId": "microbit", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:nRF52:microbitnew", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportMode": [
+            "online"
+        ], 
+        "protocol": "serial", 
+        "description": {
+            "zh-cn": "\u628a\u4f5c\u54c1\u8fde\u63a5\u5230\u5b9e\u4f53\u4e16\u754c\u3002", 
+            "en": "Connect your projects with the physical world."
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "default": "./firmware/firmata.hex", 
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./_images/df57d35dbc475841ff8982a2637a1dd2.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.3", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "sku": "DFR0497", 
+        "main": "main.js", 
+        "id": "microbitV2", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "micro:bit V2", 
+            "en": "micro:bit V2"
+        }
+    }, 
+    {
+        "compatibilityId": "arduinonano", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:avr:nano", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportPlatforms": [
+            "win", 
+            "web", 
+            "macos-x64", 
+            "macos-arm64"
+        ], 
+        "description": {
+            "zh-cn": "Arduino Nano\u4e3b\u63a7\u677f\u63a7\u5236\u7684\u8bbe\u5907", 
+            "en": "Device controlled by Arduino Nano"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./images/d57c37ec13192a4cf107e955547dbf20.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.3", 
+        "meta": {
+            "runtimeVersion": "0.0.2"
+        }, 
+        "mode": "realtime", 
+        "sku": "DFR0010", 
+        "main": "main.js", 
+        "id": "arduinoNano", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "Arduino Nano", 
+            "en": "Arduino Nano"
+        }
+    }, 
+    {
+        "compatibilityId": "arduinounor3", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:avr:uno", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportPlatforms": [
+            "win", 
+            "web", 
+            "macos-x64", 
+            "macos-arm64"
+        ], 
+        "description": {
+            "zh-cn": "\u4e0e\u6b66\u6c49\u521b\u5ba2\u8bfe\u7a0b\u7ed3\u5408\u57fa\u4e8earduino uno\u4e3b\u63a7\u677f\u7684\u5957\u4ef6\u3002", 
+            "en": " Wuhan Maker Course custom Arduino Uno main control board kit."
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./images/arduinoR3.jpg", 
+        "feature": [
+            "kit"
+        ], 
+        "version": "0.0.3", 
+        "meta": {
+            "runtimeVersion": "0.0.2"
+        }, 
+        "mode": "realtime", 
+        "sku": "EDU0047|EDU0048", 
+        "main": "main.js", 
+        "id": "dfrobotKitEdu0047", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "arduino uno\u5f00\u6e90\u786c\u4ef6\u5957\u4ef6", 
+            "en": "ArduinounoR3"
+        }
+    }, 
+    {
+        "compatibilityId": "microbit", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:nRF52:microbitnew", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportMode": [
+            "online"
+        ], 
+        "protocol": "serial", 
+        "description": {
+            "zh-cn": "\u628a\u4f5c\u54c1\u8fde\u63a5\u5230\u5b9e\u4f53\u4e16\u754c\u3002", 
+            "en": "Connect your projects with the physical world."
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "default": "./firmware/firmata.hex", 
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./_images/df57d35dbc475841ff8982a2637a1dd2.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.1", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "sku": "DFR0497", 
+        "main": "main.js", 
+        "id": "microbitV2", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "micro:bit", 
+            "en": "micro:bit"
+        }
+    }, 
+    {
+        "compatibilityId": "arduinonano", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:avr:nano", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportMode": [
+            "online"
+        ], 
+        "description": {
+            "zh-cn": "Arduino Nano\u4e3b\u63a7\u677f\u63a7\u5236\u7684\u8bbe\u5907", 
+            "en": "Device controlled by Arduino Nano"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./_images/d57c37ec13192a4cf107e955547dbf20.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.1", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "sku": "DFR0010", 
+        "main": "main.js", 
+        "id": "arduinoNano", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "Arduino Nano", 
+            "en": "Arduino Nano"
+        }
+    }, 
+    {
+        "compatibilityId": "fireBeetleEsp32E", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:esp32:fireBeetleEsp32E", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportMode": [
+            "online"
+        ], 
+        "description": {
+            "zh-cn": "FireBeetle ESP32-E \u4e3b\u63a7\u677f\u63a7\u5236\u7684\u8bbe\u5907", 
+            "en": "Device controlled by FireBeetle ESP32."
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.bin"
+        }, 
+        "cover": "./_images/esp32-e.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.1", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "sku": "DFR0654", 
+        "main": "main.js", 
+        "id": "firebeetleEsp32E", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "FireBeetle ESP32-E", 
+            "en": "FireBeetle ESP32-E"
+        }
+    }, 
+    {
+        "compatibilityId": "romeo", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:avr:uno", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportMode": [
+            "online"
+        ], 
+        "description": {
+            "zh-cn": "DFRobot\u51fa\u54c1\u7684\u63a2\u7d22\u8005D1\u6559\u80b2\u673a\u5668\u4eba", 
+            "en": "Explorer D1 educational robot from DFRobot"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./_images/romeo.png", 
+        "feature": [
+            "kit"
+        ], 
+        "version": "0.0.1", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "sku": "ROB0135|DFR0305|DFR0004", 
+        "main": "main.js", 
+        "id": "dfrobotKitRob0135", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "Romeo", 
+            "en": "Romeo"
+        }
+    }, 
+    {
+        "compatibilityId": "calliopemini3", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:nRF52:CalliopeMini3", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportPlatforms": [
+            "win", 
+            "web", 
+            "macos-x64", 
+            "macos-arm64"
+        ], 
+        "description": {
+            "zh-cn": "\u53ef\u80fd\u6027\u66f4\u5927, \u66f4\u65b9\u4fbf\u3002", 
+            "en": "Greater possibilities, more convenience."
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./images/colliope.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.4", 
+        "meta": {
+            "runtimeVersion": "0.0.2"
+        }, 
+        "mode": "realtime", 
+        "sku": "DFR0840", 
+        "main": "main.js", 
+        "id": "calliopeMini3", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "CALLIOPE mini3", 
+            "en": "CALLIOPE mini3"
+        }
+    }, 
+    {
+        "compatibilityId": "esp32", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:esp32:mpython", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportMode": [
+            "online"
+        ], 
+        "description": {
+            "zh-cn": "\u57fa\u4e8eESP32\u7684\u4e3b\u63a7\u677f", 
+            "en": "Main control board based on ESP32"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.bin"
+        }, 
+        "cover": "./_images/esp32.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.1", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "sku": "DFR0608", 
+        "main": "main.js", 
+        "id": "handpyEsp32", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "\u638c\u63a7\u677f", 
+            "en": "handpy"
+        }
+    }, 
+    {
+        "compatibilityId": "esp32", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:esp32:mpython", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportMode": [
+            "online"
+        ], 
+        "description": {
+            "zh-cn": "\u57fa\u4e8eESP32\u7684\u4e3b\u63a7\u677f", 
+            "en": "Main control board based on ESP32"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.bin"
+        }, 
+        "cover": "./_images/esp32.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.4", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "sku": "DFR0608", 
+        "main": "main.js", 
+        "id": "handpyEsp32", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "\u638c\u63a7\u677f", 
+            "en": "handpy"
+        }
+    }, 
+    {
+        "compatibilityId": "romeo", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:avr:uno", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportPlatforms": [
+            "win", 
+            "web", 
+            "macos-x64", 
+            "macos-arm64"
+        ], 
+        "description": {
+            "zh-cn": "DFRobot\u51fa\u54c1\u7684\u63a2\u7d22\u8005D1\u6559\u80b2\u673a\u5668\u4eba", 
+            "en": "Explorer D1 educational robot from DFRobot"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./images/romeo.png", 
+        "feature": [
+            "kit"
+        ], 
+        "version": "0.0.3", 
+        "meta": {
+            "runtimeVersion": "0.0.2"
+        }, 
+        "mode": "realtime", 
+        "sku": "ROB0135|DFR0305|DFR0004", 
+        "main": "main.js", 
+        "id": "dfrobotKitRob0135", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "Romeo", 
+            "en": "Romeo"
+        }
+    }, 
+    {
+        "compatibilityId": "arduino", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:avr:uno", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportMode": [
+            "online"
+        ], 
+        "description": {
+            "zh-cn": "Arduino Uno\u4e3b\u63a7\u677f\u63a7\u5236\u7684\u8bbe\u5907", 
+            "en": "Arduino Uno main control board module"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./_images/ArduinoUno.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.1", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "sku": "DFR0216", 
+        "main": "main.js", 
+        "id": "arduinoUno", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "Arduino Uno", 
+            "en": "Arduino Uno"
+        }
+    }, 
+    {
+        "compatibilityId": "arduinounor3", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:avr:uno", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportMode": [
+            "online"
+        ], 
+        "description": {
+            "zh-cn": "\u4e0e\u6b66\u6c49\u521b\u5ba2\u8bfe\u7a0b\u7ed3\u5408\u57fa\u4e8earduino uno\u4e3b\u63a7\u677f\u7684\u5957\u4ef6\u3002", 
+            "en": " Wuhan Maker Course custom Arduino Uno main control board kit."
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./_images/arduinoR3.jpg", 
+        "feature": [
+            "kit"
+        ], 
+        "version": "0.0.1", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "sku": "EDU0047|EDU0048", 
+        "main": "main.js", 
+        "id": "dfrobotKitEdu0047", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "arduino uno\u5f00\u6e90\u786c\u4ef6\u5957\u4ef6", 
+            "en": "ArduinounoR3"
+        }
+    }, 
+    {
+        "compatibilityId": "calliope", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:nRF5:BBCmicrobit", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportMode": [
+            "online"
+        ], 
+        "description": {
+            "zh-cn": "\u628a\u4f5c\u54c1\u8fde\u63a5\u5230\u5b9e\u4f53\u4e16\u754c", 
+            "en": "Get creative and start coding!"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./_images/colliope.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.1", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "sku": "DFR0840", 
+        "main": "main.js", 
+        "id": "calliopeMini", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "CALLIOPE mini", 
+            "en": "CALLIOPE mini"
+        }
+    }, 
+    {
+        "sku": "DFR0221", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:avr:leonardo", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "compatibilityId": "leonardo", 
+        "supportPlatforms": [
+            "win", 
+            "web", 
+            "macos-x64", 
+            "macos-arm64"
+        ], 
+        "description": {
+            "zh-cn": "Leonardo\u4e3b\u63a7\u677f\u63a7\u5236\u7684\u8bbe\u5907", 
+            "en": "Device controlled by Leonardo"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./images/leonardo.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.3", 
+        "meta": {
+            "runtimeVersion": "0.0.2"
+        }, 
+        "mode": "realtime", 
+        "main": "main.js", 
+        "id": "arduinoLeonardo", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "Leonardo", 
+            "en": "Leonardo"
+        }
+    }, 
+    {
+        "compatibilityId": "microbit", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:nRF52:microbitnew", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportMode": [
+            "online"
+        ], 
+        "protocol": "serial", 
+        "description": {
+            "zh-cn": "\u628a\u4f5c\u54c1\u8fde\u63a5\u5230\u5b9e\u4f53\u4e16\u754c\u3002", 
+            "en": "Connect your projects with the physical world."
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "default": "./firmware/firmata.hex", 
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./_images/df57d35dbc475841ff8982a2637a1dd2.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.2", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "sku": "DFR0497", 
+        "main": "main.js", 
+        "id": "microbitV2", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "micro:bit V2", 
+            "en": "micro:bit V2"
+        }
+    }, 
+    {
+        "compatibilityId": "calliope", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:nRF5:BBCmicrobit", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportPlatforms": [
+            "win", 
+            "web", 
+            "macos-x64", 
+            "macos-arm64"
+        ], 
+        "description": {
+            "zh-cn": "\u628a\u4f5c\u54c1\u8fde\u63a5\u5230\u5b9e\u4f53\u4e16\u754c", 
+            "en": "Get creative and start coding!"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./images/colliope.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.3", 
+        "meta": {
+            "runtimeVersion": "0.0.2"
+        }, 
+        "mode": "realtime", 
+        "sku": "DFR0840", 
+        "main": "main.js", 
+        "id": "calliopeMini", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "CALLIOPE mini", 
+            "en": "CALLIOPE mini"
+        }
+    }, 
+    {
+        "compatibilityId": "maxbot", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:nRF52:microbitnew", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportMode": [
+            "online"
+        ], 
+        "description": {
+            "zh-cn": "\u57fa\u4e8emicro:bit\u5e73\u53f0\u7684\u673a\u5668\u4eba\u5c0f\u8f66", 
+            "en": "Max:bot Robot based on micro:bit"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./_images/maxbot.png", 
+        "feature": [
+            "kit"
+        ], 
+        "version": "0.0.1", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "sku": "ROB0147", 
+        "main": "main.js", 
+        "id": "dfrobotKitRob0147", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "Max:bot\u5c0f\u8f66", 
+            "en": "Max:bot"
+        }
+    }, 
+    {
+        "compatibilityId": "arduino", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:avr:uno", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportPlatforms": [
+            "win", 
+            "web", 
+            "macos-x64", 
+            "macos-arm64"
+        ], 
+        "description": {
+            "zh-cn": "Arduino Uno\u4e3b\u63a7\u677f\u63a7\u5236\u7684\u8bbe\u5907", 
+            "en": "Arduino Uno main control board module"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./images/ArduinoUno.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.3", 
+        "meta": {
+            "runtimeVersion": "0.0.2"
+        }, 
+        "mode": "realtime", 
+        "sku": "DFR0216", 
+        "main": "main.js", 
+        "id": "arduinoUno", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "Arduino Uno", 
+            "en": "Arduino Uno"
+        }
+    }, 
+    {
+        "compatibilityId": "firebeetleesp32", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:esp32:fireBeetleEsp32", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportMode": [
+            "online"
+        ], 
+        "description": {
+            "zh-cn": "FireBeetle ESP32 \u4e3b\u63a7\u677f\u63a7\u5236\u7684\u8bbe\u5907", 
+            "en": "Device controlled by FireBeetle ESP32."
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.bin"
+        }, 
+        "cover": "./_images/esp32.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.1", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "sku": "DFR0478", 
+        "main": "main.js", 
+        "id": "firebeetleEsp32", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "FireBeetle ESP32", 
+            "en": "FireBeetle ESP32"
+        }
+    }, 
+    {
+        "compatibilityId": "pico", 
+        "boardConfig": {
+            "version": "3.9.3", 
+            "board": "mindplus:rp2040:rpipico", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportMode": [
+            "online"
+        ], 
+        "description": {
+            "zh-cn": "Raspberry Pi Pico\u4e3b\u63a7\u677f\u63a7\u5236\u7684\u8bbe\u5907", 
+            "en": "Raspberry Pi Pico main control board"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.uf2"
+        }, 
+        "cover": "./_images/pico.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.1", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "sku": "DFR0817", 
+        "main": "main.js", 
+        "id": "piPico", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "Raspberry Pi Pico", 
+            "en": "Raspberry Pi Pico"
+        }
+    }, 
+    {
+        "compatibilityId": "maxbot", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:nRF52:microbitnew", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportPlatforms": [
+            "win", 
+            "web", 
+            "macos-x64", 
+            "macos-arm64"
+        ], 
+        "description": {
+            "zh-cn": "\u57fa\u4e8emicro:bit\u5e73\u53f0\u7684\u673a\u5668\u4eba\u5c0f\u8f66", 
+            "en": "Max:bot Robot based on micro:bit"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./images/maxbot.png", 
+        "feature": [
+            "kit"
+        ], 
+        "version": "0.0.4", 
+        "meta": {
+            "runtimeVersion": "0.0.2"
+        }, 
+        "mode": "realtime", 
+        "sku": "ROB0147", 
+        "main": "main.js", 
+        "id": "dfrobotKitRob0147", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "Max:bot\u5c0f\u8f66", 
+            "en": "Max:bot"
+        }
+    }, 
+    {
+        "compatibilityId": "calliopemini3", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:nRF52:CalliopeMini3", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportMode": [
+            "online"
+        ], 
+        "description": {
+            "zh-cn": "\u53ef\u80fd\u6027\u66f4\u5927, \u66f4\u65b9\u4fbf\u3002", 
+            "en": "Greater possibilities, more convenience."
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./_images/colliope.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.1", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "sku": "DFR0840", 
+        "main": "main.js", 
+        "id": "calliopeMini3", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "CALLIOPE mini3", 
+            "en": "CALLIOPE mini3"
+        }
+    }, 
+    {
+        "compatibilityId": "calliopemini3", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:nRF52:CalliopeMini3", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportMode": [
+            "online"
+        ], 
+        "description": {
+            "zh-cn": "\u53ef\u80fd\u6027\u66f4\u5927, \u66f4\u65b9\u4fbf\u3002", 
+            "en": "Greater possibilities, more convenience."
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./_images/colliope.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.2", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "sku": "DFR0840", 
+        "main": "main.js", 
+        "id": "calliopeMini3", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "CALLIOPE mini3", 
+            "en": "CALLIOPE mini3"
+        }
+    }, 
+    {
+        "compatibilityId": "fireBeetleEsp32E", 
+        "boardConfig": {
+            "version": "0.0.2", 
+            "board": "mindplus:esp32:fireBeetleEsp32E", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportPlatforms": [
+            "win", 
+            "web", 
+            "macos-x64"
+        ], 
+        "description": {
+            "zh-cn": "FireBeetle ESP32-E \u4e3b\u63a7\u677f\u63a7\u5236\u7684\u8bbe\u5907", 
+            "en": "Device controlled by FireBeetle ESP32."
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.bin"
+        }, 
+        "cover": "./images/esp32-e.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.3", 
+        "meta": {
+            "runtimeVersion": "0.0.2"
+        }, 
+        "mode": "realtime", 
+        "sku": "DFR0654", 
+        "main": "main.js", 
+        "id": "firebeetleEsp32E", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "FireBeetle ESP32-E", 
+            "en": "FireBeetle ESP32-E"
+        }
+    }, 
+    {
+        "compatibilityId": "esp32", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:esp32:mpython", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportMode": [
+            "online"
+        ], 
+        "description": {
+            "zh-cn": "\u57fa\u4e8eESP32\u7684\u4e3b\u63a7\u677f", 
+            "en": "Main control board based on ESP32"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.bin"
+        }, 
+        "cover": "./_images/esp32.png", 
+        "feature": [
+            "board"
+        ], 
+        "version": "0.0.2", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "sku": "DFR0608", 
+        "main": "main.js", 
+        "id": "handpyEsp32", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "\u638c\u63a7\u677f", 
+            "en": "handpy"
+        }
+    }, 
+    {
+        "compatibilityId": "maxbot", 
+        "boardConfig": {
+            "version": "0.0.1", 
+            "board": "mindplus:nRF52:microbitnew", 
+            "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+        }, 
+        "supportMode": [
+            "online"
+        ], 
+        "description": {
+            "zh-cn": "\u57fa\u4e8emicro:bit\u5e73\u53f0\u7684\u673a\u5668\u4eba\u5c0f\u8f66", 
+            "en": "Max:bot Robot based on micro:bit"
+        }, 
+        "author": "DFRobot", 
+        "firmware": {
+            "online": "./firmware/firmata.hex"
+        }, 
+        "cover": "./_images/maxbot.png", 
+        "feature": [
+            "kit"
+        ], 
+        "version": "0.0.2", 
+        "meta": {
+            "extVersion": "0.0.1"
+        }, 
+        "mode": "Scratch", 
+        "supportPlatforms": [
+            "win"
+        ], 
+        "sku": "ROB0147", 
+        "main": "main.js", 
+        "id": "dfrobotKitRob0147", 
+        "isDevice": true, 
+        "name": {
+            "zh-cn": "Max:bot\u5c0f\u8f66", 
+            "en": "Max:bot"
+        }
+    }
+]

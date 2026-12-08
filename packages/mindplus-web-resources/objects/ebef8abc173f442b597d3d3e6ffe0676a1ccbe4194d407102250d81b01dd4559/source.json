@@ -1,0 +1,32 @@
+{
+  "id": "RS485",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "RS485土壤(氮、磷、钾)",
+    "en": "RS485"
+  },
+  "description": {
+    "zh-cn": "适用于检测土壤肥沃情况",
+    "en": "RS485e"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1"
+  },
+  "compatibilityId": "liao-rs485-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

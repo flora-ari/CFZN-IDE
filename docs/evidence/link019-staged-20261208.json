@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "metadata": {
+    "toolchainMode": "on-demand",
+    "version": "0.1.9",
+    "sha256": "5c7c7a45549f8804539e07bec1b595a95d960dfb3f699835154c2b771ca788b6",
+    "file": "CCraft-Link-Setup.exe",
+    "sizeBytes": 53435599
+  },
+  "deliverySha256": "9ba264b55ab69d20c51aacd8f3aeb820d56e78fb171696de669869b164d92161",
+  "oldFilesPreserved": "D:\\CFZN\\CFZN-IDE\\.runtime\\qa\\mindplus-release-20261208\\previous-download",
+  "installedOrStarted": false,
+  "serverSwitched": false
+}

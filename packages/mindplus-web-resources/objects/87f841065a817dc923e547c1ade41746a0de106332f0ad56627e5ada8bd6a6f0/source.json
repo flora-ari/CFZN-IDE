@@ -1,0 +1,41 @@
+{
+  "id": "QTR5RC",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "QTR-5RC循线",
+    "en": "QTR-5RC Line Tracking"
+  },
+  "description": {
+    "zh-cn": "V0.0.2，YFROBOT QTR-5RC循线传感器模块。",
+    "en": "V0.0.2，YFROBOT QTR-5RC line tracking sensor module."
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1"
+  },
+  "compatibilityId": "yfrobot-yfrobot_qtr5rc-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

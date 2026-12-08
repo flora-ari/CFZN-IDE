@@ -1,0 +1,44 @@
+{
+  "result": "PASS",
+  "defaultTargets": [
+    {
+      "name": "Stage",
+      "isStage": true,
+      "blocks": 0
+    },
+    {
+      "name": "Sprite{index}",
+      "isStage": false,
+      "blocks": 0
+    }
+  ],
+  "defaultHatCount": 0,
+  "uploadHat": {
+    "target": "Sprite{index}",
+    "isStage": false,
+    "opcode": "event_whenarduinobegin",
+    "next": null,
+    "parent": null,
+    "inputs": {},
+    "fields": {},
+    "shadow": false,
+    "topLevel": true,
+    "x": 64,
+    "y": 64
+  },
+  "hatAfterLoad": 1,
+  "hatAfterSaveReload": 1,
+  "uploadModeRestored": true,
+  "defaultArchiveUnchanged": true,
+  "realtimeNewArchiveUnchanged": true,
+  "controllerUnchanged": true,
+  "productHashesBefore": {
+    "apps/web/src/editor-archive.ts": "c1c0f77be65eafb2a17ee2ab9c15b063fcfdcba96835dc3c072b69bef9d57815",
+    "apps/web/src/openblock.ts": "0bf49f2831a62b9f2bc721f213ebe818087887354460216449363b85047c1fc6"
+  },
+  "productHashesAfter": {
+    "apps/web/src/editor-archive.ts": "c1c0f77be65eafb2a17ee2ab9c15b063fcfdcba96835dc3c072b69bef9d57815",
+    "apps/web/src/openblock.ts": "0bf49f2831a62b9f2bc721f213ebe818087887354460216449363b85047c1fc6"
+  },
+  "scope": "real bundled VM + GUIStorage default, actual helper; no renderer/Blockly visual/green flag/native service/browser"
+}

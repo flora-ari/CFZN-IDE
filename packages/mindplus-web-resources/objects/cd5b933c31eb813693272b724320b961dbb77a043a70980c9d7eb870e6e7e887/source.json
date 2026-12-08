@@ -1,0 +1,38 @@
+{
+  "id": "TM1637DigitalTube",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "TM1637数码管",
+    "en": "TM1637 DigitalTube"
+  },
+  "description": {
+    "zh-cn": "TM1637数码管",
+    "en": "TM1637 DigitalTube"
+  },
+  "cover": "_images/tm1637digitaltube.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "libraryConfig": [
+    "DFRobot_User_SevenSegmentTM1637@1.0.0"
+  ],
+  "compatibilityId": "liliang-tm1637digitaltube-thirdex",
+  "sku": "",
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

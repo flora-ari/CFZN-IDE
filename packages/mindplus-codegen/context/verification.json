@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "status": "source-context-frozen-candidate",
+  "files": [
+    {
+      "path": "packages/mindplus-codegen/context/C3-SINK-DRAFT.d.ts",
+      "sizeBytes": 2212,
+      "sha256": "4df474624c87ad9e85d291d6eb33b7a81d9945c0c0e7558c97e3947492ea9146"
+    },
+    {
+      "path": "packages/mindplus-codegen/context/C3-SINK-PROPOSAL.md",
+      "sizeBytes": 4639,
+      "sha256": "5e0cea68f3742fc2716f428da7766ea0355065dfc99c3384e907b8aaeed43478"
+    },
+    {
+      "path": "packages/mindplus-codegen/context/NOTICE.md",
+      "sizeBytes": 703,
+      "sha256": "299f7e71230c770b1815425a07e5098d84eb78eac80e49ef3d17450e2ab59d82"
+    },
+    {
+      "path": "packages/mindplus-codegen/context/README.md",
+      "sizeBytes": 4144,
+      "sha256": "ce00471c51a4e348be3bb5b423f4cfba7b753fddcf2efa5840dc9009222e6b55"
+    },
+    {
+      "path": "packages/mindplus-codegen/context/fixtures/blink/result.json",
+      "sizeBytes": 2766,
+      "sha256": "81eaed31a583e8ed0566ad90cd61c0545294dcc06089c5272be3c8799faca83a"
+    },
+    {
+      "path": "packages/mindplus-codegen/context/fixtures/blink/sketch.ino",
+      "sizeBytes": 207,
+      "sha256": "02f698f5a91bf4b313934eb6a45a57a2dba18c00cc203c3c2a081e40c7b1c01c"
+    },
+    {
+      "path": "packages/mindplus-codegen/context/fixtures/export.mjs",
+      "sizeBytes": 1645,
+      "sha256": "8cf0e51a4dd0ce8144a4aec43749b37d246d99db69241fdb34452eed7e19b5a1"
+    },
+    {
+      "path": "packages/mindplus-codegen/context/index.d.ts",
+      "sizeBytes": 3778,
+      "sha256": "b8642f909c55e0d602bb84d121120a71709371cc14a49fa1e0b61c34dda6ed3c"
+    },
+    {
+      "path": "packages/mindplus-codegen/context/index.mjs",
+      "sizeBytes": 14307,
+      "sha256": "53cfd37b468c6035f1442e945595d575847676e8c4bcf61ffc83865cf9d74997"
+    },
+    {
+      "path": "packages/mindplus-codegen/context/package.json",
+      "sizeBytes": 252,
+      "sha256": "e84147f18f35e9af8cbb1e60e030f0e9e850b2db675159a376a8bc12f15b24f2"
+    },
+    {
+      "path": "packages/mindplus-codegen/context/source-manifest.json",
+      "sizeBytes": 15902,
+      "sha256": "f1ae4a059d28ae0c52daf412bd61ff54fbbff6bca6a4bb02a31ff05f4faa6198"
+    },
+    {
+      "path": "packages/mindplus-codegen/context/source-methods.mjs",
+      "sizeBytes": 31149,
+      "sha256": "3c8d0e34a674ec1ba63b6dfa478dc01722536fe23bd7931277494894d58a4555"
+    },
+    {
+      "path": "packages/mindplus-codegen/context/test/context.test.mjs",
+      "sizeBytes": 6817,
+      "sha256": "850ec812ce8302069f0536e2e67fa1424dab4ef1b0fa77491639937f6afc83ef"
+    },
+    {
+      "path": "packages/mindplus-codegen/context/test/source.test.mjs",
+      "sizeBytes": 2025,
+      "sha256": "0daff2a8aaf91e674ab53f52db4b92fa568a1344d9d7d3884935e517ead031a9"
+    },
+    {
+      "path": "packages/mindplus-codegen/context/tools/source.mjs",
+      "sizeBytes": 4822,
+      "sha256": "ab8dfd892ade60911493ce38c29a83bd11d2895c16436b298db40c10b453a90f"
+    }
+  ],
+  "sourceMethods": 38,
+  "originalOwnersRecorded": [
+    "init",
+    "finish"
+  ],
+  "checks": [
+    {
+      "command": "node packages/mindplus-codegen/context/tools/source.mjs --check",
+      "exitCode": 0,
+      "sourceExecution": false
+    },
+    {
+      "command": "node --test packages/mindplus-codegen/context/test/*.test.mjs",
+      "exitCode": 0,
+      "tests": 13,
+      "passed": 13,
+      "failed": 0
+    },
+    {
+      "command": "node apps/api/node_modules/typescript/bin/tsc --noEmit --strict --lib es2022 packages/mindplus-codegen/context/index.d.ts packages/mindplus-codegen/context/C3-SINK-DRAFT.d.ts",
+      "exitCode": 0
+    },
+    {
+      "command": "node packages/mindplus-codegen/context/fixtures/export.mjs",
+      "exitCode": 0
+    }
+  ],
+  "productFreezes": [
+    {
+      "path": "packages/mindplus-codegen/core/verification.json",
+      "sha256": "572873d1bf9c7245b953b6234ad5fd616db301412b4864e48f0aad46a3b66c31",
+      "filesVerified": 19
+    },
+    {
+      "path": "packages/mindplus-codegen/program/evidence/verification.json",
+      "sha256": "b41b68a6470cd64b80a6ef1453cc9b36f0c9303b70222523107b9f14a90c14f6",
+      "filesVerified": 20
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/verification.json",
+      "sha256": "f7efcd57759d9e6c8a8110e1a24b85b665aaf9217d7483f5bf1ec6a1965511ae",
+      "filesVerified": 142
+    }
+  ],
+  "nativeFixture": {
+    "path": "packages/mindplus-codegen/context/fixtures/blink/sketch.ino",
+    "sizeBytes": 207,
+    "sha256": "02f698f5a91bf4b313934eb6a45a57a2dba18c00cc203c3c2a081e40c7b1c01c",
+    "status": "awaiting-independent-original-SDK-compile",
+    "hardwareOpened": false
+  },
+  "scope": [
+    "Real original collector calls, explicit header/phase driver, distinct return/code channels and source order",
+    "Builtin shared key domain; third-party tuple identity with original Object ordering",
+    "Per-generation original MQTT/Chart fields and isolated module state",
+    "Readonly immutable sections and complete-failure budgets",
+    "C3-SINK draft only; no private C3 access or frozen package changes"
+  ],
+  "limitations": [
+    "Controlled fixed driver, not GUI/canonical adapter",
+    "Native library/board execution not certified; dependency headers remain unresolved",
+    "Complex31/free4/font/random and event IR/section bridge remain separate future contracts",
+    "Thread runtime declarations must be supplied by a reviewed driver/native resource path; container routing alone is not thread runtime certification"
+  ]
+}

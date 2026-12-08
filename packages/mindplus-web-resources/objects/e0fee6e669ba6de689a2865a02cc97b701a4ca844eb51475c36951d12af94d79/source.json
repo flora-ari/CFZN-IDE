@@ -1,0 +1,32 @@
+{
+  "id": "tinywebdb",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "TinyWebDB",
+    "en": "TinyWebDB"
+  },
+  "description": {
+    "zh-cn": "操作TinyWebDB网络数据库，可配合APP Inventor使用.",
+    "en": "Operate the TinyWebDB network database, can be used with APP Inventor."
+  },
+  "cover": "_images/tinywebdb.jpg",
+  "author": "DFRobot",
+  "feature": [
+    "internetService"
+  ],
+  "supportDevices": {},
+  "isSupportStage": true,
+  "compatibilityId": "tinywebdb",
+  "main": "main.js",
+  "isDevice": false,
+  "mode": "Scratch",
+  "supportMode": [
+    "online"
+  ],
+  "supportPlatforms": [
+    "win"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

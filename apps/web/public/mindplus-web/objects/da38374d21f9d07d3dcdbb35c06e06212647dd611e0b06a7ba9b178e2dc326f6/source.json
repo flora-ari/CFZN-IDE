@@ -1,0 +1,40 @@
+{
+  "id": "GestureTouchSensor",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "手势识别触摸传感器",
+    "en": "Gesture Touch Sensor"
+  },
+  "description": {
+    "zh-cn": "能够识别7种手势以及5路的触摸信号。",
+    "en": "it can detect 7 kinds of gestures."
+  },
+  "cover": "_images/GestureTouchSensor.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_User_Gesture_Touch@1.0.0"
+  ],
+  "compatibilityId": "liliang-gesturetouchsensor-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

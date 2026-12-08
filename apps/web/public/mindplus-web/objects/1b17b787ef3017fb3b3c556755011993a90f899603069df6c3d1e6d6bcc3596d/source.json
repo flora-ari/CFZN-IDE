@@ -1,0 +1,27 @@
+{
+  "id": "deepxuank230",
+  "version": "0.1.1",
+  "name": {
+    "zh-cn": "玄极工坊K230",
+    "en": "DeepXuan K230"
+  },
+  "description": {
+    "zh-cn": "玄极工坊K230 AI视觉摄像头，通过I2C读取识别结果，支持颜色、形状、二维码、条形码、AprilTag、巡线、人脸检测/识别/关键点/朝向、物体追踪、人体检测、物体80类、姿态、跌倒、手势、表情、文字OCR、车牌及自定义模型等20余种AI视觉算法。支持行空板K10与ESP32。",
+    "en": "DeepXuan K230 AI vision camera over I2C, supporting 20+ algorithms: color, shape, QR/barcode, AprilTag, line following, face detect/recognize/landmark/pose, object tracking, person detection, YOLO 80 classes, pose, fall, gesture, emotion, OCR, plate and custom models. For Unihiker K10 and ESP32."
+  },
+  "author": "DeepXuan",
+  "compatibilityId": "",
+  "cover": "cover.png",
+  "isDevice": false,
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [],
+  "supportDevices": {
+    "dev-DFRobot-unihikerK10": "^0.0.7",
+    "dev-DFRobot-Esp32": "^0.0.2"
+  },
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  }
+}

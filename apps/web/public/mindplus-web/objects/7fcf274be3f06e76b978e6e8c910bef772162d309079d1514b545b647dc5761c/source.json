@@ -1,0 +1,46 @@
+{
+  "id": "DFR0523",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "蠕动泵",
+    "en": "Peristaltic Pump"
+  },
+  "description": {
+    "zh-cn": "对弹性泵管交替挤压、释放来输送流体",
+    "en": "Deliver fluid by squeezing and relesing the pump alternately"
+  },
+  "cover": "_images/DFR0523.png",
+  "author": "DFRobot",
+  "feature": [
+    "actuator"
+  ],
+  "compatibilityId": "peristalticpump",
+  "sku": "DFR0523",
+  "isDevice": false,
+  "libraryConfig": [
+    "DFRobot_Mindplus_Libraries@1.0.1"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

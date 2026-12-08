@@ -1,0 +1,603 @@
+{
+  "schemaVersion": 1,
+  "inspectedOn": "2026-12-07",
+  "method": "Static TypeScript AST and ASAR byte reads; no original module execution",
+  "sources": [
+    {
+      "path": "D:/Mind+/resources/app.asar",
+      "sha256": "48c783ff8b907f98728179b9abf8311b5e4d05db7a570165101147f9b0ee1f59"
+    },
+    {
+      "path": ".runtime/mindplus-sensor-20261207/shipped/dist__chunks__d499c0b3eabcd3c5bbad.chunk.js",
+      "asarMember": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "sha256": "8474711b476369ea3b3ceec5e51df9f40930b88b40704f48632a22d50c2cb213",
+      "sizeBytes": 60021929
+    },
+    {
+      "asarMember": "dist/lib.min.js",
+      "sha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+      "sizeBytes": 28307089
+    }
+  ],
+  "realmProof": {
+    "app": {
+      "global": "webpackJsonp",
+      "chunk": 2,
+      "arrayBase": 25,
+      "arrayLength": 3575,
+      "entryHtml": {
+        "sourcePath": "dist/index.html",
+        "sha256": "4c813d745335670ae7e84415662909accbe9d83b38fed37f9c290e51851333f6",
+        "loadOrder": [
+          "vendor.js",
+          "lib.min.js",
+          "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js"
+        ]
+      },
+      "bootstrapSource": "dist/lib.min.js",
+      "libTableStartUtf16": 17874,
+      "libTableEntries": 3917,
+      "callbackAssignsFactories": true,
+      "callbackCallsSharedRequire": true,
+      "installsGlobal": true,
+      "mainHelpersNotOverridden": true,
+      "reasoning": "Top-level renderer Array(25).concat table owns core factories. The HTML loads lib bootstrap before renderer. Both register the same webpackJsonp global; callback installs moreModules into the same captured modules map and supplies its shared require. Helpers resolve from lib because renderer slots are omitted."
+    },
+    "vm": {
+      "global": "webpackJsonpVirtualMachine",
+      "enclosingAppModule": 32,
+      "bootstrapStartUtf16": 4760487,
+      "tableStartUtf16": 4777793,
+      "tableEndUtf16": 17186423,
+      "baseModuleCount": 637,
+      "installsGlobal": true,
+      "callbackAssignsFactories": true,
+      "callbackCallsSharedRequire": true,
+      "modules": [
+        {
+          "realm": "vm/webpackJsonpVirtualMachine",
+          "moduleId": 0,
+          "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+          "startUtf16": 4777810,
+          "endUtf16": 4778062,
+          "sizeBytes": 252,
+          "factorySha256": "eaba0ecaf56fce782b7181f1c73323b4bdf3c0ac43cb1d8d3bcb1a6e6bef6b80",
+          "requires": []
+        },
+        {
+          "realm": "vm/webpackJsonpVirtualMachine",
+          "moduleId": 19,
+          "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+          "startUtf16": 4894340,
+          "endUtf16": 4906911,
+          "sizeBytes": 13365,
+          "factorySha256": "c17028b10380ff4b572cfb8ec91f5d0398f57ede5e3d388e29e1037e4b71cf9e",
+          "requires": [
+            0,
+            9,
+            62,
+            10,
+            245,
+            286
+          ]
+        },
+        {
+          "realm": "vm/webpackJsonpVirtualMachine",
+          "moduleId": 62,
+          "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+          "startUtf16": 5295929,
+          "endUtf16": 5301073,
+          "sizeBytes": 5144,
+          "factorySha256": "ec82a4bfd05ec20778d054a26aca6dbc8ef7170ef4cfa1a46f2dfa38f19636b8",
+          "requires": [
+            0,
+            28
+          ]
+        },
+        {
+          "realm": "vm/webpackJsonpVirtualMachine",
+          "moduleId": 230,
+          "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+          "startUtf16": 6822022,
+          "endUtf16": 6824558,
+          "sizeBytes": 2632,
+          "factorySha256": "21ba8aaa75687d9d98bd6232f379e0be06b1a05a34daf9a19797e36325a80b9e",
+          "requires": [
+            0,
+            9,
+            19
+          ]
+        }
+      ],
+      "exampleExternalChunk": {
+        "path": ".runtime/mindplus-full-20261207/units/138ce5a91e4dbb47b69a.js",
+        "sourcePath": "dist/chunks/0019baa0a7db94b5e331.chunk.js",
+        "sha256": "ed1efbb987fa8841ccc6a7aee7fd5ee2712c02c0cf6520388ae88fb0c8c10c5b",
+        "chunkId": 146,
+        "moduleId": 778,
+        "header": "webpackJsonpVirtualMachine",
+        "requiresCommon": 19
+      },
+      "externalSpecialsScope": "Steppermotor is the example inspected here. 954 denotes the count of specials, not a module ID. Root separately reports registrations-realms v2 binds 308/308 external chunks to the VM JSONP realm and language-rules asserts all specials sources belong to that set; this report does not independently recertify that full inventory."
+    }
+  },
+  "registration": [
+    {
+      "realm": "app/webpackJsonp",
+      "moduleId": 3029,
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 42584353,
+      "endUtf16": 42647279,
+      "sizeBytes": 63264,
+      "factorySha256": "2e311db34f2fb885f7ca6be4d44ceb956ece8575ea317022b1ab2604096b2905",
+      "requires": [
+        2,
+        26,
+        24,
+        16,
+        27,
+        82,
+        4,
+        5,
+        8,
+        7,
+        9,
+        11,
+        127,
+        229,
+        330,
+        1,
+        0,
+        28,
+        25,
+        94,
+        583,
+        32,
+        528,
+        3030,
+        1009,
+        539,
+        10,
+        17,
+        192,
+        323,
+        48,
+        324,
+        3032,
+        41,
+        1120,
+        212,
+        586,
+        39,
+        76,
+        1122,
+        245,
+        30,
+        34,
+        1123,
+        3046,
+        584,
+        544,
+        545,
+        546,
+        543,
+        83,
+        70,
+        103,
+        74,
+        186,
+        547,
+        310,
+        141,
+        217,
+        118,
+        3,
+        214,
+        38,
+        36
+      ]
+    },
+    {
+      "realm": "app/webpackJsonp",
+      "moduleId": 586,
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 20773027,
+      "endUtf16": 20878520,
+      "sizeBytes": 107593,
+      "factorySha256": "2c5468e4c94fd1f5e0bb7a242dc621512fd82316bc4fc0a9a558fd9beae798fe",
+      "requires": [
+        2,
+        27,
+        4,
+        5,
+        8,
+        7,
+        9,
+        94,
+        3036,
+        3037,
+        3038,
+        3039,
+        265,
+        585,
+        217,
+        74,
+        38
+      ]
+    }
+  ],
+  "cores": [
+    {
+      "realm": "app/webpackJsonp",
+      "moduleId": 3036,
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 42961073,
+      "endUtf16": 42967559,
+      "sizeBytes": 6504,
+      "factorySha256": "064519578cc87910dbdbc51290b6a1162eb88bf1254a603e524af1859b84c378",
+      "requires": [
+        2,
+        4,
+        5
+      ],
+      "classification": "pure-with-adapted-generator-context",
+      "extractedPath": ".runtime/mindplus-full-20261207/units/cc87e3c60e663b1a7fbf.js",
+      "extractedSha256": "84f541e982cf7a1f42b84beac2ddeaa51f4368563a0c5cd977baf7cba82e0805",
+      "extractedStartUtf16": 42961054,
+      "methods": [
+        "control_wait",
+        "control_repeat",
+        "control_if",
+        "control_if_else",
+        "control_if_else_special",
+        "control_wait_until",
+        "control_repeat_until",
+        "control_loop",
+        "getYieldCode"
+      ],
+      "contexts": [
+        "addCode",
+        "formatCodeInBraces",
+        "getBoardSeries",
+        "board"
+      ],
+      "deadImports": []
+    },
+    {
+      "realm": "app/webpackJsonp",
+      "moduleId": 3037,
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 42967580,
+      "endUtf16": 42983374,
+      "sizeBytes": 15818,
+      "factorySha256": "e59224f1cffc687888ef462f73931f778bef6af41c906d84ef9eb6c2d73a5549",
+      "requires": [
+        2,
+        4,
+        5,
+        191
+      ],
+      "classification": "pure-with-adapted-generator-context",
+      "extractedPath": ".runtime/mindplus-full-20261207/units/80cb2de1fabc5075f225.js",
+      "extractedSha256": "1b9b0761394d37ca3df6e44d91a4e0ca2f909d17c19b4bc1fffa3495dc173482",
+      "extractedStartUtf16": 42967561,
+      "methods": [
+        "operator_add",
+        "operator_subtract",
+        "operator_multiply",
+        "operator_divide",
+        "operator_random",
+        "operator_lt",
+        "operator_equals",
+        "operator_lt_equals",
+        "operator_gt",
+        "operator_gt_equals",
+        "operator_and",
+        "operator_or",
+        "operator_not",
+        "operator_join",
+        "operator_letter_of",
+        "operator_length",
+        "operator_contains",
+        "operator_textsrobotseven",
+        "operator_textsrobotsevenNew",
+        "operator_mod",
+        "operator_round",
+        "operator_mathop",
+        "operator_stringToNum",
+        "operator_numToASCII",
+        "operator_stringToASCII",
+        "operator_numToString",
+        "operator_map",
+        "operator_constrain",
+        "getOpCode",
+        "getOpParameters",
+        "getOpParameters2"
+      ],
+      "contexts": [
+        "addCode",
+        "ORDER_ADDITIVE",
+        "board",
+        "addSetupMainTop",
+        "ORDER_UNARY_POSTFIX",
+        "ORDER_RELATIONAL",
+        "ORDER_EQUALITY",
+        "ORDER_LOGICAL_AND",
+        "ORDER_LOGICAL_OR",
+        "ORDER_UNARY_PREFIX",
+        "addInclude",
+        "ORDER_MULTIPLICATIVE"
+      ],
+      "deadImports": [
+        {
+          "moduleId": 191,
+          "binding": "_util",
+          "identifierOccurrences": 1,
+          "action": "Explicit AST-checked removal of unused import required for the bounded pure closure; as-is module initialization still loads 191."
+        }
+      ]
+    },
+    {
+      "realm": "app/webpackJsonp",
+      "moduleId": 3038,
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 42983395,
+      "endUtf16": 42990903,
+      "sizeBytes": 7508,
+      "factorySha256": "98bafae3ebb7a37b4eb1d0c8b67f4a700c48f83d6a5cb3f7a2f367b8d090ab0b",
+      "requires": [
+        2,
+        4,
+        5
+      ],
+      "classification": "pure-with-adapted-generator-context",
+      "extractedPath": ".runtime/mindplus-full-20261207/units/faa51581c3d58d3bc9ad.js",
+      "extractedSha256": "426dc5d0d2c83f098d3562bc4f71963ba5333b76538360ff279e8cf9fa93a4bf",
+      "extractedStartUtf16": 42983376,
+      "methods": [
+        "data_variable",
+        "data_setvariableto",
+        "data_changevariableby",
+        "data_string",
+        "data_setStringto",
+        "data_stringStartWith",
+        "data_listcontents",
+        "data_addtolist",
+        "data_deleteoflist",
+        "data_deletealloflist",
+        "data_insertatlist",
+        "data_replaceitemoflist",
+        "data_itemoflist",
+        "data_itemnumoflist",
+        "data_lengthoflist",
+        "data_listcontainsitem",
+        "getVariableName"
+      ],
+      "contexts": [
+        "addVariable",
+        "addCode",
+        "ORDER_ATOMIC",
+        "addInclude",
+        "transTextForVar"
+      ],
+      "deadImports": []
+    },
+    {
+      "realm": "app/webpackJsonp",
+      "moduleId": 3039,
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 42990924,
+      "endUtf16": 42997118,
+      "sizeBytes": 6194,
+      "factorySha256": "ccf113eff16a4a1c7b4fb245f3986eb68da540e1489d18243edf8ea7531e5ee2",
+      "requires": [
+        2,
+        4,
+        5,
+        191
+      ],
+      "classification": "pure-with-adapted-generator-context",
+      "extractedPath": ".runtime/mindplus-full-20261207/units/4c77dde0ef65feb96780.js",
+      "extractedSha256": "99f8e671330dc54a33a2a43529a4ef1c490efbf8b0c3b845f09f896794379f57",
+      "extractedStartUtf16": 42990905,
+      "methods": [
+        "procedures_definition",
+        "procedures_call",
+        "typeJudgment",
+        "getFuncInfo",
+        "getFuncArgsTypeArray",
+        "getVariablePrefix"
+      ],
+      "contexts": [
+        "getUserCustomFunction",
+        "addUserCustomFunction",
+        "currentHeader",
+        "addCode",
+        "transTextForVar"
+      ],
+      "deadImports": [
+        {
+          "moduleId": 191,
+          "binding": "_util",
+          "identifierOccurrences": 1,
+          "action": "Explicit AST-checked removal of unused import required for the bounded pure closure; as-is module initialization still loads 191."
+        }
+      ]
+    }
+  ],
+  "helpers": [
+    {
+      "realm": "app/webpackJsonp",
+      "moduleId": 2,
+      "sourcePath": "dist/lib.min.js",
+      "startUtf16": 18539,
+      "endUtf16": 18791,
+      "sizeBytes": 252,
+      "factorySha256": "eaba0ecaf56fce782b7181f1c73323b4bdf3c0ac43cb1d8d3bcb1a6e6bef6b80",
+      "requires": [],
+      "classification": "pure"
+    },
+    {
+      "realm": "app/webpackJsonp",
+      "moduleId": 4,
+      "sourcePath": "dist/lib.min.js",
+      "startUtf16": 20208,
+      "endUtf16": 20475,
+      "sizeBytes": 267,
+      "factorySha256": "781412c3127c428154e688b76f996685f3888f818653aa93fcf3d7b9d932e2b0",
+      "requires": [],
+      "classification": "pure"
+    },
+    {
+      "realm": "app/webpackJsonp",
+      "moduleId": 5,
+      "sourcePath": "dist/lib.min.js",
+      "startUtf16": 20493,
+      "endUtf16": 21130,
+      "sizeBytes": 637,
+      "factorySha256": "c175646daed617ed75575c0e164b755b331df30a5abd930674a60d18f780eb3d",
+      "requires": [
+        612
+      ],
+      "classification": "pure"
+    },
+    {
+      "realm": "app/webpackJsonp",
+      "moduleId": 612,
+      "sourcePath": "dist/lib.min.js",
+      "startUtf16": 6798056,
+      "endUtf16": 6798431,
+      "sizeBytes": 375,
+      "factorySha256": "1fd79bf8ac446b9737141205976ee11d8f1a3c05099448a67842478506070675",
+      "requires": [
+        27,
+        1231
+      ],
+      "classification": "pure"
+    },
+    {
+      "realm": "app/webpackJsonp",
+      "moduleId": 27,
+      "sourcePath": "dist/lib.min.js",
+      "startUtf16": 372775,
+      "endUtf16": 373347,
+      "sizeBytes": 572,
+      "factorySha256": "c874379f3d93062d537025883f4aa8ac90a835de2b51b9f19864599f7ceb673a",
+      "requires": [],
+      "classification": "pure"
+    },
+    {
+      "realm": "app/webpackJsonp",
+      "moduleId": 1231,
+      "sourcePath": "dist/lib.min.js",
+      "startUtf16": 10439607,
+      "endUtf16": 10440161,
+      "sizeBytes": 554,
+      "factorySha256": "083c1fedf36dae6ed51740e82e919aa69b5f87e3c1ba0eecc24467f48fdbdaa7",
+      "requires": [
+        27
+      ],
+      "classification": "pure"
+    }
+  ],
+  "boundedClosure": {
+    "status": "Static module dependency identity established after explicit dead-import removal; runtime equivalence not executed or certified",
+    "coreModules": [
+      3036,
+      3037,
+      3038,
+      3039
+    ],
+    "helperModules": [
+      2,
+      4,
+      5,
+      612,
+      27,
+      1231
+    ],
+    "removedUnusedModule": 191,
+    "context": {
+      "realm": "app/webpackJsonp",
+      "moduleId": 586,
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 20773027,
+      "endUtf16": 20878520,
+      "sizeBytes": 107593,
+      "factorySha256": "2c5468e4c94fd1f5e0bb7a242dc621512fd82316bc4fc0a9a558fd9beae798fe",
+      "requires": [
+        2,
+        27,
+        4,
+        5,
+        8,
+        7,
+        9,
+        94,
+        3036,
+        3037,
+        3038,
+        3039,
+        265,
+        585,
+        217,
+        74,
+        38
+      ],
+      "classification": "adapted",
+      "policy": "Extract reviewed pure context helpers, or implement equivalent deterministic context. Do not load all 586/94/74 and do not eval user thirdex.",
+      "requiredMethods": [
+        "getParameter",
+        "argumentParsing",
+        "valueToCode",
+        "addCode",
+        "addInclude",
+        "addSetupMainTop",
+        "addVariable",
+        "getUserCustomFunction",
+        "addUserCustomFunction",
+        "transTextForVar",
+        "getBoardSeries",
+        "formatCodeInBraces"
+      ],
+      "requiredState": [
+        "board",
+        "currentHeader",
+        "variableList",
+        "ORDER_*"
+      ],
+      "inputShape": [
+        "code",
+        "parType",
+        "codeType",
+        "checkType"
+      ],
+      "blockSurface": [
+        "type",
+        "inputList[].name/fieldRow",
+        "getInputTargetBlock",
+        "getFieldValue",
+        "getField(...).text_",
+        "getNextBlock",
+        "outputConnection.dfCheck_",
+        "category_",
+        "procCode_",
+        "displayNames_"
+      ],
+      "caution": "A JSON-to-block adapter must reproduce field text, typed variables, shadow defaults, procedure mutation and ordering; inert/no-op host methods are not semantic compatibility."
+    },
+    "native": {
+      "classification": "native",
+      "boundary": "Generated C++ compile/runtime only; outside pure JS module closure",
+      "dependencies": [
+        "Arduino core and per-board profile",
+        "SimpleList.h for list blocks",
+        "DFString.h for some string blocks",
+        "dfrobotRandomSeed for affected random setup paths",
+        "yield() for selected board series"
+      ],
+      "status": "Header/function requirements observed in source; installed-library completeness and hardware behavior not verified here"
+    }
+  },
+  "licensing": "MindPlus package identity license BSD-3-Clause was confirmed by root; preserve package notices and evaluate third-party/helper notices individually. This is not a blanket license finding for all bundled dependencies."
+}

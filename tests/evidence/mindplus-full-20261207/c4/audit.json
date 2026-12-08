@@ -1,0 +1,117 @@
+{
+  "result": "PASS bounded source inventory audit",
+  "registrations": 167,
+  "methods": 1463,
+  "instance": 1421,
+  "static": 42,
+  "sourceRangesVerified": 4389,
+  "classGroups": {
+    "module-or-constructor-review": 31,
+    "pure-body-extraction-candidate": 130,
+    "unresolved-free-binding": 4,
+    "no-emitting-instance-body": 1,
+    "no-method-class": 1
+  },
+  "methodGroups": {
+    "module-binding-review": 217,
+    "pure-body-with-explicit-context": 1235,
+    "unresolved-free-binding": 10,
+    "non-deterministic-generator": 1
+  },
+  "gaps": [
+    {
+      "id": "dfr0027",
+      "methods": 1,
+      "empty": 0,
+      "noEmission": 0,
+      "context": [
+        "addEvent",
+        "addInclude",
+        "addObject",
+        "addSetup"
+      ]
+    },
+    {
+      "id": "sen0628",
+      "methods": 5,
+      "empty": 2,
+      "noEmission": 5,
+      "context": []
+    },
+    {
+      "id": "dfr1181",
+      "methods": 0,
+      "empty": 0,
+      "noEmission": 0,
+      "context": []
+    },
+    {
+      "id": "bluetooth",
+      "methods": 8,
+      "empty": 0,
+      "noEmission": 0,
+      "context": [
+        "addEventCallBackFunction",
+        "addInclude",
+        "addSetup",
+        "addSetupIncludeComment"
+      ]
+    }
+  ],
+  "unboundReferences": [
+    {
+      "id": "microbit",
+      "method": "microbit_wirelessReceiveData",
+      "name": "name"
+    },
+    {
+      "id": "esp32",
+      "method": "esp32_wirelessReceiveData",
+      "name": "name"
+    },
+    {
+      "id": "radio",
+      "method": "radio_receivingEven",
+      "name": "name"
+    },
+    {
+      "id": "bluetooth",
+      "method": "whenConnectSuccess",
+      "name": "threadName"
+    },
+    {
+      "id": "bluetooth",
+      "method": "whenDisconnect",
+      "name": "threadName"
+    },
+    {
+      "id": "bluetooth",
+      "method": "whenReceivedKey",
+      "name": "threadName"
+    },
+    {
+      "id": "bluetooth",
+      "method": "whenReceivedDataAndMeet",
+      "name": "threadName"
+    },
+    {
+      "id": "bluetooth",
+      "method": "sendStrWithKey",
+      "name": "threadName"
+    },
+    {
+      "id": "bluetooth",
+      "method": "sendNumberWithKey",
+      "name": "threadName"
+    },
+    {
+      "id": "bluetooth",
+      "method": "openService",
+      "name": "threadName"
+    }
+  ],
+  "directBindings": 48,
+  "boundary": "Actual registry key coverage and source span SHA/partition audit only, not selected-export transitive closure/ABI/compiler/runtime certification",
+  "independentDefaultExportClassBindings": 167,
+  "independentDescriptorStaticSlots": 1463
+}

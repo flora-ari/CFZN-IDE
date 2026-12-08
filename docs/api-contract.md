@@ -1,5 +1,227 @@
 # CFZN-IDE API contract v0.1
 
+## 2026-12-08 10:32：备份后部署已完成（最新状态）
+
+两个 GitHub `v0.1.5` 分支已备份并核远端全部 blobs。IDE 已部署 `20261208T022549Z-653a6b31`，安装 exit0/API9113；29 项公网逐字节 SHA/鉴权检查通过，health 为 maker/minio。发布包 SHA `bbc764c004c0836c0d5bb368d81e4eed165b34a1adcb4813fc951f0f71df2f1f`。证据 `docs/evidence/mindplus-web-release-20261208.json`，GitHub 证据 `docs/evidence/github-v015-backups-20261208.json`。
+
+最终真实 GUI 已核 editor-2jm6Tt1-：原 chooser 导入、200/131 参数显示、真实滑块改201、自动代码同步、导出重开保持；用户气体原件 .mp 导入并生成 Serial9600/analogRead36>=0。实际两份 GUI 导出经 API 与两 store 精确保存/防降级通过。新目录及封面/固定代码资源已发布；四个受审 factory 已接入不等于全部523模块运行兼容，实时 SerialFacade 尚未接线，未新增 Python 编辑器。原 VM/Blockly 全 GUI 字节保持，未执行真实 SDK/CLI/串口/烧录。Link 官网下载已为轻量0.1.9，用户本机0.1.5安装未替换。所有本轮自建页面/QA监听已关闭，原分支 idle；以下未上线、待 R3、暂停或旧重宿主记录均为历史，不构成新派工。
+
+# 2026-12-08 当前发布接续
+
+用户指定先备份再部署。两个 GitHub `v0.1.5` 基线备份已逐文件及远端核验完成；现按 `docs/design/mindplus-web-c1-hardware-integration-contract-20261208.md` 批准受审包成员的 canonical.packageIds 表示、临时根投影与内部 HardwareSource.webProgram/既有硬件策略接线。无 HTTP/C1 schema 扩展，不放宽物理路径，不伪造 legacy Profile/buildId，不改原 VM/Blockly/UI。原部署仍在线，主控完成最终检查后统一切换；下方历史暂停/重宿主合同不覆盖这一范围。
+
+## 用户恢复任务（2026-12-07，当前有效）
+
+原网页实际 factory 的外部投影／原生实例 proxy 接缝／精确包与文档绑定已批准按 `docs/design/mindplus-web-projection-v1-contract-20261207.md` 实施；原 VM／Blockly 字节和 UI 保持。全量 SDK／库资源由 IDE 固定来源按需持久供应，依据 `docs/design/mindplus-web-runtime-supply-v1-contract-20261207.md`，不预下载所有 SDK。浏览器对轻量 Link 的 transport／文件分块／当前实例对账按 `docs/design/mindplus-link-browser-client-v1-contract-20261207.md` 实施；禁止丢响应重放和断线伪成功。它们均不恢复历史重引擎／Python 方向。
+
+原网页包通用loader/receiver/当前网页collector与受控四样本框架批准按 `docs/design/mindplus-web-package-v1-contract-20261207.md` 实施；全464包功能继续逐项闭合，保留原VM与已有冻结组件，不能用框架完成代替全量兼容。
+
+新增网页真实空上传格式与当前导入迁移1.2按 `docs/design/mindplus-web-import-v1.2-contract-20261207.md` 实施；旧1.0/1.1及其源码身份保留，根维护历史recipe验证，禁止覆盖旧定义集来迎合新源码。
+
+原版轻量 Link 三组桥接现已批准产品实施，精确 wire/数值、.15来源隔离及新最小native重建以 `docs/design/mindplus-link-bridge-v1-contract-20261207.md` 和其固定spec为准；不恢复下方历史重引擎契约。
+
+网页目录固定 reader 与纯 selector 已批准按 `docs/design/mindplus-web-selector-v1-contract-20261207.md` 实施；实际 UI 注册／原包执行及保存绑定仍须精确 ABI 契约，不开放占位实现。
+
+用户在记录暂停后再次明确“继续任务”。恢复本轮网页兼容、无模式弹窗导入、静态资源供应及原版轻量桥接的已定范围；下方暂停条款保留为历史。按 `docs/mindplus-web-task-state-20261207.md` 接续，先验已冻结单 INO 修复、完成导入候选及资源包，再审定轻量桥接精确协议和全量包 ABI。旧 EngineHost/B2/Python 宿主不恢复，各聊天模型档位保持用户当前设置。
+
+## 用户决定：记录并暂停（2026-12-07，覆盖下方实施安排）
+
+用户明确要求记录当前任务后暂停，等待其再次叫开始。当前所有网页开发、资源供应、轻量 Link 桥接、测试、构建和部署派工停止；迟到的源码冻结或分支完成不构成接续授权。保留全部工作与证据，不回退、不删除、不覆盖用户服务。恢复入口及准确进度见 `docs/mindplus-web-task-state-20261207.md`；仅用户明确恢复后继续下方契约。
+
+## 网页接续：正常编译与原版轻量桥接（2026-12-07，当前决定）
+
+静态目录与资源供应批准以 `docs/design/mindplus-web-resources-v1-contract-20261207.md` 为准；全部版本保全，固定源码对象与可执行能力分开，原 UI/VM 保持。后端实施固定资源包，主控唯一生成 public/dist 与发布。
+
+用户已批准补齐原 Mind+ Link 已有的轻量文件／下载／进程桥接，IDE 负责包目录、依赖、工具链计划、生成与编译参数。该许可不恢复下方历史 EngineHost/B2/deploy/Python 宿主，也不嵌入 SDK。精确新增桥接协议待主控核原网页调用与 Native 设计后另行冻结；不得用原 .15 五 Profile DTO 冒充通用进程协议。
+
+立即批准 `docs/design/mindplus-link015-compile-frontend-20261207.md` 两文件修复：完整 Mind+ 生成结果若确为单个 sketch.ino、仅空依赖或已核 Arduino core，走现 .15 `/builds → /jobs → /uploads`；不请求 `/engine/*`。完整生成来源、当前文档／页／revision／定义／依赖、实际 code UTF8 SHA、板／Profile／Link 实例进入内部不可变票据，提交前和上传前重核；只接受服务真实成功 buildId/sourceHash。多文件或未映射依赖在准备／关闭串口／POST 前明确拒绝，不截取 entry，不捏造库名或丢文件。取消、POST 结果未知、串口释放确认和恢复沿设计保留；不更改 HTTP DTO、UI、原 VM／Blockly。
+
+用户最新要求项目文件导入不先选择上传模式，准确实现以 `docs/design/mindplus-web-import-v1-contract-20261207.md` 为准并批准实施：按文件元数据与当前真实编辑器模式校验，直接载入对应页，不新增 mode prompt 或自动硬件操作。完整 OB/SB3/C1 旧路径、全部 raw 页／媒体保全、失败原稿保持继续有效，不能把“不选模式”实现为丢页或强制全部上传。
+
+## 当前用户决定：参考网页端恢复 IDE 开发（2026-12-07）
+
+最新请求覆盖下方暂停记录：调查并复用 Mind+ upload/realtime 网页实际功能、全部主控／模块目录和资源部署机制，保持本站现有 UI、原 VM／Blockly 不改。Link 不加入桌面编译引擎或 Python 宿主，不新增 Python 编辑器。工具链资源由 IDE 组织，执行位置按实际调用证据确认；既有 Link 能力不足时先明确缺口和最小方案，不回填已暂停的 B2/EngineHost 契约。新网页契约由主控在真实网页证据和两侧设计后冻结；历史批准不自动生效。保留用户现有分支模型／effort。
+
+## 当前用户决定：本地回退并暂停（2026-12-07）
+
+当前活动源恢复到已发布 C3／线上 `20261207T081610Z-653a6b31` 对应基线，记录见 `.runtime/local-rollback-current.json`。用户要求完成本地恢复后暂停；下方所有新增引擎／B2／部署的批准仅保留为历史，不再授权继续实施或合并。后续方向仅为 IDE 网页 Mind+ 项目导入，不扩展 CCraft Link 职责，不添加 Python 代码编辑器。CCraft Link 按 `D:/Mind+ Link` 原版现有能力维护，用户现有 0.1.5 保持。恢复工作须由用户明确发起。
+
+## 原 Mind+ B2 烧录适配（2026-12-07，批准实施）
+
+独立部署 API、同源成果授权、固定 Uno/FireBeetle-E 原配方、三 realm 全局所有权及恢复、假端口验收以 `docs/design/engine-host-b2-deploy-contract-20261207.md` 为准。B2 成果不交旧 uploads；本轮软件实施不授权操作用户实体串口或覆盖固件。.17 正式包保持，候选由主控统一验收发布。
+
+## 原 Mind+ C++ 宿主 B2（2026-12-07，批准实施）
+
+正式决定见 `docs/design/engine-host-b2-contract-20261207.md` 与 `engine-host-b2-dependencies-contract-20261207.md`，在其独立engine/v2实现原SDK、真实profile/缓存ABI、资源计划和持久BuildRecord；v1两runtime及旧上传契约继续保持。官方库目录与显式按需准备、基板/库状态独立；先完成原Uno受控资源/管线及真实产物，再原builder分支和原FireBeetle，全部实际可达目标继续推进。新runtime存在不等于部署可用，legacyBuildId为null；本轮不自动操作用户硬件或替换安装。
+
+## Typed C++ 程序与前端接入（2026-12-07，批准实施）
+
+纯ProgramIR和完整程序生成以 `docs/design/mindplus-cpp-program-contract-20261207.md` 为准，前端来源/可编辑块/类型事务、快照和EngineHost票据以 `docs/design/mindplus-cpp-program-frontend-contract-20261207.md` 为准。旧C1完整文档继续可读；新语义身份单独固定，不用预览改写原迁移来源。新API仍沿下述EngineHost v1，没有另增硬件HTTP路由。全部板型/模块及Python、MicroPython持续后续实现，不以首批来源或纯组件验收结束全量任务。
+
+## 本机 EngineHost v1 契约（2026-12-07，批准实施）
+
+本机新增独立命名空间、工作包、状态与数值规范冻结于 `docs/design/engine-host-v1-contract-20261207.md`，旧硬件 HTTP DTO/五Profile与上传语义保持。首批为现ArduinoCLI多文件构建及固定Python3.8.5桌面宿主；新GET capabilities以404识别旧版本。生成engine身份只记录来源，工具/runtime/profile/catalog依赖身份才控制宿主资源；UTF8逻辑文件名保留，内容实体用SHA路径。作业共用原所有权，持久对账/日志与进程树取消确认，真实buildId沿原上传校验。
+
+此为实现许可，尚不代表新Link已发布、Python资源已可用或全量主板完成。生产资源必须固定实际manifest/来源/许可与完整SHA后发布；导入/切页/保存不触发准备、执行或物理操作。原Mind+ builder、MicroPython及各板固件协议继续后续实现，不能用首批两runtime结项全量任务。
+
+## Mind+ 完整文档 C1 契约（2026-12-07，已冻结实施）
+
+完整 schema、关系约束、限额及事务规范以 `docs/design/mindplus-document-v1-contract-20261207.md` A1–A6 为准。新增 `cfzn/mindplus/document.json` 保存完整来源、全部原页和可编辑页快照；当前根 project.json/editor.json 仅为活动页投影。普通 OB/SB3 不自动包装，已有完整文档不得被无 sidecar 的旧客户端覆盖。项目 DTO、MIME、路由及 If-Match 保持，服务端同一提交锁内核完整文件与来源关系，拒绝降级。前端所有保存、导出、恢复及切页以完整文档为单位，取消/失败保持原稿；本节覆盖旧的“只导入所选页”规则。
+
+本批不授权未知页执行、自动连接/编译/固件操作，不改变 new-only 硬件保留范围；尚未支持的页保全为 raw-only。C1已独立验收并发布为 `20261207T051911Z-653a6b31`，证据 `docs/evidence/mindplus-c1-release-20261207.json`。全量积木和 typed/C++/Python/MicroPython 执行继续实施；本机执行接口按本文件顶部另行冻结的 EngineHost v1 契约，不与文档保存能力混同。
+
+## Mind+ 全量补齐：登记与首批 C0 契约（2026-12-07）
+
+用户要求全部积木、模块及文件引擎兼容。完整目标保留在 `docs/mindplus-full-compatibility.md` 与 `docs/design/mindplus-full-capabilities-20261207.json`，各条按原件身份、命名空间、模式/语言/板型、实现、显示、生成、运行和往返分别记录；首批交付不代表全部完成。既有 VM 源/工厂禁令继续适用，新增能力通过可信外部组件与原接口承载。
+
+首批 C0 允许实施：
+
+- 依据原 Mind+ 1.8.1 module346 的精确 Scratch映射和实际原生注册，补齐 music、pen、videoSensing、translate、text2speech 的40条旧点号候选（含菜单），逐项核字段、输入、shadow、monitor和mutation；使用本站既有原生扩展执行。未有实证的Makey点号、Lego硬件、2.x任意扩展版本不得泛化。标准SB3/OB原字节路径保持。
+- 固定精确表可同时接受该表已核的 canonical underscore 形式；缺失扩展声明仅据具体已核块补确定依赖。只在相应真实模式有效，不能给C++生成器放行舞台调用。未知参数、菜单值、mutation和无实现项在替换前保持原稿并说明。
+- 已有真实 primitive/hats/Blockly 的 `event_whentouchingobject` 和所需menu可在参数/触发验证后复用。motion滚动/looks拉伸目前原生primitive明确no-op，仍在全量待实现清单，不能只放行导入。
+- 同批补原C++ `operator_lt_equals` 到可信兼容块，复用已核getOpParameters规则、保留空文本编辑状态、优先级与每输入单次求值；保留旧>=/CFZN/FireBeetle回归。实时比较不套C++转换规则。
+- 本批HTTP/Link/API不变，不抢先引入尚未冻结的完整引擎sidecar。多页保全、typed符号/完整生成器、Python/MicroPython执行、全部主板与其他模块继续登记并后续实施，不能删出范围。
+
+前端负责固定目录/映射、必要兼容模块和实际GUI验证；测试独立核原包映射/字段/图形和各模式的实际行为。来源与原件SHA保留；网络翻译/TTS、音频/摄像头的错误和权限另列边界，不自动开启物理设备。主控唯一构建/部署。完整文档sidecar、C++ bundle和本机运行时契约随后独立冻结，不与本批混改。
+
+## Mind+ 传感器工程兼容补充（2026-12-07，已发布冻结）
+
+本轮仅扩展已审阅的 Mind+ 文件兼容：真实 `模拟气体传感器.mp`（SHA d1d76d65…c4e0993）及 `cfzn-insensor-thirdex-V0.0.1.mpext`（SHA302dc94a…c53735）。使用本站固定可信 `mindplusCompat` 模块承载传感器菜单/引脚与比较运算；不执行项目归档中的 TS/JS，不修改 VM 源或工厂。
+
+- 旧 `fireBeetleEsp32E` 精确身份及其 functions/set_serial/serial_send 按已核源参数映射到既有 FireBeetle 实现；保留引脚、9600、Wrap/No-Wrap 与原连接关系。
+- 已审阅 CFZN INSensor 0.0.1 的 GetSensorList 保留 Sensor 菜单及 IO→PIN。生成 analogRead(PIN)，不隐式添加其他传感器库或数值换算。只接受与已审阅定义一致的嵌入资源及有效参数，未知扩展仍在替换前拒绝。未被调用的原压缩库不执行也不作为此 reporter 的编译依赖。
+- `operator_gt_equals` 保留两输入、单次求值及空输入编辑状态；原 Mind+ C++ 生成器已核定 text 空值生成0。本例界面保持空白、代码为 `analogRead(36) >= 0`。不展开为会重复读取 ADC 的 `>` 或 `=`。
+- `mindplusCompat` 使用现有外部模块加载/登记/保存/重开/移除流程，声明上传模式、对应主板与模拟输入菜单。模块可标记 `sourceOnly`，表示完整 Arduino 源码已由网页生成、无 native 库资产。硬件 source 收集只把既有需要本机资源的模块 ID 送入现有 moduleIds；此兼容模块不扩展 Link/API 白名单或 HTTP DTO。
+- 导入/保存重开/案例路径均验证模块真实存在；游客不依赖私有自定义模块 API；普通项目与新建专用保留域、上传唯一启动头/实时无启动头等既有行为保持。未知/取消/失败保持原稿。
+
+独立测试以用户原归档和包内容为依据，真实 GUI 生成器验证 analogRead(36)、串口9600及换行、比较单次求值、阈值原状态和保存重开；不烧录实体。
+
+最终认证包 `20261207T033354Z-653a6b31` 已部署，安装退出0/API9113。35项相关回归、4项真实兼容、1项App定向、独立原VM往返与真实GUI C++文本断言通过；同一最终包的实际App访客导入→原GUI→OB导出再导入通过，12原ID/连接、两个MQ2/PIN36、空阈值、兼容模块及手动稿保持，0页面异常/实体串口/编译上传。GUI首轮内联text测试夹具误读保留，修正夹具后通过，产品冻结13文件未变。原GUI整个字节、9保护文件和API63文件与旧包相同。公网App/editor/converter/CSS/四兼容资源/loader/manifest完整字节一致，页面no-cache、health正常、223案例目录不变。发布证据 `docs/evidence/mindplus-sensor-release-20261207.json`；独立报告 `tests/MINDPLUS-SENSOR-20261207-REPORT.md`。这验证了本轮列出的旧主板/自有扩展/运算兼容，不宣称任意Mind+扩展可直接运行。
+
+## Mind+ 项目文件导入（2026-12-07，主控冻结）
+
+导入按钮统一接受 `.ob`、`.sb3`、Mind+ 1.x `.mp` 和 Mind+ 2.x `.mpcode`；旧 Mind+ `.sb3` 以归档内容识别，不以改名代替转换。普通 OpenBlock／标准 Scratch 归档沿用原路径。Mind+ 在前端导入事务之前解析并转换为现有标准归档，跨 iframe 和服务端存储接口不新增字段，不修改 VM 源码或产物模块。
+
+旧版 `page0/page1/page2/pageIndex` 容器与新版 `project.json + config.json/appInfo` 分别识别。多页面文件让用户明确选择要导入的模式，说明只导入所选页，默认当前页；取消不替换原项目。实时舞台与已支持主板的 C++ 模式按实际块定义显式转换，保留积木 ID／连接、变量和列表作用域、广播、过程参数与素材引用。板型、opcode、输入和字段不能仅按名称相似猜测。未知扩展／积木或尚无对应运行环境的 Python／MicroPython 模式在替换前明确说明，不能删除代码后报成功，不执行归档中的第三方 JavaScript。
+
+转换前后沿用 128 MiB 压缩、256 MiB 展开与 5 MiB 项目 JSON 限制；媒体引用必须在归档内完整存在。确认替换、失败回滚、手动稿和云关联只在现有加载成功后提交；导入不启用 new-only 保留域，也不自动添加 Arduino 启动头。不操作实体串口、复位或烧录。使用真实两代文件核对格式、兼容样本导入／导出与原 VM 保持；合成边界夹具须明确标注。
+
+当前实现的硬件映射限定为旧 Uno `arduino`、2.x `dev-DFRobot-arduinoUno@0.0.3`、`dev-DFRobot-Esp32@0.0.3`、`dev-DFRobot-firebeetleEsp32E@0.0.3/0.0.7` 的已核基础开始、静态引脚 IO 和 Serial0；不把旧掌控板 `esp32` 冒充通用 ESP32。条件分支转换、变量／列表／广播／过程和实时字符串读写沿用可等价的原结构，保留隐式 pinMode／9600 串口初始化。未支持的第三方扩展、Python／MicroPython、动态引脚、FireBeetle 10 位 PWM、Uno 串口读取与上传积木实际引用的字符串变量明确拒绝。默认未引用的字符串声明保留，不因其存在一概拒绝新版默认项目。
+
+验证边界：原始社区 UnoBlink `.mp` 已通过原 VM 归档往返，以及认证包 App 访客模式的真实导入按钮／选页／原 GUI 代码生成；取消与拒绝保留完整原稿。官方 `.mpcode` 原件用于格式和不支持路径，支持映射正例另有明确标注的 descriptor fixture，不宣称全部 Mind+ 项目、全部扩展或硬件运行均兼容。后端格式与语义证据见 `docs/design/mindplus-import-backend-20261207.md`，独立报告见 `tests/MINDPLUS-IMPORT-20261207-REPORT.md`。
+
+## 代码 1—10 案例按实际积木筛选（2026-12-05）
+
+用户已明确：保留实际含积木代码的项目，每个有效项目独立一张卡片；不按答案文件名代替内容检查。本批本地 192 个 SB3 检查所有舞台、角色的非 shadow 积木，117 个含代码、75 个空白；117 个项目分别成为单变体卡片，点击默认打开该项目，不显示版本选择或当前版本说明。习题目录内四个有代码的项目分别展示，不因原目录分组而丢弃。归档原字节不变。
+
+使用现有版本化案例目录与资源接口，不新增 API 字段。仅重新组织该书籍批次的目录条目，其他来源案例、中文简介、分类、来源作者与资源摘要不变；沿用原卡片尺寸、图片缩放和对齐。发布新目录前核对逐项目 SHA 和代码存在性，旧内容对象保留，不修改 VM 或上传/串口行为。
+
+## 编程模式顶栏移除编译烧录入口（2026-12-05，用户明确调整）
+
+编程模式顶栏仅保留两种模式按钮，不再追加“编译 / 烧录设置”。上传工作区的“设置 / 编译”和“上传到设备”继续沿用。此显示要求覆盖此前为编程模式增加设置入口的决定，编译/上传实际校验、新建保留硬件与上传1/实时0启动头规则不改变。
+
+## 仅新建项目保留硬件（2026-12-05，用户本轮明确范围）
+
+本节优先于下方待确认的全局方案：本轮只修复错误清单第 1 项，不改变普通打开、导入、案例、超时等其余场景的既有语义。两条新建路径（顶栏桥接 NEW_PROJECT、原生默认项目加载）保持当前所选主板、Profile、明确串口、options 和仍有效的同一会话；不以关闭重开/自动重连冒充保持，不修改 VM 源或产物工厂。
+
+上传模式真正新建仍使用空白默认项目并恰一个 event_whenarduinobegin 启动头；实时模式新建不添加该头。只保留硬件上下文，不继承旧项目的积木、模块、变量、手动代码或云项目关联。当前没有选择时，新建不得自动替用户选板/选端口。仅选择但未连接的端口仍保持未连接。
+
+保留机制必须由新建事务显式启用，普通 deserialize/load 不自动覆盖归档主板或改变 dirty 规则；新建失败时必要的原稿回滚也在该事务范围内保护设备/串口，完成或失败均恢复临时适配。既有模式和编译上传前置守卫继续有效。其他测试场景清单保留，待用户反馈后再定方向。
+
+## 当前网页会话的全局硬件选择（2026-12-05，方案待用户测试后确认）
+
+本节覆盖旧的“新建项目清空选板”语义。主板、Profile、明确串口选择及串口 options 属于当前网页会话的硬件上下文，不随新建项目、模式切换或项目替换自动清空，直到用户主动更换/取消选择或退出网页。新建上传项目仍使用空白默认作品和唯一 Arduino 启动头，不带旧项目的积木、模块、变量或手动源码；保留硬件选择必须反映到真实 VM/工具箱/代码生成和串口状态，不仅修改顶栏文字。
+
+已有有效连接在新建/兼容项目替换时保持同一个会话和端口，不通过自动关闭重开制造“保留”；原本仅选择但未连接的端口不能自动连接，拔出/实例变化等真实失效也不能假装仍已连接。明确 OS 端口来自既有权威选择，不从 USB 芯片/VID/PID 推断。用户主动断开连接不等于删除端口偏好；实际使用时继续执行原有效性和所有权检查。
+
+会话已有主板选择时，普通打开/导入/案例不能以归档中的另一主板或空板覆盖该选择。兼容项目采用会话主板；不兼容项目应在破坏原项目/会话前明确失败，保留原状，不删积木、不静默换板。首次没有选择时可沿用项目声明的已支持主板，空白首次启动仍无自动选板。失败回滚保留原项目与硬件上下文，项目数据与硬件选择不能相互误覆盖。
+
+普通已有归档被全局板绑定改变了保存数据时，加载成功标记 dirty；真正新建绑定当前板属于空白新项目的初始状态，不继承旧 revision。手动源码原样保留，不因无法静态证明跨板 C++ 兼容而一概拒绝；能确认的积木、模块、引脚按规则预检，用户后续显式编译获得真实诊断，不自动编译或上传。
+
+仅通过 apps/web 外部适配及既有接口实现，禁止修改 VM 源码或打包产物中的 VM 工厂，不改 Link/API。新增/模式交互的缺项提示和上传前置条件继续使用前节规则；项目恢复不套交互按钮守卫。主控统一认证构建部署，验证仅模拟/隔离，不自动操作物理串口或烧录。
+
+## 模式切换与编译上传前置条件（2026-12-04，主控冻结）
+
+用户交互从编程模式进入上传模式时，必须已经选择主板和明确串口；缺主板提示“主板未选择”，缺串口提示“串口未选择”，两者均缺时同时说明，弹窗后留在当前模式。校验采用当前真实选择，不能猜 USB 芯片/VID/PID；已选端口无需为了切换模式强制打开。切回编程再进入上传不得清空主控、Profile、明确端口、仍有效的串口会话或手动代码；不重新载入默认项目，不增加启动积木。新建项目仍沿用独立的新建语义，普通加载/导入已有 upload 项目不套此交互守卫。
+
+编译检查只要求已选主板，不要求串口；编译并上传还要求已明确选择 OS 端口。对应按钮在缺少选择时仍可点击并给出弹窗，不提交 build/upload 作业。正在执行作业、串口事务等既有互斥条件仍遵守。设置入口缺主板时应给出同一提示，不以静默 catch 或只有 disabled/title 代替反馈。
+
+本轮仅修改外部网页适配和必要非 VM GUI hook，不修改 VM 源码/产物工厂、Link HTTP 契约或安装包。加载和模式变化需遵守真实结果，不能只更新 UI 声称连接/切换成功。
+
+## MinIO 案例库与 Explore（2026-12-03，主控冻结）
+
+本节为本轮最新契约，替代下文清空教程页后的临时空目录状态。顶栏“案例”及“选择一个案例”页面沿用原生 Library/Modal，旧 29 教程、旧分类和教程专用资源仍清理；案例目录从新增公共只读接口加载。分类依用户指定 GitCode README（仓库提交 `63ac4b13304237e38b6fd2579618c896f4944ee1`），固定顺序为 `math` 数学、`language` 语文、`science` 科学、`music` 音乐、`games` 游戏、`animation` 动画；不新增分类编辑器。
+
+用户随后明确将单个用户项目上限提升至 **128 MiB（134217728 B）**，并保留已采集的 81.7 MB 大案例。普通/游客导入、桥接加载/导出、账号项目保存和案例验证/下载统一该单包限制；ZIP 展开上限同步为 256 MiB，project.json 仍为 5 MiB。总容量配额、项目数量、所有权及游客不存云规则保持现有配置。主控部署时设置 `IDE_PROJECT_MAX_BYTES=134217728`，Nginx 接收上限为 `129m`，为 multipart 包装保留 1 MiB 余量，实际文件仍由 API 限定为 128 MiB。
+
+本地资料一最末级文件夹一卡片，共 86 卡、192 文件版本。普通/答案双文件分别为 `normal`/`answer`，默认普通版；习题目录保留四个文件版本，按自然序首项默认。项目封面从默认项目自身图片提取，纯白舞台可取可见角色当前造型，必要时离线转 PNG。上层章节不是项目。外部包含指定 Scratch `660581702`、`159330855`，GitHub `slicer69/scratch-projects` 的五个项目，以及采集时 Explore 实际 31 项与热门搜索去重补足 100 项（用户明确确认）。同 Scratch ID 合并来源归属，保留作者、来源 URL 与已核实许可；不把热门补充伪标为原 Explore。采集时固定清单，访客请求不实时抓取外站。
+
+### 公开接口
+
+- `GET /api/v1/cases` → `CaseCatalog`，目录与分类一次读取。
+- `GET /api/v1/cases/:id/cover?v=<version>` → 项目实际封面，PNG/JPEG/WebP。
+- `GET /api/v1/cases/:id/variants/:variantId/project?v=<version>` → 所选版本完整项目归档。
+- 用户追加要求的 `GET /api/v1/explore/projects?limit=24&offset=0&category=games&v=<version>` → 从同一已发布索引中筛选 Scratch 来源带 `explore` 或 `popular` collection 的项目。`limit` 默认 24、范围 1–100，`offset` 默认 0；category、v 可省略。返回 `{schemaVersion:1,version,total,limit,offset,nextOffset:number|null,items:CaseItem[]}`，按导入清单顺序分页。不是外站 URL 代理，不增加新 Explore 页面。
+
+```ts
+interface CaseSource {
+  kind: 'local'|'scratch'|'github'; title: string; url: string|null;
+  sourceId?: string; collections?: ('specified'|'explore'|'popular')[];
+  authors: {name:string;url:string|null}[];
+  license: {name:string|null;url:string|null;notice:string|null};
+}
+interface CaseArchive {
+  url:string; format:'sb3'|'ob';
+  contentType:'application/octet-stream'|'application/x.openblock.ob';
+  sizeBytes:number; sha256:string;
+}
+interface CaseVariant {
+  id:string; label:string; fileName:string;
+  availability:'ready'|'unavailable'; unavailableReason?:string;
+  archive:CaseArchive|null;
+}
+interface CaseItem {
+  id:string; title:string; description:string; categoryIds:string[];
+  coverUrl:string|null; availability:'ready'|'unavailable'; unavailableReason?:string;
+  defaultVariantId:string; variants:CaseVariant[]; sources:CaseSource[];
+}
+interface CaseCatalog {
+  schemaVersion:1; version:string;
+  categories:{id:string;name:string;order:number}[]; items:CaseItem[];
+}
+```
+
+ID 和 variantId 限定 `[a-z0-9][a-z0-9_-]{0,95}`，version 为 64 位小写 SHA256；资源必带目录 version，旧版本请求返回 `409 CASE_CATALOG_CHANGED`，前端刷新目录后由用户重选。沿既有 `{error:{code,message}}`：非法参数 400 `VALIDATION_ERROR`、未知案例或版本 404 `CASE_NOT_FOUND`、不可用版本 422 `CASE_UNAVAILABLE`、目录未配置或存储故障 503 `CASE_LIBRARY_UNAVAILABLE`、资源缺失 503 `CASE_ASSET_UNAVAILABLE`。公共 DTO 不暴露对象键、bucket、端点、凭据或本机绝对路径。游客和账号只读访问同一案例数据，不经过用户项目 owner 鉴权、不创建云副本。
+
+### MinIO 与导入
+
+复用现有服务端 MinIO 连接及私有桶，独立键为 `cases/v1/projects/<sha256>.sb3`（或 `.ob`）、`cases/v1/covers/<sha256>.<png|jpg|webp>`、`cases/v1/catalogs/<version>.json`。新增可选配置 `IDE_CASE_LIBRARY_VERSION` 定位不可变索引；未配置案例不能阻止既有 IDE/API 启动。索引须校验固定前缀、格式、大小及摘要，不接受浏览器指定路径。项目/封面流使用实际 MIME、安全文件名和 nosniff；项目单包 128 MiB、展开 256 MiB，其他归档完整性检查沿用现有实现。无需新的硬并发配额、管理页面、上传 HTTP 接口或通用缓存系统。
+
+后端提供离线 CLI `apps/api/scripts/import-case-library.mjs`，输入 `{schemaVersion:1,items:[{id,title,description,categoryIds,coverFile,defaultVariantId,variants:[{id,label,file,format}],sources}]}`；所有 file 相对 manifest 目录且最终解析在该目录内。默认 dry-run，显式 publish 才写对象。按真实文件计算摘要、验证图片/完整项目，先上传并回读验证对象，最后上传索引并输出 version；按内容摘要重复复用，不清理既有用户数据。私有索引把本地 file 字段替换成受限 key/size/sha256/contentType 映射，公开投影按上述 DTO 生成 URL。根任务负责资料采集与分类、封面生成、实际 MinIO 发布和配置/部署。Scratch 2 原始项目优先在离线采集时用未修改 VM 规范为完整 SB3，保留原来源信息和采集摘要，不伪装 JSON 为 SB3。
+
+### 页面打开
+
+原生卡片默认点击直接打开 `defaultVariantId`，多版本有独立版本入口，选择后打开对应版本且不冒泡重复打开。封面按目录供应，开库不预取所有项目。分类和搜索用新目录数据，不复用旧教程标签。跨 iframe 新增沿既有 source/origin 和 requestId 校验的 `CASE_OPEN_REQUEST {caseId,variantId,version}` / `CASE_OPEN_RESULT {outcome:'opened'|'cancelled'|'failed',message?}`；version 为卡片所见目录摘要，父页确认当前版本并下载实际 MinIO 字节，核 size/SHA 后调用既有 `LOAD_PROJECT {bytes,title,dirty:true}`。沿现有 busy/未保存替换确认和备份恢复，不新建 RPC 框架。失败/取消保留当前稿件及云关联；仅成功后解除旧云项目关联，成为未保存本地新项目，不自动运行/保存/烧录。账号后续显式保存才新建自己的云项目，游客仍只能本地编辑/导出。
+
+## 清空教程页与专用资源（2026-12-03，主控冻结）
+
+按用户截图删除全部教程卡片、教程分类及仅供教程使用的资源。用户随后要求顶栏“教程”改名“案例”，对应专属页标题同步“选择一个案例”；保留入口图标、打开行为和返回操作。空目录不渲染搜索、分类栏或新增占位说明，不新增案例内容。通过限定的非 VM GUI 目录/页面适配与构建资源准备流程处理，不按文件扩展名或模糊目录名批量删除；先确认专用引用，再从生成输出中排除。角色、造型、声音、主控等共享资源及用户作品保留，固定完整性上游压缩包不修改。VM/Blockly、Link 和后端接口均无变化。验收覆盖入口/标题、空目录渲染、关闭返回、失效旧教程入口不能加载内容、专用资源排除和共享/受保护模块保持，随后统一编译部署。
+
+## 角色库缺图修复（2026-12-03，主控冻结）
+
+用户要求角色库只保留有效条目。调查确认现有 340 项角色的造型和声音都在官方资源目录内，中文预览却指向失效的 Gitee 地址，因此不把整批地址失败当成角色永久缺失。本轮修正非 VM GUI 的预览地址及外部 `assetHost`，使有效图片和添加角色使用一致的资源来源；不误删这 340 项，不按哈希 CSS 类名隐藏节点，不在每次开库时批量探测资源。搜索、分类和添加回调沿用既有目录逻辑，不改 VM/Blockly、Link 或后端接口。验证官方资源索引覆盖、代表 SVG/PNG/WAV 实际内容及路径、原回调和受保护模块字节，再统一编译部署。
+
+## 选中串口同步与直接上传（2026-12-02，主控冻结）
+
+本轮按用户截图修三项现有行为，零新 Link API/安装包、VM/Blockly 或包内 VM 修改。只使用外部网页适配和已有编译/上传作业。
+
+- 顶栏成功选择/连接的本机串口，通过 `HardwareSession` 当前引用的 `source=local`、`confirmed`、明确 OS `portId` 与现有烧录端口目录建立默认关联，不用展示名、USB VID/PID 或浏览器授权编号猜 COM。连接和端口目录先后到达时均能同步。当前连接下用户明确改选的烧录端口优先；仅改 Profile 不应误记为端口改选。新的明确本机连接可更新自动默认，临时释放/恢复同一连接不抹掉手动选择；无 OS path 的 Web Serial 不自动映射，引用/实例失效沿原校验处理。
+- 右上“上传到设备”一次点击直接启动当前主控、当前明确 OS 端口和当前编辑器源码的正常编译后上传。不能先打开配置视图再要求第二次点击；可以显示实际作业进度、日志、错误和取消。工作区“设置 / 编译”继续作为显式配置入口。缺配置/源码或服务错误用既有真实反馈呈现，不通过静默 catch 吞掉失败，不新增常驻防御说明。
+- 沿用现有 `HardwareController.start/run` 所有权和终端关闭、等待读写退出、上传后恢复流程；已连终端本身不能阻断正常一键上传。保留串口操作互斥、真实端口复查、取消/未知提交以及主控、项目、源码和配置变化校验，不另写一套烧录路径或抢占其他客户端。
+- 删除设置弹窗的终端/编译准备状态组合说明及小字解释、FQBN 长串和“编译可用·上传可用”常驻块；删除对应重复默认就绪提示和空占位。保留 Profile/端口/刷新/编译按钮、必要安装入口、真实错误、作业进度与日志；空内容不生成多余说明或空日志框。
+
+验证复用现有定向测试及模拟设备，覆盖本机端口默认/手动覆盖/无 OS path、一次动作一组 build/upload、终端释放恢复和取消/缺端口/切板/源码变化。不得以用户请求修上传按钮为自动烧写实体板的授权；不启停用户本机服务。编译与既有授权部署由 IDE 主控统一完成。
+
 ## Mind+ 主控板下载状态与缓存识别（2026-11-26，主控冻结）
 
 用户已确认本轮只改主控板选择页，不改功能模块目录。现网 Mind+ 主 bundle 重新取回，SHA 仍为 `cf38db76a2536009779256943bfd3c4c59c68256bc12a9b74dcf4926f0907f9d`。Craft 对原文的精确派生切片证明：卡片仅在 Link 在线且资源未下载时显示下载图标；普通已下载卡片没有下载图标或成功勾。其本机资源按主板 ID 和版本保存 ZIP、解压目录及成功后的 dev.json 提交索引，SDK core/tools 与原始归档独立共享。证据见 `.runtime/mindplus-resource-cache-20261126/`，不能把一个浏览器布尔值、ZIP 存在或任务进度 100% 当作安装完成。

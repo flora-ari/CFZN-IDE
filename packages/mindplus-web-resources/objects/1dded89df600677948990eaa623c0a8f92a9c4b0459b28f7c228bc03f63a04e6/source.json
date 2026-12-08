@@ -1,0 +1,23 @@
+{
+    "id": "doubao",
+    "version": "0.0.7",
+    "name": {
+        "zh-cn": "豆包大语言模型",
+        "en": "Doubao LLM"
+    },
+    "description": {
+        "zh-cn": "支持K10主板调用豆包大语言模型API,实现文字对话和图像识别功能",
+        "en": "Support K10 board to call Doubao LLM API for text chat and image recognition"
+    },
+    "author": "xiao",
+    "cover": "cover.png",
+    "isDevice": false,
+    "compatibilityId": "xiao-doubao-thirdex",
+    "sku": "",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-unihikerK10": "^0.0.1"
+    },
+    "main": "main.js",
+    "mode": "upload"
+}

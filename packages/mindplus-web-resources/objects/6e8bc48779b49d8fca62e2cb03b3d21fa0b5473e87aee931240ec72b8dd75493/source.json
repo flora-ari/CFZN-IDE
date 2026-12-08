@@ -1,0 +1,42 @@
+{
+  "id": "sen0518",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "MAX30102心率血氧传感器",
+    "en": "MAX30102 Heart rate blood oxygen sensor"
+  },
+  "description": {
+    "zh-cn": "测量人体静态心率、血氧饱和度.",
+    "en": "Measure human resting heart rate and blood oxygen saturation."
+  },
+  "cover": "_images/SEN0518.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "isDevice": false,
+  "compatibilityId": "sen0518",
+  "sku": "SEN0518",
+  "libraryConfig": [
+    "DFRobot_Mindplus_BloodOxygen_S@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

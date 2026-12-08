@@ -1,0 +1,122 @@
+{
+  "result": "PASS",
+  "release": "20261207T051911Z-653a6b31",
+  "archiveSha256": "0bfdf9c14b7bde87fce401bf4450818cc5388d77970c327213be076e7d9c0afc",
+  "verifiedAt": "2026-12-07T05:30:21.812Z",
+  "assets": [
+    {
+      "path": "/assets/app-yI0MxZmf.js",
+      "size": 46779,
+      "sha256": "3aebcd3d877bd17936f17cae30552b55914dd1c254e700a3cdc0cea0562aad07"
+    },
+    {
+      "path": "/assets/editor-9IRRE4S1.js",
+      "size": 329056,
+      "sha256": "dc9f06fc3a07d2dfdd332a6af328621beaa46f3ca1b3c48de5cf4dad9e13d29a"
+    },
+    {
+      "path": "/assets/editor-CkPJtFin.css",
+      "size": 44722,
+      "sha256": "c036444304e23ed8e688fca28c7acc2b5997285324a6ed6d76f4f80c4c325a41"
+    },
+    {
+      "path": "/assets/ide-config-DcIXnYWW.js",
+      "size": 1468,
+      "sha256": "28add005c6d0efd8859710a2d442bdb60f516f12973aaf2bf5c4109add9cef85"
+    },
+    {
+      "path": "/assets/ide-login-BFSycsRR.css",
+      "size": 962,
+      "sha256": "3f73acec838cc2407e4ace0d46ddf9ec0abd1b76c35dbdc40f5e537bafe1bcd2"
+    },
+    {
+      "path": "/assets/index-DOC_gBAK.js",
+      "size": 66,
+      "sha256": "a22b2e3d923ad92e8e48057655452b14e9267cabebdd96249b3752c90c4d2908"
+    },
+    {
+      "path": "/assets/login-CsFUw00o.js",
+      "size": 1722,
+      "sha256": "af9be3990016a09f410bcfdc912a1042816564e6388264f237b407082fea9936"
+    },
+    {
+      "path": "/assets/project-batch-export-BCqPB7tD.js",
+      "size": 1247,
+      "sha256": "5148050ce416ef4dd9cbfb85720d2f1f0287cf1e6fc17f981b439ac521997e01"
+    },
+    {
+      "path": "/assets/session-CFSQGNXN.js",
+      "size": 136793,
+      "sha256": "4780a872463adc4c0f359c30f2741e7d830baf93f0e1e0fe372179ce95685c28"
+    },
+    {
+      "path": "/assets/sso-DhSWHVaU.js",
+      "size": 1020,
+      "sha256": "4a689d8bf6e1b90fceeaa428d6b8b0565c11e88926b2b9c7df832c5221ef788f"
+    },
+    {
+      "path": "/assets/style-CnH3oCfA.css",
+      "size": 6715,
+      "sha256": "7f3c3a3e26d9581435486dcf4bbd7e582123f1d845b675027a91ccc8d6e3b436"
+    },
+    {
+      "path": "/assets/style-o7rEQdN5.js",
+      "size": 194885,
+      "sha256": "cb4b3498970c6a3e66641961e1b1ac22000f14cee35f3adb90e14911acbfa04e"
+    },
+    {
+      "path": "/cfzn-extensions/module-loader.js",
+      "size": 2537,
+      "sha256": "0e8c3fccb0e04ba5a10f6cfe580433c80be78b50299a90d37affde23d9479cb7"
+    },
+    {
+      "path": "/openblock-vendor/manifest.json",
+      "size": 32306,
+      "sha256": "498244e83f0ccafc68049557d439d0971a0596e2d9b9ad5136c68f9eb2f72fa5"
+    },
+    {
+      "path": "/cfzn-extensions/extensions/mindplusCompat/blocks.mjs",
+      "size": 1370,
+      "sha256": "c4de037b5ef9240f5123042cfea445432c53f4baa0c848b7db48fbceae5364c7"
+    },
+    {
+      "path": "/cfzn-extensions/extensions/mindplusCompat/generator.mjs",
+      "size": 1601,
+      "sha256": "b57fd961f5f347ca64a10e46830e203cc5091fdb41b07b78648b70d0193b629e"
+    },
+    {
+      "path": "/cfzn-extensions/extensions/mindplusCompat/toolbox.mjs",
+      "size": 801,
+      "sha256": "8d9daf7fad6ead77c77db008fa84a7d4cf0e6fdad161c1dde39419af7ada8fd6"
+    },
+    {
+      "path": "/cfzn-extensions/extensions/mindplusCompat/translations.mjs",
+      "size": 495,
+      "sha256": "5978639b764cb9e7625312fe728ac9edeb3624ef5caf283a11501f8feb324638"
+    }
+  ],
+  "htmlChecks": [
+    {
+      "path": "/index.html",
+      "scripts": [
+        "/assets/app-yI0MxZmf.js"
+      ],
+      "cacheControl": "no-cache"
+    },
+    {
+      "path": "/openblock.html",
+      "scripts": [
+        "/assets/editor-9IRRE4S1.js"
+      ],
+      "cacheControl": "no-cache"
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "storage": "minio",
+    "auth": "maker"
+  },
+  "caseCount": 223,
+  "caseVersion": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0",
+  "boundary": "All public App/editor lazy JS/CSS and compatibility resources checked by complete bytes. Actual API document validation/store and final App GUI covered by separate isolated tests; no user cloud project written or physical device operated."
+}

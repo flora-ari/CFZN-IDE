@@ -1,0 +1,65 @@
+{
+  "result": "PASS",
+  "at": "2026-12-03T08:03:48.691Z",
+  "release": "20261203T080014Z-653a6b31",
+  "apiPort": 9111,
+  "sourceSha": "d91fc63a7799cccdc1b5c66d76b45dfa4501d5d0d04fb56ff261da0fd7d854f2",
+  "checks": [
+    {
+      "name": "new-editor-reference",
+      "asset": "editor-C-zGmi8x.js",
+      "cacheControl": "no-cache"
+    },
+    {
+      "name": "production-asset",
+      "path": "/assets/editor-C-zGmi8x.js",
+      "bytes": 233046,
+      "sha256": "6e87367fdb33a26f1b7c33aa9b088b03fed577b6f0e902095ee8b024ccc35f7d"
+    },
+    {
+      "name": "production-asset",
+      "path": "/assets/editor-Bikbv0Mn.css",
+      "bytes": 41888,
+      "sha256": "b8b1edb1e6fb4bc1028c920670f4a75dcd212e77df9cf3369a51fd0a837e1d7b"
+    },
+    {
+      "name": "unchanged-gui",
+      "url": "/openblock-vendor/openblock-gui.1d0908f09172148b.js",
+      "sha256": "1d0908f09172148b7a4fdb4949b871c9393ae60422ecb28c1610503edbba1fbd",
+      "bytes": 17568003,
+      "gzipBytes": 4654605,
+      "legacySha256": "e15d2c4e72e8eaafadf65a5d5cf8657ed3ad1353ed914986ee2985d3e84c0582",
+      "legacyBytes": 22594970,
+      "legacyGzipBytes": 5471466,
+      "changedModules": 1762,
+      "skipped": [],
+      "protectedModules": {
+        "vm": 178,
+        "blockly": 15
+      },
+      "preserved": [
+        237,
+        435,
+        520,
+        1169,
+        1958
+      ]
+    },
+    {
+      "name": "same-catalog",
+      "version": "38835ef447056b82a013c884790c57abb4ff1a744e81fd5572535b88e985b463",
+      "cards": 192,
+      "variants": 298
+    },
+    {
+      "name": "explore",
+      "total": 100
+    },
+    {
+      "name": "health",
+      "status": "ok",
+      "storage": "minio",
+      "auth": "maker"
+    }
+  ]
+}

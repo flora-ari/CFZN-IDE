@@ -1,0 +1,37 @@
+{
+  "id": "windSpeed",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "RS485风速变送器",
+    "en": "RS485 Wind speed"
+  },
+  "description": {
+    "zh-cn": "SEN0483:风速测量,需搭配RS485转UART模块使用(DFR0845)",
+    "en": "Used to measure the horizontal wind speed of the wind"
+  },
+  "cover": "_images/windSpeed.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_User_RS485_Wind_Speed_Transmitter@1.0.0"
+  ],
+  "compatibilityId": "liliang-dfr0845_sen0483-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

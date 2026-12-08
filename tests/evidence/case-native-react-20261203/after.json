@@ -1,0 +1,10 @@
+{
+  "reactVersion": "16.14.0",
+  "hooksPresent": true,
+  "actualNativeCard": true,
+  "cards": 192,
+  "described": 101,
+  "failures": [],
+  "expected": "valid original React children",
+  "scope": "actual shipped React children validation and original NativeCard render; CSS/icon imports stubbed, no DOM/reconciler/browser lifecycle"
+}

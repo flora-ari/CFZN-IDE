@@ -1,0 +1,31 @@
+{
+	"id": "softWareSerialmsq",
+	"version": "0.0.1",
+	"name": {
+		"zh-cn": "软串口-米思奇",
+		"en": "SoftwareSerial"
+	},
+	"description": {
+		"zh-cn": "软串口多主板互动 读取或发送数据.",
+		"en": " read or send SoftwareSerial data. "
+	},
+	"cover": "cover.png",
+	"author": "DFRobot",
+	"compatibilityId": "misiqi-softwareserial_msq-thirdex",
+	"feature": [
+		"function"
+	],
+	"isDevice": false,
+	"sku": "",
+	"main": "main.js",
+	"libraryConfig": [],
+	"supportDevices": {
+		"dev-DFRobot-arduinoUno": "^0.0.1",
+		"dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+		"dev-DFRobot-arduinoNano": "^0.0.1"
+	},
+	"mode": "upload",
+	"meta": {
+		"extVersion": "0.1"
+	}
+}

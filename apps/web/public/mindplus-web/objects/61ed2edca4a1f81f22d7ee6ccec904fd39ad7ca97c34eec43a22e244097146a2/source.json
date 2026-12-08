@@ -1,0 +1,71 @@
+{
+    "category": { 
+        "name": "Category",
+        "order": 1, 
+        "checkbox": false, 
+        "items": [       
+            {
+                "label": "Main Board", 
+                "value": "board", 
+                "order": 1
+            },
+            {
+                "label": "Kit", 
+                "value": "kit", 
+                "order": 2
+            }
+        ]
+    },
+    "brand": {
+        "name": "Brand",
+        "order": 2, 
+        "checkbox": true, 
+        "items": [
+            {
+                "label": "DFRobot", 
+                "value": "dfrobot", 
+                "order": 1
+            },
+            {
+                "label": "Arduino",
+                "value": "arduino", 
+                "order": 2
+            },
+            {
+                "label": "ESP",
+                "value": "esp", 
+                "order": 3
+            },
+            {
+                "label": "Firebeetle",
+                "value": "firebeetle", 
+                "order": 4
+            },
+            {
+                "label": "micro:bit",
+                "value": "microbit", 
+                "order": 5
+            },
+            {
+                "label": "CALLIOPE",
+                "value": "calliope", 
+                "order": 6
+            },
+            {
+                "label": "BOSON",
+                "value": "boson", 
+                "order": 7
+            },
+            {
+                "label": "RaspBerryPi",
+                "value": "raspberrypi", 
+                "order": 8
+            },
+            {
+                "label": "Unihiker",
+                "value": "unihiker", 
+                "order": 9
+            }
+        ]
+    }
+}

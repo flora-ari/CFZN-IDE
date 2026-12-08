@@ -1,0 +1,11 @@
+{
+  "result": "PASS",
+  "file": "C:/Users/flora/Downloads/derived-uno-fields-v2 (1).ob",
+  "sha256": "8c4046db80043bacda208cb46d8ee2e2bea493e70921a8278cc47eca8f7b5a18",
+  "bytes": 27715,
+  "actualValidator": true,
+  "anonymousBytesExact": true,
+  "accountFakeObjectBytesExact": true,
+  "downgradeBlockedBoth": true,
+  "boundary": "Actual frontend session-produced archive, actual API validator/localstore/account store with temporary SQLite and fake objects; not HTTP/browser authentication or real MinIO."
+}

@@ -1,0 +1,46 @@
+{
+  "id": "xyxkcInput",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "小荧星科创输入模块",
+    "en": "XYXKC Input"
+  },
+  "description": {
+    "zh-cn": "小荧星科创输入型（模块）：按键模块、碰撞检测、磁感应传感器、倾角传感器、红外感应器、震动传感器、热释电传感器、触摸传感器、单/双路巡线传感器、旋转编码器、温度传感器、温湿度传感器DHT11、超声波传感器、MQ气体传感器、灰度传感器、水分传感器、火焰传感器、压力传感器",
+    "en": "XYXKC input Module: button module, collision detection, magnetic induction sensor, inclination sensor, infrared sensor, vibration sensor, pyroelectric sensor, touch sensor, Single / Dual Line patrol sensor, rotary encoder, Temperature sensor, temperature and humidity sensor DHT11, ultrasonic sensor, MQ Gas sensor, Gray sensor，, moisture sensor, flame sensor, pressure sensor"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "libraryConfig": [
+    "DFRobot_Mindplus_URM10@1.0.0",
+    "DFRobot_Mindplus_Libraries@1.0.0",
+    "DFRobot_Mindplus_DHT@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1"
+  },
+  "compatibilityId": "xyxkc-xyxkc_input-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

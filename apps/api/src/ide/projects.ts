@@ -6,6 +6,7 @@ import { OPENBLOCK_MEDIA_TYPE } from '../config';
 import type { IdeConfig } from './config';
 import type { ProjectObjects } from './objects';
 import { SerialQueue, transaction } from './state';
+import { assertProjectDocumentUpgrade } from '../projects/project-archive.validator';
 
 interface ProjectRow {
   id: string;
@@ -99,6 +100,15 @@ export class MinioProjects {
     return this.queue.run(owner, async () => {
       const prior = this.require(owner, id, expected);
       this.checkQuota(owner, archive.length - prior.size);
+      const chunks: Buffer[] = []; let size = 0;
+      for await (const value of await this.objects.get(prior.object_key)) {
+        const chunk = Buffer.isBuffer(value) ? value : Buffer.from(value); size += chunk.length;
+        if (size > prior.size || size > this.config.maxBytes) throw new ApiError(500, 'STORAGE_ERROR', 'Stored archive exceeds its recorded size.');
+        chunks.push(chunk);
+      }
+      const previous = Buffer.concat(chunks);
+      if (size !== prior.size || checksum(previous) !== prior.checksum) throw new ApiError(500, 'STORAGE_ERROR', 'Stored archive identity differs from metadata.');
+      await assertProjectDocumentUpgrade(previous, archive);
       return this.upload(owner, id, archive, (key, hash) => {
         const row = this.require(owner, id, expected);
         this.checkQuota(owner, archive.length - row.size);

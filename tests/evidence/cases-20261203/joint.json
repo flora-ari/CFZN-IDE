@@ -1,0 +1,71 @@
+{
+  "result": "PASS",
+  "api": "actual Nest HTTP random loopback with memory objects",
+  "frontend": "actual CaseLibraryModel/renderCaseLibrary React callbacks/createCasesApi/openCaseProject/EditorBridge",
+  "editor": "controlled postMessage target, not real VM",
+  "requests": [
+    {
+      "url": "/api/v1/cases",
+      "method": "GET"
+    },
+    {
+      "url": "/api/v1/explore/projects?limit=1&category=games&v=abb213963e73664f4c65515987f774fd7b2d13e05766386788b19ad28c42d04c",
+      "method": "GET"
+    },
+    {
+      "url": "/api/v1/cases",
+      "method": "GET"
+    },
+    {
+      "url": "/api/v1/cases",
+      "method": "GET"
+    },
+    {
+      "url": "/api/v1/cases/local/variants/normal/project?v=abb213963e73664f4c65515987f774fd7b2d13e05766386788b19ad28c42d04c",
+      "method": "GET"
+    },
+    {
+      "url": "/api/v1/cases",
+      "method": "GET"
+    },
+    {
+      "url": "/api/v1/cases/local/variants/answer/project?v=abb213963e73664f4c65515987f774fd7b2d13e05766386788b19ad28c42d04c",
+      "method": "GET"
+    }
+  ],
+  "bridgeLoads": 2,
+  "normalLoads": 1,
+  "answerLoads": 1,
+  "closes": 2,
+  "cancelPreservesOriginal": true,
+  "stalePreservesOriginal": true,
+  "successDirty": true,
+  "cloudWrites": 0,
+  "authCalls": 0,
+  "privateObjectAccesses": [
+    [
+      "stat",
+      "cases/v1/catalogs/abb213963e73664f4c65515987f774fd7b2d13e05766386788b19ad28c42d04c.json"
+    ],
+    [
+      "get",
+      "cases/v1/catalogs/abb213963e73664f4c65515987f774fd7b2d13e05766386788b19ad28c42d04c.json"
+    ],
+    [
+      "stat",
+      "cases/v1/projects/7d0eb608fea626ddcd3869a3383f3296a56c6c932252b8f3386139b9a6589d12.sb3"
+    ],
+    [
+      "get",
+      "cases/v1/projects/7d0eb608fea626ddcd3869a3383f3296a56c6c932252b8f3386139b9a6589d12.sb3"
+    ],
+    [
+      "stat",
+      "cases/v1/projects/7d0eb608fea626ddcd3869a3383f3296a56c6c932252b8f3386139b9a6589d12.ob"
+    ],
+    [
+      "get",
+      "cases/v1/projects/7d0eb608fea626ddcd3869a3383f3296a56c6c932252b8f3386139b9a6589d12.ob"
+    ]
+  ]
+}

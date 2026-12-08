@@ -1,0 +1,32 @@
+{
+  "id": "Tello",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "RoboMaster TT(单机)",
+    "en": "RoboMaster TT(single)"
+  },
+  "description": {
+    "zh-cn": "搭载大疆顶级飞控算法的教育无人机，极强的安全性与稳定性。",
+    "en": "Educational drone with DJI top flight control algorithms, safe & stable."
+  },
+  "cover": "_images/tello.png",
+  "author": "DFRobot",
+  "feature": [
+    "functionalModule"
+  ],
+  "supportDevices": {},
+  "isSupportStage": true,
+  "compatibilityId": "tello",
+  "main": "main.js",
+  "isDevice": false,
+  "mode": "Scratch",
+  "supportMode": [
+    "online"
+  ],
+  "supportPlatforms": [
+    "win"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

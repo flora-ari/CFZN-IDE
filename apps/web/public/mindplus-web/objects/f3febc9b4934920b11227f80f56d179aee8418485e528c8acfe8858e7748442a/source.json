@@ -1,0 +1,45 @@
+{
+  "id": "SEN0204",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "液位传感器(非接触式)",
+    "en": "Non-contact Liquid Level Sensor"
+  },
+  "description": {
+    "zh-cn": "非接触检测密闭容器的液位高度",
+    "en": "Detect liquid level but free from any contact"
+  },
+  "cover": "_images/SEN0204.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1"
+  },
+  "supportArch": [
+    "all"
+  ],
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "compatibilityId": "sen0204",
+  "isDevice": false,
+  "sku": "SEN0204",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

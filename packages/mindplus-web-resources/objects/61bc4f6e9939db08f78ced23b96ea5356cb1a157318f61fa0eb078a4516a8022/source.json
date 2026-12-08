@@ -1,0 +1,30 @@
+{
+	"id": "graySensor",
+	"version": "3.0.0",
+	"name": {
+		"zh-cn": "FACEFUTURE 灰度巡线",
+		"en": "FACEFUTURE Gray Line Sensor"
+	},
+	"description": {
+		"zh-cn": "基于6个模拟量灰度传感器的读值，自动校准，巡线等相关功能",
+		"en": "6-channel analog gray sensor for reading values, auto calibration, line following and related functions"
+	},
+	"cover": "cover.png",
+	"author": "DFRobot",
+	"compatibilityId": "facefuture-tsc-graysensor-thirdex",
+	"feature": [
+		"function"
+	],
+	"isDevice": false,
+	"sku": "",
+	"main": "main.js",
+	"libraryConfig": [],
+	"supportDevices": {
+		"dev-DFRobot-arduinoUno": "^0.0.1",
+		"dev-DFRobot-arduinoNano": "^0.0.1"
+	},
+	"mode": "upload",
+	"meta": {
+		"extVersion": "0.1"
+	}
+}

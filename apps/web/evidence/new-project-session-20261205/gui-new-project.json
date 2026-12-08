@@ -1,0 +1,3225 @@
+{
+  "result": "PASS",
+  "boardId": "arduinoEsp32",
+  "capturedAssets": [
+    {
+      "name": "/assets/app-BZSrtZmh.js",
+      "sha256": "dce32a71057f8584cb79e0b87d0527bbcb3c6cc557d5c67b07a889293a2ff383"
+    },
+    {
+      "name": "/assets/editor-MZ7ekixf.js",
+      "sha256": "2df665021138c098472fdb65493911e676b6c46799fcea2bf70c76f81132c970"
+    },
+    {
+      "name": "/assets/protocol-B4fCTMbD.js",
+      "sha256": "c7b63749efa1adaaed5c39971c66e0c90d9f6ab068ba803817788bac4d03b595"
+    }
+  ],
+  "sourceHashes": {
+    "src/mode-controller.ts": "926275087858a823aeaf5b63f5ff33d9c389b01e0c52849ab918b156d1ab34d8",
+    "src/mode-ui.ts": "24bbc496188fa5ce9ff0293a3c2f32d29bd300182a6244aa92180c2fd739da95",
+    "src/extensions/adapter.ts": "51412c3259c035e51562b24201a15df54e3228455f7666e7f9a945b487da1056",
+    "src/extensions/toolbox-presentation.ts": "012337ac8f679b36bfc8746b66c785197aac7c2c1ffc3bcff298075439b42004",
+    "src/extensions/controller-compatibility.ts": "eff3b3a95a0810afab3b3a9aaedbe4a72fd0ab3fca050a1d9c1c0389a8a3d729",
+    "src/editor-archive.ts": "c1c0f77be65eafb2a17ee2ab9c15b063fcfdcba96835dc3c072b69bef9d57815",
+    "src/openblock.ts": "2f4c838437997e1791cbfc92d6629fcfab2d693e33a9692622655332240bd81e",
+    "src/hardware-controller.ts": "14627d47d7d6b5c327d80d6119ab2c9ba4874ed704969cfab5acf374efcf254c",
+    "src/native-hardware.ts": "db14d039f35929dee2306b8ad196e6b477081e3dca3f5c0b4f9685ecb4ced11d",
+    "src/upload-progress.ts": "afcd16b2be3dfc35f7217d6d1ebce1f2fa9d7677e798d0697714504a9932a1cc",
+    "scripts/openblock-hooks.mjs": "5ef444feec3c52be46d0d8033b4945c6ce96109bb42f1ea1fb3bd69b9981daf1"
+  },
+  "results": [
+    {
+      "entry": "toolbar-bridge",
+      "before": {
+        "hardware": {
+          "deviceId": "arduinoEsp32",
+          "sessionId": "serial-1",
+          "connection": "open",
+          "use": "terminal",
+          "options": {
+            "baudRate": 115200,
+            "dataBits": 8,
+            "stopBits": 1,
+            "parity": "none",
+            "flowControl": "none"
+          },
+          "browserPorts": [
+            {
+              "id": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000001",
+              "source": "local",
+              "name": "Mock CP210x A",
+              "label": "COM11",
+              "portId": "COM11",
+              "preferenceKey": "http://127.0.0.1:3002/api/v1/hardware|COM11",
+              "confirmed": true,
+              "reason": "",
+              "ownership": "idle",
+              "transportError": ""
+            },
+            {
+              "id": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000002",
+              "source": "local",
+              "name": "Mock CP210x B",
+              "label": "COM12",
+              "portId": "COM12",
+              "preferenceKey": "http://127.0.0.1:3002/api/v1/hardware|COM12",
+              "confirmed": true,
+              "reason": "",
+              "ownership": "idle",
+              "transportError": ""
+            }
+          ],
+          "browserPortId": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000001",
+          "profiles": [
+            {
+              "id": "mock-arduinoEsp32",
+              "deviceId": "arduinoEsp32",
+              "label": "ESP32",
+              "chip": "esp32",
+              "fqbn": "mock:arduinoEsp32",
+              "compileAvailable": true,
+              "uploadAvailable": true,
+              "realtimeAvailable": false
+            }
+          ],
+          "ports": [
+            {
+              "portId": "COM11",
+              "displayName": "Mock CP210x A"
+            },
+            {
+              "portId": "COM12",
+              "displayName": "Mock CP210x B"
+            }
+          ],
+          "profileId": "mock-arduinoEsp32",
+          "portId": "COM11",
+          "busy": false,
+          "job": null,
+          "logs": [],
+          "message": "",
+          "error": "",
+          "restoreError": "",
+          "serialOperation": null,
+          "pendingBrowserPortId": null,
+          "serialError": "",
+          "scanning": false,
+          "scanError": "",
+          "localService": {
+            "status": "online",
+            "baseUrl": "http://127.0.0.1:3002/api/v1/hardware",
+            "message": "本机编译服务在线。"
+          },
+          "portError": "",
+          "toolchain": {
+            "support": "legacy",
+            "profiles": [],
+            "busy": false,
+            "profileId": null,
+            "job": null,
+            "logs": [],
+            "cancelAvailable": false,
+            "message": "此版本的 CCraft Link 不支持按需安装。请更新 CCraft Link 后重新检测。",
+            "error": ""
+          },
+          "pendingAction": null
+        },
+        "gui": {
+          "device": {
+            "deviceId": "arduinoEsp32",
+            "deviceName": "ESP32",
+            "deviceType": "arduino"
+          },
+          "connection": {
+            "peripheralName": "COM11",
+            "realtimeConnection": false,
+            "isListAll": false
+          },
+          "mode": {
+            "isRealtimeMode": false,
+            "isSupportSwitchMode": true
+          },
+          "code": {
+            "codeEditorValue": "// preserved manual draft\nvoid setup(){}\nvoid loop(){}",
+            "isCodeEditorLocked": false
+          },
+          "project": {
+            "targets": [
+              {
+                "isStage": true,
+                "name": "Stage",
+                "variables": {},
+                "lists": {},
+                "broadcasts": {
+                  "probe-message": "消息1"
+                },
+                "blocks": {},
+                "comments": {},
+                "currentCostume": 0,
+                "costumes": [
+                  {
+                    "assetId": "cd21514d0531fdffb22204e0ec5ed84a",
+                    "name": "背景1",
+                    "md5ext": "cd21514d0531fdffb22204e0ec5ed84a.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 240,
+                    "rotationCenterY": 180
+                  }
+                ],
+                "sounds": [
+                  {
+                    "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+                    "name": "啵",
+                    "dataFormat": "wav",
+                    "format": "",
+                    "rate": 48000,
+                    "sampleCount": 1123,
+                    "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+                  }
+                ],
+                "volume": 100,
+                "layerOrder": 0,
+                "tempo": 60,
+                "videoTransparency": 50,
+                "videoState": "on",
+                "textToSpeechLanguage": null
+              },
+              {
+                "isStage": false,
+                "name": "角色1",
+                "variables": {},
+                "lists": {},
+                "broadcasts": {},
+                "blocks": {
+                  "probe-hat": {
+                    "opcode": "event_whenarduinobegin",
+                    "next": "probe-broadcast",
+                    "parent": null,
+                    "inputs": {},
+                    "fields": {},
+                    "shadow": false,
+                    "topLevel": true,
+                    "x": 64,
+                    "y": 64
+                  },
+                  "probe-broadcast": {
+                    "opcode": "event_broadcast",
+                    "next": null,
+                    "parent": "probe-hat",
+                    "inputs": {
+                      "BROADCAST_INPUT": [
+                        1,
+                        [
+                          11,
+                          "消息1",
+                          "probe-message"
+                        ]
+                      ]
+                    },
+                    "fields": {},
+                    "shadow": false,
+                    "topLevel": false
+                  }
+                },
+                "comments": {},
+                "currentCostume": 0,
+                "costumes": [
+                  {
+                    "assetId": "5de48e72637db4d7fc7f6bb526354114",
+                    "name": "造型1",
+                    "bitmapResolution": 1,
+                    "md5ext": "5de48e72637db4d7fc7f6bb526354114.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 93,
+                    "rotationCenterY": 80
+                  },
+                  {
+                    "assetId": "48bbc82a10af3d0e0b7d5c677097df0e",
+                    "name": "造型2",
+                    "bitmapResolution": 1,
+                    "md5ext": "48bbc82a10af3d0e0b7d5c677097df0e.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 93,
+                    "rotationCenterY": 80
+                  }
+                ],
+                "sounds": [
+                  {
+                    "assetId": "4e080acae1c3dc65eef30f07c2b0d4a5",
+                    "name": "啁啾",
+                    "dataFormat": "wav",
+                    "format": "",
+                    "rate": 48000,
+                    "sampleCount": 23683,
+                    "md5ext": "4e080acae1c3dc65eef30f07c2b0d4a5.wav"
+                  }
+                ],
+                "volume": 100,
+                "layerOrder": 1,
+                "visible": true,
+                "x": 0,
+                "y": 0,
+                "size": 100,
+                "direction": 90,
+                "draggable": false,
+                "rotationStyle": "all around"
+              }
+            ],
+            "monitors": [],
+            "device": {
+              "deviceId": "arduinoEsp32",
+              "type": "arduino"
+            },
+            "programMode": "upload",
+            "extensions": [
+              "music"
+            ],
+            "deviceExtensions": [
+              "activateBuzzer"
+            ],
+            "meta": {
+              "semver": "3.0.0",
+              "vm": "0.2.0-prerelease.20250609145235",
+              "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+            }
+          },
+          "trace": [
+            {
+              "method": "loadProject",
+              "args": [
+                "{\"targets\":[{\"isStage\":true,\"name\":\"Stage\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"cd21514d0531fdffb22204e0ec5ed84a\",\"name\":\"背景1\",\"md5ext\":\"cd21514d0531fdffb22204e0ec5ed84a.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":240,\"rotationCenterY\":180}],\"sounds\":[{\"assetId\":\"83a9787d4cb6f3b7632b4ddfebf74367\",\"name\":\"啵\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":11025,\"sampleCount\":258,\"md5ext\":\"83a9787d4cb6f3b7632b4ddfebf74367.wav\"}],\"volume\":100},{\"isStage\":false,\"name\":\"角色1\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"5de48e72637db4d7fc7f6bb526354114\",\"name\":\"造型1\",\"bitmapResolution\":1,\"md5ext\":\"5de48e72637db4d7fc7f6bb526354114.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80},{\"assetId\":\"48bbc82a10af3d0e0b7d5c677097df0e\",\"name\":\"造型2\",\"bitmapResolution\":1,\"md5ext\":\"48bbc82a10af3d0e0b7d5c677097df0e.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80}],\"sounds\":[{\"assetId\":\"4e080acae1c3dc65eef30f07c2b0d4a5\",\"name\":\"啁啾\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":22050,\"sampleCount\":18688,\"md5ext\":\"4e080acae1c3dc65eef30f07c2b0d4a5.wav\"}],\"volume\":100,\"visible\":true,\"x\":0,\"y\":0,\"size\":100,\"direction\":90,\"draggable\":false,\"rotationStyle\":\"all around\"}],\"meta\":{\"semver\":\"3.0.0\",\"vm\":\"0.1.0\",\"agent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36\"}}"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at VMManager.loadProject (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:339482:30)\n    at VMManager.wrapper [as loadProject] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:25957:15)\n    at VMManager.componentDidUpdate (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:339469:16)\n    at oj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:127:150)\n    at Aj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:160:448)\n    at unstable_runWithPriority (http://127.0.0.1:51999/openblock-vendor/react-16.min.js:25:260)\n    at Da (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:60:280)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9991)\n    at mo.chooseMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:38362)\n    at onClick (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:1019)\n    at Object.ki (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:176:167)\n    at ji (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:49)\n    at mi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:103)\n    at lf (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:276)\n    at wi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:187:99)\n    at Kd (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:32:229)"
+            }
+          ]
+        }
+      },
+      "after": {
+        "hardware": {
+          "deviceId": "arduinoEsp32",
+          "sessionId": "serial-1",
+          "connection": "open",
+          "use": "terminal",
+          "options": {
+            "baudRate": 115200,
+            "dataBits": 8,
+            "stopBits": 1,
+            "parity": "none",
+            "flowControl": "none"
+          },
+          "browserPorts": [
+            {
+              "id": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000001",
+              "source": "local",
+              "name": "Mock CP210x A",
+              "label": "COM11",
+              "portId": "COM11",
+              "preferenceKey": "http://127.0.0.1:3002/api/v1/hardware|COM11",
+              "confirmed": true,
+              "reason": "",
+              "ownership": "idle",
+              "transportError": ""
+            },
+            {
+              "id": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000002",
+              "source": "local",
+              "name": "Mock CP210x B",
+              "label": "COM12",
+              "portId": "COM12",
+              "preferenceKey": "http://127.0.0.1:3002/api/v1/hardware|COM12",
+              "confirmed": true,
+              "reason": "",
+              "ownership": "idle",
+              "transportError": ""
+            }
+          ],
+          "browserPortId": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000001",
+          "profiles": [
+            {
+              "id": "mock-arduinoEsp32",
+              "deviceId": "arduinoEsp32",
+              "label": "ESP32",
+              "chip": "esp32",
+              "fqbn": "mock:arduinoEsp32",
+              "compileAvailable": true,
+              "uploadAvailable": true,
+              "realtimeAvailable": false
+            }
+          ],
+          "ports": [
+            {
+              "portId": "COM11",
+              "displayName": "Mock CP210x A"
+            },
+            {
+              "portId": "COM12",
+              "displayName": "Mock CP210x B"
+            }
+          ],
+          "profileId": "mock-arduinoEsp32",
+          "portId": "COM11",
+          "busy": false,
+          "job": null,
+          "logs": [],
+          "message": "",
+          "error": "",
+          "restoreError": "",
+          "serialOperation": null,
+          "pendingBrowserPortId": null,
+          "serialError": "",
+          "scanning": false,
+          "scanError": "",
+          "localService": {
+            "status": "online",
+            "baseUrl": "http://127.0.0.1:3002/api/v1/hardware",
+            "message": "本机编译服务在线。"
+          },
+          "portError": "",
+          "toolchain": {
+            "support": "legacy",
+            "profiles": [],
+            "busy": false,
+            "profileId": null,
+            "job": null,
+            "logs": [],
+            "cancelAvailable": false,
+            "message": "此版本的 CCraft Link 不支持按需安装。请更新 CCraft Link 后重新检测。",
+            "error": ""
+          },
+          "pendingAction": null
+        },
+        "gui": {
+          "device": {
+            "deviceId": "arduinoEsp32",
+            "deviceName": "ESP32",
+            "deviceType": "arduino"
+          },
+          "connection": {
+            "peripheralName": "COM11",
+            "realtimeConnection": false,
+            "isListAll": false
+          },
+          "mode": {
+            "isRealtimeMode": false,
+            "isSupportSwitchMode": true
+          },
+          "code": {
+            "codeEditorValue": "// generated by OpenBlock\n#include <Arduino.h>\n\nvoid setup() {\n}\n\nvoid loop() {\n}\n",
+            "isCodeEditorLocked": true
+          },
+          "project": {
+            "targets": [
+              {
+                "isStage": true,
+                "name": "Stage",
+                "variables": {},
+                "lists": {},
+                "broadcasts": {},
+                "blocks": {},
+                "comments": {},
+                "currentCostume": 0,
+                "costumes": [
+                  {
+                    "assetId": "cd21514d0531fdffb22204e0ec5ed84a",
+                    "name": "背景1",
+                    "md5ext": "cd21514d0531fdffb22204e0ec5ed84a.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 240,
+                    "rotationCenterY": 180
+                  }
+                ],
+                "sounds": [
+                  {
+                    "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+                    "name": "啵",
+                    "dataFormat": "wav",
+                    "format": "",
+                    "rate": 48000,
+                    "sampleCount": 1123,
+                    "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+                  }
+                ],
+                "volume": 100,
+                "layerOrder": 0,
+                "tempo": 60,
+                "videoTransparency": 50,
+                "videoState": "on",
+                "textToSpeechLanguage": null
+              },
+              {
+                "isStage": false,
+                "name": "角色1",
+                "variables": {},
+                "lists": {},
+                "broadcasts": {},
+                "blocks": {
+                  "dae6069d-7ab6-4cba-b416-39943587d4e3": {
+                    "opcode": "event_whenarduinobegin",
+                    "next": null,
+                    "parent": null,
+                    "inputs": {},
+                    "fields": {},
+                    "shadow": false,
+                    "topLevel": true,
+                    "x": 64,
+                    "y": 64
+                  }
+                },
+                "comments": {},
+                "currentCostume": 0,
+                "costumes": [
+                  {
+                    "assetId": "d1161ccb17f66578dc919d4bdb67efac",
+                    "name": "造型1",
+                    "bitmapResolution": 1,
+                    "md5ext": "d1161ccb17f66578dc919d4bdb67efac.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 93,
+                    "rotationCenterY": 80
+                  },
+                  {
+                    "assetId": "351fdca070b092d1ee1fdf79417b60af",
+                    "name": "造型2",
+                    "bitmapResolution": 1,
+                    "md5ext": "351fdca070b092d1ee1fdf79417b60af.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 93,
+                    "rotationCenterY": 80
+                  }
+                ],
+                "sounds": [
+                  {
+                    "assetId": "4e080acae1c3dc65eef30f07c2b0d4a5",
+                    "name": "啁啾",
+                    "dataFormat": "wav",
+                    "format": "",
+                    "rate": 48000,
+                    "sampleCount": 23683,
+                    "md5ext": "4e080acae1c3dc65eef30f07c2b0d4a5.wav"
+                  }
+                ],
+                "volume": 100,
+                "layerOrder": 1,
+                "visible": true,
+                "x": 0,
+                "y": 0,
+                "size": 100,
+                "direction": 90,
+                "draggable": false,
+                "rotationStyle": "all around"
+              }
+            ],
+            "monitors": [],
+            "device": {
+              "deviceId": "arduinoEsp32",
+              "type": "arduino"
+            },
+            "programMode": "upload",
+            "extensions": [],
+            "deviceExtensions": [],
+            "meta": {
+              "semver": "3.0.0",
+              "vm": "0.2.0-prerelease.20250609145235",
+              "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+            }
+          },
+          "trace": [
+            {
+              "method": "loadProject",
+              "args": [
+                "{\"targets\":[{\"isStage\":true,\"name\":\"Stage\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"cd21514d0531fdffb22204e0ec5ed84a\",\"name\":\"背景1\",\"md5ext\":\"cd21514d0531fdffb22204e0ec5ed84a.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":240,\"rotationCenterY\":180}],\"sounds\":[{\"assetId\":\"83a9787d4cb6f3b7632b4ddfebf74367\",\"name\":\"啵\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":11025,\"sampleCount\":258,\"md5ext\":\"83a9787d4cb6f3b7632b4ddfebf74367.wav\"}],\"volume\":100},{\"isStage\":false,\"name\":\"角色1\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"5de48e72637db4d7fc7f6bb526354114\",\"name\":\"造型1\",\"bitmapResolution\":1,\"md5ext\":\"5de48e72637db4d7fc7f6bb526354114.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80},{\"assetId\":\"48bbc82a10af3d0e0b7d5c677097df0e\",\"name\":\"造型2\",\"bitmapResolution\":1,\"md5ext\":\"48bbc82a10af3d0e0b7d5c677097df0e.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80}],\"sounds\":[{\"assetId\":\"4e080acae1c3dc65eef30f07c2b0d4a5\",\"name\":\"啁啾\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":22050,\"sampleCount\":18688,\"md5ext\":\"4e080acae1c3dc65eef30f07c2b0d4a5.wav\"}],\"volume\":100,\"visible\":true,\"x\":0,\"y\":0,\"size\":100,\"direction\":90,\"draggable\":false,\"rotationStyle\":\"all around\"}],\"meta\":{\"semver\":\"3.0.0\",\"vm\":\"0.1.0\",\"agent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36\"}}"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at VMManager.loadProject (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:339482:30)\n    at VMManager.wrapper [as loadProject] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:25957:15)\n    at VMManager.componentDidUpdate (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:339469:16)\n    at oj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:127:150)\n    at Aj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:160:448)\n    at unstable_runWithPriority (http://127.0.0.1:51999/openblock-vendor/react-16.min.js:25:260)\n    at Da (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:60:280)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9991)\n    at mo.chooseMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:38362)\n    at onClick (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:1019)\n    at Object.ki (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:176:167)\n    at ji (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:49)\n    at mi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:103)\n    at lf (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:276)\n    at wi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:187:99)\n    at Kd (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:32:229)"
+            },
+            {
+              "method": "loadProject",
+              "args": [
+                "object"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73681)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10698)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            }
+          ]
+        }
+      },
+      "counts": {
+        "opens": 1,
+        "closes": 0
+      },
+      "generator": {
+        "code": "// generated by OpenBlock\n#include <Arduino.h>\n\nvoid setup() {\n}\n\nvoid loop() {\n}\n",
+        "device": "arduinoEsp32",
+        "hats": 1
+      }
+    },
+    {
+      "entry": "native-default",
+      "before": {
+        "hardware": {
+          "deviceId": "arduinoEsp32",
+          "sessionId": "serial-1",
+          "connection": "open",
+          "use": "terminal",
+          "options": {
+            "baudRate": 115200,
+            "dataBits": 8,
+            "stopBits": 1,
+            "parity": "none",
+            "flowControl": "none"
+          },
+          "browserPorts": [
+            {
+              "id": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000001",
+              "source": "local",
+              "name": "Mock CP210x A",
+              "label": "COM11",
+              "portId": "COM11",
+              "preferenceKey": "http://127.0.0.1:3002/api/v1/hardware|COM11",
+              "confirmed": true,
+              "reason": "",
+              "ownership": "idle",
+              "transportError": ""
+            },
+            {
+              "id": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000002",
+              "source": "local",
+              "name": "Mock CP210x B",
+              "label": "COM12",
+              "portId": "COM12",
+              "preferenceKey": "http://127.0.0.1:3002/api/v1/hardware|COM12",
+              "confirmed": true,
+              "reason": "",
+              "ownership": "idle",
+              "transportError": ""
+            }
+          ],
+          "browserPortId": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000001",
+          "profiles": [
+            {
+              "id": "mock-arduinoEsp32",
+              "deviceId": "arduinoEsp32",
+              "label": "ESP32",
+              "chip": "esp32",
+              "fqbn": "mock:arduinoEsp32",
+              "compileAvailable": true,
+              "uploadAvailable": true,
+              "realtimeAvailable": false
+            }
+          ],
+          "ports": [
+            {
+              "portId": "COM11",
+              "displayName": "Mock CP210x A"
+            },
+            {
+              "portId": "COM12",
+              "displayName": "Mock CP210x B"
+            }
+          ],
+          "profileId": "mock-arduinoEsp32",
+          "portId": "COM11",
+          "busy": false,
+          "job": null,
+          "logs": [],
+          "message": "",
+          "error": "",
+          "restoreError": "",
+          "serialOperation": null,
+          "pendingBrowserPortId": null,
+          "serialError": "",
+          "scanning": false,
+          "scanError": "",
+          "localService": {
+            "status": "online",
+            "baseUrl": "http://127.0.0.1:3002/api/v1/hardware",
+            "message": "本机编译服务在线。"
+          },
+          "portError": "",
+          "toolchain": {
+            "support": "legacy",
+            "profiles": [],
+            "busy": false,
+            "profileId": null,
+            "job": null,
+            "logs": [],
+            "cancelAvailable": false,
+            "message": "此版本的 CCraft Link 不支持按需安装。请更新 CCraft Link 后重新检测。",
+            "error": ""
+          },
+          "pendingAction": null
+        },
+        "gui": {
+          "device": {
+            "deviceId": "arduinoEsp32",
+            "deviceName": "ESP32",
+            "deviceType": "arduino"
+          },
+          "connection": {
+            "peripheralName": "COM11",
+            "realtimeConnection": false,
+            "isListAll": false
+          },
+          "mode": {
+            "isRealtimeMode": false,
+            "isSupportSwitchMode": true
+          },
+          "code": {
+            "codeEditorValue": "// preserved manual draft\nvoid setup(){}\nvoid loop(){}",
+            "isCodeEditorLocked": false
+          },
+          "project": {
+            "targets": [
+              {
+                "isStage": true,
+                "name": "Stage",
+                "variables": {},
+                "lists": {},
+                "broadcasts": {
+                  "probe-message": "消息1"
+                },
+                "blocks": {},
+                "comments": {},
+                "currentCostume": 0,
+                "costumes": [
+                  {
+                    "assetId": "cd21514d0531fdffb22204e0ec5ed84a",
+                    "name": "背景1",
+                    "md5ext": "cd21514d0531fdffb22204e0ec5ed84a.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 240,
+                    "rotationCenterY": 180
+                  }
+                ],
+                "sounds": [
+                  {
+                    "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+                    "name": "啵",
+                    "dataFormat": "wav",
+                    "format": "",
+                    "rate": 48000,
+                    "sampleCount": 1123,
+                    "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+                  }
+                ],
+                "volume": 100,
+                "layerOrder": 0,
+                "tempo": 60,
+                "videoTransparency": 50,
+                "videoState": "on",
+                "textToSpeechLanguage": null
+              },
+              {
+                "isStage": false,
+                "name": "角色1",
+                "variables": {},
+                "lists": {},
+                "broadcasts": {},
+                "blocks": {
+                  "probe-hat": {
+                    "opcode": "event_whenarduinobegin",
+                    "next": "probe-broadcast",
+                    "parent": null,
+                    "inputs": {},
+                    "fields": {},
+                    "shadow": false,
+                    "topLevel": true,
+                    "x": 64,
+                    "y": 64
+                  },
+                  "probe-broadcast": {
+                    "opcode": "event_broadcast",
+                    "next": null,
+                    "parent": "probe-hat",
+                    "inputs": {
+                      "BROADCAST_INPUT": [
+                        1,
+                        [
+                          11,
+                          "消息1",
+                          "probe-message"
+                        ]
+                      ]
+                    },
+                    "fields": {},
+                    "shadow": false,
+                    "topLevel": false
+                  }
+                },
+                "comments": {},
+                "currentCostume": 0,
+                "costumes": [
+                  {
+                    "assetId": "d1161ccb17f66578dc919d4bdb67efac",
+                    "name": "造型1",
+                    "bitmapResolution": 1,
+                    "md5ext": "d1161ccb17f66578dc919d4bdb67efac.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 93,
+                    "rotationCenterY": 80
+                  },
+                  {
+                    "assetId": "351fdca070b092d1ee1fdf79417b60af",
+                    "name": "造型2",
+                    "bitmapResolution": 1,
+                    "md5ext": "351fdca070b092d1ee1fdf79417b60af.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 93,
+                    "rotationCenterY": 80
+                  }
+                ],
+                "sounds": [
+                  {
+                    "assetId": "4e080acae1c3dc65eef30f07c2b0d4a5",
+                    "name": "啁啾",
+                    "dataFormat": "wav",
+                    "format": "",
+                    "rate": 48000,
+                    "sampleCount": 23683,
+                    "md5ext": "4e080acae1c3dc65eef30f07c2b0d4a5.wav"
+                  }
+                ],
+                "volume": 100,
+                "layerOrder": 1,
+                "visible": true,
+                "x": 0,
+                "y": 0,
+                "size": 100,
+                "direction": 90,
+                "draggable": false,
+                "rotationStyle": "all around"
+              }
+            ],
+            "monitors": [],
+            "device": {
+              "deviceId": "arduinoEsp32",
+              "type": "arduino"
+            },
+            "programMode": "upload",
+            "extensions": [
+              "music"
+            ],
+            "deviceExtensions": [
+              "activateBuzzer"
+            ],
+            "meta": {
+              "semver": "3.0.0",
+              "vm": "0.2.0-prerelease.20250609145235",
+              "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+            }
+          },
+          "trace": [
+            {
+              "method": "loadProject",
+              "args": [
+                "{\"targets\":[{\"isStage\":true,\"name\":\"Stage\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"cd21514d0531fdffb22204e0ec5ed84a\",\"name\":\"背景1\",\"md5ext\":\"cd21514d0531fdffb22204e0ec5ed84a.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":240,\"rotationCenterY\":180}],\"sounds\":[{\"assetId\":\"83a9787d4cb6f3b7632b4ddfebf74367\",\"name\":\"啵\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":11025,\"sampleCount\":258,\"md5ext\":\"83a9787d4cb6f3b7632b4ddfebf74367.wav\"}],\"volume\":100},{\"isStage\":false,\"name\":\"角色1\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"5de48e72637db4d7fc7f6bb526354114\",\"name\":\"造型1\",\"bitmapResolution\":1,\"md5ext\":\"5de48e72637db4d7fc7f6bb526354114.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80},{\"assetId\":\"48bbc82a10af3d0e0b7d5c677097df0e\",\"name\":\"造型2\",\"bitmapResolution\":1,\"md5ext\":\"48bbc82a10af3d0e0b7d5c677097df0e.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80}],\"sounds\":[{\"assetId\":\"4e080acae1c3dc65eef30f07c2b0d4a5\",\"name\":\"啁啾\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":22050,\"sampleCount\":18688,\"md5ext\":\"4e080acae1c3dc65eef30f07c2b0d4a5.wav\"}],\"volume\":100,\"visible\":true,\"x\":0,\"y\":0,\"size\":100,\"direction\":90,\"draggable\":false,\"rotationStyle\":\"all around\"}],\"meta\":{\"semver\":\"3.0.0\",\"vm\":\"0.1.0\",\"agent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36\"}}"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at VMManager.loadProject (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:339482:30)\n    at VMManager.wrapper [as loadProject] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:25957:15)\n    at VMManager.componentDidUpdate (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:339469:16)\n    at oj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:127:150)\n    at Aj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:160:448)\n    at unstable_runWithPriority (http://127.0.0.1:51999/openblock-vendor/react-16.min.js:25:260)\n    at Da (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:60:280)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9991)\n    at mo.chooseMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:38362)\n    at onClick (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:1019)\n    at Object.ki (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:176:167)\n    at ji (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:49)\n    at mi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:103)\n    at lf (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:276)\n    at wi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:187:99)\n    at Kd (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:32:229)"
+            },
+            {
+              "method": "loadProject",
+              "args": [
+                "object"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73681)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10698)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            }
+          ]
+        }
+      },
+      "after": {
+        "hardware": {
+          "deviceId": "arduinoEsp32",
+          "sessionId": "serial-1",
+          "connection": "open",
+          "use": "terminal",
+          "options": {
+            "baudRate": 115200,
+            "dataBits": 8,
+            "stopBits": 1,
+            "parity": "none",
+            "flowControl": "none"
+          },
+          "browserPorts": [
+            {
+              "id": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000001",
+              "source": "local",
+              "name": "Mock CP210x A",
+              "label": "COM11",
+              "portId": "COM11",
+              "preferenceKey": "http://127.0.0.1:3002/api/v1/hardware|COM11",
+              "confirmed": true,
+              "reason": "",
+              "ownership": "idle",
+              "transportError": ""
+            },
+            {
+              "id": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000002",
+              "source": "local",
+              "name": "Mock CP210x B",
+              "label": "COM12",
+              "portId": "COM12",
+              "preferenceKey": "http://127.0.0.1:3002/api/v1/hardware|COM12",
+              "confirmed": true,
+              "reason": "",
+              "ownership": "idle",
+              "transportError": ""
+            }
+          ],
+          "browserPortId": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000001",
+          "profiles": [
+            {
+              "id": "mock-arduinoEsp32",
+              "deviceId": "arduinoEsp32",
+              "label": "ESP32",
+              "chip": "esp32",
+              "fqbn": "mock:arduinoEsp32",
+              "compileAvailable": true,
+              "uploadAvailable": true,
+              "realtimeAvailable": false
+            }
+          ],
+          "ports": [
+            {
+              "portId": "COM11",
+              "displayName": "Mock CP210x A"
+            },
+            {
+              "portId": "COM12",
+              "displayName": "Mock CP210x B"
+            }
+          ],
+          "profileId": "mock-arduinoEsp32",
+          "portId": "COM11",
+          "busy": false,
+          "job": null,
+          "logs": [],
+          "message": "",
+          "error": "",
+          "restoreError": "",
+          "serialOperation": null,
+          "pendingBrowserPortId": null,
+          "serialError": "",
+          "scanning": false,
+          "scanError": "",
+          "localService": {
+            "status": "online",
+            "baseUrl": "http://127.0.0.1:3002/api/v1/hardware",
+            "message": "本机编译服务在线。"
+          },
+          "portError": "",
+          "toolchain": {
+            "support": "legacy",
+            "profiles": [],
+            "busy": false,
+            "profileId": null,
+            "job": null,
+            "logs": [],
+            "cancelAvailable": false,
+            "message": "此版本的 CCraft Link 不支持按需安装。请更新 CCraft Link 后重新检测。",
+            "error": ""
+          },
+          "pendingAction": null
+        },
+        "gui": {
+          "device": {
+            "deviceId": "arduinoEsp32",
+            "deviceName": "ESP32",
+            "deviceType": "arduino"
+          },
+          "connection": {
+            "peripheralName": "COM11",
+            "realtimeConnection": false,
+            "isListAll": false
+          },
+          "mode": {
+            "isRealtimeMode": false,
+            "isSupportSwitchMode": true
+          },
+          "code": {
+            "codeEditorValue": "// generated by OpenBlock\n#include <Arduino.h>\n\nvoid setup() {\n}\n\nvoid loop() {\n}\n",
+            "isCodeEditorLocked": true
+          },
+          "project": {
+            "targets": [
+              {
+                "isStage": true,
+                "name": "Stage",
+                "variables": {},
+                "lists": {},
+                "broadcasts": {},
+                "blocks": {},
+                "comments": {},
+                "currentCostume": 0,
+                "costumes": [
+                  {
+                    "assetId": "cd21514d0531fdffb22204e0ec5ed84a",
+                    "name": "背景1",
+                    "md5ext": "cd21514d0531fdffb22204e0ec5ed84a.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 240,
+                    "rotationCenterY": 180
+                  }
+                ],
+                "sounds": [
+                  {
+                    "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+                    "name": "啵",
+                    "dataFormat": "wav",
+                    "format": "",
+                    "rate": 48000,
+                    "sampleCount": 1123,
+                    "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+                  }
+                ],
+                "volume": 100,
+                "layerOrder": 0,
+                "tempo": 60,
+                "videoTransparency": 50,
+                "videoState": "on",
+                "textToSpeechLanguage": null
+              },
+              {
+                "isStage": false,
+                "name": "角色1",
+                "variables": {},
+                "lists": {},
+                "broadcasts": {},
+                "blocks": {
+                  "8d28691c-8738-4479-aa20-8b2ceba497fc": {
+                    "opcode": "event_whenarduinobegin",
+                    "next": null,
+                    "parent": null,
+                    "inputs": {},
+                    "fields": {},
+                    "shadow": false,
+                    "topLevel": true,
+                    "x": 64,
+                    "y": 64
+                  }
+                },
+                "comments": {},
+                "currentCostume": 0,
+                "costumes": [
+                  {
+                    "assetId": "d1161ccb17f66578dc919d4bdb67efac",
+                    "name": "造型1",
+                    "bitmapResolution": 1,
+                    "md5ext": "d1161ccb17f66578dc919d4bdb67efac.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 93,
+                    "rotationCenterY": 80
+                  },
+                  {
+                    "assetId": "351fdca070b092d1ee1fdf79417b60af",
+                    "name": "造型2",
+                    "bitmapResolution": 1,
+                    "md5ext": "351fdca070b092d1ee1fdf79417b60af.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 93,
+                    "rotationCenterY": 80
+                  }
+                ],
+                "sounds": [
+                  {
+                    "assetId": "4e080acae1c3dc65eef30f07c2b0d4a5",
+                    "name": "啁啾",
+                    "dataFormat": "wav",
+                    "format": "",
+                    "rate": 48000,
+                    "sampleCount": 23683,
+                    "md5ext": "4e080acae1c3dc65eef30f07c2b0d4a5.wav"
+                  }
+                ],
+                "volume": 100,
+                "layerOrder": 1,
+                "visible": true,
+                "x": 0,
+                "y": 0,
+                "size": 100,
+                "direction": 90,
+                "draggable": false,
+                "rotationStyle": "all around"
+              }
+            ],
+            "monitors": [],
+            "device": {
+              "deviceId": "arduinoEsp32",
+              "type": "arduino"
+            },
+            "programMode": "upload",
+            "extensions": [],
+            "deviceExtensions": [],
+            "meta": {
+              "semver": "3.0.0",
+              "vm": "0.2.0-prerelease.20250609145235",
+              "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+            }
+          },
+          "trace": [
+            {
+              "method": "loadProject",
+              "args": [
+                "{\"targets\":[{\"isStage\":true,\"name\":\"Stage\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"cd21514d0531fdffb22204e0ec5ed84a\",\"name\":\"背景1\",\"md5ext\":\"cd21514d0531fdffb22204e0ec5ed84a.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":240,\"rotationCenterY\":180}],\"sounds\":[{\"assetId\":\"83a9787d4cb6f3b7632b4ddfebf74367\",\"name\":\"啵\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":11025,\"sampleCount\":258,\"md5ext\":\"83a9787d4cb6f3b7632b4ddfebf74367.wav\"}],\"volume\":100},{\"isStage\":false,\"name\":\"角色1\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"5de48e72637db4d7fc7f6bb526354114\",\"name\":\"造型1\",\"bitmapResolution\":1,\"md5ext\":\"5de48e72637db4d7fc7f6bb526354114.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80},{\"assetId\":\"48bbc82a10af3d0e0b7d5c677097df0e\",\"name\":\"造型2\",\"bitmapResolution\":1,\"md5ext\":\"48bbc82a10af3d0e0b7d5c677097df0e.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80}],\"sounds\":[{\"assetId\":\"4e080acae1c3dc65eef30f07c2b0d4a5\",\"name\":\"啁啾\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":22050,\"sampleCount\":18688,\"md5ext\":\"4e080acae1c3dc65eef30f07c2b0d4a5.wav\"}],\"volume\":100,\"visible\":true,\"x\":0,\"y\":0,\"size\":100,\"direction\":90,\"draggable\":false,\"rotationStyle\":\"all around\"}],\"meta\":{\"semver\":\"3.0.0\",\"vm\":\"0.1.0\",\"agent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36\"}}"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at VMManager.loadProject (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:339482:30)\n    at VMManager.wrapper [as loadProject] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:25957:15)\n    at VMManager.componentDidUpdate (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:339469:16)\n    at oj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:127:150)\n    at Aj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:160:448)\n    at unstable_runWithPriority (http://127.0.0.1:51999/openblock-vendor/react-16.min.js:25:260)\n    at Da (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:60:280)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9991)\n    at mo.chooseMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:38362)\n    at onClick (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:1019)\n    at Object.ki (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:176:167)\n    at ji (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:49)\n    at mi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:103)\n    at lf (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:276)\n    at wi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:187:99)\n    at Kd (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:32:229)"
+            },
+            {
+              "method": "loadProject",
+              "args": [
+                "object"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73681)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10698)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "loadProject",
+              "args": [
+                "object"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10698)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            }
+          ]
+        }
+      },
+      "counts": {
+        "opens": 1,
+        "closes": 0
+      },
+      "generator": {
+        "code": "// generated by OpenBlock\n#include <Arduino.h>\n\nvoid setup() {\n}\n\nvoid loop() {\n}\n",
+        "device": "arduinoEsp32",
+        "hats": 1
+      }
+    },
+    {
+      "entry": "toolbar-bridge",
+      "before": {
+        "hardware": {
+          "deviceId": "arduinoEsp32",
+          "sessionId": "serial-1",
+          "connection": "open",
+          "use": "terminal",
+          "options": {
+            "baudRate": 115200,
+            "dataBits": 8,
+            "stopBits": 1,
+            "parity": "none",
+            "flowControl": "none"
+          },
+          "browserPorts": [
+            {
+              "id": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000001",
+              "source": "local",
+              "name": "Mock CP210x A",
+              "label": "COM11",
+              "portId": "COM11",
+              "preferenceKey": "http://127.0.0.1:3002/api/v1/hardware|COM11",
+              "confirmed": true,
+              "reason": "",
+              "ownership": "idle",
+              "transportError": ""
+            },
+            {
+              "id": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000002",
+              "source": "local",
+              "name": "Mock CP210x B",
+              "label": "COM12",
+              "portId": "COM12",
+              "preferenceKey": "http://127.0.0.1:3002/api/v1/hardware|COM12",
+              "confirmed": true,
+              "reason": "",
+              "ownership": "idle",
+              "transportError": ""
+            }
+          ],
+          "browserPortId": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000001",
+          "profiles": [
+            {
+              "id": "mock-arduinoEsp32",
+              "deviceId": "arduinoEsp32",
+              "label": "ESP32",
+              "chip": "esp32",
+              "fqbn": "mock:arduinoEsp32",
+              "compileAvailable": true,
+              "uploadAvailable": true,
+              "realtimeAvailable": false
+            }
+          ],
+          "ports": [
+            {
+              "portId": "COM11",
+              "displayName": "Mock CP210x A"
+            },
+            {
+              "portId": "COM12",
+              "displayName": "Mock CP210x B"
+            }
+          ],
+          "profileId": "mock-arduinoEsp32",
+          "portId": "COM11",
+          "busy": false,
+          "job": null,
+          "logs": [],
+          "message": "",
+          "error": "",
+          "restoreError": "",
+          "serialOperation": null,
+          "pendingBrowserPortId": null,
+          "serialError": "",
+          "scanning": false,
+          "scanError": "",
+          "localService": {
+            "status": "online",
+            "baseUrl": "http://127.0.0.1:3002/api/v1/hardware",
+            "message": "本机编译服务在线。"
+          },
+          "portError": "",
+          "toolchain": {
+            "support": "legacy",
+            "profiles": [],
+            "busy": false,
+            "profileId": null,
+            "job": null,
+            "logs": [],
+            "cancelAvailable": false,
+            "message": "此版本的 CCraft Link 不支持按需安装。请更新 CCraft Link 后重新检测。",
+            "error": ""
+          },
+          "pendingAction": null
+        },
+        "gui": {
+          "device": {
+            "deviceId": "arduinoEsp32",
+            "deviceName": "ESP32",
+            "deviceType": "arduino"
+          },
+          "connection": {
+            "peripheralName": "COM11",
+            "realtimeConnection": false,
+            "isListAll": false
+          },
+          "mode": {
+            "isRealtimeMode": true,
+            "isSupportSwitchMode": true
+          },
+          "code": {
+            "codeEditorValue": "// preserved manual draft\nvoid setup(){}\nvoid loop(){}",
+            "isCodeEditorLocked": false
+          },
+          "project": {
+            "targets": [
+              {
+                "isStage": true,
+                "name": "Stage",
+                "variables": {},
+                "lists": {},
+                "broadcasts": {
+                  "probe-message": "消息1"
+                },
+                "blocks": {},
+                "comments": {},
+                "currentCostume": 0,
+                "costumes": [
+                  {
+                    "assetId": "cd21514d0531fdffb22204e0ec5ed84a",
+                    "name": "背景1",
+                    "md5ext": "cd21514d0531fdffb22204e0ec5ed84a.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 240,
+                    "rotationCenterY": 180
+                  }
+                ],
+                "sounds": [
+                  {
+                    "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+                    "name": "啵",
+                    "dataFormat": "wav",
+                    "format": "",
+                    "rate": 48000,
+                    "sampleCount": 1123,
+                    "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+                  }
+                ],
+                "volume": 100,
+                "layerOrder": 0,
+                "tempo": 60,
+                "videoTransparency": 50,
+                "videoState": "on",
+                "textToSpeechLanguage": null
+              },
+              {
+                "isStage": false,
+                "name": "角色1",
+                "variables": {},
+                "lists": {},
+                "broadcasts": {},
+                "blocks": {
+                  "probe-hat": {
+                    "opcode": "event_whenarduinobegin",
+                    "next": "probe-broadcast",
+                    "parent": null,
+                    "inputs": {},
+                    "fields": {},
+                    "shadow": false,
+                    "topLevel": true,
+                    "x": 64,
+                    "y": 64
+                  },
+                  "probe-broadcast": {
+                    "opcode": "event_broadcast",
+                    "next": null,
+                    "parent": "probe-hat",
+                    "inputs": {
+                      "BROADCAST_INPUT": [
+                        1,
+                        [
+                          11,
+                          "消息1",
+                          "probe-message"
+                        ]
+                      ]
+                    },
+                    "fields": {},
+                    "shadow": false,
+                    "topLevel": false
+                  }
+                },
+                "comments": {},
+                "currentCostume": 0,
+                "costumes": [
+                  {
+                    "assetId": "d1161ccb17f66578dc919d4bdb67efac",
+                    "name": "造型1",
+                    "bitmapResolution": 1,
+                    "md5ext": "d1161ccb17f66578dc919d4bdb67efac.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 93,
+                    "rotationCenterY": 80
+                  },
+                  {
+                    "assetId": "351fdca070b092d1ee1fdf79417b60af",
+                    "name": "造型2",
+                    "bitmapResolution": 1,
+                    "md5ext": "351fdca070b092d1ee1fdf79417b60af.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 93,
+                    "rotationCenterY": 80
+                  }
+                ],
+                "sounds": [
+                  {
+                    "assetId": "4e080acae1c3dc65eef30f07c2b0d4a5",
+                    "name": "啁啾",
+                    "dataFormat": "wav",
+                    "format": "",
+                    "rate": 48000,
+                    "sampleCount": 23683,
+                    "md5ext": "4e080acae1c3dc65eef30f07c2b0d4a5.wav"
+                  }
+                ],
+                "volume": 100,
+                "layerOrder": 1,
+                "visible": true,
+                "x": 0,
+                "y": 0,
+                "size": 100,
+                "direction": 90,
+                "draggable": false,
+                "rotationStyle": "all around"
+              }
+            ],
+            "monitors": [],
+            "device": {
+              "deviceId": "arduinoEsp32",
+              "type": "arduino"
+            },
+            "programMode": "realtime",
+            "extensions": [
+              "music"
+            ],
+            "deviceExtensions": [
+              "activateBuzzer"
+            ],
+            "meta": {
+              "semver": "3.0.0",
+              "vm": "0.2.0-prerelease.20250609145235",
+              "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+            }
+          },
+          "trace": [
+            {
+              "method": "loadProject",
+              "args": [
+                "{\"targets\":[{\"isStage\":true,\"name\":\"Stage\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"cd21514d0531fdffb22204e0ec5ed84a\",\"name\":\"背景1\",\"md5ext\":\"cd21514d0531fdffb22204e0ec5ed84a.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":240,\"rotationCenterY\":180}],\"sounds\":[{\"assetId\":\"83a9787d4cb6f3b7632b4ddfebf74367\",\"name\":\"啵\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":11025,\"sampleCount\":258,\"md5ext\":\"83a9787d4cb6f3b7632b4ddfebf74367.wav\"}],\"volume\":100},{\"isStage\":false,\"name\":\"角色1\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"5de48e72637db4d7fc7f6bb526354114\",\"name\":\"造型1\",\"bitmapResolution\":1,\"md5ext\":\"5de48e72637db4d7fc7f6bb526354114.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80},{\"assetId\":\"48bbc82a10af3d0e0b7d5c677097df0e\",\"name\":\"造型2\",\"bitmapResolution\":1,\"md5ext\":\"48bbc82a10af3d0e0b7d5c677097df0e.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80}],\"sounds\":[{\"assetId\":\"4e080acae1c3dc65eef30f07c2b0d4a5\",\"name\":\"啁啾\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":22050,\"sampleCount\":18688,\"md5ext\":\"4e080acae1c3dc65eef30f07c2b0d4a5.wav\"}],\"volume\":100,\"visible\":true,\"x\":0,\"y\":0,\"size\":100,\"direction\":90,\"draggable\":false,\"rotationStyle\":\"all around\"}],\"meta\":{\"semver\":\"3.0.0\",\"vm\":\"0.1.0\",\"agent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36\"}}"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at VMManager.loadProject (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:339482:30)\n    at VMManager.wrapper [as loadProject] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:25957:15)\n    at VMManager.componentDidUpdate (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:339469:16)\n    at oj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:127:150)\n    at Aj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:160:448)\n    at unstable_runWithPriority (http://127.0.0.1:51999/openblock-vendor/react-16.min.js:25:260)\n    at Da (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:60:280)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9991)\n    at mo.chooseMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:38362)\n    at onClick (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:1019)\n    at Object.ki (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:176:167)\n    at ji (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:49)\n    at mi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:103)\n    at lf (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:276)\n    at wi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:187:99)\n    at Kd (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:32:229)"
+            },
+            {
+              "method": "loadProject",
+              "args": [
+                "object"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73681)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10698)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "loadProject",
+              "args": [
+                "object"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10698)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                true
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9991)\n    at mo.chooseMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:38362)\n    at onClick (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:1019)\n    at Object.ki (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:176:167)\n    at ji (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:49)\n    at mi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:103)\n    at lf (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:276)\n    at wi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:187:99)\n    at Kd (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:32:229)"
+            }
+          ]
+        }
+      },
+      "after": {
+        "hardware": {
+          "deviceId": "arduinoEsp32",
+          "sessionId": "serial-1",
+          "connection": "open",
+          "use": "terminal",
+          "options": {
+            "baudRate": 115200,
+            "dataBits": 8,
+            "stopBits": 1,
+            "parity": "none",
+            "flowControl": "none"
+          },
+          "browserPorts": [
+            {
+              "id": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000001",
+              "source": "local",
+              "name": "Mock CP210x A",
+              "label": "COM11",
+              "portId": "COM11",
+              "preferenceKey": "http://127.0.0.1:3002/api/v1/hardware|COM11",
+              "confirmed": true,
+              "reason": "",
+              "ownership": "idle",
+              "transportError": ""
+            },
+            {
+              "id": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000002",
+              "source": "local",
+              "name": "Mock CP210x B",
+              "label": "COM12",
+              "portId": "COM12",
+              "preferenceKey": "http://127.0.0.1:3002/api/v1/hardware|COM12",
+              "confirmed": true,
+              "reason": "",
+              "ownership": "idle",
+              "transportError": ""
+            }
+          ],
+          "browserPortId": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000001",
+          "profiles": [
+            {
+              "id": "mock-arduinoEsp32",
+              "deviceId": "arduinoEsp32",
+              "label": "ESP32",
+              "chip": "esp32",
+              "fqbn": "mock:arduinoEsp32",
+              "compileAvailable": true,
+              "uploadAvailable": true,
+              "realtimeAvailable": false
+            }
+          ],
+          "ports": [
+            {
+              "portId": "COM11",
+              "displayName": "Mock CP210x A"
+            },
+            {
+              "portId": "COM12",
+              "displayName": "Mock CP210x B"
+            }
+          ],
+          "profileId": "mock-arduinoEsp32",
+          "portId": "COM11",
+          "busy": false,
+          "job": null,
+          "logs": [],
+          "message": "",
+          "error": "",
+          "restoreError": "",
+          "serialOperation": null,
+          "pendingBrowserPortId": null,
+          "serialError": "",
+          "scanning": false,
+          "scanError": "",
+          "localService": {
+            "status": "online",
+            "baseUrl": "http://127.0.0.1:3002/api/v1/hardware",
+            "message": "本机编译服务在线。"
+          },
+          "portError": "",
+          "toolchain": {
+            "support": "legacy",
+            "profiles": [],
+            "busy": false,
+            "profileId": null,
+            "job": null,
+            "logs": [],
+            "cancelAvailable": false,
+            "message": "此版本的 CCraft Link 不支持按需安装。请更新 CCraft Link 后重新检测。",
+            "error": ""
+          },
+          "pendingAction": null
+        },
+        "gui": {
+          "device": {
+            "deviceId": "arduinoEsp32",
+            "deviceName": "ESP32",
+            "deviceType": "arduino"
+          },
+          "connection": {
+            "peripheralName": "COM11",
+            "realtimeConnection": false,
+            "isListAll": false
+          },
+          "mode": {
+            "isRealtimeMode": true,
+            "isSupportSwitchMode": true
+          },
+          "code": {
+            "codeEditorValue": "",
+            "isCodeEditorLocked": true
+          },
+          "project": {
+            "targets": [
+              {
+                "isStage": true,
+                "name": "Stage",
+                "variables": {},
+                "lists": {},
+                "broadcasts": {},
+                "blocks": {},
+                "comments": {},
+                "currentCostume": 0,
+                "costumes": [
+                  {
+                    "assetId": "cd21514d0531fdffb22204e0ec5ed84a",
+                    "name": "背景1",
+                    "md5ext": "cd21514d0531fdffb22204e0ec5ed84a.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 240,
+                    "rotationCenterY": 180
+                  }
+                ],
+                "sounds": [
+                  {
+                    "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+                    "name": "啵",
+                    "dataFormat": "wav",
+                    "format": "",
+                    "rate": 48000,
+                    "sampleCount": 1123,
+                    "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+                  }
+                ],
+                "volume": 100,
+                "layerOrder": 0,
+                "tempo": 60,
+                "videoTransparency": 50,
+                "videoState": "on",
+                "textToSpeechLanguage": null
+              },
+              {
+                "isStage": false,
+                "name": "角色1",
+                "variables": {},
+                "lists": {},
+                "broadcasts": {},
+                "blocks": {},
+                "comments": {},
+                "currentCostume": 0,
+                "costumes": [
+                  {
+                    "assetId": "d1161ccb17f66578dc919d4bdb67efac",
+                    "name": "造型1",
+                    "bitmapResolution": 1,
+                    "md5ext": "d1161ccb17f66578dc919d4bdb67efac.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 93,
+                    "rotationCenterY": 80
+                  },
+                  {
+                    "assetId": "351fdca070b092d1ee1fdf79417b60af",
+                    "name": "造型2",
+                    "bitmapResolution": 1,
+                    "md5ext": "351fdca070b092d1ee1fdf79417b60af.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 93,
+                    "rotationCenterY": 80
+                  }
+                ],
+                "sounds": [
+                  {
+                    "assetId": "4e080acae1c3dc65eef30f07c2b0d4a5",
+                    "name": "啁啾",
+                    "dataFormat": "wav",
+                    "format": "",
+                    "rate": 48000,
+                    "sampleCount": 23683,
+                    "md5ext": "4e080acae1c3dc65eef30f07c2b0d4a5.wav"
+                  }
+                ],
+                "volume": 100,
+                "layerOrder": 1,
+                "visible": true,
+                "x": 0,
+                "y": 0,
+                "size": 100,
+                "direction": 90,
+                "draggable": false,
+                "rotationStyle": "all around"
+              }
+            ],
+            "monitors": [],
+            "device": {
+              "deviceId": "arduinoEsp32",
+              "type": "arduino"
+            },
+            "programMode": "realtime",
+            "extensions": [],
+            "deviceExtensions": [],
+            "meta": {
+              "semver": "3.0.0",
+              "vm": "0.2.0-prerelease.20250609145235",
+              "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+            }
+          },
+          "trace": [
+            {
+              "method": "loadProject",
+              "args": [
+                "{\"targets\":[{\"isStage\":true,\"name\":\"Stage\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"cd21514d0531fdffb22204e0ec5ed84a\",\"name\":\"背景1\",\"md5ext\":\"cd21514d0531fdffb22204e0ec5ed84a.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":240,\"rotationCenterY\":180}],\"sounds\":[{\"assetId\":\"83a9787d4cb6f3b7632b4ddfebf74367\",\"name\":\"啵\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":11025,\"sampleCount\":258,\"md5ext\":\"83a9787d4cb6f3b7632b4ddfebf74367.wav\"}],\"volume\":100},{\"isStage\":false,\"name\":\"角色1\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"5de48e72637db4d7fc7f6bb526354114\",\"name\":\"造型1\",\"bitmapResolution\":1,\"md5ext\":\"5de48e72637db4d7fc7f6bb526354114.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80},{\"assetId\":\"48bbc82a10af3d0e0b7d5c677097df0e\",\"name\":\"造型2\",\"bitmapResolution\":1,\"md5ext\":\"48bbc82a10af3d0e0b7d5c677097df0e.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80}],\"sounds\":[{\"assetId\":\"4e080acae1c3dc65eef30f07c2b0d4a5\",\"name\":\"啁啾\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":22050,\"sampleCount\":18688,\"md5ext\":\"4e080acae1c3dc65eef30f07c2b0d4a5.wav\"}],\"volume\":100,\"visible\":true,\"x\":0,\"y\":0,\"size\":100,\"direction\":90,\"draggable\":false,\"rotationStyle\":\"all around\"}],\"meta\":{\"semver\":\"3.0.0\",\"vm\":\"0.1.0\",\"agent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36\"}}"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at VMManager.loadProject (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:339482:30)\n    at VMManager.wrapper [as loadProject] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:25957:15)\n    at VMManager.componentDidUpdate (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:339469:16)\n    at oj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:127:150)\n    at Aj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:160:448)\n    at unstable_runWithPriority (http://127.0.0.1:51999/openblock-vendor/react-16.min.js:25:260)\n    at Da (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:60:280)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9991)\n    at mo.chooseMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:38362)\n    at onClick (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:1019)\n    at Object.ki (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:176:167)\n    at ji (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:49)\n    at mi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:103)\n    at lf (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:276)\n    at wi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:187:99)\n    at Kd (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:32:229)"
+            },
+            {
+              "method": "loadProject",
+              "args": [
+                "object"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73681)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10698)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "loadProject",
+              "args": [
+                "object"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10698)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                true
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9991)\n    at mo.chooseMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:38362)\n    at onClick (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:1019)\n    at Object.ki (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:176:167)\n    at ji (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:49)\n    at mi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:103)\n    at lf (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:276)\n    at wi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:187:99)\n    at Kd (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:32:229)"
+            },
+            {
+              "method": "loadProject",
+              "args": [
+                "object"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73681)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                true
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                true
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10698)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            }
+          ]
+        }
+      },
+      "counts": {
+        "opens": 1,
+        "closes": 0
+      },
+      "generator": {
+        "code": "// generated by OpenBlock\nvoid setup() {\n}\n\nvoid loop() {\n}\n",
+        "device": "arduinoEsp32",
+        "hats": 0
+      }
+    },
+    {
+      "entry": "native-default",
+      "before": {
+        "hardware": {
+          "deviceId": "arduinoEsp32",
+          "sessionId": "serial-1",
+          "connection": "open",
+          "use": "terminal",
+          "options": {
+            "baudRate": 115200,
+            "dataBits": 8,
+            "stopBits": 1,
+            "parity": "none",
+            "flowControl": "none"
+          },
+          "browserPorts": [
+            {
+              "id": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000001",
+              "source": "local",
+              "name": "Mock CP210x A",
+              "label": "COM11",
+              "portId": "COM11",
+              "preferenceKey": "http://127.0.0.1:3002/api/v1/hardware|COM11",
+              "confirmed": true,
+              "reason": "",
+              "ownership": "idle",
+              "transportError": ""
+            },
+            {
+              "id": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000002",
+              "source": "local",
+              "name": "Mock CP210x B",
+              "label": "COM12",
+              "portId": "COM12",
+              "preferenceKey": "http://127.0.0.1:3002/api/v1/hardware|COM12",
+              "confirmed": true,
+              "reason": "",
+              "ownership": "idle",
+              "transportError": ""
+            }
+          ],
+          "browserPortId": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000001",
+          "profiles": [
+            {
+              "id": "mock-arduinoEsp32",
+              "deviceId": "arduinoEsp32",
+              "label": "ESP32",
+              "chip": "esp32",
+              "fqbn": "mock:arduinoEsp32",
+              "compileAvailable": true,
+              "uploadAvailable": true,
+              "realtimeAvailable": false
+            }
+          ],
+          "ports": [
+            {
+              "portId": "COM11",
+              "displayName": "Mock CP210x A"
+            },
+            {
+              "portId": "COM12",
+              "displayName": "Mock CP210x B"
+            }
+          ],
+          "profileId": "mock-arduinoEsp32",
+          "portId": "COM11",
+          "busy": false,
+          "job": null,
+          "logs": [],
+          "message": "",
+          "error": "",
+          "restoreError": "",
+          "serialOperation": null,
+          "pendingBrowserPortId": null,
+          "serialError": "",
+          "scanning": false,
+          "scanError": "",
+          "localService": {
+            "status": "online",
+            "baseUrl": "http://127.0.0.1:3002/api/v1/hardware",
+            "message": "本机编译服务在线。"
+          },
+          "portError": "",
+          "toolchain": {
+            "support": "legacy",
+            "profiles": [],
+            "busy": false,
+            "profileId": null,
+            "job": null,
+            "logs": [],
+            "cancelAvailable": false,
+            "message": "此版本的 CCraft Link 不支持按需安装。请更新 CCraft Link 后重新检测。",
+            "error": ""
+          },
+          "pendingAction": null
+        },
+        "gui": {
+          "device": {
+            "deviceId": "arduinoEsp32",
+            "deviceName": "ESP32",
+            "deviceType": "arduino"
+          },
+          "connection": {
+            "peripheralName": "COM11",
+            "realtimeConnection": false,
+            "isListAll": false
+          },
+          "mode": {
+            "isRealtimeMode": true,
+            "isSupportSwitchMode": true
+          },
+          "code": {
+            "codeEditorValue": "// preserved manual draft\nvoid setup(){}\nvoid loop(){}",
+            "isCodeEditorLocked": false
+          },
+          "project": {
+            "targets": [
+              {
+                "isStage": true,
+                "name": "Stage",
+                "variables": {},
+                "lists": {},
+                "broadcasts": {
+                  "probe-message": "消息1"
+                },
+                "blocks": {},
+                "comments": {},
+                "currentCostume": 0,
+                "costumes": [
+                  {
+                    "assetId": "cd21514d0531fdffb22204e0ec5ed84a",
+                    "name": "背景1",
+                    "md5ext": "cd21514d0531fdffb22204e0ec5ed84a.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 240,
+                    "rotationCenterY": 180
+                  }
+                ],
+                "sounds": [
+                  {
+                    "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+                    "name": "啵",
+                    "dataFormat": "wav",
+                    "format": "",
+                    "rate": 48000,
+                    "sampleCount": 1123,
+                    "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+                  }
+                ],
+                "volume": 100,
+                "layerOrder": 0,
+                "tempo": 60,
+                "videoTransparency": 50,
+                "videoState": "on",
+                "textToSpeechLanguage": null
+              },
+              {
+                "isStage": false,
+                "name": "角色1",
+                "variables": {},
+                "lists": {},
+                "broadcasts": {},
+                "blocks": {
+                  "probe-hat": {
+                    "opcode": "event_whenarduinobegin",
+                    "next": "probe-broadcast",
+                    "parent": null,
+                    "inputs": {},
+                    "fields": {},
+                    "shadow": false,
+                    "topLevel": true,
+                    "x": 64,
+                    "y": 64
+                  },
+                  "probe-broadcast": {
+                    "opcode": "event_broadcast",
+                    "next": null,
+                    "parent": "probe-hat",
+                    "inputs": {
+                      "BROADCAST_INPUT": [
+                        1,
+                        [
+                          11,
+                          "消息1",
+                          "probe-message"
+                        ]
+                      ]
+                    },
+                    "fields": {},
+                    "shadow": false,
+                    "topLevel": false
+                  }
+                },
+                "comments": {},
+                "currentCostume": 0,
+                "costumes": [
+                  {
+                    "assetId": "d1161ccb17f66578dc919d4bdb67efac",
+                    "name": "造型1",
+                    "bitmapResolution": 1,
+                    "md5ext": "d1161ccb17f66578dc919d4bdb67efac.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 93,
+                    "rotationCenterY": 80
+                  },
+                  {
+                    "assetId": "351fdca070b092d1ee1fdf79417b60af",
+                    "name": "造型2",
+                    "bitmapResolution": 1,
+                    "md5ext": "351fdca070b092d1ee1fdf79417b60af.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 93,
+                    "rotationCenterY": 80
+                  }
+                ],
+                "sounds": [
+                  {
+                    "assetId": "4e080acae1c3dc65eef30f07c2b0d4a5",
+                    "name": "啁啾",
+                    "dataFormat": "wav",
+                    "format": "",
+                    "rate": 48000,
+                    "sampleCount": 23683,
+                    "md5ext": "4e080acae1c3dc65eef30f07c2b0d4a5.wav"
+                  }
+                ],
+                "volume": 100,
+                "layerOrder": 1,
+                "visible": true,
+                "x": 0,
+                "y": 0,
+                "size": 100,
+                "direction": 90,
+                "draggable": false,
+                "rotationStyle": "all around"
+              }
+            ],
+            "monitors": [],
+            "device": {
+              "deviceId": "arduinoEsp32",
+              "type": "arduino"
+            },
+            "programMode": "realtime",
+            "extensions": [
+              "music"
+            ],
+            "deviceExtensions": [
+              "activateBuzzer"
+            ],
+            "meta": {
+              "semver": "3.0.0",
+              "vm": "0.2.0-prerelease.20250609145235",
+              "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+            }
+          },
+          "trace": [
+            {
+              "method": "loadProject",
+              "args": [
+                "{\"targets\":[{\"isStage\":true,\"name\":\"Stage\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"cd21514d0531fdffb22204e0ec5ed84a\",\"name\":\"背景1\",\"md5ext\":\"cd21514d0531fdffb22204e0ec5ed84a.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":240,\"rotationCenterY\":180}],\"sounds\":[{\"assetId\":\"83a9787d4cb6f3b7632b4ddfebf74367\",\"name\":\"啵\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":11025,\"sampleCount\":258,\"md5ext\":\"83a9787d4cb6f3b7632b4ddfebf74367.wav\"}],\"volume\":100},{\"isStage\":false,\"name\":\"角色1\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"5de48e72637db4d7fc7f6bb526354114\",\"name\":\"造型1\",\"bitmapResolution\":1,\"md5ext\":\"5de48e72637db4d7fc7f6bb526354114.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80},{\"assetId\":\"48bbc82a10af3d0e0b7d5c677097df0e\",\"name\":\"造型2\",\"bitmapResolution\":1,\"md5ext\":\"48bbc82a10af3d0e0b7d5c677097df0e.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80}],\"sounds\":[{\"assetId\":\"4e080acae1c3dc65eef30f07c2b0d4a5\",\"name\":\"啁啾\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":22050,\"sampleCount\":18688,\"md5ext\":\"4e080acae1c3dc65eef30f07c2b0d4a5.wav\"}],\"volume\":100,\"visible\":true,\"x\":0,\"y\":0,\"size\":100,\"direction\":90,\"draggable\":false,\"rotationStyle\":\"all around\"}],\"meta\":{\"semver\":\"3.0.0\",\"vm\":\"0.1.0\",\"agent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36\"}}"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at VMManager.loadProject (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:339482:30)\n    at VMManager.wrapper [as loadProject] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:25957:15)\n    at VMManager.componentDidUpdate (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:339469:16)\n    at oj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:127:150)\n    at Aj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:160:448)\n    at unstable_runWithPriority (http://127.0.0.1:51999/openblock-vendor/react-16.min.js:25:260)\n    at Da (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:60:280)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9991)\n    at mo.chooseMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:38362)\n    at onClick (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:1019)\n    at Object.ki (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:176:167)\n    at ji (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:49)\n    at mi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:103)\n    at lf (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:276)\n    at wi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:187:99)\n    at Kd (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:32:229)"
+            },
+            {
+              "method": "loadProject",
+              "args": [
+                "object"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73681)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10698)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "loadProject",
+              "args": [
+                "object"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10698)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                true
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9991)\n    at mo.chooseMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:38362)\n    at onClick (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:1019)\n    at Object.ki (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:176:167)\n    at ji (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:49)\n    at mi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:103)\n    at lf (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:276)\n    at wi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:187:99)\n    at Kd (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:32:229)"
+            },
+            {
+              "method": "loadProject",
+              "args": [
+                "object"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73681)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                true
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                true
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10698)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            }
+          ]
+        }
+      },
+      "after": {
+        "hardware": {
+          "deviceId": "arduinoEsp32",
+          "sessionId": "serial-1",
+          "connection": "open",
+          "use": "terminal",
+          "options": {
+            "baudRate": 115200,
+            "dataBits": 8,
+            "stopBits": 1,
+            "parity": "none",
+            "flowControl": "none"
+          },
+          "browserPorts": [
+            {
+              "id": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000001",
+              "source": "local",
+              "name": "Mock CP210x A",
+              "label": "COM11",
+              "portId": "COM11",
+              "preferenceKey": "http://127.0.0.1:3002/api/v1/hardware|COM11",
+              "confirmed": true,
+              "reason": "",
+              "ownership": "idle",
+              "transportError": ""
+            },
+            {
+              "id": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000002",
+              "source": "local",
+              "name": "Mock CP210x B",
+              "label": "COM12",
+              "portId": "COM12",
+              "preferenceKey": "http://127.0.0.1:3002/api/v1/hardware|COM12",
+              "confirmed": true,
+              "reason": "",
+              "ownership": "idle",
+              "transportError": ""
+            }
+          ],
+          "browserPortId": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000001",
+          "profiles": [
+            {
+              "id": "mock-arduinoEsp32",
+              "deviceId": "arduinoEsp32",
+              "label": "ESP32",
+              "chip": "esp32",
+              "fqbn": "mock:arduinoEsp32",
+              "compileAvailable": true,
+              "uploadAvailable": true,
+              "realtimeAvailable": false
+            }
+          ],
+          "ports": [
+            {
+              "portId": "COM11",
+              "displayName": "Mock CP210x A"
+            },
+            {
+              "portId": "COM12",
+              "displayName": "Mock CP210x B"
+            }
+          ],
+          "profileId": "mock-arduinoEsp32",
+          "portId": "COM11",
+          "busy": false,
+          "job": null,
+          "logs": [],
+          "message": "",
+          "error": "",
+          "restoreError": "",
+          "serialOperation": null,
+          "pendingBrowserPortId": null,
+          "serialError": "",
+          "scanning": false,
+          "scanError": "",
+          "localService": {
+            "status": "online",
+            "baseUrl": "http://127.0.0.1:3002/api/v1/hardware",
+            "message": "本机编译服务在线。"
+          },
+          "portError": "",
+          "toolchain": {
+            "support": "legacy",
+            "profiles": [],
+            "busy": false,
+            "profileId": null,
+            "job": null,
+            "logs": [],
+            "cancelAvailable": false,
+            "message": "此版本的 CCraft Link 不支持按需安装。请更新 CCraft Link 后重新检测。",
+            "error": ""
+          },
+          "pendingAction": null
+        },
+        "gui": {
+          "device": {
+            "deviceId": "arduinoEsp32",
+            "deviceName": "ESP32",
+            "deviceType": "arduino"
+          },
+          "connection": {
+            "peripheralName": "COM11",
+            "realtimeConnection": false,
+            "isListAll": false
+          },
+          "mode": {
+            "isRealtimeMode": true,
+            "isSupportSwitchMode": true
+          },
+          "code": {
+            "codeEditorValue": "",
+            "isCodeEditorLocked": true
+          },
+          "project": {
+            "targets": [
+              {
+                "isStage": true,
+                "name": "Stage",
+                "variables": {},
+                "lists": {},
+                "broadcasts": {},
+                "blocks": {},
+                "comments": {},
+                "currentCostume": 0,
+                "costumes": [
+                  {
+                    "assetId": "cd21514d0531fdffb22204e0ec5ed84a",
+                    "name": "背景1",
+                    "md5ext": "cd21514d0531fdffb22204e0ec5ed84a.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 240,
+                    "rotationCenterY": 180
+                  }
+                ],
+                "sounds": [
+                  {
+                    "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+                    "name": "啵",
+                    "dataFormat": "wav",
+                    "format": "",
+                    "rate": 48000,
+                    "sampleCount": 1123,
+                    "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+                  }
+                ],
+                "volume": 100,
+                "layerOrder": 0,
+                "tempo": 60,
+                "videoTransparency": 50,
+                "videoState": "on",
+                "textToSpeechLanguage": null
+              },
+              {
+                "isStage": false,
+                "name": "角色1",
+                "variables": {},
+                "lists": {},
+                "broadcasts": {},
+                "blocks": {},
+                "comments": {},
+                "currentCostume": 0,
+                "costumes": [
+                  {
+                    "assetId": "5de48e72637db4d7fc7f6bb526354114",
+                    "name": "造型1",
+                    "bitmapResolution": 1,
+                    "md5ext": "5de48e72637db4d7fc7f6bb526354114.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 93,
+                    "rotationCenterY": 80
+                  },
+                  {
+                    "assetId": "48bbc82a10af3d0e0b7d5c677097df0e",
+                    "name": "造型2",
+                    "bitmapResolution": 1,
+                    "md5ext": "48bbc82a10af3d0e0b7d5c677097df0e.svg",
+                    "dataFormat": "svg",
+                    "rotationCenterX": 93,
+                    "rotationCenterY": 80
+                  }
+                ],
+                "sounds": [
+                  {
+                    "assetId": "4e080acae1c3dc65eef30f07c2b0d4a5",
+                    "name": "啁啾",
+                    "dataFormat": "wav",
+                    "format": "",
+                    "rate": 48000,
+                    "sampleCount": 23683,
+                    "md5ext": "4e080acae1c3dc65eef30f07c2b0d4a5.wav"
+                  }
+                ],
+                "volume": 100,
+                "layerOrder": 1,
+                "visible": true,
+                "x": 0,
+                "y": 0,
+                "size": 100,
+                "direction": 90,
+                "draggable": false,
+                "rotationStyle": "all around"
+              }
+            ],
+            "monitors": [],
+            "device": {
+              "deviceId": "arduinoEsp32",
+              "type": "arduino"
+            },
+            "programMode": "realtime",
+            "extensions": [],
+            "deviceExtensions": [],
+            "meta": {
+              "semver": "3.0.0",
+              "vm": "0.2.0-prerelease.20250609145235",
+              "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+            }
+          },
+          "trace": [
+            {
+              "method": "loadProject",
+              "args": [
+                "{\"targets\":[{\"isStage\":true,\"name\":\"Stage\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"cd21514d0531fdffb22204e0ec5ed84a\",\"name\":\"背景1\",\"md5ext\":\"cd21514d0531fdffb22204e0ec5ed84a.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":240,\"rotationCenterY\":180}],\"sounds\":[{\"assetId\":\"83a9787d4cb6f3b7632b4ddfebf74367\",\"name\":\"啵\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":11025,\"sampleCount\":258,\"md5ext\":\"83a9787d4cb6f3b7632b4ddfebf74367.wav\"}],\"volume\":100},{\"isStage\":false,\"name\":\"角色1\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"5de48e72637db4d7fc7f6bb526354114\",\"name\":\"造型1\",\"bitmapResolution\":1,\"md5ext\":\"5de48e72637db4d7fc7f6bb526354114.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80},{\"assetId\":\"48bbc82a10af3d0e0b7d5c677097df0e\",\"name\":\"造型2\",\"bitmapResolution\":1,\"md5ext\":\"48bbc82a10af3d0e0b7d5c677097df0e.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80}],\"sounds\":[{\"assetId\":\"4e080acae1c3dc65eef30f07c2b0d4a5\",\"name\":\"啁啾\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":22050,\"sampleCount\":18688,\"md5ext\":\"4e080acae1c3dc65eef30f07c2b0d4a5.wav\"}],\"volume\":100,\"visible\":true,\"x\":0,\"y\":0,\"size\":100,\"direction\":90,\"draggable\":false,\"rotationStyle\":\"all around\"}],\"meta\":{\"semver\":\"3.0.0\",\"vm\":\"0.1.0\",\"agent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36\"}}"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at VMManager.loadProject (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:339482:30)\n    at VMManager.wrapper [as loadProject] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:25957:15)\n    at VMManager.componentDidUpdate (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:339469:16)\n    at oj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:127:150)\n    at Aj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:160:448)\n    at unstable_runWithPriority (http://127.0.0.1:51999/openblock-vendor/react-16.min.js:25:260)\n    at Da (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:60:280)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9991)\n    at mo.chooseMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:38362)\n    at onClick (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:1019)\n    at Object.ki (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:176:167)\n    at ji (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:49)\n    at mi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:103)\n    at lf (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:276)\n    at wi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:187:99)\n    at Kd (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:32:229)"
+            },
+            {
+              "method": "loadProject",
+              "args": [
+                "object"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73681)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10698)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "loadProject",
+              "args": [
+                "object"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                false
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10698)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                true
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9991)\n    at mo.chooseMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:38362)\n    at onClick (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:1019)\n    at Object.ki (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:176:167)\n    at ji (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:49)\n    at mi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:103)\n    at lf (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:276)\n    at wi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:187:99)\n    at Kd (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:32:229)"
+            },
+            {
+              "method": "loadProject",
+              "args": [
+                "object"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73681)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                true
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                true
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10698)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "loadProject",
+              "args": [
+                "{\"targets\":[{\"isStage\":true,\"name\":\"Stage\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"cd21514d0531fdffb22204e0ec5ed84a\",\"name\":\"背景1\",\"md5ext\":\"cd21514d0531fdffb22204e0ec5ed84a.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":240,\"rotationCenterY\":180}],\"sounds\":[{\"assetId\":\"83a9787d4cb6f3b7632b4ddfebf74367\",\"name\":\"啵\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":11025,\"sampleCount\":258,\"md5ext\":\"83a9787d4cb6f3b7632b4ddfebf74367.wav\"}],\"volume\":100},{\"isStage\":false,\"name\":\"角色1\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"5de48e72637db4d7fc7f6bb526354114\",\"name\":\"造型1\",\"bitmapResolution\":1,\"md5ext\":\"5de48e72637db4d7fc7f6bb526354114.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80},{\"assetId\":\"48bbc82a10af3d0e0b7d5c677097df0e\",\"name\":\"造型2\",\"bitmapResolution\":1,\"md5ext\":\"48bbc82a10af3d0e0b7d5c677097df0e.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80}],\"sounds\":[{\"assetId\":\"4e080acae1c3dc65eef30f07c2b0d4a5\",\"name\":\"啁啾\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":22050,\"sampleCount\":18688,\"md5ext\":\"4e080acae1c3dc65eef30f07c2b0d4a5.wav\"}],\"volume\":100,\"visible\":true,\"x\":0,\"y\":0,\"size\":100,\"direction\":90,\"draggable\":false,\"rotationStyle\":\"all around\"}],\"meta\":{\"semver\":\"3.0.0\",\"vm\":\"0.1.0\",\"agent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36\"}}"
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            },
+            {
+              "method": "setRealtimeMode",
+              "args": [
+                true
+              ],
+              "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+            }
+          ]
+        }
+      },
+      "counts": {
+        "opens": 1,
+        "closes": 0
+      },
+      "generator": {
+        "code": "// generated by OpenBlock\nvoid setup() {\n}\n\nvoid loop() {\n}\n",
+        "device": "arduinoEsp32",
+        "hats": 0
+      }
+    }
+  ],
+  "countsBeforeDisconnect": {
+    "opens": 1,
+    "closes": 0
+  },
+  "disconnected": {
+    "before": {
+      "hardware": {
+        "deviceId": "arduinoEsp32",
+        "sessionId": null,
+        "connection": "disconnected",
+        "use": "idle",
+        "options": {
+          "baudRate": 115200,
+          "dataBits": 8,
+          "stopBits": 1,
+          "parity": "none",
+          "flowControl": "none"
+        },
+        "browserPorts": [
+          {
+            "id": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000001",
+            "source": "local",
+            "name": "Mock CP210x A",
+            "label": "COM11",
+            "portId": "COM11",
+            "preferenceKey": "http://127.0.0.1:3002/api/v1/hardware|COM11",
+            "confirmed": true,
+            "reason": "",
+            "ownership": "idle",
+            "transportError": ""
+          },
+          {
+            "id": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000002",
+            "source": "local",
+            "name": "Mock CP210x B",
+            "label": "COM12",
+            "portId": "COM12",
+            "preferenceKey": "http://127.0.0.1:3002/api/v1/hardware|COM12",
+            "confirmed": true,
+            "reason": "",
+            "ownership": "idle",
+            "transportError": ""
+          }
+        ],
+        "browserPortId": null,
+        "profiles": [
+          {
+            "id": "mock-arduinoEsp32",
+            "deviceId": "arduinoEsp32",
+            "label": "ESP32",
+            "chip": "esp32",
+            "fqbn": "mock:arduinoEsp32",
+            "compileAvailable": true,
+            "uploadAvailable": true,
+            "realtimeAvailable": false
+          }
+        ],
+        "ports": [
+          {
+            "portId": "COM11",
+            "displayName": "Mock CP210x A"
+          },
+          {
+            "portId": "COM12",
+            "displayName": "Mock CP210x B"
+          }
+        ],
+        "profileId": "mock-arduinoEsp32",
+        "portId": "COM11",
+        "busy": false,
+        "job": null,
+        "logs": [],
+        "message": "",
+        "error": "",
+        "restoreError": "",
+        "serialOperation": null,
+        "pendingBrowserPortId": null,
+        "serialError": "",
+        "scanning": false,
+        "scanError": "",
+        "localService": {
+          "status": "online",
+          "baseUrl": "http://127.0.0.1:3002/api/v1/hardware",
+          "message": "本机编译服务在线。"
+        },
+        "portError": "",
+        "toolchain": {
+          "support": "legacy",
+          "profiles": [],
+          "busy": false,
+          "profileId": null,
+          "job": null,
+          "logs": [],
+          "cancelAvailable": false,
+          "message": "此版本的 CCraft Link 不支持按需安装。请更新 CCraft Link 后重新检测。",
+          "error": ""
+        },
+        "pendingAction": null
+      },
+      "gui": {
+        "device": {
+          "deviceId": "arduinoEsp32",
+          "deviceName": "ESP32",
+          "deviceType": "arduino"
+        },
+        "connection": {
+          "peripheralName": null,
+          "realtimeConnection": false,
+          "isListAll": false
+        },
+        "mode": {
+          "isRealtimeMode": false,
+          "isSupportSwitchMode": true
+        },
+        "code": {
+          "codeEditorValue": "// generated by OpenBlock\nvoid setup() {\n}\n\nvoid loop() {\n}\n",
+          "isCodeEditorLocked": true
+        },
+        "project": {
+          "targets": [
+            {
+              "isStage": true,
+              "name": "Stage",
+              "variables": {},
+              "lists": {},
+              "broadcasts": {},
+              "blocks": {},
+              "comments": {},
+              "currentCostume": 0,
+              "costumes": [
+                {
+                  "assetId": "cd21514d0531fdffb22204e0ec5ed84a",
+                  "name": "背景1",
+                  "md5ext": "cd21514d0531fdffb22204e0ec5ed84a.svg",
+                  "dataFormat": "svg",
+                  "rotationCenterX": 240,
+                  "rotationCenterY": 180
+                }
+              ],
+              "sounds": [
+                {
+                  "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+                  "name": "啵",
+                  "dataFormat": "wav",
+                  "format": "",
+                  "rate": 48000,
+                  "sampleCount": 1123,
+                  "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+                }
+              ],
+              "volume": 100,
+              "layerOrder": 0,
+              "tempo": 60,
+              "videoTransparency": 50,
+              "videoState": "on",
+              "textToSpeechLanguage": null
+            },
+            {
+              "isStage": false,
+              "name": "角色1",
+              "variables": {},
+              "lists": {},
+              "broadcasts": {},
+              "blocks": {},
+              "comments": {},
+              "currentCostume": 0,
+              "costumes": [
+                {
+                  "assetId": "5de48e72637db4d7fc7f6bb526354114",
+                  "name": "造型1",
+                  "bitmapResolution": 1,
+                  "md5ext": "5de48e72637db4d7fc7f6bb526354114.svg",
+                  "dataFormat": "svg",
+                  "rotationCenterX": 93,
+                  "rotationCenterY": 80
+                },
+                {
+                  "assetId": "48bbc82a10af3d0e0b7d5c677097df0e",
+                  "name": "造型2",
+                  "bitmapResolution": 1,
+                  "md5ext": "48bbc82a10af3d0e0b7d5c677097df0e.svg",
+                  "dataFormat": "svg",
+                  "rotationCenterX": 93,
+                  "rotationCenterY": 80
+                }
+              ],
+              "sounds": [
+                {
+                  "assetId": "4e080acae1c3dc65eef30f07c2b0d4a5",
+                  "name": "啁啾",
+                  "dataFormat": "wav",
+                  "format": "",
+                  "rate": 48000,
+                  "sampleCount": 23683,
+                  "md5ext": "4e080acae1c3dc65eef30f07c2b0d4a5.wav"
+                }
+              ],
+              "volume": 100,
+              "layerOrder": 1,
+              "visible": true,
+              "x": 0,
+              "y": 0,
+              "size": 100,
+              "direction": 90,
+              "draggable": false,
+              "rotationStyle": "all around"
+            }
+          ],
+          "monitors": [],
+          "device": {
+            "deviceId": "arduinoEsp32",
+            "type": "arduino"
+          },
+          "programMode": "upload",
+          "extensions": [],
+          "deviceExtensions": [],
+          "meta": {
+            "semver": "3.0.0",
+            "vm": "0.2.0-prerelease.20250609145235",
+            "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+          }
+        },
+        "trace": [
+          {
+            "method": "loadProject",
+            "args": [
+              "{\"targets\":[{\"isStage\":true,\"name\":\"Stage\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"cd21514d0531fdffb22204e0ec5ed84a\",\"name\":\"背景1\",\"md5ext\":\"cd21514d0531fdffb22204e0ec5ed84a.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":240,\"rotationCenterY\":180}],\"sounds\":[{\"assetId\":\"83a9787d4cb6f3b7632b4ddfebf74367\",\"name\":\"啵\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":11025,\"sampleCount\":258,\"md5ext\":\"83a9787d4cb6f3b7632b4ddfebf74367.wav\"}],\"volume\":100},{\"isStage\":false,\"name\":\"角色1\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"5de48e72637db4d7fc7f6bb526354114\",\"name\":\"造型1\",\"bitmapResolution\":1,\"md5ext\":\"5de48e72637db4d7fc7f6bb526354114.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80},{\"assetId\":\"48bbc82a10af3d0e0b7d5c677097df0e\",\"name\":\"造型2\",\"bitmapResolution\":1,\"md5ext\":\"48bbc82a10af3d0e0b7d5c677097df0e.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80}],\"sounds\":[{\"assetId\":\"4e080acae1c3dc65eef30f07c2b0d4a5\",\"name\":\"啁啾\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":22050,\"sampleCount\":18688,\"md5ext\":\"4e080acae1c3dc65eef30f07c2b0d4a5.wav\"}],\"volume\":100,\"visible\":true,\"x\":0,\"y\":0,\"size\":100,\"direction\":90,\"draggable\":false,\"rotationStyle\":\"all around\"}],\"meta\":{\"semver\":\"3.0.0\",\"vm\":\"0.1.0\",\"agent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36\"}}"
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at VMManager.loadProject (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:339482:30)\n    at VMManager.wrapper [as loadProject] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:25957:15)\n    at VMManager.componentDidUpdate (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:339469:16)\n    at oj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:127:150)\n    at Aj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:160:448)\n    at unstable_runWithPriority (http://127.0.0.1:51999/openblock-vendor/react-16.min.js:25:260)\n    at Da (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:60:280)"
+          },
+          {
+            "method": "setRealtimeMode",
+            "args": [
+              false
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9991)\n    at mo.chooseMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:38362)\n    at onClick (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:1019)\n    at Object.ki (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:176:167)\n    at ji (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:49)\n    at mi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:103)\n    at lf (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:276)\n    at wi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:187:99)\n    at Kd (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:32:229)"
+          },
+          {
+            "method": "loadProject",
+            "args": [
+              "object"
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73681)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "setRealtimeMode",
+            "args": [
+              false
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "setRealtimeMode",
+            "args": [
+              false
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10698)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "loadProject",
+            "args": [
+              "object"
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "setRealtimeMode",
+            "args": [
+              false
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "setRealtimeMode",
+            "args": [
+              false
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10698)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "setRealtimeMode",
+            "args": [
+              true
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9991)\n    at mo.chooseMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:38362)\n    at onClick (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:1019)\n    at Object.ki (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:176:167)\n    at ji (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:49)\n    at mi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:103)\n    at lf (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:276)\n    at wi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:187:99)\n    at Kd (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:32:229)"
+          },
+          {
+            "method": "loadProject",
+            "args": [
+              "object"
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73681)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "setRealtimeMode",
+            "args": [
+              true
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "setRealtimeMode",
+            "args": [
+              true
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10698)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "loadProject",
+            "args": [
+              "{\"targets\":[{\"isStage\":true,\"name\":\"Stage\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"cd21514d0531fdffb22204e0ec5ed84a\",\"name\":\"背景1\",\"md5ext\":\"cd21514d0531fdffb22204e0ec5ed84a.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":240,\"rotationCenterY\":180}],\"sounds\":[{\"assetId\":\"83a9787d4cb6f3b7632b4ddfebf74367\",\"name\":\"啵\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":11025,\"sampleCount\":258,\"md5ext\":\"83a9787d4cb6f3b7632b4ddfebf74367.wav\"}],\"volume\":100},{\"isStage\":false,\"name\":\"角色1\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"5de48e72637db4d7fc7f6bb526354114\",\"name\":\"造型1\",\"bitmapResolution\":1,\"md5ext\":\"5de48e72637db4d7fc7f6bb526354114.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80},{\"assetId\":\"48bbc82a10af3d0e0b7d5c677097df0e\",\"name\":\"造型2\",\"bitmapResolution\":1,\"md5ext\":\"48bbc82a10af3d0e0b7d5c677097df0e.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80}],\"sounds\":[{\"assetId\":\"4e080acae1c3dc65eef30f07c2b0d4a5\",\"name\":\"啁啾\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":22050,\"sampleCount\":18688,\"md5ext\":\"4e080acae1c3dc65eef30f07c2b0d4a5.wav\"}],\"volume\":100,\"visible\":true,\"x\":0,\"y\":0,\"size\":100,\"direction\":90,\"draggable\":false,\"rotationStyle\":\"all around\"}],\"meta\":{\"semver\":\"3.0.0\",\"vm\":\"0.1.0\",\"agent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36\"}}"
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "setRealtimeMode",
+            "args": [
+              true
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "disconnectPeripheral",
+            "args": [
+              "arduinoEsp32"
+            ],
+            "stack": "Error\n    at owner.<computed> [as disconnectPeripheral] (<anonymous>:14:196)\n    at w (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:34486)\n    at http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:12:71368\n    at Set.forEach (<anonymous>)\n    at qi.publish (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:12:71357)\n    at http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:12:70752\n    at http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:12:52380\n    at Set.forEach (<anonymous>)\n    at Bi.publish (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:12:52369)\n    at Bi.finish (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:12:53828)"
+          },
+          {
+            "method": "socket.close",
+            "type": "SERIALPORT",
+            "stack": "Error\n    at socket.close (<anonymous>:19:108)\n    at Serialport.disconnect (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:205067:26)\n    at ArduinoEsp32.disconnect (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:79257:30)\n    at Runtime.disconnectPeripheral (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:202838:49)\n    at VirtualMachine.disconnectPeripheral (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238647:22)\n    at owner.<computed> [as disconnectPeripheral] (<anonymous>:14:225)\n    at w (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:34486)\n    at http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:12:71368\n    at Set.forEach (<anonymous>)\n    at qi.publish (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:12:71357)"
+          },
+          {
+            "method": "disconnectPeripheral",
+            "args": [
+              "arduinoEsp32"
+            ],
+            "stack": "Error\n    at owner.<computed> [as disconnectPeripheral] (<anonymous>:14:196)\n    at Object.I [as disconnect] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:35345)"
+          },
+          {
+            "method": "setRealtimeMode",
+            "args": [
+              false
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9991)\n    at mo.chooseMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:38362)\n    at onClick (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:1019)\n    at Object.ki (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:176:167)\n    at ji (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:49)\n    at mi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:103)\n    at lf (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:276)\n    at wi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:187:99)\n    at Kd (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:32:229)"
+          }
+        ]
+      }
+    },
+    "after": {
+      "hardware": {
+        "deviceId": "arduinoEsp32",
+        "sessionId": null,
+        "connection": "disconnected",
+        "use": "idle",
+        "options": {
+          "baudRate": 115200,
+          "dataBits": 8,
+          "stopBits": 1,
+          "parity": "none",
+          "flowControl": "none"
+        },
+        "browserPorts": [
+          {
+            "id": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000001",
+            "source": "local",
+            "name": "Mock CP210x A",
+            "label": "COM11",
+            "portId": "COM11",
+            "preferenceKey": "http://127.0.0.1:3002/api/v1/hardware|COM11",
+            "confirmed": true,
+            "reason": "",
+            "ownership": "idle",
+            "transportError": ""
+          },
+          {
+            "id": "local:http://127.0.0.1:3002/api/v1/hardware:10000000-0000-4000-8000-000000000002",
+            "source": "local",
+            "name": "Mock CP210x B",
+            "label": "COM12",
+            "portId": "COM12",
+            "preferenceKey": "http://127.0.0.1:3002/api/v1/hardware|COM12",
+            "confirmed": true,
+            "reason": "",
+            "ownership": "idle",
+            "transportError": ""
+          }
+        ],
+        "browserPortId": null,
+        "profiles": [
+          {
+            "id": "mock-arduinoEsp32",
+            "deviceId": "arduinoEsp32",
+            "label": "ESP32",
+            "chip": "esp32",
+            "fqbn": "mock:arduinoEsp32",
+            "compileAvailable": true,
+            "uploadAvailable": true,
+            "realtimeAvailable": false
+          }
+        ],
+        "ports": [
+          {
+            "portId": "COM11",
+            "displayName": "Mock CP210x A"
+          },
+          {
+            "portId": "COM12",
+            "displayName": "Mock CP210x B"
+          }
+        ],
+        "profileId": "mock-arduinoEsp32",
+        "portId": "COM11",
+        "busy": false,
+        "job": null,
+        "logs": [],
+        "message": "",
+        "error": "",
+        "restoreError": "",
+        "serialOperation": null,
+        "pendingBrowserPortId": null,
+        "serialError": "",
+        "scanning": false,
+        "scanError": "",
+        "localService": {
+          "status": "online",
+          "baseUrl": "http://127.0.0.1:3002/api/v1/hardware",
+          "message": "本机编译服务在线。"
+        },
+        "portError": "",
+        "toolchain": {
+          "support": "legacy",
+          "profiles": [],
+          "busy": false,
+          "profileId": null,
+          "job": null,
+          "logs": [],
+          "cancelAvailable": false,
+          "message": "此版本的 CCraft Link 不支持按需安装。请更新 CCraft Link 后重新检测。",
+          "error": ""
+        },
+        "pendingAction": null
+      },
+      "gui": {
+        "device": {
+          "deviceId": "arduinoEsp32",
+          "deviceName": "ESP32",
+          "deviceType": "arduino"
+        },
+        "connection": {
+          "peripheralName": null,
+          "realtimeConnection": false,
+          "isListAll": false
+        },
+        "mode": {
+          "isRealtimeMode": false,
+          "isSupportSwitchMode": true
+        },
+        "code": {
+          "codeEditorValue": "// generated by OpenBlock\n#include <Arduino.h>\n\nvoid setup() {\n}\n\nvoid loop() {\n}\n",
+          "isCodeEditorLocked": true
+        },
+        "project": {
+          "targets": [
+            {
+              "isStage": true,
+              "name": "Stage",
+              "variables": {},
+              "lists": {},
+              "broadcasts": {},
+              "blocks": {},
+              "comments": {},
+              "currentCostume": 0,
+              "costumes": [
+                {
+                  "assetId": "cd21514d0531fdffb22204e0ec5ed84a",
+                  "name": "背景1",
+                  "md5ext": "cd21514d0531fdffb22204e0ec5ed84a.svg",
+                  "dataFormat": "svg",
+                  "rotationCenterX": 240,
+                  "rotationCenterY": 180
+                }
+              ],
+              "sounds": [
+                {
+                  "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+                  "name": "啵",
+                  "dataFormat": "wav",
+                  "format": "",
+                  "rate": 48000,
+                  "sampleCount": 1123,
+                  "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+                }
+              ],
+              "volume": 100,
+              "layerOrder": 0,
+              "tempo": 60,
+              "videoTransparency": 50,
+              "videoState": "on",
+              "textToSpeechLanguage": null
+            },
+            {
+              "isStage": false,
+              "name": "角色1",
+              "variables": {},
+              "lists": {},
+              "broadcasts": {},
+              "blocks": {
+                "604e89f9-d570-4b2f-905a-b486af5dcf22": {
+                  "opcode": "event_whenarduinobegin",
+                  "next": null,
+                  "parent": null,
+                  "inputs": {},
+                  "fields": {},
+                  "shadow": false,
+                  "topLevel": true,
+                  "x": 64,
+                  "y": 64
+                }
+              },
+              "comments": {},
+              "currentCostume": 0,
+              "costumes": [
+                {
+                  "assetId": "d1161ccb17f66578dc919d4bdb67efac",
+                  "name": "造型1",
+                  "bitmapResolution": 1,
+                  "md5ext": "d1161ccb17f66578dc919d4bdb67efac.svg",
+                  "dataFormat": "svg",
+                  "rotationCenterX": 93,
+                  "rotationCenterY": 80
+                },
+                {
+                  "assetId": "351fdca070b092d1ee1fdf79417b60af",
+                  "name": "造型2",
+                  "bitmapResolution": 1,
+                  "md5ext": "351fdca070b092d1ee1fdf79417b60af.svg",
+                  "dataFormat": "svg",
+                  "rotationCenterX": 93,
+                  "rotationCenterY": 80
+                }
+              ],
+              "sounds": [
+                {
+                  "assetId": "4e080acae1c3dc65eef30f07c2b0d4a5",
+                  "name": "啁啾",
+                  "dataFormat": "wav",
+                  "format": "",
+                  "rate": 48000,
+                  "sampleCount": 23683,
+                  "md5ext": "4e080acae1c3dc65eef30f07c2b0d4a5.wav"
+                }
+              ],
+              "volume": 100,
+              "layerOrder": 1,
+              "visible": true,
+              "x": 0,
+              "y": 0,
+              "size": 100,
+              "direction": 90,
+              "draggable": false,
+              "rotationStyle": "all around"
+            }
+          ],
+          "monitors": [],
+          "device": {
+            "deviceId": "arduinoEsp32",
+            "type": "arduino"
+          },
+          "programMode": "upload",
+          "extensions": [],
+          "deviceExtensions": [],
+          "meta": {
+            "semver": "3.0.0",
+            "vm": "0.2.0-prerelease.20250609145235",
+            "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+          }
+        },
+        "trace": [
+          {
+            "method": "loadProject",
+            "args": [
+              "{\"targets\":[{\"isStage\":true,\"name\":\"Stage\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"cd21514d0531fdffb22204e0ec5ed84a\",\"name\":\"背景1\",\"md5ext\":\"cd21514d0531fdffb22204e0ec5ed84a.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":240,\"rotationCenterY\":180}],\"sounds\":[{\"assetId\":\"83a9787d4cb6f3b7632b4ddfebf74367\",\"name\":\"啵\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":11025,\"sampleCount\":258,\"md5ext\":\"83a9787d4cb6f3b7632b4ddfebf74367.wav\"}],\"volume\":100},{\"isStage\":false,\"name\":\"角色1\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"5de48e72637db4d7fc7f6bb526354114\",\"name\":\"造型1\",\"bitmapResolution\":1,\"md5ext\":\"5de48e72637db4d7fc7f6bb526354114.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80},{\"assetId\":\"48bbc82a10af3d0e0b7d5c677097df0e\",\"name\":\"造型2\",\"bitmapResolution\":1,\"md5ext\":\"48bbc82a10af3d0e0b7d5c677097df0e.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80}],\"sounds\":[{\"assetId\":\"4e080acae1c3dc65eef30f07c2b0d4a5\",\"name\":\"啁啾\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":22050,\"sampleCount\":18688,\"md5ext\":\"4e080acae1c3dc65eef30f07c2b0d4a5.wav\"}],\"volume\":100,\"visible\":true,\"x\":0,\"y\":0,\"size\":100,\"direction\":90,\"draggable\":false,\"rotationStyle\":\"all around\"}],\"meta\":{\"semver\":\"3.0.0\",\"vm\":\"0.1.0\",\"agent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36\"}}"
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at VMManager.loadProject (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:339482:30)\n    at VMManager.wrapper [as loadProject] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:25957:15)\n    at VMManager.componentDidUpdate (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:339469:16)\n    at oj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:127:150)\n    at Aj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:160:448)\n    at unstable_runWithPriority (http://127.0.0.1:51999/openblock-vendor/react-16.min.js:25:260)\n    at Da (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:60:280)"
+          },
+          {
+            "method": "setRealtimeMode",
+            "args": [
+              false
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9991)\n    at mo.chooseMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:38362)\n    at onClick (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:1019)\n    at Object.ki (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:176:167)\n    at ji (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:49)\n    at mi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:103)\n    at lf (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:276)\n    at wi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:187:99)\n    at Kd (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:32:229)"
+          },
+          {
+            "method": "loadProject",
+            "args": [
+              "object"
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73681)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "setRealtimeMode",
+            "args": [
+              false
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "setRealtimeMode",
+            "args": [
+              false
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10698)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "loadProject",
+            "args": [
+              "object"
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "setRealtimeMode",
+            "args": [
+              false
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "setRealtimeMode",
+            "args": [
+              false
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10698)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "setRealtimeMode",
+            "args": [
+              true
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9991)\n    at mo.chooseMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:38362)\n    at onClick (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:1019)\n    at Object.ki (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:176:167)\n    at ji (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:49)\n    at mi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:103)\n    at lf (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:276)\n    at wi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:187:99)\n    at Kd (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:32:229)"
+          },
+          {
+            "method": "loadProject",
+            "args": [
+              "object"
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73681)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "setRealtimeMode",
+            "args": [
+              true
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "setRealtimeMode",
+            "args": [
+              true
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10698)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "loadProject",
+            "args": [
+              "{\"targets\":[{\"isStage\":true,\"name\":\"Stage\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"cd21514d0531fdffb22204e0ec5ed84a\",\"name\":\"背景1\",\"md5ext\":\"cd21514d0531fdffb22204e0ec5ed84a.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":240,\"rotationCenterY\":180}],\"sounds\":[{\"assetId\":\"83a9787d4cb6f3b7632b4ddfebf74367\",\"name\":\"啵\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":11025,\"sampleCount\":258,\"md5ext\":\"83a9787d4cb6f3b7632b4ddfebf74367.wav\"}],\"volume\":100},{\"isStage\":false,\"name\":\"角色1\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"5de48e72637db4d7fc7f6bb526354114\",\"name\":\"造型1\",\"bitmapResolution\":1,\"md5ext\":\"5de48e72637db4d7fc7f6bb526354114.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80},{\"assetId\":\"48bbc82a10af3d0e0b7d5c677097df0e\",\"name\":\"造型2\",\"bitmapResolution\":1,\"md5ext\":\"48bbc82a10af3d0e0b7d5c677097df0e.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80}],\"sounds\":[{\"assetId\":\"4e080acae1c3dc65eef30f07c2b0d4a5\",\"name\":\"啁啾\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":22050,\"sampleCount\":18688,\"md5ext\":\"4e080acae1c3dc65eef30f07c2b0d4a5.wav\"}],\"volume\":100,\"visible\":true,\"x\":0,\"y\":0,\"size\":100,\"direction\":90,\"draggable\":false,\"rotationStyle\":\"all around\"}],\"meta\":{\"semver\":\"3.0.0\",\"vm\":\"0.1.0\",\"agent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36\"}}"
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "setRealtimeMode",
+            "args": [
+              true
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "disconnectPeripheral",
+            "args": [
+              "arduinoEsp32"
+            ],
+            "stack": "Error\n    at owner.<computed> [as disconnectPeripheral] (<anonymous>:14:196)\n    at w (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:34486)\n    at http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:12:71368\n    at Set.forEach (<anonymous>)\n    at qi.publish (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:12:71357)\n    at http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:12:70752\n    at http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:12:52380\n    at Set.forEach (<anonymous>)\n    at Bi.publish (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:12:52369)\n    at Bi.finish (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:12:53828)"
+          },
+          {
+            "method": "socket.close",
+            "type": "SERIALPORT",
+            "stack": "Error\n    at socket.close (<anonymous>:19:108)\n    at Serialport.disconnect (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:205067:26)\n    at ArduinoEsp32.disconnect (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:79257:30)\n    at Runtime.disconnectPeripheral (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:202838:49)\n    at VirtualMachine.disconnectPeripheral (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238647:22)\n    at owner.<computed> [as disconnectPeripheral] (<anonymous>:14:225)\n    at w (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:34486)\n    at http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:12:71368\n    at Set.forEach (<anonymous>)\n    at qi.publish (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:12:71357)"
+          },
+          {
+            "method": "disconnectPeripheral",
+            "args": [
+              "arduinoEsp32"
+            ],
+            "stack": "Error\n    at owner.<computed> [as disconnectPeripheral] (<anonymous>:14:196)\n    at Object.I [as disconnect] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:35345)"
+          },
+          {
+            "method": "setRealtimeMode",
+            "args": [
+              false
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9991)\n    at mo.chooseMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:23:38362)\n    at onClick (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:1019)\n    at Object.ki (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:176:167)\n    at ji (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:49)\n    at mi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:103)\n    at lf (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:276)\n    at wi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:187:99)\n    at Kd (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:32:229)"
+          },
+          {
+            "method": "loadProject",
+            "args": [
+              "object"
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69893)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:70188)\n    at Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73681)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "setRealtimeMode",
+            "args": [
+              false
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:239001:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:238929:29\n    at async Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          },
+          {
+            "method": "setRealtimeMode",
+            "args": [
+              false
+            ],
+            "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.r.deserializeProject (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:10698)\n    at async n (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:69887)\n    at async Is (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:25:73673)\n    at async Object.L [as withNewProjectDevice] (http://127.0.0.1:51999/assets/editor-MZ7ekixf.js:2:2981)"
+          }
+        ]
+      }
+    },
+    "counts": {
+      "opens": 1,
+      "closes": 1
+    }
+  },
+  "counts": {
+    "opens": 1,
+    "closes": 1
+  },
+  "errors": [],
+  "boundary": "Actual GUI/React/Redux/VM/native serial adapter mounted from immutable authenticated bundle; fake local RPC only. Independent scenario assertions are imported, not authored by this runner; no physical port, project run, compile/upload or service."
+}

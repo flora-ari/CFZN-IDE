@@ -1,0 +1,30 @@
+{
+	"id": "button",
+	"version": "4.0.0",
+	"name": {
+		"zh-cn": "FACEFUTURE 按钮控制",
+		"en": "FACEFUTURE-BUTTON-CONTROL"
+	},
+	"description": {
+		"zh-cn": "用于检测按钮状态,支持按键按下检测、松开检测、状态读取等功能,支持多种按钮类型",
+		"en": "Control and detect button states, supporting press detection, release detection, and state reading"
+	},
+	"cover": "cover.png",
+	"author": "DFRobot",
+	"compatibilityId": "facefuture-tsc-button-thirdex",
+	"feature": [
+		"function"
+	],
+	"isDevice": false,
+	"sku": "",
+	"main": "main.js",
+	"libraryConfig": [],
+	"supportDevices": {
+		"dev-DFRobot-arduinoUno": "^0.0.1",
+		"dev-DFRobot-arduinoNano": "^0.0.1"
+	},
+	"mode": "upload",
+	"meta": {
+		"extVersion": "0.1"
+	}
+}

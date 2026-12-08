@@ -1,0 +1,11 @@
+{
+  "result": "PASS",
+  "sourceSha": "394e08ba808adbb0fdd83728358391418728123ec6c2350cae656a2530d240cd",
+  "sourceEntries": 8,
+  "rawPages": 3,
+  "archiveBytes": 175880,
+  "validSourceFingerprint": true,
+  "localStoreBytesExact": true,
+  "downgradeBlocked": true,
+  "boundary": "Actual original source entries in hand-built canonical-empty C1 fixture, actual API validator/localstore; not frontend conversion, GUI, HTTP, real account or MinIO. Existing23 tests separately cover account fake-object store and revision order."
+}

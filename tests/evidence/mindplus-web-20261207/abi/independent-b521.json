@@ -1,0 +1,17 @@
+{
+  "result": "PASS component only",
+  "sourceFreeze": "b521efbf549ec0c1773aa120a8278e4ebccabdd06db0902ca87375068d4b549d",
+  "files": 487,
+  "sourceMethods": 58,
+  "literalImports": 461,
+  "literalEvalPackages": 14,
+  "literalEvalFactories": 412,
+  "helperKinds": [
+    "fixed-regenerator-global-fallback",
+    "fixed-webpack-global-getter"
+  ],
+  "tests": 15,
+  "strictDeclaration": true,
+  "buildCheck": true,
+  "boundary": "Controlled four-sample provider/collector/byte transport; no GUI/SDK/Firmata handshake/hardware. 450 definitions/4384 providers are separate developer observation, not rerun."
+}

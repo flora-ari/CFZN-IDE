@@ -1,0 +1,26 @@
+{
+  "id": "unihikerioexpansion",
+  "version": "0.1.3",
+  "name": {
+    "zh-cn": "行空板IO扩展板(DFR1216)",
+    "en": "UnihikerIOExpansion(DFR1216)"
+  },
+  "description": {
+    "zh-cn": "行空板IO扩展板(DFR1216) mind+的用户库",
+    "en": "Mind+ UserLibrary of UnihikerIOExpansion(DFR1216)"
+  },
+  "author": "DFRobot",
+  "cover": "cover.png",
+  "isDevice": false,
+  "compatibilityId": "drobot_yeezb-unihikerioexpansion-thirdex",
+  "sku": "DFR1216",
+  "libraryConfig": [],
+  "supportDevices": {
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  }
+}

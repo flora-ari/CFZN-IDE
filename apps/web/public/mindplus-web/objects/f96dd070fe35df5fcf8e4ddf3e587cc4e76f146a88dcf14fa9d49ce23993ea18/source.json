@@ -1,0 +1,35 @@
+{
+  "id": "DFR0072",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "Shiftout数码管",
+    "en": "Shiftout Sensor"
+  },
+  "description": {
+    "zh-cn": "使用SPI通信可以级联的数码管模块",
+    "en": "description for Shiftout sensor extension"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    "display"
+  ],
+  "isDevice": false,
+  "compatibilityId": "dfr0072",
+  "sku": "DFR0072|DFR0089",
+  "libraryConfig": [
+    "DFRobot_Mindplus_ShiftOut@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

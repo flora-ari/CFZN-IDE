@@ -3,7 +3,9 @@ import type { nativeHardware } from './native-hardware';
 import { encodeSerialInput, formatHex } from './serial';
 import './mode-ui.css';
 
-export function modeUi(getMode: () => ModeController, getHardware: () => ReturnType<typeof nativeHardware>) {
+export function modeUi(getMode: () => ModeController, getHardware: () => ReturnType<typeof nativeHardware>, completion?: {
+  attachMonaco(editor: any): void; detachMonaco(editor: any): void;
+}) {
   let Controls: any, Workspace: any, Terminal: any;
   const initial = new Set<() => void>();
   function useMode(R: any) {
@@ -21,8 +23,7 @@ export function modeUi(getMode: () => ModeController, getHardware: () => ReturnT
       return R.createElement('div', { className: 'cfzn-mode-controls', role: 'group', 'aria-label': '工作区模式', 'data-testid': 'mode-controls' },
         ...(['programming', 'upload'] as const).map(value => R.createElement('button', { key: value, type: 'button',
           'aria-pressed': mode.editorMode === value, title: mode.disabledReason || '',
-          disabled: !!mode.disabledReason, onClick: () => { void mode.chooseMode(value); } }, value === 'programming' ? '编程模式' : '上传模式')),
-        (mode.error || mode.disabledReason) && R.createElement('span', { role: mode.error ? 'alert' : 'status', className: 'cfzn-mode-message' }, mode.error || mode.disabledReason));
+          disabled: !!mode.disabledReason, onClick: () => { void mode.chooseMode(value); } }, value === 'programming' ? '编程模式' : '上传模式')));
     };
     return R.createElement(Controls);
   }
@@ -72,7 +73,12 @@ export function modeUi(getMode: () => ModeController, getHardware: () => ReturnT
       const mode = useMode(R), ui = getHardware();
       const [state, setState] = R.useState(ui.hardware.snapshot());
       const [shown, setShown] = R.useState(true);
+      const[file,setFile]=R.useState('sketch.ino'),[typesShown,setTypesShown]=R.useState(false),[typeError,setTypeError]=R.useState('');
+      const cpp=mode?.cpp?.enabled?mode.cpp:undefined,preview=cpp?.state;
+      const selected=preview?.result?.files.find(fileEntry=>fileEntry.path===file)??preview?.result?.files[0];
+      const editType=(run:()=>unknown)=>{try{const result=run();setTypeError('');if(result&&typeof(result as any).then==='function')void(result as Promise<unknown>).catch(error=>setTypeError(String(error)));}catch(error){setTypeError(String(error));}};
       const editor = R.useRef(null), editorHost = R.useRef(null);
+      R.useEffect(() => () => { completion?.detachMonaco(editor.current); }, []);
       R.useEffect(() => ui.hardware.subscribe(() => setState(ui.hardware.snapshot())), []);
       R.useLayoutEffect(() => {
         const host = editorHost.current;
@@ -82,24 +88,31 @@ export function modeUi(getMode: () => ModeController, getHardware: () => ReturnT
       }, [shown]);
       return R.createElement('aside', { className: 'cfzn-upload-workspace', 'data-testid': 'upload-workspace', 'aria-label': '上传工作区' },
         R.createElement('div', { className: 'cfzn-upload-heading' },
-          R.createElement('button', { className: 'cfzn-upload-primary', disabled: state.busy || !!mode.generationError && mode.codeMode === 'generated', onClick: ui.nativeUpload }, '↑ 上传到设备'),
+          R.createElement('button', { className: 'cfzn-upload-primary', disabled: state.busy, onClick: ui.nativeUpload }, '↑ 上传到设备'),
           R.createElement('button', { disabled: state.busy, onClick: () => { void ui.openProgress().catch(() => undefined); }, 'aria-label': '编译和设备设置' }, '设置 / 编译'),
           R.createElement('button', { 'aria-pressed': shown, onClick: () => { setShown(!shown); setTimeout(() => window.dispatchEvent(new Event('resize')), 0); } }, `${shown ? '▣' : '□'} 代码区`),
           shown && R.createElement('div', { className: 'cfzn-code-tabs', role: 'tablist', 'aria-label': '代码来源' },
-            ...(['generated', 'manual'] as const).map(value => R.createElement('button', { key: value, role: 'tab', 'aria-selected': mode.codeMode === value,
-              disabled: state.busy, onClick: () => mode.chooseCode(value) }, value === 'generated' ? '自动生成' : '手动编辑')))),
-        !state.deviceId && R.createElement('p', { className: 'cfzn-upload-guidance' }, '尚未选择主控，请从主控扩展选择后配置设备。'),
+            ...(['generated', 'manual'] as const).map(value => R.createElement('button', { key: value, role: 'tab', 'aria-selected': native.isCodeEditorLocked === (value === 'generated'),
+              disabled: state.busy, onClick: () => { if (native.isCodeEditorLocked !== (value === 'generated')) native.onClickCodeEditorLock(); } }, value === 'generated' ? '自动生成' : '手动编辑')))),
         R.createElement('div', { className: 'cfzn-code-area', hidden: !shown },
-          mode.codeMode === 'manual' && R.createElement('div', { className: 'cfzn-code-association' }, `手稿 · 当前主控：${({ arduinoUno: 'Arduino Uno', arduinoEsp32: 'ESP32', arduinoEsp32S3: 'ESP32-S3', aijiteESP32S3: 'Aijite ESP32-S3', firebeetleEsp32E: 'FireBeetle ESP32-E' } as any)[state.deviceId || ''] || '未选择'} · 切板后请核对源码`),
-          mode.generationError && mode.codeMode === 'generated' && R.createElement('p', { role: 'alert' }, mode.generationError),
+          cpp&&R.createElement('div',{className:'cfzn-cpp-status','data-testid':'cpp-preview'},
+            preview?.phase==='pending'&&R.createElement('p',{role:'status'},'正在生成完整 C++ 程序…'),
+            preview?.phase==='error'&&R.createElement('div',{role:'alert'},...preview.diagnostics.map((diagnostic,index)=>R.createElement('button',{type:'button',key:index,onClick:()=>mode.locateCpp?.(diagnostic)},`${diagnostic.code}：${diagnostic.message}`))),
+            preview?.result&&R.createElement('label',null,'生成文件 ',R.createElement('select',{'aria-label':'生成文件',value:selected?.path??'sketch.ino',onChange:(event:any)=>setFile(event.target.value)},...preview.result.files.map(entry=>R.createElement('option',{key:entry.path,value:entry.path},entry.path)))),
+            R.createElement('button',{type:'button','aria-expanded':typesShown,disabled:state.busy,onClick:()=>setTypesShown(!typesShown)},'变量类型'),
+            typesShown&&R.createElement('div',{className:'cfzn-cpp-types'},
+              R.createElement('div',null,...(['number','string','boolean','list-string']as const).map(type=>R.createElement('button',{type:'button',key:type,disabled:state.busy,onClick:()=>{const name=window.prompt('变量名称');if(name!==null)editType(()=>mode.cppTypes?.create(name,type));}},`新建${({number:'数值',string:'字符串',boolean:'布尔','list-string':'列表'})[type]}`))),
+              ...(mode.cppTypes?.rows()??[]).map(row=>R.createElement('label',{key:row.targetId+':'+row.variableId},`${row.owner} · ${row.name} `,R.createElement('select',{'aria-label':`变量类型 ${row.owner} ${row.name}`,disabled:state.busy,value:row.typeId??'',onChange:(event:any)=>editType(()=>mode.cppTypes?.set(row,event.target.value||null))},
+                R.createElement('option',{value:''},'自动'),...(row.kind==='list'?['list-string']:['number','string','boolean']).map(type=>R.createElement('option',{value:type,key:type},({number:'数值',string:'字符串',boolean:'布尔','list-string':'字符串列表'}as any)[type]))))),
+              typeError&&R.createElement('p',{role:'alert'},typeError))),
           R.createElement('div', { className: 'cfzn-native-monaco', ref: editorHost }, R.createElement(CodeEditor, {
-            width: '100%', value: mode.selectedSource, language: 'cpp', theme: mode.codeMode === 'generated' ? 'readOnlyTheme' : 'vs',
-            options: { ...native.codeEditorOptions, readOnly: mode.codeMode === 'generated' || state.busy || !!mode.disabledReason, automaticLayout: true },
+            width: '100%', value: cpp&&selected?selected.content:native.codeEditorValue, language: native.codeEditorLanguage, theme: native.codeEditorTheme,
+            options: { ...native.codeEditorOptions, automaticLayout: true },
             editorWillMount: native.onCodeEditorWillMount, editorDidMount: (instance: any) => {
-              editor.current = instance; native.onCodeEditorDidMount(instance);
+              editor.current = instance; native.onCodeEditorDidMount(instance); completion?.attachMonaco(instance);
               requestAnimationFrame(() => { const host = editorHost.current; if (host?.clientWidth && host?.clientHeight) instance.layout({ width: host.clientWidth, height: host.clientHeight }); });
             },
-            onChange: (value: string) => mode.editManual(value),
+            onChange: cpp?()=>{}:native.onCodeEditorChange,
           }))),
         state.busy && R.createElement('p', { role: 'status', className: 'cfzn-upload-job' }, `硬件作业：${state.job?.state || '等待创建'} · ${state.use}`),
         terminal(R));

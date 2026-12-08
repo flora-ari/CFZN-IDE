@@ -4,6 +4,7 @@ import { mkdir, mkdtemp, readFile, readdir, rename, rm, stat, writeFile } from '
 import { join } from 'node:path';
 import { ApiError, conflict, notFound, storageError } from '../common/api-error';
 import { UUID_PATTERN } from './project-input';
+import { assertProjectDocumentUpgrade } from './project-archive.validator';
 import type { Project, ProjectContent, ProjectStore } from './project-store';
 
 interface StoredProject {
@@ -92,6 +93,9 @@ export class LocalProjectStore implements ProjectStore {
   replaceContent(id: string, expectedRevision: number, archive: Buffer): Promise<Project> {
     return this.storage(() => this.locked(id, async () => {
       const stored = await this.requireStored(id, expectedRevision);
+      const previous = await readFile(join(this.projects, id, stored.archiveFile));
+      if (previous.length !== stored.project.sizeBytes) throw new Error('Stored archive size differs from metadata');
+      await assertProjectDocumentUpgrade(previous, archive);
       const project = { ...this.advance(stored.project), sizeBytes: archive.length };
       const directory = join(this.projects, id);
       const archiveFile = `${randomUUID()}.ob`;

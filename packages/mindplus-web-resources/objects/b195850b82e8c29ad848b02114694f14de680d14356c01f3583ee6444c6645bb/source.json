@@ -1,0 +1,34 @@
+{
+  "id": "MBT0005",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "micro:IO-BOX",
+    "en": "micro:IO-BOX"
+  },
+  "description": {
+    "zh-cn": "micro:bit专用锂电池电机扩展板",
+    "en": "Micro:bit dedicated lithium battery motor expansion board"
+  },
+  "cover": "_images/MBT0005.jpg",
+  "author": "DFRobot",
+  "feature": [
+    "shield"
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_NeoPixel@1.0.1",
+    "DFRobot_Mindplus_IOBOX_Motor@1.0.0"
+  ],
+  "compatibilityId": "iobox",
+  "sku": "MBT0005",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

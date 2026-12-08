@@ -1,0 +1,26 @@
+{
+    "id": "sen0678",
+    "version": "0.0.1",
+    "name": {
+        "zh-cn": "Gravity STCC4 CO2传感器",
+        "en": "Gravity STCC4 CO2 Sensor"
+    },
+    "description": {
+        "zh-cn": "Gravity STCC4 CO2传感器: 用于检测空气中的二氧化碳浓度",
+        "en": "Gravity STCC4 CO2 Sensor: Used to detect CO2 concentration in the air."
+    },
+    "author": "yeezb",
+    "cover": "cover.png",
+    "main": "main.js",
+    "mode": "upload",
+    "isDevice": false,
+    "compatibilityId": "yeezb-sen0678-thirdex",
+    "sku": "SEN0678",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-handpyEsp32": "^0.0.1",
+        "dev-DFRobot-microbitV2": "^0.0.1",
+        "dev-DFRobot-unihikerK10": "^0.0.1"
+    }
+}

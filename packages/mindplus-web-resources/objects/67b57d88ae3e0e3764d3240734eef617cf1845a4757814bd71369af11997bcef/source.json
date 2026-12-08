@@ -1,0 +1,41 @@
+{
+  "id": "microbitV2",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "micro:bit V2",
+    "en": "micro:bit V2"
+  },
+  "description": {
+    "zh-cn": "把作品连接到实体世界。",
+    "en": "Connect your projects with the physical world."
+  },
+  "author": "DFRobot",
+  "cover": "./_images/df57d35dbc475841ff8982a2637a1dd2.png",
+  "main": "main.js",
+  "compatibilityId": "microbit",
+  "sku": "DFR0497",
+  "isDevice": true,
+  "boardConfig": {
+    "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json",
+    "board": "mindplus:nRF52:microbitnew",
+    "fqbn": "",
+    "version": "0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Microbit_Sound@1.0.0",
+    "DFRobot_Mindplus_SimpleList@1.0.0",
+    "DFRobot_Microbit_Matrix@1.0.0",
+    "DFRobot_Microbit_Radio@1.0.0",
+    "DFRobot_Microbit_Sensors@1.0.0",
+    "DFRobot_Mindplus_DFString@1.0.0",
+    "DFRobot_Microbit_Microphone@1.0.0"
+  ],
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "pinmode",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "pinMode引脚模式",
+    "en": "pinMode NPUT_PULLUP"
+  },
+  "description": {
+    "zh-cn": "可以设置引脚编号及pinMode模式，方便按钮输入及流水灯等电子实验。",
+    "en": "INPUT_PULLUP."
+  },
+  "cover": "_images/pinmode.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "compatibilityId": "liliang-pinmode-thirdex",
+  "sku": "",
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

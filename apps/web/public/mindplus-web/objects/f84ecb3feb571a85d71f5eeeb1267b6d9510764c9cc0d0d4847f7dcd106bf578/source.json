@@ -1,0 +1,23 @@
+{
+  "id": "zlJSON",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "[张亮]JSON解析",
+    "en": "[ZhangLiang] JSON Parser"
+  },
+  "description": {
+    "zh-cn": "从 JSON 文本里按路径取值，支持嵌套字段与数组索引。配合任意大模型扩展使用：让模型用 JSON 回答，再用本扩展提取字段。",
+    "en": "Extract values from JSON text by path, supports nested fields and array indexes. Use with any LLM extension: ask the model to answer in JSON, then extract fields here."
+  },
+  "cover": "cover.png",
+  "author": "ZhangLiang",
+  "isDevice": false,
+  "compatibilityId": "",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [],
+  "supportDevices": {
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  }
+}

@@ -1,0 +1,1043 @@
+{
+  "result": "PASS",
+  "bundle": "D:\\CFZN\\CFZN-IDE\\build\\deploy\\20261207T051911Z-653a6b31\\bundle\\web",
+  "capturedAssets": [
+    {
+      "name": "/assets/app-yI0MxZmf.js",
+      "sha256": "3aebcd3d877bd17936f17cae30552b55914dd1c254e700a3cdc0cea0562aad07"
+    },
+    {
+      "name": "/assets/editor-9IRRE4S1.js",
+      "sha256": "dc9f06fc3a07d2dfdd332a6af328621beaa46f3ca1b3c48de5cf4dad9e13d29a"
+    }
+  ],
+  "freeze": {
+    "apps/web/src/App.tsx": "aaf8c17e3dbd9c6d6a3bd6a8890e92e327a02b49d06588696a7331a4aecb544c",
+    "apps/web/src/ProjectDrawer.tsx": "b6258f975c5b764389ec41f06fa45398e9845f29ec19ea704859cef87f3a0e16",
+    "apps/web/src/project-import.ts": "7fd2d2adb434515397be66b3a0165475fac50d51ed3cc974f9c967a2a0bcd2a0",
+    "apps/web/src/editor-protocol.ts": "3750e42eebdd6515b1d397776c90fd4819148c7865d40d068aab46156efbb87e",
+    "apps/web/src/native-project-toolbar.ts": "55ec8a6085b8ac20f939e5619fed675536c48676fc4510dbeefd2544589a191a",
+    "apps/web/src/extensions/adapter.ts": "1fe4e23e84763a625a3ded18784b0ee82c94d47b78e4ae912fae8e7dac12690a",
+    "apps/web/src/openblock.ts": "b26d6b85438798899be0db745335b8c56ed32dcf64c4009b29aae3244851660b",
+    "apps/web/src/style.css": "a6217faebfa8d7bf3ecc1ab4102b86353fc9fdd5696a2e42cb9de60892f539ba",
+    "apps/web/src/mindplus-document/archive.ts": "be67520853e31335943969564331af19ccec1cde1e9897f1d9da7822aa201d9b",
+    "apps/web/src/mindplus-document/schema.ts": "7f07b24519f40f265e5baaea04c4344000f9e68ecd863834debb359da944e3d6",
+    "apps/web/src/mindplus-document/session.ts": "6b8e5c86bbc45d377129e0ed3f33691f01789fdce677be62a18661cc49269e00",
+    "apps/web/src/mindplus-document/types.ts": "e84e5f4babd257b93437c3b9a25bf1c5d05bc96558cfcd475948502f39fb6cd4",
+    "apps/web/src/mindplus-document/types.shared.ts": "6dd1ef07fb44a8ba70b4a1d8133e348e776945911220a719fb5fc29004bb6527",
+    "apps/web/vendor/mindplus/document-v1.schema.json": "3ebb31b6928c640a99c38b027f7a8489513cedd1ad196bfb3988c8c5cbdc096e"
+  },
+  "chooserInputs": [
+    ".ob,.sb3,.mp,.mpcode",
+    ".ob,.sb3,.mp,.mpcode",
+    ".ob,.sb3,.mp,.mpcode"
+  ],
+  "imported": {
+    "title": "community-uno-blink",
+    "dirty": true,
+    "running": false,
+    "documentId": 1,
+    "editVersion": 1,
+    "document": {
+      "schemaVersion": 1,
+      "activePageId": "page1",
+      "pages": [
+        {
+          "id": "page0",
+          "mode": "realtime",
+          "editorKind": "blocks",
+          "state": "raw-only"
+        },
+        {
+          "id": "page1",
+          "mode": "cpp",
+          "editorKind": "blocks",
+          "state": "canonical"
+        },
+        {
+          "id": "page2",
+          "mode": "python",
+          "editorKind": "blocks",
+          "state": "raw-only"
+        }
+      ]
+    }
+  },
+  "initialSaves": 2,
+  "unchanged": {
+    "schemaVersion": 1,
+    "engineId": "mindplus-document",
+    "activePageId": "page1",
+    "source": {
+      "family": "mindplus1",
+      "format": "mp",
+      "container": "legacy-paged",
+      "fileName": "community-uno-blink.mp",
+      "applicationVersion": null,
+      "versionTimestamp": null,
+      "archiveSha256": "394e08ba808adbb0fdd83728358391418728123ec6c2350cae656a2530d240cd",
+      "archiveSizeBytes": 173676,
+      "projectFileId": "sha256:c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3",
+      "configFileId": null,
+      "originalActivePageId": "page1",
+      "entries": [
+        {
+          "path": "project.json",
+          "fileId": "sha256:c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3"
+        },
+        {
+          "path": "83a9787d4cb6f3b7632b4ddfebf74367.wav",
+          "fileId": "sha256:fb8c18242813d8763cccf5f6077daf44b672d0088f5d3688cca29d621b4959cc"
+        },
+        {
+          "path": "cd21514d0531fdffb22204e0ec5ed84a.svg",
+          "fileId": "sha256:f324f56a520764d11b172e216356b1fc6fd06ef862f2da45de2afdad8d89eb1e"
+        },
+        {
+          "path": "83c36d806dc92327b9e7049a565c6bff.wav",
+          "fileId": "sha256:427afe9d62874d41401d01558d48bec98f26d675e4480b073835576ed1ff499d"
+        },
+        {
+          "path": "09dc888b0b7df19f70d81588ae73420f.svg",
+          "fileId": "sha256:f6deeaaa44f5718606a0143a268cca63257bfd2814c5533cd64e21ef44ac1634"
+        },
+        {
+          "path": "09dc888b0b7df19f70d81588ae73420a.svg",
+          "fileId": "sha256:825d34f9e0512a76c5c898a3189b4e017d82db59a9f611cc7a301204db0fc48d"
+        },
+        {
+          "path": "09dc888b0b7df19f70d81588ae73420b.svg",
+          "fileId": "sha256:b7fddbaf99d68a8e717e50c7b1321f6d3a4960d3ed6462ee5c0582ee79f29c8f"
+        },
+        {
+          "path": "09dc888b0b7df19f70d81588ae73420d.svg",
+          "fileId": "sha256:75e3c1bf7d5301080ce9ff8475bedf489d100f57c07b5ed1b4e68451700d8763"
+        }
+      ],
+      "directories": []
+    },
+    "pages": [
+      {
+        "id": "page0",
+        "mode": {
+          "kind": "realtime",
+          "sourceMode": null,
+          "sourceLanguage": null,
+          "editorKind": "blocks"
+        },
+        "raw": {
+          "projectFileId": "sha256:c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3",
+          "jsonPointer": "/page0"
+        },
+        "canonical": null,
+        "variableTypes": null,
+        "packageIds": [],
+        "editRevision": 0,
+        "migration": {
+          "state": "raw-only",
+          "adapterId": null,
+          "adapterVersion": null,
+          "definitionSetSha256": null,
+          "steps": [],
+          "inverse": "unavailable"
+        }
+      },
+      {
+        "id": "page1",
+        "mode": {
+          "kind": "cpp",
+          "sourceMode": "1",
+          "sourceLanguage": "cpp",
+          "editorKind": "blocks"
+        },
+        "raw": {
+          "projectFileId": "sha256:c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3",
+          "jsonPointer": "/page1"
+        },
+        "canonical": {
+          "kind": "openblock-v1",
+          "projectFileId": "sha256:c8c672688721d6090be945043bc3f6f9a0d047f9560f285448a03c4083095c3b",
+          "editorFileId": "sha256:59ae8f691dae19870536e0d65dcbe0030d70af4e1274367735cfd67ca69b4b23",
+          "bindings": [
+            {
+              "path": "cd21514d0531fdffb22204e0ec5ed84a.svg",
+              "fileId": "sha256:f324f56a520764d11b172e216356b1fc6fd06ef862f2da45de2afdad8d89eb1e"
+            },
+            {
+              "path": "83a9787d4cb6f3b7632b4ddfebf74367.wav",
+              "fileId": "sha256:fb8c18242813d8763cccf5f6077daf44b672d0088f5d3688cca29d621b4959cc"
+            },
+            {
+              "path": "09dc888b0b7df19f70d81588ae73420f.svg",
+              "fileId": "sha256:f6deeaaa44f5718606a0143a268cca63257bfd2814c5533cd64e21ef44ac1634"
+            },
+            {
+              "path": "09dc888b0b7df19f70d81588ae73420a.svg",
+              "fileId": "sha256:825d34f9e0512a76c5c898a3189b4e017d82db59a9f611cc7a301204db0fc48d"
+            },
+            {
+              "path": "09dc888b0b7df19f70d81588ae73420b.svg",
+              "fileId": "sha256:b7fddbaf99d68a8e717e50c7b1321f6d3a4960d3ed6462ee5c0582ee79f29c8f"
+            },
+            {
+              "path": "83c36d806dc92327b9e7049a565c6bff.wav",
+              "fileId": "sha256:427afe9d62874d41401d01558d48bec98f26d675e4480b073835576ed1ff499d"
+            }
+          ],
+          "packageIds": [
+            "pkg-869adc4a726f0885e40abf93ab5b5e3b8a443520cc55de320ea2d43ff50c6b3e"
+          ]
+        },
+        "variableTypes": [
+          {
+            "source": {
+              "targetIndex": 0,
+              "variableId": "`jEk@4|i[#Fk?(8x)AV.-my variable",
+              "table": "variables",
+              "declaredType": null,
+              "valueKind": "number"
+            },
+            "canonical": {
+              "targetIndex": 0,
+              "variableId": "`jEk@4|i[#Fk?(8x)AV.-my variable",
+              "kind": "scalar",
+              "typeId": null
+            }
+          },
+          {
+            "source": {
+              "targetIndex": 0,
+              "variableId": "6uDiw7^l/C*S6T#}3[=H",
+              "table": "variables",
+              "declaredType": null,
+              "valueKind": "number"
+            },
+            "canonical": {
+              "targetIndex": 0,
+              "variableId": "6uDiw7^l/C*S6T#}3[=H",
+              "kind": "scalar",
+              "typeId": null
+            }
+          }
+        ],
+        "packageIds": [
+          "pkg-5f2231beb4bd06caf7738f4d3c0a7d75a4902d382245752f8db27dd78ad8789d"
+        ],
+        "editRevision": 0,
+        "migration": {
+          "state": "canonical",
+          "adapterId": "ccraft-mindplus-import",
+          "adapterVersion": "1.0.0",
+          "definitionSetSha256": "413531e7f390dbd97990123b01d2b914528b8d4b40894964efbf5cdc23f1e6e4",
+          "steps": [
+            "mindplus1.pages.v1",
+            "mindplus.blocks-reviewed.v1",
+            "mindplus.media.v1"
+          ],
+          "inverse": "unavailable"
+        }
+      },
+      {
+        "id": "page2",
+        "mode": {
+          "kind": "python",
+          "sourceMode": null,
+          "sourceLanguage": null,
+          "editorKind": "blocks"
+        },
+        "raw": {
+          "projectFileId": "sha256:c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3",
+          "jsonPointer": "/page2"
+        },
+        "canonical": null,
+        "variableTypes": null,
+        "packageIds": [],
+        "editRevision": 0,
+        "migration": {
+          "state": "raw-only",
+          "adapterId": null,
+          "adapterVersion": null,
+          "definitionSetSha256": null,
+          "steps": [],
+          "inverse": "unavailable"
+        }
+      }
+    ],
+    "files": [
+      {
+        "id": "sha256:c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3",
+        "sha256": "c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3",
+        "sizeBytes": 21572,
+        "storagePath": "cfzn/mindplus/files/c9/c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3",
+        "aliases": [],
+        "roles": [
+          "source-project"
+        ]
+      },
+      {
+        "id": "sha256:fb8c18242813d8763cccf5f6077daf44b672d0088f5d3688cca29d621b4959cc",
+        "sha256": "fb8c18242813d8763cccf5f6077daf44b672d0088f5d3688cca29d621b4959cc",
+        "sizeBytes": 560,
+        "storagePath": "83a9787d4cb6f3b7632b4ddfebf74367.wav",
+        "aliases": [],
+        "roles": [
+          "opaque",
+          "media"
+        ]
+      },
+      {
+        "id": "sha256:f324f56a520764d11b172e216356b1fc6fd06ef862f2da45de2afdad8d89eb1e",
+        "sha256": "f324f56a520764d11b172e216356b1fc6fd06ef862f2da45de2afdad8d89eb1e",
+        "sizeBytes": 204,
+        "storagePath": "cd21514d0531fdffb22204e0ec5ed84a.svg",
+        "aliases": [],
+        "roles": [
+          "opaque",
+          "media"
+        ]
+      },
+      {
+        "id": "sha256:427afe9d62874d41401d01558d48bec98f26d675e4480b073835576ed1ff499d",
+        "sha256": "427afe9d62874d41401d01558d48bec98f26d675e4480b073835576ed1ff499d",
+        "sizeBytes": 37420,
+        "storagePath": "83c36d806dc92327b9e7049a565c6bff.wav",
+        "aliases": [],
+        "roles": [
+          "opaque",
+          "media"
+        ]
+      },
+      {
+        "id": "sha256:f6deeaaa44f5718606a0143a268cca63257bfd2814c5533cd64e21ef44ac1634",
+        "sha256": "f6deeaaa44f5718606a0143a268cca63257bfd2814c5533cd64e21ef44ac1634",
+        "sizeBytes": 79446,
+        "storagePath": "09dc888b0b7df19f70d81588ae73420f.svg",
+        "aliases": [],
+        "roles": [
+          "opaque",
+          "media"
+        ]
+      },
+      {
+        "id": "sha256:825d34f9e0512a76c5c898a3189b4e017d82db59a9f611cc7a301204db0fc48d",
+        "sha256": "825d34f9e0512a76c5c898a3189b4e017d82db59a9f611cc7a301204db0fc48d",
+        "sizeBytes": 109451,
+        "storagePath": "09dc888b0b7df19f70d81588ae73420a.svg",
+        "aliases": [],
+        "roles": [
+          "opaque",
+          "media"
+        ]
+      },
+      {
+        "id": "sha256:b7fddbaf99d68a8e717e50c7b1321f6d3a4960d3ed6462ee5c0582ee79f29c8f",
+        "sha256": "b7fddbaf99d68a8e717e50c7b1321f6d3a4960d3ed6462ee5c0582ee79f29c8f",
+        "sizeBytes": 120613,
+        "storagePath": "09dc888b0b7df19f70d81588ae73420b.svg",
+        "aliases": [],
+        "roles": [
+          "opaque",
+          "media"
+        ]
+      },
+      {
+        "id": "sha256:75e3c1bf7d5301080ce9ff8475bedf489d100f57c07b5ed1b4e68451700d8763",
+        "sha256": "75e3c1bf7d5301080ce9ff8475bedf489d100f57c07b5ed1b4e68451700d8763",
+        "sizeBytes": 100763,
+        "storagePath": "cfzn/mindplus/files/75/75e3c1bf7d5301080ce9ff8475bedf489d100f57c07b5ed1b4e68451700d8763",
+        "aliases": [],
+        "roles": [
+          "opaque"
+        ]
+      },
+      {
+        "id": "sha256:c8c672688721d6090be945043bc3f6f9a0d047f9560f285448a03c4083095c3b",
+        "sha256": "c8c672688721d6090be945043bc3f6f9a0d047f9560f285448a03c4083095c3b",
+        "sizeBytes": 16293,
+        "storagePath": "project.json",
+        "aliases": [],
+        "roles": [
+          "canonical-project"
+        ]
+      },
+      {
+        "id": "sha256:59ae8f691dae19870536e0d65dcbe0030d70af4e1274367735cfd67ca69b4b23",
+        "sha256": "59ae8f691dae19870536e0d65dcbe0030d70af4e1274367735cfd67ca69b4b23",
+        "sizeBytes": 36,
+        "storagePath": "cfzn/editor.json",
+        "aliases": [],
+        "roles": [
+          "editor-metadata"
+        ]
+      }
+    ],
+    "packages": [
+      {
+        "id": "pkg-5f2231beb4bd06caf7738f4d3c0a7d75a4902d382245752f8db27dd78ad8789d",
+        "kind": "device",
+        "origin": "reference",
+        "sourceId": "arduino",
+        "version": null,
+        "language": "cpp",
+        "files": [],
+        "contentSha256": null
+      },
+      {
+        "id": "pkg-869adc4a726f0885e40abf93ab5b5e3b8a443520cc55de320ea2d43ff50c6b3e",
+        "kind": "device",
+        "origin": "reference",
+        "sourceId": "arduinoUno",
+        "version": null,
+        "language": "cpp",
+        "files": [],
+        "contentSha256": null
+      }
+    ]
+  },
+  "stage": {
+    "title": "community-uno-blink",
+    "dirty": true,
+    "running": false,
+    "documentId": 1,
+    "editVersion": 21,
+    "document": {
+      "schemaVersion": 1,
+      "activePageId": "page0",
+      "pages": [
+        {
+          "id": "page0",
+          "mode": "realtime",
+          "editorKind": "blocks",
+          "state": "canonical"
+        },
+        {
+          "id": "page1",
+          "mode": "cpp",
+          "editorKind": "mixed",
+          "state": "canonical"
+        },
+        {
+          "id": "page2",
+          "mode": "python",
+          "editorKind": "blocks",
+          "state": "raw-only"
+        }
+      ]
+    }
+  },
+  "retained": {
+    "state": {
+      "title": "community-uno-blink",
+      "dirty": true,
+      "running": false,
+      "documentId": 1,
+      "editVersion": 23,
+      "document": {
+        "schemaVersion": 1,
+        "activePageId": "page0",
+        "pages": [
+          {
+            "id": "page0",
+            "mode": "realtime",
+            "editorKind": "blocks",
+            "state": "canonical"
+          },
+          {
+            "id": "page1",
+            "mode": "cpp",
+            "editorKind": "mixed",
+            "state": "canonical"
+          },
+          {
+            "id": "page2",
+            "mode": "python",
+            "editorKind": "blocks",
+            "state": "raw-only"
+          }
+        ]
+      }
+    },
+    "project": "{\"targets\":[{\"isStage\":true,\"name\":\"Stage\",\"variables\":{\"`jEk@4|i[#Fk?(8x)AV.-my variable\":[\"my variable\",0]},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"comments\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"f82f50d42833251e922d2fe26fbf1772\",\"name\":\"backdrop1\",\"bitmapResolution\":1,\"md5ext\":\"f82f50d42833251e922d2fe26fbf1772.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":240,\"rotationCenterY\":180}],\"sounds\":[{\"assetId\":\"83a9787d4cb6f3b7632b4ddfebf74367\",\"name\":\"pop\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":48000,\"sampleCount\":1123,\"md5ext\":\"83a9787d4cb6f3b7632b4ddfebf74367.wav\"}],\"volume\":100,\"layerOrder\":0,\"tempo\":60,\"videoTransparency\":0,\"videoState\":\"off\",\"textToSpeechLanguage\":null},{\"isStage\":false,\"name\":\"Mind+\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{\"c1-page0-move\":{\"opcode\":\"motion_movesteps\",\"next\":null,\"parent\":null,\"inputs\":{},\"fields\":{},\"shadow\":false,\"topLevel\":true,\"x\":280,\"y\":130}},\"comments\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"883726cafbc2997008ba711c3d348c19\",\"name\":\"Mind+1\",\"bitmapResolution\":1,\"md5ext\":\"883726cafbc2997008ba711c3d348c19.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":47,\"rotationCenterY\":55},{\"assetId\":\"35b56db213a27ab0e0fd69390e857c04\",\"name\":\"Mind+2\",\"bitmapResolution\":1,\"md5ext\":\"35b56db213a27ab0e0fd69390e857c04.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":47,\"rotationCenterY\":55},{\"assetId\":\"f6169fc1ab935eed85bd0d42bd06861a\",\"name\":\"Mind+3\",\"bitmapResolution\":1,\"md5ext\":\"f6169fc1ab935eed85bd0d42bd06861a.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":47,\"rotationCenterY\":55},{\"assetId\":\"58bc6fffb0f51613b7e3a6a32bc3ea0d\",\"name\":\"Mind+4\",\"bitmapResolution\":1,\"md5ext\":\"58bc6fffb0f51613b7e3a6a32bc3ea0d.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":47,\"rotationCenterY\":55}],\"sounds\":[{\"assetId\":\"83c36d806dc92327b9e7049a565c6bff\",\"name\":\"Meow\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":48000,\"sampleCount\":40681,\"md5ext\":\"83c36d806dc92327b9e7049a565c6bff.wav\"}],\"volume\":100,\"layerOrder\":1,\"visible\":true,\"x\":0,\"y\":0,\"size\":100,\"direction\":90,\"draggable\":false,\"rotationStyle\":\"all around\"}],\"monitors\":[],\"device\":{\"deviceId\":null,\"type\":null,\"pnpIdList\":[]},\"programMode\":\"realtime\",\"extensions\":[],\"deviceExtensions\":[],\"meta\":{\"semver\":\"3.0.0\",\"vm\":\"0.2.0-prerelease.20250609145235\",\"agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0\"}}"
+  },
+  "rejected": {
+    "state": {
+      "title": "community-uno-blink",
+      "dirty": true,
+      "running": false,
+      "documentId": 1,
+      "editVersion": 23,
+      "document": {
+        "schemaVersion": 1,
+        "activePageId": "page0",
+        "pages": [
+          {
+            "id": "page0",
+            "mode": "realtime",
+            "editorKind": "blocks",
+            "state": "canonical"
+          },
+          {
+            "id": "page1",
+            "mode": "cpp",
+            "editorKind": "mixed",
+            "state": "canonical"
+          },
+          {
+            "id": "page2",
+            "mode": "python",
+            "editorKind": "blocks",
+            "state": "raw-only"
+          }
+        ]
+      }
+    },
+    "project": "{\"targets\":[{\"isStage\":true,\"name\":\"Stage\",\"variables\":{\"`jEk@4|i[#Fk?(8x)AV.-my variable\":[\"my variable\",0]},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"comments\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"f82f50d42833251e922d2fe26fbf1772\",\"name\":\"backdrop1\",\"bitmapResolution\":1,\"md5ext\":\"f82f50d42833251e922d2fe26fbf1772.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":240,\"rotationCenterY\":180}],\"sounds\":[{\"assetId\":\"83a9787d4cb6f3b7632b4ddfebf74367\",\"name\":\"pop\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":48000,\"sampleCount\":1123,\"md5ext\":\"83a9787d4cb6f3b7632b4ddfebf74367.wav\"}],\"volume\":100,\"layerOrder\":0,\"tempo\":60,\"videoTransparency\":0,\"videoState\":\"off\",\"textToSpeechLanguage\":null},{\"isStage\":false,\"name\":\"Mind+\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{\"c1-page0-move\":{\"opcode\":\"motion_movesteps\",\"next\":null,\"parent\":null,\"inputs\":{},\"fields\":{},\"shadow\":false,\"topLevel\":true,\"x\":280,\"y\":130}},\"comments\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"883726cafbc2997008ba711c3d348c19\",\"name\":\"Mind+1\",\"bitmapResolution\":1,\"md5ext\":\"883726cafbc2997008ba711c3d348c19.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":47,\"rotationCenterY\":55},{\"assetId\":\"35b56db213a27ab0e0fd69390e857c04\",\"name\":\"Mind+2\",\"bitmapResolution\":1,\"md5ext\":\"35b56db213a27ab0e0fd69390e857c04.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":47,\"rotationCenterY\":55},{\"assetId\":\"f6169fc1ab935eed85bd0d42bd06861a\",\"name\":\"Mind+3\",\"bitmapResolution\":1,\"md5ext\":\"f6169fc1ab935eed85bd0d42bd06861a.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":47,\"rotationCenterY\":55},{\"assetId\":\"58bc6fffb0f51613b7e3a6a32bc3ea0d\",\"name\":\"Mind+4\",\"bitmapResolution\":1,\"md5ext\":\"58bc6fffb0f51613b7e3a6a32bc3ea0d.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":47,\"rotationCenterY\":55}],\"sounds\":[{\"assetId\":\"83c36d806dc92327b9e7049a565c6bff\",\"name\":\"Meow\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":48000,\"sampleCount\":40681,\"md5ext\":\"83c36d806dc92327b9e7049a565c6bff.wav\"}],\"volume\":100,\"layerOrder\":1,\"visible\":true,\"x\":0,\"y\":0,\"size\":100,\"direction\":90,\"draggable\":false,\"rotationStyle\":\"all around\"}],\"monitors\":[],\"device\":{\"deviceId\":null,\"type\":null,\"pnpIdList\":[]},\"programMode\":\"realtime\",\"extensions\":[],\"deviceExtensions\":[],\"meta\":{\"semver\":\"3.0.0\",\"vm\":\"0.2.0-prerelease.20250609145235\",\"agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0\"}}"
+  },
+  "restored": {
+    "title": "community-uno-blink",
+    "dirty": true,
+    "running": false,
+    "documentId": 1,
+    "editVersion": 24,
+    "document": {
+      "schemaVersion": 1,
+      "activePageId": "page1",
+      "pages": [
+        {
+          "id": "page0",
+          "mode": "realtime",
+          "editorKind": "blocks",
+          "state": "canonical"
+        },
+        {
+          "id": "page1",
+          "mode": "cpp",
+          "editorKind": "mixed",
+          "state": "canonical"
+        },
+        {
+          "id": "page2",
+          "mode": "python",
+          "editorKind": "blocks",
+          "state": "raw-only"
+        }
+      ]
+    }
+  },
+  "edited": {
+    "schemaVersion": 1,
+    "engineId": "mindplus-document",
+    "activePageId": "page1",
+    "source": {
+      "family": "mindplus1",
+      "format": "mp",
+      "container": "legacy-paged",
+      "fileName": "community-uno-blink.mp",
+      "applicationVersion": null,
+      "versionTimestamp": null,
+      "archiveSha256": "394e08ba808adbb0fdd83728358391418728123ec6c2350cae656a2530d240cd",
+      "archiveSizeBytes": 173676,
+      "projectFileId": "sha256:c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3",
+      "configFileId": null,
+      "originalActivePageId": "page1",
+      "entries": [
+        {
+          "path": "project.json",
+          "fileId": "sha256:c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3"
+        },
+        {
+          "path": "83a9787d4cb6f3b7632b4ddfebf74367.wav",
+          "fileId": "sha256:fb8c18242813d8763cccf5f6077daf44b672d0088f5d3688cca29d621b4959cc"
+        },
+        {
+          "path": "cd21514d0531fdffb22204e0ec5ed84a.svg",
+          "fileId": "sha256:f324f56a520764d11b172e216356b1fc6fd06ef862f2da45de2afdad8d89eb1e"
+        },
+        {
+          "path": "83c36d806dc92327b9e7049a565c6bff.wav",
+          "fileId": "sha256:427afe9d62874d41401d01558d48bec98f26d675e4480b073835576ed1ff499d"
+        },
+        {
+          "path": "09dc888b0b7df19f70d81588ae73420f.svg",
+          "fileId": "sha256:f6deeaaa44f5718606a0143a268cca63257bfd2814c5533cd64e21ef44ac1634"
+        },
+        {
+          "path": "09dc888b0b7df19f70d81588ae73420a.svg",
+          "fileId": "sha256:825d34f9e0512a76c5c898a3189b4e017d82db59a9f611cc7a301204db0fc48d"
+        },
+        {
+          "path": "09dc888b0b7df19f70d81588ae73420b.svg",
+          "fileId": "sha256:b7fddbaf99d68a8e717e50c7b1321f6d3a4960d3ed6462ee5c0582ee79f29c8f"
+        },
+        {
+          "path": "09dc888b0b7df19f70d81588ae73420d.svg",
+          "fileId": "sha256:75e3c1bf7d5301080ce9ff8475bedf489d100f57c07b5ed1b4e68451700d8763"
+        }
+      ],
+      "directories": []
+    },
+    "pages": [
+      {
+        "id": "page0",
+        "mode": {
+          "kind": "realtime",
+          "sourceMode": null,
+          "sourceLanguage": null,
+          "editorKind": "blocks"
+        },
+        "raw": {
+          "projectFileId": "sha256:c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3",
+          "jsonPointer": "/page0"
+        },
+        "canonical": {
+          "kind": "openblock-v1",
+          "projectFileId": "sha256:d41fcdcdd9428ae79741b320a9867c8689a4efc79caf48e229167a34fa7131f4",
+          "editorFileId": "sha256:59ae8f691dae19870536e0d65dcbe0030d70af4e1274367735cfd67ca69b4b23",
+          "bindings": [
+            {
+              "path": "83a9787d4cb6f3b7632b4ddfebf74367.wav",
+              "fileId": "sha256:fb8c18242813d8763cccf5f6077daf44b672d0088f5d3688cca29d621b4959cc"
+            },
+            {
+              "path": "83c36d806dc92327b9e7049a565c6bff.wav",
+              "fileId": "sha256:427afe9d62874d41401d01558d48bec98f26d675e4480b073835576ed1ff499d"
+            },
+            {
+              "path": "f82f50d42833251e922d2fe26fbf1772.svg",
+              "fileId": "sha256:f324f56a520764d11b172e216356b1fc6fd06ef862f2da45de2afdad8d89eb1e"
+            },
+            {
+              "path": "883726cafbc2997008ba711c3d348c19.svg",
+              "fileId": "sha256:f6deeaaa44f5718606a0143a268cca63257bfd2814c5533cd64e21ef44ac1634"
+            },
+            {
+              "path": "35b56db213a27ab0e0fd69390e857c04.svg",
+              "fileId": "sha256:825d34f9e0512a76c5c898a3189b4e017d82db59a9f611cc7a301204db0fc48d"
+            },
+            {
+              "path": "f6169fc1ab935eed85bd0d42bd06861a.svg",
+              "fileId": "sha256:b7fddbaf99d68a8e717e50c7b1321f6d3a4960d3ed6462ee5c0582ee79f29c8f"
+            },
+            {
+              "path": "58bc6fffb0f51613b7e3a6a32bc3ea0d.svg",
+              "fileId": "sha256:75e3c1bf7d5301080ce9ff8475bedf489d100f57c07b5ed1b4e68451700d8763"
+            }
+          ],
+          "packageIds": []
+        },
+        "variableTypes": [
+          {
+            "source": {
+              "targetIndex": 0,
+              "variableId": "`jEk@4|i[#Fk?(8x)AV.-my variable",
+              "table": "variables",
+              "declaredType": null,
+              "valueKind": "number"
+            },
+            "canonical": {
+              "targetIndex": 0,
+              "variableId": "`jEk@4|i[#Fk?(8x)AV.-my variable",
+              "kind": "scalar",
+              "typeId": null
+            }
+          }
+        ],
+        "packageIds": [],
+        "editRevision": 1,
+        "migration": {
+          "state": "canonical",
+          "adapterId": "ccraft-mindplus-import",
+          "adapterVersion": "1.0.0",
+          "definitionSetSha256": "413531e7f390dbd97990123b01d2b914528b8d4b40894964efbf5cdc23f1e6e4",
+          "steps": [
+            "mindplus1.pages.v1",
+            "mindplus.blocks-reviewed.v1",
+            "mindplus.media.v1"
+          ],
+          "inverse": "unavailable"
+        }
+      },
+      {
+        "id": "page1",
+        "mode": {
+          "kind": "cpp",
+          "sourceMode": "1",
+          "sourceLanguage": "cpp",
+          "editorKind": "mixed"
+        },
+        "raw": {
+          "projectFileId": "sha256:c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3",
+          "jsonPointer": "/page1"
+        },
+        "canonical": {
+          "kind": "openblock-v1",
+          "projectFileId": "sha256:b6006928a09a3f9a6ee5b682e418b36b399fa5afda9acfa3ad51f778ad5cc36e",
+          "editorFileId": "sha256:564781df0e1b8400a509757ea831b5eb873dbc470aa8cc0eee27bfde37b46c33",
+          "bindings": [
+            {
+              "path": "83a9787d4cb6f3b7632b4ddfebf74367.wav",
+              "fileId": "sha256:fb8c18242813d8763cccf5f6077daf44b672d0088f5d3688cca29d621b4959cc"
+            },
+            {
+              "path": "83c36d806dc92327b9e7049a565c6bff.wav",
+              "fileId": "sha256:427afe9d62874d41401d01558d48bec98f26d675e4480b073835576ed1ff499d"
+            },
+            {
+              "path": "f82f50d42833251e922d2fe26fbf1772.svg",
+              "fileId": "sha256:f324f56a520764d11b172e216356b1fc6fd06ef862f2da45de2afdad8d89eb1e"
+            },
+            {
+              "path": "883726cafbc2997008ba711c3d348c19.svg",
+              "fileId": "sha256:f6deeaaa44f5718606a0143a268cca63257bfd2814c5533cd64e21ef44ac1634"
+            },
+            {
+              "path": "35b56db213a27ab0e0fd69390e857c04.svg",
+              "fileId": "sha256:825d34f9e0512a76c5c898a3189b4e017d82db59a9f611cc7a301204db0fc48d"
+            },
+            {
+              "path": "f6169fc1ab935eed85bd0d42bd06861a.svg",
+              "fileId": "sha256:b7fddbaf99d68a8e717e50c7b1321f6d3a4960d3ed6462ee5c0582ee79f29c8f"
+            }
+          ],
+          "packageIds": [
+            "pkg-869adc4a726f0885e40abf93ab5b5e3b8a443520cc55de320ea2d43ff50c6b3e"
+          ]
+        },
+        "variableTypes": [
+          {
+            "source": {
+              "targetIndex": 0,
+              "variableId": "`jEk@4|i[#Fk?(8x)AV.-my variable",
+              "table": "variables",
+              "declaredType": null,
+              "valueKind": "number"
+            },
+            "canonical": {
+              "targetIndex": 0,
+              "variableId": "`jEk@4|i[#Fk?(8x)AV.-my variable",
+              "kind": "scalar",
+              "typeId": null
+            }
+          },
+          {
+            "source": {
+              "targetIndex": 0,
+              "variableId": "6uDiw7^l/C*S6T#}3[=H",
+              "table": "variables",
+              "declaredType": null,
+              "valueKind": "number"
+            },
+            "canonical": {
+              "targetIndex": 0,
+              "variableId": "6uDiw7^l/C*S6T#}3[=H",
+              "kind": "scalar",
+              "typeId": null
+            }
+          }
+        ],
+        "packageIds": [
+          "pkg-5f2231beb4bd06caf7738f4d3c0a7d75a4902d382245752f8db27dd78ad8789d"
+        ],
+        "editRevision": 1,
+        "migration": {
+          "state": "canonical",
+          "adapterId": "ccraft-mindplus-import",
+          "adapterVersion": "1.0.0",
+          "definitionSetSha256": "413531e7f390dbd97990123b01d2b914528b8d4b40894964efbf5cdc23f1e6e4",
+          "steps": [
+            "mindplus1.pages.v1",
+            "mindplus.blocks-reviewed.v1",
+            "mindplus.media.v1"
+          ],
+          "inverse": "unavailable"
+        }
+      },
+      {
+        "id": "page2",
+        "mode": {
+          "kind": "python",
+          "sourceMode": null,
+          "sourceLanguage": null,
+          "editorKind": "blocks"
+        },
+        "raw": {
+          "projectFileId": "sha256:c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3",
+          "jsonPointer": "/page2"
+        },
+        "canonical": null,
+        "variableTypes": null,
+        "packageIds": [],
+        "editRevision": 0,
+        "migration": {
+          "state": "raw-only",
+          "adapterId": null,
+          "adapterVersion": null,
+          "definitionSetSha256": null,
+          "steps": [],
+          "inverse": "unavailable"
+        }
+      }
+    ],
+    "files": [
+      {
+        "id": "sha256:c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3",
+        "sha256": "c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3",
+        "sizeBytes": 21572,
+        "storagePath": "cfzn/mindplus/files/c9/c9cefa1740e3030b73228a1f48089c9b0606b48033019af742d98f232d8890f3",
+        "aliases": [],
+        "roles": [
+          "source-project"
+        ]
+      },
+      {
+        "id": "sha256:fb8c18242813d8763cccf5f6077daf44b672d0088f5d3688cca29d621b4959cc",
+        "sha256": "fb8c18242813d8763cccf5f6077daf44b672d0088f5d3688cca29d621b4959cc",
+        "sizeBytes": 560,
+        "storagePath": "83a9787d4cb6f3b7632b4ddfebf74367.wav",
+        "aliases": [],
+        "roles": [
+          "opaque",
+          "media"
+        ]
+      },
+      {
+        "id": "sha256:f324f56a520764d11b172e216356b1fc6fd06ef862f2da45de2afdad8d89eb1e",
+        "sha256": "f324f56a520764d11b172e216356b1fc6fd06ef862f2da45de2afdad8d89eb1e",
+        "sizeBytes": 204,
+        "storagePath": "f82f50d42833251e922d2fe26fbf1772.svg",
+        "aliases": [],
+        "roles": [
+          "opaque",
+          "media"
+        ]
+      },
+      {
+        "id": "sha256:427afe9d62874d41401d01558d48bec98f26d675e4480b073835576ed1ff499d",
+        "sha256": "427afe9d62874d41401d01558d48bec98f26d675e4480b073835576ed1ff499d",
+        "sizeBytes": 37420,
+        "storagePath": "83c36d806dc92327b9e7049a565c6bff.wav",
+        "aliases": [],
+        "roles": [
+          "opaque",
+          "media"
+        ]
+      },
+      {
+        "id": "sha256:f6deeaaa44f5718606a0143a268cca63257bfd2814c5533cd64e21ef44ac1634",
+        "sha256": "f6deeaaa44f5718606a0143a268cca63257bfd2814c5533cd64e21ef44ac1634",
+        "sizeBytes": 79446,
+        "storagePath": "883726cafbc2997008ba711c3d348c19.svg",
+        "aliases": [],
+        "roles": [
+          "opaque",
+          "media"
+        ]
+      },
+      {
+        "id": "sha256:825d34f9e0512a76c5c898a3189b4e017d82db59a9f611cc7a301204db0fc48d",
+        "sha256": "825d34f9e0512a76c5c898a3189b4e017d82db59a9f611cc7a301204db0fc48d",
+        "sizeBytes": 109451,
+        "storagePath": "35b56db213a27ab0e0fd69390e857c04.svg",
+        "aliases": [],
+        "roles": [
+          "opaque",
+          "media"
+        ]
+      },
+      {
+        "id": "sha256:b7fddbaf99d68a8e717e50c7b1321f6d3a4960d3ed6462ee5c0582ee79f29c8f",
+        "sha256": "b7fddbaf99d68a8e717e50c7b1321f6d3a4960d3ed6462ee5c0582ee79f29c8f",
+        "sizeBytes": 120613,
+        "storagePath": "f6169fc1ab935eed85bd0d42bd06861a.svg",
+        "aliases": [],
+        "roles": [
+          "opaque",
+          "media"
+        ]
+      },
+      {
+        "id": "sha256:75e3c1bf7d5301080ce9ff8475bedf489d100f57c07b5ed1b4e68451700d8763",
+        "sha256": "75e3c1bf7d5301080ce9ff8475bedf489d100f57c07b5ed1b4e68451700d8763",
+        "sizeBytes": 100763,
+        "storagePath": "cfzn/mindplus/files/75/75e3c1bf7d5301080ce9ff8475bedf489d100f57c07b5ed1b4e68451700d8763",
+        "aliases": [],
+        "roles": [
+          "opaque",
+          "media"
+        ]
+      },
+      {
+        "id": "sha256:b6006928a09a3f9a6ee5b682e418b36b399fa5afda9acfa3ad51f778ad5cc36e",
+        "sha256": "b6006928a09a3f9a6ee5b682e418b36b399fa5afda9acfa3ad51f778ad5cc36e",
+        "sizeBytes": 13931,
+        "storagePath": "project.json",
+        "aliases": [],
+        "roles": [
+          "canonical-project"
+        ]
+      },
+      {
+        "id": "sha256:564781df0e1b8400a509757ea831b5eb873dbc470aa8cc0eee27bfde37b46c33",
+        "sha256": "564781df0e1b8400a509757ea831b5eb873dbc470aa8cc0eee27bfde37b46c33",
+        "sizeBytes": 108,
+        "storagePath": "cfzn/editor.json",
+        "aliases": [],
+        "roles": [
+          "editor-metadata"
+        ]
+      },
+      {
+        "id": "sha256:59ae8f691dae19870536e0d65dcbe0030d70af4e1274367735cfd67ca69b4b23",
+        "sha256": "59ae8f691dae19870536e0d65dcbe0030d70af4e1274367735cfd67ca69b4b23",
+        "sizeBytes": 36,
+        "storagePath": "cfzn/mindplus/files/59/59ae8f691dae19870536e0d65dcbe0030d70af4e1274367735cfd67ca69b4b23",
+        "aliases": [],
+        "roles": [
+          "editor-metadata"
+        ]
+      },
+      {
+        "id": "sha256:d41fcdcdd9428ae79741b320a9867c8689a4efc79caf48e229167a34fa7131f4",
+        "sha256": "d41fcdcdd9428ae79741b320a9867c8689a4efc79caf48e229167a34fa7131f4",
+        "sizeBytes": 2384,
+        "storagePath": "cfzn/mindplus/files/d4/d41fcdcdd9428ae79741b320a9867c8689a4efc79caf48e229167a34fa7131f4",
+        "aliases": [],
+        "roles": [
+          "canonical-project"
+        ]
+      }
+    ],
+    "packages": [
+      {
+        "id": "pkg-5f2231beb4bd06caf7738f4d3c0a7d75a4902d382245752f8db27dd78ad8789d",
+        "kind": "device",
+        "origin": "reference",
+        "sourceId": "arduino",
+        "version": null,
+        "language": "cpp",
+        "files": [],
+        "contentSha256": null
+      },
+      {
+        "id": "pkg-869adc4a726f0885e40abf93ab5b5e3b8a443520cc55de320ea2d43ff50c6b3e",
+        "kind": "device",
+        "origin": "reference",
+        "sourceId": "arduinoUno",
+        "version": null,
+        "language": "cpp",
+        "files": [],
+        "contentSha256": null
+      }
+    ]
+  },
+  "reopened": {
+    "title": "edited-complete",
+    "dirty": true,
+    "running": false,
+    "documentId": 2,
+    "editVersion": 25,
+    "document": {
+      "schemaVersion": 1,
+      "activePageId": "page1",
+      "pages": [
+        {
+          "id": "page0",
+          "mode": "realtime",
+          "editorKind": "blocks",
+          "state": "canonical"
+        },
+        {
+          "id": "page1",
+          "mode": "cpp",
+          "editorKind": "mixed",
+          "state": "canonical"
+        },
+        {
+          "id": "page2",
+          "mode": "python",
+          "editorKind": "blocks",
+          "state": "raw-only"
+        }
+      ]
+    }
+  },
+  "fresh": {
+    "title": "CCraft作品",
+    "dirty": false,
+    "running": false,
+    "documentId": 3,
+    "editVersion": 26
+  },
+  "dialogs": [
+    "此 Mind+ 文件包含多个页面，选择要打开的页面，其余页面将完整保全。请输入编号：\n1. 实时模式\n2. 上传模式\n3. Python 模式",
+    "当前项目有未保存的更改。放弃更改并继续吗？",
+    "此 Mind+ 文件包含多个页面，选择要打开的页面，其余页面将完整保全。请输入编号：\n1. 实时模式\n2. 上传模式\n3. Python 模式",
+    "当前项目有未保存的更改。放弃更改并继续吗？"
+  ],
+  "errors": [],
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/ports"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/hardware/serial/clients"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/serial/devices"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    }
+  ],
+  "parentRequests": [],
+  "guiOriginalCapture": [
+    {
+      "path": "/openblock-vendor/openblock-gui.9f35751e67a99737.js",
+      "sha256": "9f35751e67a99737daf5b70611801744cd52e9cbf2de4fe1844de77a1d618f50"
+    },
+    {
+      "path": "/openblock-vendor/openblock-gui.js",
+      "sha256": "ecfcc1d9ac832fd94749bb85cc6e709358dd6933af9e6bd07f0fd2516067d8d5"
+    }
+  ],
+  "physicalOpens": 0,
+  "boundary": "Actual final authentication-build App in guest mode, original captured GUI/React/VM. Real Uno 3-page import, native generator, lazy unchanged export, edited per-page drafts, drawer switching/rejection, complete OB reimport, stale/cancel and new-document reset. All network resources fulfilled in memory, media blocked, no camera/mic/serial or real API/compile/upload/service.",
+  "unchangedSerialization": {
+    "before": 2,
+    "after": 2,
+    "calls": 0,
+    "evidence": "Existing successful run asserted the native serializer count immediately after unchanged.ob equaled initialSaves; report adds the explicit assertion result without rerunning."
+  }
+}

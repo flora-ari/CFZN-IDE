@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "adapterId": "ccraft-mindplus-import",
+  "adapterVersion": "1.1.0",
+  "manifest": "apps/web/vendor/mindplus/import-v1.1-definition-set.json",
+  "manifestSha256": "48a49b4b738e4922610e3cd4172fab4ef19437e77cc912fb3e28f3dcd07d25dc",
+  "definitionSetSha256": "95c7a19da5ad845b5818980aa292e7432fed405d5901f724715193aa93a944a3",
+  "files": [
+    {
+      "path": "apps/web/src/compat/native-stage-catalog.ts",
+      "storagePath": "files/apps/web/src/compat/native-stage-catalog.ts.txt",
+      "sha256": "0c482ed92246b026449a5ee5020ab055cb940e1f7d14057cb50c92b3f8585351",
+      "sizeBytes": 11087,
+      "source": "apps\\web\\src\\compat\\native-stage-catalog.ts"
+    },
+    {
+      "path": "apps/web/src/extensions/catalog.ts",
+      "storagePath": "files/apps/web/src/extensions/catalog.ts.txt",
+      "sha256": "59c38b9f87b82fb11191a2100f587b9db376a1b97af428405ccf7225963f08e0",
+      "sizeBytes": 5854,
+      "source": "apps\\web\\src\\extensions\\catalog.ts"
+    },
+    {
+      "path": "apps/web/src/mindplus-project.ts",
+      "storagePath": "files/apps/web/src/mindplus-project.ts.txt",
+      "sha256": "97e413631b39e120d77ad157bd35bcb5c72fd993a496bf8f923302e10451acb7",
+      "sizeBytes": 26328,
+      "source": "apps\\web\\src\\mindplus-project.ts"
+    },
+    {
+      "path": "apps/web/src/project-import.ts",
+      "storagePath": "files/apps/web/src/project-import.ts.txt",
+      "sha256": "7fd2d2adb434515397be66b3a0165475fac50d51ed3cc974f9c967a2a0bcd2a0",
+      "sizeBytes": 8725,
+      "source": ".runtime\\mindplus-web-import-frontend-20261207\\before\\apps\\web\\src\\project-import.ts"
+    },
+    {
+      "path": "apps/web/vendor/extensions/mindplusCompat/blocks.js",
+      "storagePath": "files/apps/web/vendor/extensions/mindplusCompat/blocks.js.txt",
+      "sha256": "0858f5ff05cb428070e615b1051bc7cb0c08e6cd05dbe1703eb61943db7daec4",
+      "sizeBytes": 1364,
+      "source": "apps\\web\\vendor\\extensions\\mindplusCompat\\blocks.js"
+    },
+    {
+      "path": "apps/web/vendor/extensions/mindplusCompat/generator.js",
+      "storagePath": "files/apps/web/vendor/extensions/mindplusCompat/generator.js.txt",
+      "sha256": "4f918450d82384d1450d6a4d45fcc6084ee9983a476026dda69439d1dcc0f316",
+      "sizeBytes": 1595,
+      "source": "apps\\web\\vendor\\extensions\\mindplusCompat\\generator.js"
+    },
+    {
+      "path": "apps/web/vendor/extensions/mindplusCompat/toolbox.js",
+      "storagePath": "files/apps/web/vendor/extensions/mindplusCompat/toolbox.js.txt",
+      "sha256": "b23445bd150b7a13c2ac9c93900a37041b86238f4c22d885e83c3ad46b9b74f8",
+      "sizeBytes": 795,
+      "source": "apps\\web\\vendor\\extensions\\mindplusCompat\\toolbox.js"
+    },
+    {
+      "path": "apps/web/vendor/extensions/mindplusCompat/translations.js",
+      "storagePath": "files/apps/web/vendor/extensions/mindplusCompat/translations.js.txt",
+      "sha256": "9e247e2b1082ca7f33277459ae22a59b700326f69da73048866166a8ac5c48af",
+      "sizeBytes": 489,
+      "source": "apps\\web\\vendor\\extensions\\mindplusCompat\\translations.js"
+    },
+    {
+      "path": "apps/web/vendor/extensions/mindplusCppCore/blocks.js",
+      "storagePath": "files/apps/web/vendor/extensions/mindplusCppCore/blocks.js.txt",
+      "sha256": "60c0f4a65da461039174ec4dc0c755c8375edc83151dbc8a8a9a97c507c750c4",
+      "sizeBytes": 7195,
+      "source": "apps\\web\\vendor\\extensions\\mindplusCppCore\\blocks.js"
+    },
+    {
+      "path": "apps/web/vendor/extensions/mindplusCppCore/toolbox.js",
+      "storagePath": "files/apps/web/vendor/extensions/mindplusCppCore/toolbox.js.txt",
+      "sha256": "9451e8a16a2229ecaf05b38fdc3f89ea9a04216a8e117362ffa775ad7a536fe9",
+      "sizeBytes": 999,
+      "source": "apps\\web\\vendor\\extensions\\mindplusCppCore\\toolbox.js"
+    },
+    {
+      "path": "apps/web/vendor/extensions/mindplusCppCore/translations.js",
+      "storagePath": "files/apps/web/vendor/extensions/mindplusCppCore/translations.js.txt",
+      "sha256": "82e4a9f94a4f6dea9d02d51de1ea56f3b541dd05f75ea0487fc291847d86c894",
+      "sizeBytes": 157,
+      "source": "apps\\web\\vendor\\extensions\\mindplusCppCore\\translations.js"
+    },
+    {
+      "path": "apps/web/vendor/mindplus/cfzn-insensor-0.0.1.json",
+      "storagePath": "files/apps/web/vendor/mindplus/cfzn-insensor-0.0.1.json.txt",
+      "sha256": "59e6eae9d1c44779bace30b0a904726793cf1f2cc69906b1c234e214c375f37c",
+      "sizeBytes": 1754,
+      "source": "apps\\web\\vendor\\mindplus\\cfzn-insensor-0.0.1.json"
+    },
+    {
+      "path": "apps/web/vendor/mindplus/cpp-core-ui.json",
+      "storagePath": "files/apps/web/vendor/mindplus/cpp-core-ui.json.txt",
+      "sha256": "e489e8aaeaec7575b565074af38be25997204476d51322b8c386d0c832425f7a",
+      "sizeBytes": 7218,
+      "source": "apps\\web\\vendor\\mindplus\\cpp-core-ui.json"
+    }
+  ]
+}

@@ -1,0 +1,1808 @@
+{
+  "error": "AssertionError [ERR_ASSERTION]: removed automatic shadow is absent from VM\n\ntrue !== false\n",
+  "capturedAssets": [
+    {
+      "name": "/assets/app-D1efJaV0.js",
+      "sha256": "7861b1840700dfb39dcc0c0eead22c56610f97e95cc963bc4ba72797eecf4276"
+    },
+    {
+      "name": "/assets/cpp-program-Bnrw6fsp.js",
+      "sha256": "a04805163b07cdff8060eb61c6dd3c489f0d699569bb590346689a06fc11866c"
+    },
+    {
+      "name": "/assets/editor-DDAnFixq.js",
+      "sha256": "82867a09dc3b9b76d1ba1c8af42d0df1b7953d1fa6b71f2636619cc916fbd8c9"
+    }
+  ],
+  "errors": [],
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/ports"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/hardware/serial/clients"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/serial/devices"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/ports"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/ports"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    }
+  ],
+  "dialogs": [
+    "此 Mind+ 文件包含多个页面，选择要打开的页面，其余页面将完整保全。请输入编号：\n1. 实时模式\n2. 上传模式\n3. Python 模式",
+    "此 Mind+ 文件包含多个页面，选择要打开的页面，其余页面将完整保全。请输入编号：\n1. 实时模式\n2. 上传模式\n3. Python 模式",
+    "当前项目有未保存的更改。放弃更改并继续吗？",
+    "此 Mind+ 文件包含多个页面，选择要打开的页面，其余页面将完整保全。请输入编号：\n1. 实时模式\n2. 上传模式\n3. Python 模式",
+    "当前项目有未保存的更改。放弃更改并继续吗？",
+    "变量名称"
+  ],
+  "messages": [
+    {
+      "type": "READY",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "94106973-199d-4b52-8b93-7b627002f82c",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "0b5e0448-a0e8-49b7-aade-b966f2d6235f",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "4c6cb70a-0ba4-4f4e-a255-7fbcb40a4cc2",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "233849b0-bef9-45c4-87e3-05c55cacdeaa",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "ec25096a-9a78-475a-8f75-a49a18868011",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "5e77207b-fe5a-4c58-8996-86f67a7622ff",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "2678f7a2-6111-467a-a90c-b5165f436d45",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "c9ef64db-82d5-412a-b3c2-e1f6bb0d1478",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 1,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "82ffbd61-4796-43a9-9092-0e9e0703a29c",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 1,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "a9ab570f-e706-4404-93e6-5b504ab44d9c",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 1,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 2,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 3,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 26,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "c408a240-e4f7-4bb0-8782-2c8041c64f97",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 26,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "bf5c91e4-e0de-4b5b-841b-f0f7c5cc5e3d",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 26,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "ecbb74f6-9c12-42e8-b0fe-a59bc4c017d6",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 26,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "552dac9c-b716-4278-86d1-97c49e346116",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 26,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "6caed918-ec56-4d8d-86ff-36d50e722b5d",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 26,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "e58651e9-eee2-4f29-9612-f2738379eddd",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 26,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "3d7ad6a2-e884-4fcf-b782-218a6773558a",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 26,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "a25410a8-495c-47e2-9839-f862274801a5",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 26,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "6fe123c2-8873-4cf6-95f9-0036c82b19f1",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 26,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "7692b75a-beff-4a96-a0da-f473d4f053fb",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 26,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "6b5b0798-29cc-48a5-8105-2450397068ba",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 26,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 2,
+        "editVersion": 27,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "fbda83b7-bd97-4b9e-8ae9-8f245a6f2907",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 2,
+        "editVersion": 27,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "f2c8b2c3-c249-435f-a9f4-a7a51047039d",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 2,
+        "editVersion": 27,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "1751dce7-42c1-4f22-b833-67d5422b0dd7",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 2,
+        "editVersion": 27,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "faa2ff65-0b75-4a9b-92d2-50997a70743c",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 2,
+        "editVersion": 27,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "9813a663-3e8a-4330-9dcc-e402dcafb673",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 2,
+        "editVersion": 27,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "3a9c4e51-6960-477a-b088-2ca3334e370f",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 2,
+        "editVersion": 27,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "e4cc946e-242e-41a3-a96c-a3e9cbfe5e38",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 2,
+        "editVersion": 27,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "dc536ec8-591e-4d19-b357-d658597d2c18",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 2,
+        "editVersion": 27,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "98c3a2b8-68e7-492d-a832-5875b2e3462a",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 2,
+        "editVersion": 27,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "derived-typed-core",
+        "dirty": true,
+        "running": false,
+        "documentId": 3,
+        "editVersion": 28,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "b6d246f6-caf5-45b9-9fdd-ebd01b5b5922",
+      "payload": {
+        "title": "derived-typed-core",
+        "dirty": true,
+        "running": false,
+        "documentId": 3,
+        "editVersion": 28,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "a58066ac-a096-4b64-9c3e-0814d07a459c",
+      "payload": {
+        "title": "derived-typed-core",
+        "dirty": true,
+        "running": false,
+        "documentId": 3,
+        "editVersion": 28,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "derived-typed-core",
+        "dirty": true,
+        "running": false,
+        "documentId": 3,
+        "editVersion": 29,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "derived-typed-core",
+        "dirty": true,
+        "running": false,
+        "documentId": 3,
+        "editVersion": 30,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "derived-typed-core",
+        "dirty": true,
+        "running": false,
+        "documentId": 3,
+        "editVersion": 31,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "derived-typed-core",
+        "dirty": true,
+        "running": false,
+        "documentId": 3,
+        "editVersion": 32,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "derived-typed-core",
+        "dirty": true,
+        "running": false,
+        "documentId": 3,
+        "editVersion": 33,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "derived-typed-core",
+        "dirty": true,
+        "running": false,
+        "documentId": 3,
+        "editVersion": 34,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "derived-typed-core",
+        "dirty": true,
+        "running": false,
+        "documentId": 3,
+        "editVersion": 35,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "derived-typed-core",
+        "dirty": true,
+        "running": false,
+        "documentId": 3,
+        "editVersion": 36,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "derived-typed-core",
+        "dirty": true,
+        "running": false,
+        "documentId": 3,
+        "editVersion": 37,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "derived-typed-core",
+        "dirty": true,
+        "running": false,
+        "documentId": 3,
+        "editVersion": 40,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "derived-typed-core",
+        "dirty": true,
+        "running": false,
+        "documentId": 3,
+        "editVersion": 42,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "derived-typed-core",
+        "dirty": true,
+        "running": false,
+        "documentId": 3,
+        "editVersion": 46,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "derived-typed-core",
+        "dirty": true,
+        "running": false,
+        "documentId": 3,
+        "editVersion": 49,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "frameMessages": [],
+  "trace": [
+    {
+      "method": "loadProject",
+      "args": [
+        "{\"targets\":[{\"isStage\":true,\"name\":\"Stage\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"cd21514d0531fdffb22204e0ec5ed84a\",\"name\":\"背景1\",\"md5ext\":\"cd21514d0531fdffb22204e0ec5ed84a.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":240,\"rotationCenterY\":180}],\"sounds\":[{\"assetId\":\"83a9787d4cb6f3b7632b4ddfebf74367\",\"name\":\"啵\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":11025,\"sampleCount\":258,\"md5ext\":\"83a9787d4cb6f3b7632b4ddfebf74367.wav\"}],\"volume\":100},{\"isStage\":false,\"name\":\"角色1\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"5de48e72637db4d7fc7f6bb526354114\",\"name\":\"造型1\",\"bitmapResolution\":1,\"md5ext\":\"5de48e72637db4d7fc7f6bb526354114.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80},{\"assetId\":\"48bbc82a10af3d0e0b7d5c677097df0e\",\"name\":\"造型2\",\"bitmapResolution\":1,\"md5ext\":\"48bbc82a10af3d0e0b7d5c677097df0e.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80}],\"sounds\":[{\"assetId\":\"4e080acae1c3dc65eef30f07c2b0d4a5\",\"name\":\"啁啾\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":22050,\"sampleCount\":18688,\"md5ext\":\"4e080acae1c3dc65eef30f07c2b0d4a5.wav\"}],\"volume\":100,\"visible\":true,\"x\":0,\"y\":0,\"size\":100,\"direction\":90,\"draggable\":false,\"rotationStyle\":\"all around\"}],\"meta\":{\"semver\":\"3.0.0\",\"vm\":\"0.1.0\",\"agent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36\"}}"
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at t (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20474)\n    at r (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20830)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:21081)\n    at VMManager.loadProject (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:105604)\n    at VMManager.wrapper [as loadProject] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)\n    at VMManager.componentDidUpdate (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:105426)\n    at oj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:127:150)\n    at Aj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:160:448)\n    at unstable_runWithPriority (http://127.0.0.1:51999/openblock-vendor/react-16.min.js:25:260)"
+    },
+    {
+      "method": "saveProjectSb3",
+      "args": [],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at Object.Tc [as archiveSave] (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:14593)\n    at a (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:2:2379)\n    at Rr.n.saveProjectSb3 (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:2:10470)\n    at Object.Oc [as onProjectLoaded] (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:24480)"
+    },
+    {
+      "method": "saveProjectSb3",
+      "args": [],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at Object.Tc [as archiveSave] (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:14593)\n    at a (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:2:2379)\n    at Rr.n.saveProjectSb3 (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:2:10470)\n    at Qt (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:25769)"
+    },
+    {
+      "method": "loadProject",
+      "args": [
+        "object"
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at t (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20474)\n    at r (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20830)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:21081)\n    at Qt (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:25809)"
+    },
+    {
+      "method": "setRealtimeMode",
+      "args": [
+        false
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at Rr.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:2:10234)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51946:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51874:29\n    at async Rr.n.deserializeProject (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:2:11017)\n    at async t (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20468)\n    at async r (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20824)\n    at async Qt (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:25801)"
+    },
+    {
+      "method": "setRealtimeMode",
+      "args": [
+        false
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at Rr.n.deserializeProject (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:2:11143)\n    at async t (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20468)\n    at async r (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20824)\n    at async Qt (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:25801)"
+    },
+    {
+      "method": "saveProjectSb3",
+      "args": [],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at At.capture (http://127.0.0.1:51999/assets/session-BbNSamzQ.js:72:37710)\n    at Object.Tc [as archiveSave] (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:14627)\n    at a (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:2:2379)\n    at se (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:2:4499)\n    at async Object.ie [as selectController] (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:2:9444)\n    at async ee (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:12:40003)"
+    },
+    {
+      "method": "saveProjectSb3",
+      "args": [],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at At.capture (http://127.0.0.1:51999/assets/session-BbNSamzQ.js:72:37710)\n    at Object.Tc [as archiveSave] (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:14627)\n    at a (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:2:2379)\n    at Rr.n.saveProjectSb3 (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:2:10470)\n    at Qt (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:25769)"
+    },
+    {
+      "method": "loadProject",
+      "args": [
+        "object"
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at t (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20474)\n    at r (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20830)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:21081)\n    at Qt (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:25809)"
+    },
+    {
+      "method": "clearDevice",
+      "args": [],
+      "stack": "Error\n    at owner.<computed> [as clearDevice] (<anonymous>:33:196)\n    at ExtensionManager.clearDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:53938:26)\n    at VirtualMachine.clear (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51528:31)\n    at VirtualMachine.deserializeProject (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51834:14)\n    at Rr.n.deserializeProject (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:2:11023)\n    at async t (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20468)\n    at async r (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20824)\n    at async Qt (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:25801)"
+    },
+    {
+      "method": "setRealtimeMode",
+      "args": [
+        true
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at Rr.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:2:10234)\n    at Blocks.handleScratchExtensionRemoved (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:307511)\n    at VirtualMachine.wrapper (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)\n    at VirtualMachine.emit (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:8044:1)\n    at Runtime.<anonymous> (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51392:18)\n    at Runtime.emit (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:8044:1)\n    at ExtensionManager.clearDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:53946:26)\n    at VirtualMachine.clear (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51528:31)\n    at VirtualMachine.deserializeProject (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51834:14)"
+    },
+    {
+      "method": "setRealtimeMode",
+      "args": [
+        false
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at Rr.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:2:10234)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51946:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51874:29\n    at async Rr.n.deserializeProject (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:2:11017)\n    at async t (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20468)\n    at async r (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20824)\n    at async Qt (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:25801)"
+    },
+    {
+      "method": "setRealtimeMode",
+      "args": [
+        false
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at Rr.n.deserializeProject (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:2:11143)\n    at async t (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20468)\n    at async r (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20824)\n    at async Qt (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:25801)"
+    },
+    {
+      "method": "loadProject",
+      "args": [
+        "object"
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at t (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20474)\n    at r (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20830)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:21081)\n    at Qt (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:25809)"
+    },
+    {
+      "method": "clearDevice",
+      "args": [],
+      "stack": "Error\n    at owner.<computed> [as clearDevice] (<anonymous>:33:196)\n    at ExtensionManager.clearDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:53938:26)\n    at VirtualMachine.clear (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51528:31)\n    at VirtualMachine.deserializeProject (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51834:14)\n    at Rr.n.deserializeProject (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:2:11023)\n    at async t (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20468)\n    at async r (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20824)\n    at async Qt (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:25801)"
+    },
+    {
+      "method": "setRealtimeMode",
+      "args": [
+        true
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at Rr.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:2:10234)\n    at Blocks.handleScratchExtensionRemoved (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:307511)\n    at VirtualMachine.wrapper (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)\n    at VirtualMachine.emit (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:8044:1)\n    at Runtime.<anonymous> (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51392:18)\n    at Runtime.emit (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:8044:1)\n    at ExtensionManager.clearDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:53946:26)\n    at VirtualMachine.clear (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51528:31)\n    at VirtualMachine.deserializeProject (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51834:14)"
+    },
+    {
+      "method": "setRealtimeMode",
+      "args": [
+        false
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at Rr.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:2:10234)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51946:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51874:29\n    at async Rr.n.deserializeProject (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:2:11017)\n    at async t (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20468)\n    at async r (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20824)\n    at async Qt (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:25801)"
+    },
+    {
+      "method": "setRealtimeMode",
+      "args": [
+        false
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:33:196)\n    at Rr.n.deserializeProject (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:2:11143)\n    at async t (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20468)\n    at async r (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:20824)\n    at async Qt (http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:25801)"
+    }
+  ],
+  "codeState": {
+    "codeEditorValue": "#include <Arduino.h>\n#include <DFString.h>\n#include <SimpleList.h>\nString mind_s_symbol_119d9c3727645bbbbbd0 = \"\";\nString mind_s_symbol_2551fc93c3546e1b6b33 = \"\";\nSimpleList<String> mind_l_symbol_616020bccb2a14a7c7b6;\nvoid DF_s_a2b5b3aaf6e4cadc0b06(String mind_s_symbol_16f3a57f6379d706aa0a);\nvoid setup() {\nSerial.begin(9600);\nmind_s_symbol_2551fc93c3546e1b6b33 = (dfstring.substring(\"hello\",0,1,0,3));\nmind_l_symbol_616020bccb2a14a7c7b6.push_back(mind_s_symbol_2551fc93c3546e1b6b33);\nmind_s_symbol_119d9c3727645bbbbbd0 = mind_l_symbol_616020bccb2a14a7c7b6.size();\nDF_s_a2b5b3aaf6e4cadc0b06(\"中文\");\n}\nvoid loop() {\nif (0) {\n\t}\n\telse if (0) {\n\t}\n}\nvoid DF_s_a2b5b3aaf6e4cadc0b06(String mind_s_symbol_16f3a57f6379d706aa0a) {\nSerial.println(mind_s_symbol_16f3a57f6379d706aa0a);\n}\n",
+    "isCodeEditorLocked": true
+  },
+  "text": "English\nРусский\n简体中文\n繁體中文\n编辑\nArduino Uno\n没有连接\n项目\n新建\n导入\n导出\n保存\n未保存的更改\n官网\n案例\n游客\n编程模式\n上传模式\n代码\n事件\n控制\n运算\n变量\n自制积木\nArduino Uno\nC++ 核心\n显示\n内容\n内容\n串口打印\n换行\n定义\n当 Arduino 启动\n串口启动波特率\n9600\nhello\n1\n3\n截取文本 LIST1\n开头\nLIST2\n开头\nSTRING1\nSTRING2\nSTRING3\n设置字符串 STRING\n消息\nVALUE\n字符串 STRING\n消息\n将\n加入\n项目列表\n项目列表\n的项目数\n将\n计数\n设为\n显示\n中文\n重复执行\n0\n条件分支\n1 个条件及否则\n如果\n那么\n否则\n当 Arduino 启动\n1\n等待\n秒\n10\n重复执行\n次\n重复执行\n如果\n那么\n如果\n那么\n否则\n等待\n重复执行直到\n0\n0\n+\n0\n0\n-\n0\n0\n*\n0\n0\n/\n1\n10\n在\n和\n之间取随机数\n \n50\n>\n \n50\n<\n \n50\n=\n与\n或\n不成立\n苹果\n香蕉\n连接\n和\n1\n苹果\n的第\n个字符\n苹果\n的字符数\n苹果\n果\n包含\n?\n0\n0\n除以\n的余数\n0\n四舍五入\n0\n绝对值\n重复执行 SUBSTACK\n \n \n≤ OPERAND1\nOPERAND2\n \n \n≥ OPERAND1\nOPERAND2\n \n0\n0\n截取文本 LIST1\n开头\nLIST2\n开头\nSTRING1\nSTRING2\nSTRING3\n \n \n在文本中查找 LIST1\n开头\nSTRING1\nSTRING2\n \n文本转数值 TYPE\n整数\nSTRING\n0\n数值转 ASCII 字符 NUM\n \n文本转 ASCII 数值 STRING\n0\n数值转文本 NUM\n0\n0\n0\n0\n0\n映射数值 VALUE\nFROMLOW\nFROMHIGH\nTOLOW\nTOHIGH\n0\n0\n0\n约束数值 VALUE\nMIN\nMAX\n计数\n消息\n新布尔\n0\n将\n计数\n设为\n1\n将\n计数\n增加\n项目列表\n东西\n将\n加入\n项目列表\n1\n删除\n项目列表\n的第\n项\n删除\n项目列表\n的全部项目\n1\n东西\n在\n项目列表\n的第\n项前插入\n1\n东西\n将\n项目列表\n的第\n项替换为\n1\n项目列表\n的第\n项\n东西\n项目列表\n中第一个\n的编号\n项目列表\n的项目数\n东西\n项目列表\n包含\n?\n \n显示\n设置引脚\n0\n模式\n输入\n高\n设置引脚\n0\n输出为\n255\n设置引脚\n3\npwm为\n读取数字引脚\n0\n读取模拟引脚\nA0\n90\n设置舵机引脚\n3\n输出\n设置中断引脚\n3\n模式\n上升沿\n执行\n取消中断引脚\n3\n串口启动波特率\n9600\nHello OpenBlock\n串口打印\n换行\n串口可读取字节数\n串口读取1个字节\n50\n1\n100\n1\n1000\n映射\n从 (\n,\n) 到 (\n,\n)\n50\n1\n100\n约束\n介于 (\n,\n)\n123\n转换\n为\n整数\n97\n转换\n为 ASCII 字符\na\n转换\n为 ASCII 编码\n0\n条件分支\n1 个条件\n如果\n那么\n字符串 STRING\n文本\n \n设置字符串 STRING\n文本\nVALUE\n \n字符串开头匹配 STRING\n文本\nVALUE\n事件\n控制\n运算\n变量\n建立一个变量\n建立一个列表\n自制积木\n制作新的积木\nArduino Uno\n引脚\n串口\n数据\nC++ 核心\n搜索\n角色\nx\ny\n显示\n大小\n方向\nMind+\n复制\n导出\n删除\n舞台\n背景\n1\n↑ 上传到设备\n设置 / 编译\n▣ 代码区\n自动生成\n手动编辑\nCANONICAL_ABI：积木字段或输入不符合已审阅规则。\n变量类型\n新建数值新建字符串新建布尔新建列表\nStage · 计数\n自动\n数值\n字符串\n布尔\nStage · 消息\n自动\n数值\n字符串\n布尔\nStage · 项目列表\n自动\n字符串列表\nStage · 新布尔\n自动\n数值\n字符串\n布尔\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n#include <Arduino.h>\n#include <DFString.h>\n#include <SimpleList.h>\nString mind_s_symbol_119d9c3727645bbbbbd0 = \"\";\nString mind_s_symbol_2551fc93c3546e1b6b33 = \"\";\nSimpleList<String> mind_l_symbol_616020bccb2a14a7c7b6;\nvoid DF_s_a2b5b3aaf6e4cadc0b06(String mind_s_symbol_16f3a57f6379d706aa0a);\nvoid setup() {\nSerial.begin(9600);\nmind_s_symbol_2551fc93c3546e1b6b33 = (dfstring.substring(\"hello\",0,1,0,3));\nmind_l_symbol_616020bccb2a14a7c7b6.push_back(mind_s_symbol_2551fc93c3546e1b6b33);\nmind_s_symbol_119d9c3727645bbbbbd0 = mind_l_symbol_616020bccb2a14a7c7b6.size();\nDF_s_a2b5b3aaf6e4cadc0b06(\"中文\");\n}\nvoid loop() {\nif (0) {\n串口终端\n未连接\n连接串口\n暂停\n清空\n波特率 \n应用\n接收 \n文本\nHEX\n文本\nHEX\n无行尾\nLF\nCR\nCRLF\n发送"
+}

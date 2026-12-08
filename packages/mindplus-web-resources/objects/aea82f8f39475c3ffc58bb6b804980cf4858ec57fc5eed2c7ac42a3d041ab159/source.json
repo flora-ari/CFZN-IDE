@@ -1,0 +1,26 @@
+{
+  "id": "hx711",
+  "version": "0.1.0",
+  "name": {
+    "zh-cn": "重量传感器HX711",
+    "en": "HX711 Sensor"
+  },
+  "description": {
+    "zh-cn": "可以读取HX711传感器数据。",
+    "en": "Support HX711 sensor"
+  },
+  "author": "HaiLi",
+  "compatibilityId": "hai-li-hx711-thirdex",
+  "cover": "cover.png",
+  "isDevice": false,
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [],
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  },
+  "supportDevices": {
+    "dev-DFRobot-unihikerK10": "^0.0.7"
+  }
+}

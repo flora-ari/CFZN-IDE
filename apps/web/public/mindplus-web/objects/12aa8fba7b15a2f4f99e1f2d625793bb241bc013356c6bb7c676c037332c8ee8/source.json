@@ -1,0 +1,30 @@
+{
+	"id": "colorSensor",
+	"version": "4.0.0",
+	"name": {
+		"zh-cn": "FACEFUTURE 颜色判断",
+		"en": " Color Sensor"
+	},
+	"description": {
+		"zh-cn": "基于TCS3472系列芯片的颜色传感器，可检测RGB颜色值和识别常见颜色类型(黑色、白色、红色、绿色、蓝色、黄色)。v2.1.0采用并行判断架构，RGB≤100进入黑白逻辑，>100进入彩色逻辑",
+		"en": "TCS34725 color sensor for detecting RGB values and recognizing common colors (black, white, red, green, blue, yellow). v2.1.0 parallel judgment architecture: RGB≤100→B&W logic, >100→color logic"
+	},
+	"cover": "cover.png",
+	"author": "DFRobot",
+	"compatibilityId": "facefuture-tsc-colorsensor-thirdex",
+	"feature": [
+		"function"
+	],
+	"isDevice": false,
+	"sku": "",
+	"main": "main.js",
+	"libraryConfig": [],
+	"supportDevices": {
+		"dev-DFRobot-arduinoUno": "^0.0.1",
+		"dev-DFRobot-arduinoNano": "^0.0.1"
+	},
+	"mode": "upload",
+	"meta": {
+		"extVersion": "0.1"
+	}
+}

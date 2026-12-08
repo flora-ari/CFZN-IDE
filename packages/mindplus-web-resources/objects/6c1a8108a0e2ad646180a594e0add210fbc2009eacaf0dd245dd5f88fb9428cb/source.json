@@ -1,0 +1,37 @@
+{
+  "id": "fingerprint",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "指纹识别传感器",
+    "en": "Fingerprint Sensor"
+  },
+  "description": {
+    "zh-cn": "具有指纹录入、图像处理、指纹比对、搜索和模板储存等功能的智能型模块",
+    "en": "Support fingerprint search mode."
+  },
+  "cover": "_images/fingerprint.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_User_Adafruit_Fingerprint@1.0.0",
+    "DFRobot_Mindplus_MPython@1.0.0"
+  ],
+  "compatibilityId": "nick-fingerprint-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

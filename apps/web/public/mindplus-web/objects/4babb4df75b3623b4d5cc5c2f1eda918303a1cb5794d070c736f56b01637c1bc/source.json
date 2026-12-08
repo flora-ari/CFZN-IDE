@@ -1,0 +1,27 @@
+{
+  "id": "RC522",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "RC522 RFID读卡器",
+    "en": "RC522 RFID Reader"
+  },
+  "description": {
+    "zh-cn": "适用于Arduino Uno/Nano的RC522模块，提供初始化SPI、检测卡片和读取卡号积木",
+    "en": "RC522 module for Arduino Uno/Nano with blocks for SPI init, card detection and UID reading"
+  },
+  "cover": "cover.png",
+  "author": "NekoCha",
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1"
+  },
+  "libraryConfig": [],
+  "isDevice": false,
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "compatibilityId": "",
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  }
+}

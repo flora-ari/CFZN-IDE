@@ -1,0 +1,40 @@
+{
+  "id": "O2Concentration",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "Gravity:I2C氧气浓度传感器",
+    "en": "O2 Concentration Sensor "
+  },
+  "description": {
+    "zh-cn": "SEN0322：可测量环境氧气浓度,有效量程为0~25%Vol",
+    "en": " O2 concentration ranges 0 to 25% Vol"
+  },
+  "cover": "_images/O2Concentration.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_User_OxygenSensor@1.0.0"
+  ],
+  "compatibilityId": "nick-dfrobot_oxygensensor-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

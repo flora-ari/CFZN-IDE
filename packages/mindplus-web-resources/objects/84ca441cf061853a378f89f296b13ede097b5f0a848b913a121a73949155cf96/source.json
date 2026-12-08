@@ -1,0 +1,39 @@
+{
+  "id": "DFR0021",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "数字LED发光模块",
+    "en": "Digital LED Light Module"
+  },
+  "description": {
+    "zh-cn": "高电平灯亮，低电平灯灭",
+    "en": "White,red,green and blue LED modules"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    "display"
+  ],
+  "supportDevices": {
+    "DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1"
+  },
+  "isDevice": false,
+  "compatibilityId": "dfr0021",
+  "sku": "DFR0021",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

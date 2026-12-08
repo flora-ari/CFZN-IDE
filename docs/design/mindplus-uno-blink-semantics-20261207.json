@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "purpose": "真实原件拓扑与已读官方生成器规则；非运行/编译验收",
+  "sourceProject": {
+    "path": "D:\\CFZN\\CFZN-IDE\\.runtime\\mindplus-import-20261207\\samples\\community-uno-blink.mp",
+    "bytes": 173676,
+    "sha256": "394e08ba808adbb0fdd83728358391418728123ec6c2350cae656a2530d240cd",
+    "selectedPage": "page1",
+    "pageIndex": 1,
+    "version": "1.8.1",
+    "versionTimestamp": "202506121900",
+    "pageInfo": {
+      "page": 1,
+      "codeLanguage": "cpp",
+      "writeCode": ""
+    },
+    "extensions": [
+      "arduino"
+    ],
+    "thirdExtensions": []
+  },
+  "targets": [
+    {
+      "name": "Stage",
+      "isStage": true,
+      "blocks": {}
+    },
+    {
+      "name": "Mind+",
+      "isStage": false,
+      "blocks": {
+        "rCg)Y7%~QSofUTaU}@m3": {
+          "opcode": "arduino.arduino_functions",
+          "next": ":aA8MowWNsk`IHw:k[0/",
+          "parent": null,
+          "position": {
+            "x": 324,
+            "y": -341
+          },
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 325,
+          "y": -341
+        },
+        ":aA8MowWNsk`IHw:k[0/": {
+          "opcode": "control_loop",
+          "next": null,
+          "parent": "rCg)Y7%~QSofUTaU}@m3",
+          "inputs": {
+            "SUBSTACK": [
+              2,
+              "@L7c2OCL~14P(~|g57eB"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "@L7c2OCL~14P(~|g57eB": {
+          "opcode": "arduino.arduino_set_digital",
+          "next": "}7UzkY#6|jEid?aU|q]?",
+          "parent": ":aA8MowWNsk`IHw:k[0/",
+          "position": {
+            "x": 363,
+            "y": -239
+          },
+          "inputs": {},
+          "fields": {
+            "PIN": [
+              "13",
+              null
+            ],
+            "LEVEL": [
+              "HIGH",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "}7UzkY#6|jEid?aU|q]?": {
+          "opcode": "control_wait",
+          "next": "y)|d6Ws%6FB~bcL@IZ/S",
+          "parent": "@L7c2OCL~14P(~|g57eB",
+          "position": {
+            "x": 351,
+            "y": -179
+          },
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                5,
+                "0.5"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "y)|d6Ws%6FB~bcL@IZ/S": {
+          "opcode": "arduino.arduino_set_digital",
+          "next": ":)My0aTCg$HIk6mIQm%=",
+          "parent": "}7UzkY#6|jEid?aU|q]?",
+          "position": {
+            "x": 350,
+            "y": -119
+          },
+          "inputs": {},
+          "fields": {
+            "PIN": [
+              "13",
+              null
+            ],
+            "LEVEL": [
+              "LOW",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        ":)My0aTCg$HIk6mIQm%=": {
+          "opcode": "control_wait",
+          "next": null,
+          "parent": "y)|d6Ws%6FB~bcL@IZ/S",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                5,
+                "0.5"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        }
+      }
+    }
+  ],
+  "generatorSource": {
+    "url": "https://resource.mindplus.top/mindplus/upload/devices/dev-DFRobot-arduinoUno@0.0.3.zip",
+    "zipBytes": 142484,
+    "zipSha256": "576d669edb383410c5b6e0e550341aff6d475d5c92df8c1f2dbf96861b5d4898",
+    "member": "main.js",
+    "deviceId": "dev-DFRobot-arduinoUno@0.0.3",
+    "legacyCompatibilityId": "arduino",
+    "scope": "生成器来自2.x Uno 0.0.3静态源码；1.x原件证明字段和拓扑，不声称原件内带此源码",
+    "sourceExcerpts": {
+      "digitalSetup": "e.addSetup(\"set_pinMode_\".concat(g.PIN.code),\"pinMode(\".concat(g.PIN.code,\", OUTPUT);\"),9)",
+      "readSetup": "e.addSetup(\"set_pinMode_\".concat(g.PIN.code),\"pinMode(\".concat(g.PIN.code,\", INPUT);\"),9)",
+      "explicitPinModeClearsDefault": "e.addSetup(\"set_pinMode_\".concat(i),\"\",9,!0)",
+      "implicitSerial": "I.addSetup(\"Serial.begin\",\"Serial.begin(9600);\",9)",
+      "explicitSerialClearsDefault": "e.addSetup(\"Serial.begin\",\"\",9,!0)"
+    }
+  },
+  "initializationRules": [
+    {
+      "method": "arduino_set_digital",
+      "arguments": [
+        "PIN",
+        "LEVEL"
+      ],
+      "setupKey": "set_pinMode_${PIN}",
+      "setupCode": "pinMode(${PIN}, OUTPUT);",
+      "priority": 9,
+      "bodyCode": "digitalWrite(${PIN}, ${LEVEL});"
+    },
+    {
+      "method": "arduino_read_dig",
+      "arguments": [
+        "PIN"
+      ],
+      "setupKey": "set_pinMode_${PIN}",
+      "setupCode": "pinMode(${PIN}, INPUT);",
+      "priority": 9,
+      "bodyCode": "digitalRead(${PIN})",
+      "specialCase": "MODULE==Line Sensor 为 !digitalRead(PIN)，不可忽略"
+    },
+    {
+      "method": "arduino_set_pinMode",
+      "arguments": [
+        "PIN",
+        "PINMODE"
+      ],
+      "setupKey": "set_pinMode_${PIN}",
+      "setupCode": "",
+      "priority": 9,
+      "removeDefault": true,
+      "bodyCode": "pinMode(${PIN}, ${PINMODE});"
+    },
+    {
+      "method": "arduino_read_analog",
+      "arguments": [
+        "PIN"
+      ],
+      "setup": null,
+      "bodyCode": "analogRead(${PIN})"
+    },
+    {
+      "method": "arduino_set_pwm",
+      "arguments": [
+        "PIN",
+        "VALUE"
+      ],
+      "setup": null,
+      "bodyCode": "analogWrite(${PIN}, ${VALUE});"
+    },
+    {
+      "methods": [
+        "arduino_serial_send",
+        "arduino_havenumberread",
+        "arduino_readserialdata"
+      ],
+      "setupKey": "Serial.begin",
+      "setupCode": "Serial.begin(9600);",
+      "priority": 9
+    },
+    {
+      "method": "arduino_set_serial",
+      "arguments": [
+        "BAUD"
+      ],
+      "setupKey": "Serial.begin",
+      "setupCode": "",
+      "priority": 9,
+      "removeDefault": true,
+      "bodyCode": "Serial.begin(${BAUD});"
+    },
+    {
+      "method": "arduino_serial_send",
+      "arguments": [
+        "WAY",
+        "STRING",
+        "LINE"
+      ],
+      "acceptedPrintWay": "string output",
+      "lineValues": {
+        "Wrap": "println",
+        "No-Wrap": "print"
+      },
+      "otherWays": {
+        "original output": "write；非 print，需独立语义映射",
+        "HEX output": "需独立语义映射"
+      }
+    }
+  ],
+  "unoBlinkRequiredSemantics": {
+    "deviceId": "arduinoUno",
+    "startBlockId": "rCg)Y7%~QSofUTaU}@m3",
+    "requiredInitialization": [
+      "pinMode(13, OUTPUT);"
+    ],
+    "loop": [
+      "digitalWrite(13, HIGH);",
+      "delay(500);",
+      "digitalWrite(13, LOW);",
+      "delay(500);"
+    ],
+    "explicitPinModeBlockCount": 0,
+    "nonShadowBlockCount": 6,
+    "note": "须保留隐式初始化；不得新增第二个启动头或自动执行/编译/烧录"
+  }
+}

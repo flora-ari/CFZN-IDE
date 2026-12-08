@@ -1,0 +1,37 @@
+{
+  "id": "MQTT",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "MQTT",
+    "en": "MQTT"
+  },
+  "description": {
+    "zh-cn": "让设备可用使用MQTT协议进行通讯",
+    "en": "Let devices communicate using MQTT protocol"
+  },
+  "cover": "_images/featured.jpg",
+  "author": "DFRobot",
+  "compatibilityId": "mqtt",
+  "sku": "",
+  "isDevice": false,
+  "feature": [
+    "internet"
+  ],
+  "libraryConfig": [
+    "DFRobot_Mindplus_Iot@1.0.0",
+    "DFRobot_Mindplus_Esp8266MQTT@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

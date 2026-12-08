@@ -1,0 +1,178 @@
+{
+  "twoConditions": {
+    "count": "2e",
+    "inputs": [
+      "",
+      "CONDITION",
+      "SUBSTACK",
+      "CONDITION2",
+      "SUBSTACK2"
+    ],
+    "vm": {
+      "id": "c3-editable-condition",
+      "opcode": "control_if_else_special",
+      "inputs": {
+        "CONDITION": {
+          "name": "CONDITION",
+          "block": "Ozxs|oTSFsZwUx{o:,i/",
+          "shadow": "Ozxs|oTSFsZwUx{o:,i/"
+        },
+        "CONDITION2": {
+          "name": "CONDITION2",
+          "block": "kh`S*xSXKT)aa5lB2,}3",
+          "shadow": "kh`S*xSXKT)aa5lB2,}3"
+        }
+      },
+      "fields": {
+        "COUNT": {
+          "name": "COUNT",
+          "value": "2e"
+        }
+      },
+      "next": null,
+      "topLevel": false,
+      "parent": "c3-loop",
+      "shadow": false,
+      "x": "0",
+      "y": "0",
+      "mutation": {
+        "tagName": "mutation",
+        "children": [],
+        "count": "2e"
+      }
+    },
+    "shadows": [
+      {
+        "id": "Ozxs|oTSFsZwUx{o:,i/",
+        "opcode": "math_number",
+        "inputs": {},
+        "fields": {
+          "NUM": {
+            "name": "NUM",
+            "value": "0"
+          }
+        },
+        "next": null,
+        "topLevel": false,
+        "parent": "c3-editable-condition",
+        "shadow": true
+      },
+      {
+        "id": "kh`S*xSXKT)aa5lB2,}3",
+        "opcode": "math_number",
+        "inputs": {},
+        "fields": {
+          "NUM": {
+            "name": "NUM",
+            "value": "0"
+          }
+        },
+        "next": null,
+        "topLevel": false,
+        "parent": "c3-editable-condition",
+        "shadow": true,
+        "x": "0",
+        "y": "0"
+      }
+    ]
+  },
+  "undoneBranch": {
+    "count": "2",
+    "inputs": [
+      "",
+      "CONDITION",
+      "SUBSTACK",
+      "SUBSTACK2"
+    ],
+    "vm": {
+      "id": "c3-editable-condition",
+      "opcode": "control_if_else_special",
+      "inputs": {
+        "CONDITION": {
+          "name": "CONDITION",
+          "block": "Ozxs|oTSFsZwUx{o:,i/",
+          "shadow": "Ozxs|oTSFsZwUx{o:,i/"
+        },
+        "CONDITION2": {
+          "name": "CONDITION2",
+          "block": null,
+          "shadow": "kh`S*xSXKT)aa5lB2,}3"
+        }
+      },
+      "fields": {
+        "COUNT": {
+          "name": "COUNT",
+          "value": "2"
+        }
+      },
+      "next": null,
+      "topLevel": false,
+      "parent": "c3-loop",
+      "shadow": false,
+      "x": "0",
+      "y": "0",
+      "mutation": {
+        "tagName": "mutation",
+        "children": [],
+        "count": "2"
+      }
+    },
+    "shadows": [
+      {
+        "id": "Ozxs|oTSFsZwUx{o:,i/",
+        "opcode": "math_number",
+        "inputs": {},
+        "fields": {
+          "NUM": {
+            "name": "NUM",
+            "value": "0"
+          }
+        },
+        "next": null,
+        "topLevel": false,
+        "parent": "c3-editable-condition",
+        "shadow": true
+      }
+    ]
+  },
+  "blocks": [
+    [
+      "c3-editable-condition",
+      {
+        "opcode": "control_if_else_special",
+        "next": null,
+        "parent": "c3-loop",
+        "inputs": {
+          "CONDITION": [
+            1,
+            [
+              4,
+              "0"
+            ]
+          ],
+          "CONDITION2": [
+            3,
+            null,
+            [
+              4,
+              "0"
+            ]
+          ]
+        },
+        "fields": {
+          "COUNT": [
+            "2",
+            null
+          ]
+        },
+        "shadow": false,
+        "topLevel": false,
+        "mutation": {
+          "tagName": "mutation",
+          "children": [],
+          "count": "2"
+        }
+      }
+    ]
+  ]
+}

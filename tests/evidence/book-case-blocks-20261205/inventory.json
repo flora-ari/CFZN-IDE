@@ -1,0 +1,1684 @@
+{
+  "scope": "Read-only local collected archives, book sources only; code presence not runtime execution",
+  "count": {
+    "cards": 86,
+    "variants": 192,
+    "zeroCodeCards": [],
+    "validVersionCounts": {
+      "1": 75,
+      "2": 1,
+      "4": 10
+    },
+    "topLevelDisagreements": []
+  },
+  "rows": [
+    {
+      "id": "book-1-1-1",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-1-1-1/1-1.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-1-1-1/1-1(daan).sb3",
+          "nonShadow": 8,
+          "topLevel": 4
+        }
+      ]
+    },
+    {
+      "id": "book-1-1-2",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-1-1-2/1-2.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-1-1-2/1-2(daan).sb3",
+          "nonShadow": 28,
+          "topLevel": 14
+        }
+      ]
+    },
+    {
+      "id": "book-1-1-3",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-1-1-3/1-3.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-1-1-3/1-3(daan).sb3",
+          "nonShadow": 18,
+          "topLevel": 9
+        }
+      ]
+    },
+    {
+      "id": "book-1-1-4",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-1-1-4/1-4.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-1-1-4/1-4(daan).sb3",
+          "nonShadow": 20,
+          "topLevel": 3
+        }
+      ]
+    },
+    {
+      "id": "book-1-1-5",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-1-1-5/1-5.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-1-1-5/1-5(daan).sb3",
+          "nonShadow": 32,
+          "topLevel": 6
+        }
+      ]
+    },
+    {
+      "id": "book-1-1-6",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-1-1-6/1-6.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-1-1-6/1-6(daan).sb3",
+          "nonShadow": 36,
+          "topLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "book-1-1-7",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-1-1-7/1-7.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-1-1-7/1-7(daan).sb3",
+          "nonShadow": 44,
+          "topLevel": 9
+        }
+      ]
+    },
+    {
+      "id": "book-1-xiti1",
+      "default": "exercise-1",
+      "variants": [
+        {
+          "id": "exercise-1",
+          "file": "files/book-1-xiti1/xiti1-1.sb3",
+          "nonShadow": 21,
+          "topLevel": 9
+        },
+        {
+          "id": "exercise-2",
+          "file": "files/book-1-xiti1/xiti1-2.sb3",
+          "nonShadow": 21,
+          "topLevel": 3
+        },
+        {
+          "id": "exercise-3",
+          "file": "files/book-1-xiti1/xiti1-3.sb3",
+          "nonShadow": 16,
+          "topLevel": 8
+        },
+        {
+          "id": "exercise-4",
+          "file": "files/book-1-xiti1/xiti1-4.sb3",
+          "nonShadow": 48,
+          "topLevel": 10
+        }
+      ]
+    },
+    {
+      "id": "book-2-2-1",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-2-2-1/2-1.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-2-2-1/2-1(daan).sb3",
+          "nonShadow": 50,
+          "topLevel": 10
+        }
+      ]
+    },
+    {
+      "id": "book-2-2-2",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-2-2-2/2-2.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-2-2-2/2-2(daan).sb3",
+          "nonShadow": 16,
+          "topLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "book-2-2-3",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-2-2-3/2-3.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-2-2-3/2-3(daan).sb3",
+          "nonShadow": 38,
+          "topLevel": 9
+        }
+      ]
+    },
+    {
+      "id": "book-2-2-4",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-2-2-4/2-4.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-2-2-4/2-4(daan).sb3",
+          "nonShadow": 29,
+          "topLevel": 4
+        }
+      ]
+    },
+    {
+      "id": "book-2-2-5",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-2-2-5/2-5.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-2-2-5/2-5(daan).sb3",
+          "nonShadow": 52,
+          "topLevel": 14
+        }
+      ]
+    },
+    {
+      "id": "book-2-2-6",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-2-2-6/2-6.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-2-2-6/2-6(daan).sb3",
+          "nonShadow": 27,
+          "topLevel": 5
+        }
+      ]
+    },
+    {
+      "id": "book-2-2-7",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-2-2-7/2-7.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-2-2-7/2-7(daan).sb3",
+          "nonShadow": 47,
+          "topLevel": 4
+        }
+      ]
+    },
+    {
+      "id": "book-2-2-8",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-2-2-8/2-8.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-2-2-8/2-8(daan).sb3",
+          "nonShadow": 153,
+          "topLevel": 25
+        }
+      ]
+    },
+    {
+      "id": "book-2-xiti2",
+      "default": "exercise-1",
+      "variants": [
+        {
+          "id": "exercise-1",
+          "file": "files/book-2-xiti2/xiti2-1.sb3",
+          "nonShadow": 9,
+          "topLevel": 2
+        },
+        {
+          "id": "exercise-2",
+          "file": "files/book-2-xiti2/xiti2-2.sb3",
+          "nonShadow": 37,
+          "topLevel": 5
+        },
+        {
+          "id": "exercise-3",
+          "file": "files/book-2-xiti2/xiti2-3.sb3",
+          "nonShadow": 15,
+          "topLevel": 1
+        },
+        {
+          "id": "exercise-4",
+          "file": "files/book-2-xiti2/xiti2-4.sb3",
+          "nonShadow": 19,
+          "topLevel": 4
+        }
+      ]
+    },
+    {
+      "id": "book-3-3-1",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-3-3-1/3-1.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-3-3-1/3-1(daan).sb3",
+          "nonShadow": 5,
+          "topLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "book-3-3-2",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-3-3-2/3-2.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-3-3-2/3-2(daan).sb3",
+          "nonShadow": 28,
+          "topLevel": 14
+        }
+      ]
+    },
+    {
+      "id": "book-3-3-3",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-3-3-3/3-3.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-3-3-3/3-3(daan).sb3",
+          "nonShadow": 48,
+          "topLevel": 9
+        }
+      ]
+    },
+    {
+      "id": "book-3-3-4",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-3-3-4/3-4.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-3-3-4/3-4(daan).sb3",
+          "nonShadow": 42,
+          "topLevel": 8
+        }
+      ]
+    },
+    {
+      "id": "book-3-3-5",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-3-3-5/3-5.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-3-3-5/3-5(daan).sb3",
+          "nonShadow": 7,
+          "topLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "book-3-3-6",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-3-3-6/3-6.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-3-3-6/3-6(daan).sb3",
+          "nonShadow": 66,
+          "topLevel": 18
+        }
+      ]
+    },
+    {
+      "id": "book-3-3-7",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-3-3-7/3-7.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-3-3-7/3-7(daan).sb3",
+          "nonShadow": 51,
+          "topLevel": 5
+        }
+      ]
+    },
+    {
+      "id": "book-3-3-8",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-3-3-8/3-8.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-3-3-8/3-8(daan).sb3",
+          "nonShadow": 201,
+          "topLevel": 18
+        }
+      ]
+    },
+    {
+      "id": "book-3-3-9",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-3-3-9/3-9.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-3-3-9/3-9(daan).sb3",
+          "nonShadow": 275,
+          "topLevel": 84
+        }
+      ]
+    },
+    {
+      "id": "book-3-xiti3",
+      "default": "exercise-1",
+      "variants": [
+        {
+          "id": "exercise-1",
+          "file": "files/book-3-xiti3/xiti3-1.sb3",
+          "nonShadow": 22,
+          "topLevel": 3
+        },
+        {
+          "id": "exercise-2",
+          "file": "files/book-3-xiti3/xiti3-2.sb3",
+          "nonShadow": 13,
+          "topLevel": 3
+        },
+        {
+          "id": "exercise-3",
+          "file": "files/book-3-xiti3/xiti3-3.sb3",
+          "nonShadow": 39,
+          "topLevel": 8
+        },
+        {
+          "id": "exercise-4",
+          "file": "files/book-3-xiti3/xiti3-4.sb3",
+          "nonShadow": 51,
+          "topLevel": 19
+        }
+      ]
+    },
+    {
+      "id": "book-4-4-1",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-4-4-1/4-1.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-4-4-1/4-1(daan).sb3",
+          "nonShadow": 13,
+          "topLevel": 6
+        }
+      ]
+    },
+    {
+      "id": "book-4-4-2",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-4-4-2/4-2.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-4-4-2/4-2(daan).sb3",
+          "nonShadow": 35,
+          "topLevel": 10
+        }
+      ]
+    },
+    {
+      "id": "book-4-4-3",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-4-4-3/4-3.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-4-4-3/4-3(daan).sb3",
+          "nonShadow": 24,
+          "topLevel": 4
+        }
+      ]
+    },
+    {
+      "id": "book-4-4-4",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-4-4-4/4-4.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-4-4-4/4-4(daan).sb3",
+          "nonShadow": 97,
+          "topLevel": 11
+        }
+      ]
+    },
+    {
+      "id": "book-4-4-5",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-4-4-5/4-5.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-4-4-5/4-5(daan).sb3",
+          "nonShadow": 94,
+          "topLevel": 14
+        }
+      ]
+    },
+    {
+      "id": "book-4-4-6",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-4-4-6/4-6.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-4-4-6/4-6(daan).sb3",
+          "nonShadow": 55,
+          "topLevel": 15
+        }
+      ]
+    },
+    {
+      "id": "book-4-4-7",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-4-4-7/4-7.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-4-4-7/4-7(daan).sb3",
+          "nonShadow": 52,
+          "topLevel": 7
+        }
+      ]
+    },
+    {
+      "id": "book-4-xiti4",
+      "default": "exercise-1",
+      "variants": [
+        {
+          "id": "exercise-1",
+          "file": "files/book-4-xiti4/xiti4-1.sb3",
+          "nonShadow": 64,
+          "topLevel": 8
+        },
+        {
+          "id": "exercise-2",
+          "file": "files/book-4-xiti4/xiti4-2.sb3",
+          "nonShadow": 23,
+          "topLevel": 5
+        },
+        {
+          "id": "exercise-3",
+          "file": "files/book-4-xiti4/xiti4-3.sb3",
+          "nonShadow": 79,
+          "topLevel": 12
+        },
+        {
+          "id": "exercise-4",
+          "file": "files/book-4-xiti4/xiti4-4.sb3",
+          "nonShadow": 26,
+          "topLevel": 3
+        }
+      ]
+    },
+    {
+      "id": "book-5-5-1",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-5-5-1/5-1.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-5-5-1/5-1(daan).sb3",
+          "nonShadow": 6,
+          "topLevel": 3
+        }
+      ]
+    },
+    {
+      "id": "book-5-5-2",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-5-5-2/5-2.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-5-5-2/5-2(daan).sb3",
+          "nonShadow": 60,
+          "topLevel": 13
+        }
+      ]
+    },
+    {
+      "id": "book-5-5-3",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-5-5-3/5-3.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-5-5-3/5-3(daan).sb3",
+          "nonShadow": 53,
+          "topLevel": 6
+        }
+      ]
+    },
+    {
+      "id": "book-5-5-4",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-5-5-4/5-4.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-5-5-4/5-4(daan).sb3",
+          "nonShadow": 22,
+          "topLevel": 3
+        }
+      ]
+    },
+    {
+      "id": "book-5-5-5",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-5-5-5/5-5.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-5-5-5/5-5(daan).sb3",
+          "nonShadow": 28,
+          "topLevel": 3
+        }
+      ]
+    },
+    {
+      "id": "book-5-5-6",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-5-5-6/5-6.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-5-5-6/5-6(daan).sb3",
+          "nonShadow": 43,
+          "topLevel": 3
+        }
+      ]
+    },
+    {
+      "id": "book-5-5-7",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-5-5-7/5-7.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-5-5-7/5-7(daan).sb3",
+          "nonShadow": 87,
+          "topLevel": 10
+        }
+      ]
+    },
+    {
+      "id": "book-5-5-8",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-5-5-8/5-8.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-5-5-8/5-8(daan).sb3",
+          "nonShadow": 28,
+          "topLevel": 4
+        }
+      ]
+    },
+    {
+      "id": "book-5-xiti5",
+      "default": "exercise-1",
+      "variants": [
+        {
+          "id": "exercise-1",
+          "file": "files/book-5-xiti5/xiti5-1.sb3",
+          "nonShadow": 73,
+          "topLevel": 13
+        },
+        {
+          "id": "exercise-2",
+          "file": "files/book-5-xiti5/xiti5-2.sb3",
+          "nonShadow": 43,
+          "topLevel": 5
+        },
+        {
+          "id": "exercise-3",
+          "file": "files/book-5-xiti5/xiti5-3.sb3",
+          "nonShadow": 12,
+          "topLevel": 3
+        },
+        {
+          "id": "exercise-4",
+          "file": "files/book-5-xiti5/xiti5-4.sb3",
+          "nonShadow": 35,
+          "topLevel": 3
+        }
+      ]
+    },
+    {
+      "id": "book-6-6-1",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-6-6-1/6-1.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-6-6-1/6-1(daan).sb3",
+          "nonShadow": 36,
+          "topLevel": 4
+        }
+      ]
+    },
+    {
+      "id": "book-6-6-2",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-6-6-2/6-2.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-6-6-2/6-2(daan).sb3",
+          "nonShadow": 30,
+          "topLevel": 8
+        }
+      ]
+    },
+    {
+      "id": "book-6-6-3",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-6-6-3/6-3.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-6-6-3/6-3(daan).sb3",
+          "nonShadow": 66,
+          "topLevel": 9
+        }
+      ]
+    },
+    {
+      "id": "book-6-6-4",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-6-6-4/6-4.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-6-6-4/6-4(daan).sb3",
+          "nonShadow": 98,
+          "topLevel": 29
+        }
+      ]
+    },
+    {
+      "id": "book-6-6-5",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-6-6-5/6-5.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-6-6-5/6-5(daan).sb3",
+          "nonShadow": 48,
+          "topLevel": 6
+        }
+      ]
+    },
+    {
+      "id": "book-6-6-6",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-6-6-6/6-6.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-6-6-6/6-6(daan).sb3",
+          "nonShadow": 90,
+          "topLevel": 20
+        }
+      ]
+    },
+    {
+      "id": "book-6-6-7",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-6-6-7/6-7.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-6-6-7/6-7(daan).sb3",
+          "nonShadow": 64,
+          "topLevel": 8
+        }
+      ]
+    },
+    {
+      "id": "book-6-xiti6",
+      "default": "exercise-1",
+      "variants": [
+        {
+          "id": "exercise-1",
+          "file": "files/book-6-xiti6/xiti6-1.sb3",
+          "nonShadow": 7,
+          "topLevel": 1
+        },
+        {
+          "id": "exercise-2",
+          "file": "files/book-6-xiti6/xiti6-2.sb3",
+          "nonShadow": 29,
+          "topLevel": 3
+        },
+        {
+          "id": "exercise-3",
+          "file": "files/book-6-xiti6/xiti6-3.sb3",
+          "nonShadow": 70,
+          "topLevel": 25
+        },
+        {
+          "id": "exercise-4",
+          "file": "files/book-6-xiti6/xiti6-4.sb3",
+          "nonShadow": 16,
+          "topLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "book-7-7-1",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-7-7-1/7-1.sb3",
+          "nonShadow": 8,
+          "topLevel": 1
+        },
+        {
+          "id": "answer",
+          "file": "files/book-7-7-1/7-1(daan).sb3",
+          "nonShadow": 8,
+          "topLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "book-7-7-2",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-7-7-2/7-2.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-7-7-2/7-2(daan).sb3",
+          "nonShadow": 3,
+          "topLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "book-7-7-3",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-7-7-3/7-3.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-7-7-3/7-3(daan).sb3",
+          "nonShadow": 37,
+          "topLevel": 16
+        }
+      ]
+    },
+    {
+      "id": "book-7-7-4",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-7-7-4/7-4.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-7-7-4/7-4(daan).sb3",
+          "nonShadow": 10,
+          "topLevel": 1
+        }
+      ]
+    },
+    {
+      "id": "book-7-7-5",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-7-7-5/7-5.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-7-7-5/7-5(daan).sb3",
+          "nonShadow": 24,
+          "topLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "book-7-7-6",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-7-7-6/7-6.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-7-7-6/7-6(daan).sb3",
+          "nonShadow": 35,
+          "topLevel": 4
+        }
+      ]
+    },
+    {
+      "id": "book-7-7-7",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-7-7-7/7-7.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-7-7-7/7-7(daan).sb3",
+          "nonShadow": 33,
+          "topLevel": 3
+        }
+      ]
+    },
+    {
+      "id": "book-7-7-8",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-7-7-8/7-8.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-7-7-8/7-8(daan).sb3",
+          "nonShadow": 21,
+          "topLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "book-7-xiti7",
+      "default": "exercise-1",
+      "variants": [
+        {
+          "id": "exercise-1",
+          "file": "files/book-7-xiti7/xiti7-1.sb3",
+          "nonShadow": 17,
+          "topLevel": 2
+        },
+        {
+          "id": "exercise-2",
+          "file": "files/book-7-xiti7/xiti7-2.sb3",
+          "nonShadow": 15,
+          "topLevel": 2
+        },
+        {
+          "id": "exercise-3",
+          "file": "files/book-7-xiti7/xiti7-3.sb3",
+          "nonShadow": 21,
+          "topLevel": 3
+        },
+        {
+          "id": "exercise-4",
+          "file": "files/book-7-xiti7/xiti7-4.sb3",
+          "nonShadow": 25,
+          "topLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "book-8-8-1",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-8-8-1/8-1.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-8-8-1/8-1(daan).sb3",
+          "nonShadow": 84,
+          "topLevel": 16
+        }
+      ]
+    },
+    {
+      "id": "book-8-8-2",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-8-8-2/8-2.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-8-8-2/8-2(daan).sb3",
+          "nonShadow": 54,
+          "topLevel": 13
+        }
+      ]
+    },
+    {
+      "id": "book-8-8-3",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-8-8-3/8-3.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-8-8-3/8-3(daan).sb3",
+          "nonShadow": 49,
+          "topLevel": 14
+        }
+      ]
+    },
+    {
+      "id": "book-8-8-4",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-8-8-4/8-4.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-8-8-4/8-4(daan).sb3",
+          "nonShadow": 46,
+          "topLevel": 10
+        }
+      ]
+    },
+    {
+      "id": "book-8-8-5",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-8-8-5/8-5.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-8-8-5/8-5(daan).sb3",
+          "nonShadow": 64,
+          "topLevel": 8
+        }
+      ]
+    },
+    {
+      "id": "book-8-8-6",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-8-8-6/8-6.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-8-8-6/8-6(daan).sb3",
+          "nonShadow": 186,
+          "topLevel": 36
+        }
+      ]
+    },
+    {
+      "id": "book-8-8-7",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-8-8-7/8-7.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-8-8-7/8-7(daan).sb3",
+          "nonShadow": 119,
+          "topLevel": 22
+        }
+      ]
+    },
+    {
+      "id": "book-8-xiti8",
+      "default": "exercise-1",
+      "variants": [
+        {
+          "id": "exercise-1",
+          "file": "files/book-8-xiti8/xiti8-1.sb3",
+          "nonShadow": 12,
+          "topLevel": 1
+        },
+        {
+          "id": "exercise-2",
+          "file": "files/book-8-xiti8/xiti8-2.sb3",
+          "nonShadow": 27,
+          "topLevel": 3
+        },
+        {
+          "id": "exercise-3",
+          "file": "files/book-8-xiti8/xiti8-3.sb3",
+          "nonShadow": 14,
+          "topLevel": 2
+        },
+        {
+          "id": "exercise-4",
+          "file": "files/book-8-xiti8/xiti8-4.sb3",
+          "nonShadow": 55,
+          "topLevel": 20
+        }
+      ]
+    },
+    {
+      "id": "book-9-9-1",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-9-9-1/9-1.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-9-9-1/9-1(daan).sb3",
+          "nonShadow": 64,
+          "topLevel": 17
+        }
+      ]
+    },
+    {
+      "id": "book-9-9-2",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-9-9-2/9-2.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-9-9-2/9-2(daan).sb3",
+          "nonShadow": 544,
+          "topLevel": 81
+        }
+      ]
+    },
+    {
+      "id": "book-9-9-3",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-9-9-3/9-3.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-9-9-3/9-3(daan).sb3",
+          "nonShadow": 84,
+          "topLevel": 17
+        }
+      ]
+    },
+    {
+      "id": "book-9-9-4",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-9-9-4/9-4.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-9-9-4/9-4(daan).sb3",
+          "nonShadow": 47,
+          "topLevel": 9
+        }
+      ]
+    },
+    {
+      "id": "book-9-9-5",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-9-9-5/9-5.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-9-9-5/9-5(daan).sb3",
+          "nonShadow": 145,
+          "topLevel": 21
+        }
+      ]
+    },
+    {
+      "id": "book-9-9-6",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-9-9-6/9-6.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-9-9-6/9-6(daan).sb3",
+          "nonShadow": 37,
+          "topLevel": 4
+        }
+      ]
+    },
+    {
+      "id": "book-9-9-7",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-9-9-7/9-7.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-9-9-7/9-7(daan).sb3",
+          "nonShadow": 107,
+          "topLevel": 17
+        }
+      ]
+    },
+    {
+      "id": "book-9-9-8",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-9-9-8/9-8.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-9-9-8/9-8(daan).sb3",
+          "nonShadow": 669,
+          "topLevel": 52
+        }
+      ]
+    },
+    {
+      "id": "book-9-xiti9",
+      "default": "exercise-1",
+      "variants": [
+        {
+          "id": "exercise-1",
+          "file": "files/book-9-xiti9/xiti9-1.sb3",
+          "nonShadow": 554,
+          "topLevel": 82
+        },
+        {
+          "id": "exercise-2",
+          "file": "files/book-9-xiti9/xiti9-2.sb3",
+          "nonShadow": 124,
+          "topLevel": 17
+        },
+        {
+          "id": "exercise-3",
+          "file": "files/book-9-xiti9/xiti9-3.sb3",
+          "nonShadow": 36,
+          "topLevel": 4
+        },
+        {
+          "id": "exercise-4",
+          "file": "files/book-9-xiti9/xiti9-4.sb3",
+          "nonShadow": 114,
+          "topLevel": 18
+        }
+      ]
+    },
+    {
+      "id": "book-10-10-1",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-10-10-1/10-1.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-10-10-1/10-1(daan).sb3",
+          "nonShadow": 17,
+          "topLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "book-10-10-2",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-10-10-2/10-2.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-10-10-2/10-2(daan).sb3",
+          "nonShadow": 94,
+          "topLevel": 14
+        }
+      ]
+    },
+    {
+      "id": "book-10-10-3",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-10-10-3/10-3.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-10-10-3/10-3(daan).sb3",
+          "nonShadow": 158,
+          "topLevel": 23
+        }
+      ]
+    },
+    {
+      "id": "book-10-10-4",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-10-10-4/10-4.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-10-10-4/10-4(daan).sb3",
+          "nonShadow": 166,
+          "topLevel": 20
+        }
+      ]
+    },
+    {
+      "id": "book-10-10-5",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-10-10-5/10-5.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-10-10-5/10-5(daan).sb3",
+          "nonShadow": 195,
+          "topLevel": 22
+        }
+      ]
+    },
+    {
+      "id": "book-10-10-6",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-10-10-6/10-6.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-10-10-6/10-6(daan).sb3",
+          "nonShadow": 71,
+          "topLevel": 8
+        }
+      ]
+    },
+    {
+      "id": "book-10-10-7",
+      "default": "normal",
+      "variants": [
+        {
+          "id": "normal",
+          "file": "files/book-10-10-7/10-7.sb3",
+          "nonShadow": 0,
+          "topLevel": 0
+        },
+        {
+          "id": "answer",
+          "file": "files/book-10-10-7/10-7(daan).sb3",
+          "nonShadow": 198,
+          "topLevel": 22
+        }
+      ]
+    },
+    {
+      "id": "book-10-xiti10",
+      "default": "exercise-1",
+      "variants": [
+        {
+          "id": "exercise-1",
+          "file": "files/book-10-xiti10/xiti10-1.sb3",
+          "nonShadow": 26,
+          "topLevel": 2
+        },
+        {
+          "id": "exercise-2",
+          "file": "files/book-10-xiti10/xiti10-2.sb3",
+          "nonShadow": 146,
+          "topLevel": 19
+        },
+        {
+          "id": "exercise-3",
+          "file": "files/book-10-xiti10/xiti10-3.sb3",
+          "nonShadow": 168,
+          "topLevel": 20
+        },
+        {
+          "id": "exercise-4",
+          "file": "files/book-10-xiti10/xiti10-4.sb3",
+          "nonShadow": 15,
+          "topLevel": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "imakersensor",
+  "version": "0.2.0",
+  "name": {
+    "zh-cn": "人工智能科创实践套装",
+    "en": "imaker suit"
+  },
+  "description": {
+    "zh-cn": "传感器模块",
+    "en": "Sensors"
+  },
+  "author": "Yang",
+  "isDevice": false,
+  "compatibilityId": "yang-imaker_sensor-thirdex",
+  "cover": "cover.png",
+  "sku": "",
+  "libraryConfig": [],
+  "supportDevices": {
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload"
+}

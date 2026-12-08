@@ -1,0 +1,530 @@
+{
+  "error": "TimeoutError: frame.waitForFunction: Timeout 30000ms exceeded.",
+  "capturedAssets": [
+    {
+      "name": "/assets/app-DMMTFrG2.js",
+      "sha256": "e79fa56c2904487793399c81d5934c278a015eda5a89641f9088663ed876565d"
+    },
+    {
+      "name": "/assets/editor-CJIO5shr.js",
+      "sha256": "b6da8eba6d09d9a8e5dfa71e52427db3a24c8565e4ffc494f0fc471193061fb3"
+    }
+  ],
+  "errors": [],
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/ports"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/hardware/serial/clients"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/serial/devices"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/ports"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/ports"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    }
+  ],
+  "dialogs": [
+    "此 Mind+ 文件包含多个页面，选择要打开的页面，其余页面将完整保全。请输入编号：\n1. 实时模式\n2. 上传模式\n3. Python 模式"
+  ],
+  "messages": [
+    {
+      "type": "READY",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "e38c138f-7e5a-4ae6-8ffa-e04af4b1be0b",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "1afa1591-fa42-4cb8-a4ae-7edb662f0687",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "26c70ed9-d5e9-4905-b3a7-f2e09a02a6c0",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "1f4ce7d7-1967-4029-87b7-97101bec3f87",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "f7c00d6d-04cb-4243-b757-f169e462a5a1",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "afd27cd0-be82-49b6-8e4d-a930ab550d7e",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "2f1ecfd9-22d1-4cb2-b6fe-72bac2be7808",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "e1f75530-9f96-4c23-b378-73e79cf40fca",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "b19e01dd-ce62-44ef-8d0c-bd20c73d88d2",
+      "payload": {
+        "title": "CCraft作品",
+        "dirty": false,
+        "running": false,
+        "documentId": 0,
+        "editVersion": 0
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 1,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "8b753e29-ca77-4e22-bad8-545431d2f73d",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 1,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "e90cda8a-e988-4017-a778-a051cf6ad4fd",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 1,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 2,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "RESPONSE",
+      "requestId": "4df715df-96c2-432e-a518-2281b42724b8",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 2,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 3,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "CHANGED",
+      "payload": {
+        "title": "community-uno-blink",
+        "dirty": true,
+        "running": false,
+        "documentId": 1,
+        "editVersion": 26,
+        "document": {
+          "schemaVersion": 1,
+          "activePageId": "page1",
+          "pages": [
+            {
+              "id": "page0",
+              "mode": "realtime",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            },
+            {
+              "id": "page1",
+              "mode": "cpp",
+              "editorKind": "blocks",
+              "state": "canonical"
+            },
+            {
+              "id": "page2",
+              "mode": "python",
+              "editorKind": "blocks",
+              "state": "raw-only"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "frameMessages": [],
+  "trace": [
+    {
+      "method": "loadProject",
+      "args": [
+        "{\"targets\":[{\"isStage\":true,\"name\":\"Stage\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"cd21514d0531fdffb22204e0ec5ed84a\",\"name\":\"背景1\",\"md5ext\":\"cd21514d0531fdffb22204e0ec5ed84a.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":240,\"rotationCenterY\":180}],\"sounds\":[{\"assetId\":\"83a9787d4cb6f3b7632b4ddfebf74367\",\"name\":\"啵\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":11025,\"sampleCount\":258,\"md5ext\":\"83a9787d4cb6f3b7632b4ddfebf74367.wav\"}],\"volume\":100},{\"isStage\":false,\"name\":\"角色1\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"5de48e72637db4d7fc7f6bb526354114\",\"name\":\"造型1\",\"bitmapResolution\":1,\"md5ext\":\"5de48e72637db4d7fc7f6bb526354114.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80},{\"assetId\":\"48bbc82a10af3d0e0b7d5c677097df0e\",\"name\":\"造型2\",\"bitmapResolution\":1,\"md5ext\":\"48bbc82a10af3d0e0b7d5c677097df0e.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80}],\"sounds\":[{\"assetId\":\"4e080acae1c3dc65eef30f07c2b0d4a5\",\"name\":\"啁啾\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":22050,\"sampleCount\":18688,\"md5ext\":\"4e080acae1c3dc65eef30f07c2b0d4a5.wav\"}],\"volume\":100,\"visible\":true,\"x\":0,\"y\":0,\"size\":100,\"direction\":90,\"draggable\":false,\"rotationStyle\":\"all around\"}],\"meta\":{\"semver\":\"3.0.0\",\"vm\":\"0.1.0\",\"agent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36\"}}"
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:26:196)\n    at t (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:38:20451)\n    at r (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:38:20807)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:38:21058)\n    at VMManager.loadProject (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:105604)\n    at VMManager.wrapper [as loadProject] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)\n    at VMManager.componentDidUpdate (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:105426)\n    at oj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:127:150)\n    at Aj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:160:448)\n    at unstable_runWithPriority (http://127.0.0.1:51999/openblock-vendor/react-16.min.js:25:260)"
+    },
+    {
+      "method": "saveProjectSb3",
+      "args": [],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:26:196)\n    at Object.Tc [as archiveSave] (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:38:14570)\n    at a (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:2:2379)\n    at Rr.n.saveProjectSb3 (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:2:10470)\n    at Object.Oc [as onProjectLoaded] (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:38:24457)"
+    },
+    {
+      "method": "saveProjectSb3",
+      "args": [],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:26:196)\n    at Object.Tc [as archiveSave] (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:38:14570)\n    at a (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:2:2379)\n    at Rr.n.saveProjectSb3 (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:2:10470)\n    at Qt (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:38:25746)"
+    },
+    {
+      "method": "loadProject",
+      "args": [
+        "object"
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:26:196)\n    at t (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:38:20451)\n    at r (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:38:20807)\n    at G.loadProject (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:38:21058)\n    at Qt (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:38:25786)"
+    },
+    {
+      "method": "setRealtimeMode",
+      "args": [
+        false
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:26:196)\n    at Rr.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:2:10234)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51946:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51874:29\n    at async Rr.n.deserializeProject (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:2:11017)\n    at async t (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:38:20445)\n    at async r (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:38:20801)\n    at async Qt (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:38:25778)"
+    },
+    {
+      "method": "setRealtimeMode",
+      "args": [
+        false
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:26:196)\n    at Rr.n.deserializeProject (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:2:11143)\n    at async t (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:38:20445)\n    at async r (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:38:20801)\n    at async Qt (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:38:25778)"
+    },
+    {
+      "method": "saveProjectSb3",
+      "args": [],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:26:196)\n    at At.capture (http://127.0.0.1:51999/assets/session-4R9WQuxt.js:72:37402)\n    at Object.Tc [as archiveSave] (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:38:14604)\n    at a (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:2:2379)\n    at se (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:2:4499)\n    at async Object.ie [as selectController] (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:2:9444)\n    at async ee (http://127.0.0.1:51999/assets/editor-CJIO5shr.js:12:40003)"
+    }
+  ],
+  "codeState": {
+    "codeEditorValue": "// generated by OpenBlock\n#include <Arduino.h>\n\nfloat my_variable;\nfloat a;\n\nvoid setup() {\n  pinMode(13, OUTPUT);\n}\n\nvoid loop() {\n  digitalWrite(13, HIGH);\n  delay(0.5 * 1000);\n  digitalWrite(13, LOW);\n  delay(0.5 * 1000);\n}\n",
+    "isCodeEditorLocked": true
+  },
+  "text": "English\nРусский\n简体中文\n繁體中文\n编辑\nESP32\n没有连接\n官网\n案例\n编程模式\n上传模式\n代码\n事件\n控制\n运算\n变量\n自制积木\nESP32\n高\n0.5\n低\n0.5\n等待\n秒\n设置引脚\nIO13\n输出\n等待\n秒\n设置引脚\nIO13\n输出\n重复执行\n设置引脚\nIO13\n模式\n输出\n当 Arduino 启动\n当 Arduino 启动\n1\n等待\n秒\n10\n重复执行\n次\n重复执行\n如果\n那么\n如果\n那么\n否则\n等待\n重复执行直到\n0\n0\n+\n0\n0\n-\n0\n0\n*\n0\n0\n/\n1\n10\n在\n和\n之间取随机数\n \n50\n>\n \n50\n<\n \n50\n=\n与\n或\n不成立\n苹果\n香蕉\n连接\n和\n1\n苹果\n的第\n个字符\n苹果\n的字符数\n苹果\n果\n包含\n?\n0\n0\n除以\n的余数\n0\n四舍五入\n0\n绝对值\na\nmy variable\n0\n将\na\n设为\n1\n将\na\n增加\n设置引脚\nIO4\n模式\n输入\n高\n设置引脚\nIO4\n输出\n255\n设置 pwm 引脚\nIO4\n输出\n0\n设置 dac 引脚\nIO25\n输出\n读取数字引脚\nIO4\n读取模拟引脚\nIO4\n读取触摸引脚\nIO4\n90\n设置舵机引脚\nIO4\n输出\n设置中断引脚\nIO4\n模式\n上升沿\n执行\n取消中断引脚\nIO4\n串口\n0\n启动波特率\n115200\nHello OpenBlock\n串口\n0\n打印\n换行\n串口\n0\n可读取字节数\n串口\n0\n读取1个字节\n50\n1\n100\n1\n1000\n映射\n从 (\n,\n) 到 (\n,\n)\n50\n1\n100\n约束\n介于 (\n,\n)\n123\n转换\n为\n整数\n97\n转换\n为 ASCII 字符\na\n转换\n为 ASCII 编码\n事件\n控制\n运算\n变量\n建立一个变量\n建立一个列表\n自制积木\n制作新的积木\nESP32\n引脚\n串口\n数据\n搜索\n角色\nx\ny\n显示\n大小\n方向\nMind+\n复制\n导出\n删除\n舞台\n背景\n1\n↑ 上传到设备\n设置 / 编译\n▣ 代码区\n自动生成\n手动编辑\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n// generated by OpenBlock\n#include <Arduino.h>\n \nfloat my_variable;\nfloat a;\n \nvoid setup() {\n  pinMode(13, OUTPUT);\n}\n \nvoid loop() {\n  digitalWrite(13, HIGH);\n  delay(0.5 * 1000);\n  digitalWrite(13, LOW);\n  delay(0.5 * 1000);\n}\n \n串口终端\n未连接\n连接串口\n暂停\n清空\n波特率 \n应用\n接收 \n文本\nHEX\n文本\nHEX\n无行尾\nLF\nCR\nCRLF\n发送\n选择主控\n返回\n已加载\n仅当前模式\n当前主控：ESP32\n取消当前主控\nArduino Uno\n\n很好的电子编程入门控制板。\n系统需求\n制造商\narduino.cc\n编程模式\n编程语言\n了解更多\n帮助\nArduino Nano\n\nArduino Nano 用于构建项目的经典小控制板。\n系统需求\n制造商\narduino.cc\n编程模式\n编程语言\n了解更多\n帮助\nArduino Leonardo\n\n经典的Arduino板，可以用作鼠标或键盘。\n系统需求\n制造商\narduino.cc\n编程模式\n编程语言\n了解更多\n帮助\nArduino Mega 2560\n\n拥有54个数字引脚，16个模拟输入，和4个串口的8位控制板。\n系统需求\n制造商\narduino.cc\n编程模式\n编程语言\n了解更多\n帮助\nArduino Uno R4 Minima\n\n提供更强的性能和更大的内存，同时保持与现有扩展板和配件的兼容性。\n系统需求\n制造商\narduino\n编程模式\n编程语言\n了解更多\n帮助\nArduino Uno R4 WiFi\n\n提供 Wi-Fi 和蓝牙连接，并配备板载 12x8 LED 点阵用于可视化显示。\n系统需求\n制造商\narduino\n编程模式\n编程语言\n了解更多\n帮助\nESP32\n\n功能强大且带有 Wi-Fi 和 蓝牙的控制板。\n系统需求\n制造商\nespressif\n编程模式\n编程语言\n了解更多\n帮助\nESP32-S3\n\n集成专用AI加速器和丰富的外设，适用于高效、低功耗的物联网边缘与AI工作负载。\n系统需求\n制造商\nespressif\n编程模式\n编程语言\n了解更多\n帮助\nNodeMCU\n\n低功耗 Wi-Fi SOC 控制板。\n系统需求\n制造商\nespressif\n编程模式\n编程语言\n了解更多\n帮助\nMaixDock\n\n基于K210 RISC-V芯片的控制板，只有基本功能，引出了所有IO管脚。\n系统需求\n制造商\nsipeed\n编程模式\n编程语言\n了解更多\n帮助\nMaixduino\n\n内置ESP32的K210 RISC-V控制板。\n系统需求\n制造商\nsipeed\n编程模式\n编程语言\n了解更多\n帮助\nRaspberry Pi Pico\n\n一个友好且易于使用的微控制器开发板，让您的电子创意变为现实。\n系统需求\n制造商\nRaspberry Pi Foundation\n编程模式\n编程语言\n了解更多\n帮助\nRaspberry Pi Pico W\n\n一款内置2.4 GHz Wi-Fi和Bluetooth 5.2的Pico，非常适合无线与物联网项目。\n系统需求\n制造商\nRaspberry Pi Foundation\n编程模式\n编程语言\n了解更多\n帮助\nRaspberry Pi Pico 2\n\n高性能双核MCU，配备充足的RAM和Flash，适用于复杂应用。\n系统需求\n制造商\nRaspberry Pi Foundation\n编程模式\n编程语言\n了解更多\n帮助\nRaspberry Pi Pico 2 W\n\n内置2.4 GHz Wi-Fi和蓝牙，实现无缝的无线物联网与智能家居集成。\n系统需求\n制造商\nRaspberry Pi Foundation\n编程模式\n编程语言\n了解更多\n帮助\nMicro:bit\n\n可以学习电子知识的口袋计算机。\n系统需求\n制造商\nmicrobit.org\n编程模式\n编程语言\n了解更多\n帮助\nMicro:bit V2\n\n升级的处理器，板载扬声器和麦克风，触摸感应徽标。\n系统需求\n制造商\nmicrobit.org\n编程模式\n编程语言\n了解更多\n帮助\nMakey Makey\n\n把任何东西变成按键。\n系统需求\n制造商\nmakeymakey.com\n编程模式\n编程语言\n了解更多\n帮助\nAijite ESP32-S3\n\n基于 ESP32-S3，数字、模拟及触摸引脚菜单排除 IO3。\n系统需求\n制造商\nAijite\n编程模式\n编程语言\nFireBeetle ESP32-E\n\nESP32 上传兼容主控；D/A 标签映射至实际 GPIO，实时固件未验证。\n系统需求\n制造商\nDFRobot\n编程模式\n编程语言"
+}

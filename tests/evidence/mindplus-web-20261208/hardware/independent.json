@@ -1,0 +1,41 @@
+{
+  "result": "PASS small frozen strategy",
+  "freezeSha256": "22b7b586dbfcf05a38a2066e9c03875bdc92a660a1b385954483821c777d3115",
+  "files": [
+    {
+      "path": "apps/web/src/web-hardware-strategy.ts",
+      "sha256": "ba36c6960d1ead4611cd25e0918dc6bf862c5176997334d84098994d37d2393a"
+    },
+    {
+      "path": "apps/web/src/hardware-controller.ts",
+      "sha256": "79283bfaefb2b605763ad7dabe35cd5068fd1ffef00c2d728602abb554175961"
+    },
+    {
+      "path": "apps/web/src/hardware-types.ts",
+      "sha256": "2f3d3a31820fa384fab5e761c6d4da52ea9b536fef1b03d7847c9a7a20817189"
+    },
+    {
+      "path": "apps/web/src/upload-progress.ts",
+      "sha256": "42d1bee4f06a1b4b2739addfb892b98c576dcb3b24f460dbff8b9c51b93ff8a6"
+    },
+    {
+      "path": "apps/web/src/native-hardware.ts",
+      "sha256": "1bb3a69fa8851edc89726a9aedd468ba71a1b4dd0c746ab9ce2a224e06079d9c"
+    }
+  ],
+  "testInputs": [
+    {
+      "path": "apps/web/test/hardware.test.ts",
+      "sha256": "e2f0600fa6ce972c1001216c9a7d55b5cd3ebe6a26092084c1b08ce6e2b873ad"
+    },
+    {
+      "path": "apps/web/test/toolchain-preparation.test.ts",
+      "sha256": "743835ef6d50adcaa02b089d4b1d1d17cce114c07f99a1c52ac3530efa4c8bd2"
+    }
+  ],
+  "strategyTests": 4,
+  "affectedLegacyTests": 4,
+  "skipped": 0,
+  "wholeWebTypecheck": false,
+  "boundary": "Real resolver/controller/session strategy; explicit fake port and bridge/CLI doubles; not SDK/GUI/native execution"
+}

@@ -1,0 +1,68 @@
+{
+  "result": "PASS",
+  "node": "v26.13.1",
+  "sourceFreezeSha256": "c19f202208fa61c6f52bf130bd16ef04481e12c75a692181911f388248e0c36e",
+  "checks": [
+    {
+      "name": "real-server",
+      "args": [
+        "--test",
+        "packages/mindplus-link-client/test/client.test.mjs"
+      ],
+      "exitCode": 0,
+      "signal": null,
+      "stdoutSha256": "ccf8701a15d9906cac09b4b3f30b5619580b728d7de7a07ae7951b7940bb6b78",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "declarations",
+      "args": [
+        "apps/web/node_modules/typescript/bin/tsc",
+        "-p",
+        "packages/mindplus-link-client/tsconfig.json"
+      ],
+      "exitCode": 0,
+      "signal": null,
+      "stdoutSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "source-freeze",
+      "args": [
+        "packages/mindplus-link-client/tools/freeze.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "signal": null,
+      "stdoutSha256": "9f62bb78327eae551dd5827c259238e0dcd66d53e6f4489e87ab3c144009ab1f",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "external": [
+    {
+      "path": "D:/CFZN/CCraft Link/.runtime/qa/light-bridge-baseline-20261207/source/src-tauri/resources/runtime/light-bridge-server.cjs",
+      "size": 22554,
+      "sha256": "5cc957318d27c6234b5f5168281341372729f1655fed312b7f788636279aee1e"
+    },
+    {
+      "path": "D:/CFZN/CCraft Link/tests/t/arch015-387002e7/runtime/hardware-service/dist/hardware/ownership.js",
+      "size": 2913,
+      "sha256": "8c330ae1e5ff294d305ca731e9bada63243b599bba1e9dc20b8dac2f3243f8c0"
+    }
+  ],
+  "provenance": "Real locked server + real 0.1.5 HardwareOwnership; fake files/CLI; Node ws Origin adapter, not browser GUI.",
+  "prohibitedActions": {
+    "user3002": false,
+    "sdkDownloads": false,
+    "realCli": false,
+    "serialPorts": false,
+    "uploaders": false
+  },
+  "cleanup": "Each fixture closes its own client, bridge, sockets and random-loopback HTTP listener; test subprocess exits naturally.",
+  "developmentNotes": [
+    "Initial expanded fixture used a 100 ms limit for a 512000-byte frame and raced its own fault injection; timeout was scoped appropriately.",
+    "Initial oversized single output hit real server backpressure cancellation; truncation fixture now sends awaited bounded pieces.",
+    "ESM relative declaration resolution corrected from .d.ts to .d.mts; strict consumer then passed.",
+    "Freeze tool repository-relative path corrected before any freeze was published."
+  ]
+}

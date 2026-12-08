@@ -1,0 +1,39 @@
+{
+  "id": "sen0290",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "闪电传感器",
+    "en": "lightning sensor"
+  },
+  "description": {
+    "zh-cn": "闪电传感器",
+    "en": "intelligent lightning sensor"
+  },
+  "cover": "_images/SEN0290.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "isDevice": false,
+  "compatibilityId": "sen0290",
+  "sku": "SEN0290",
+  "libraryConfig": [
+    "DFRobot_Mindplus_AS3935_I2C@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

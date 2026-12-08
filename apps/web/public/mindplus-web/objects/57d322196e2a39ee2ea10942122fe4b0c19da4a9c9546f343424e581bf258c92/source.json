@@ -1,0 +1,31 @@
+{
+    "id": "matrixlidardistancesensor",
+    "version": "0.1.1",
+    "name": {
+        "zh-cn": "8*8矩阵式激光测距传感器",
+        "en": "8*8 Matrix Laser Ranging Sensor"
+    },
+    "description": {
+        "zh-cn": "这是一款 8x8 矩阵式激光测距传感器模块。它能够在20mm-3500mm范围内同时测量 64 个点的距离。",
+        "en": "This is an 8x8 matrix laser ranging sensor module. It can simultaneously measure the distances of 64 points within the range of 20mm to 3500mm."
+    },
+    "author": "DFRobot",
+    "cover": "cover.png",
+    "main": "main.js",
+    "mode": "upload",
+    "isDevice": false,
+    "compatibilityId": "dfrobot-matrixlidardistancesensor-thirdex",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-microbitV2": "^0.0.1",
+        "dev-DFRobot-unihikerK10": "^0.0.1",
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-handpyEsp32": "^0.0.1",
+        "dev-DFRobot-arduinoNano": "^0.0.1",
+        "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+        "dev-DFRobot-arduinoMega2560": "^0.0.1"
+    },
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  }
+}

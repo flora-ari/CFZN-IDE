@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "adapterId": "ccraft-mindplus-cpp-canonical",
+  "adapterVersion": "1.0.0",
+  "definitionSetSha256": "fffd229828733f6f12f7bbae634e44ac89a0f8da5158ae224a5e041bae36ea59",
+  "recipe": "SHA256(UTF8(JSON.stringify(files))) with lexicographic ASCII path order",
+  "files": [
+    {
+      "path": "apps/web/src/compat/cpp/board-emitters.ts",
+      "sha256": "e3b06f5cc541ee85576942d14b6df11e7f49bb64511c63f6c4270ec7ffc16bc6"
+    },
+    {
+      "path": "apps/web/src/compat/cpp/graph-to-ir.ts",
+      "sha256": "43f3e1f1a070766a920eceb266807de7da5e1d86c9fc311c26830640a18cb87b"
+    },
+    {
+      "path": "apps/web/src/compat/cpp/snapshot.ts",
+      "sha256": "e9cea640e4c91e427b4f61806d0eb18b664b611a0a837c7668396efc6df033a0"
+    },
+    {
+      "path": "apps/web/src/compat/cpp/types.ts",
+      "sha256": "27858da154b817c456525a7da6ed50027c9b376de099216d23d8ffdc58278a77"
+    },
+    {
+      "path": "apps/web/vendor/extensions/mindplusCppCore/blocks.js",
+      "sha256": "60c0f4a65da461039174ec4dc0c755c8375edc83151dbc8a8a9a97c507c750c4"
+    },
+    {
+      "path": "apps/web/vendor/extensions/mindplusCppCore/toolbox.js",
+      "sha256": "9451e8a16a2229ecaf05b38fdc3f89ea9a04216a8e117362ffa775ad7a536fe9"
+    },
+    {
+      "path": "apps/web/vendor/extensions/mindplusCppCore/translations.js",
+      "sha256": "82e4a9f94a4f6dea9d02d51de1ea56f3b541dd05f75ea0487fc291847d86c894"
+    },
+    {
+      "path": "apps/web/vendor/mindplus/cpp-core-ui.json",
+      "sha256": "e489e8aaeaec7575b565074af38be25997204476d51322b8c386d0c832425f7a"
+    },
+    {
+      "path": "packages/mindplus-codegen/core/verification.json",
+      "sha256": "572873d1bf9c7245b953b6234ad5fd616db301412b4864e48f0aad46a3b66c31"
+    },
+    {
+      "path": "packages/mindplus-codegen/program/evidence/verification.json",
+      "sha256": "b41b68a6470cd64b80a6ef1453cc9b36f0c9303b70222523107b9f14a90c14f6"
+    },
+    {
+      "path": "packages/mindplus-runtime-resources/manifest.json",
+      "sha256": "bfe3601d7de71af508d1a902aa34957601602b9ed8c1dadf21d638f9677f063c"
+    }
+  ]
+}

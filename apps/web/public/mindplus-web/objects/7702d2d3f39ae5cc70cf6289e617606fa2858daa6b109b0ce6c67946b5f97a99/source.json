@@ -1,0 +1,37 @@
+{
+  "id": "BadgeDisplay",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "徽章板",
+    "en": "BadgeDisplay"
+  },
+  "description": {
+    "zh-cn": "好好搭搭-徽章板：支持连接其他主控时作为从屏显示。",
+    "en": "BadgeDisplay"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "compatibilityId": "haohaodada-hz-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

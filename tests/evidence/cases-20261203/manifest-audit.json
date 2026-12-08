@@ -1,0 +1,43 @@
+{
+  "result": "PASS",
+  "manifestSha256": "d0a74efb3021fd4efd72d43beb3a652e9ddc9d290a03f7e82eb4c8b98765bddf",
+  "totals": {
+    "cards": 192,
+    "variants": 298
+  },
+  "groups": {
+    "local": {
+      "cards": 86,
+      "variants": 192
+    },
+    "github": {
+      "cards": 5,
+      "variants": 5
+    },
+    "scratch": {
+      "cards": 101,
+      "variants": 101
+    }
+  },
+  "normalDefaults": 76,
+  "naturalExerciseDefaults": 10,
+  "categoryCounts": {
+    "math": 10,
+    "animation": 104,
+    "games": 94,
+    "music": 84,
+    "language": 17,
+    "science": 23
+  },
+  "scratchExplore": 31,
+  "scratchExplorePopularUnion": 100,
+  "scratchSpecified": [
+    "scratch-159330855",
+    "scratch-660581702"
+  ],
+  "uniqueScratchIds": 101,
+  "normalizedSB2": 13,
+  "maxArchiveBytes": 91678905,
+  "towerLegacySnapshotRecorded": true,
+  "scope": "read-only manifest/file/default/source/category audit; root owns full archive dry-run and MinIO publication"
+}

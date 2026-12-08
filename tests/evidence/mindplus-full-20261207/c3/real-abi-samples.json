@@ -1,0 +1,536 @@
+{
+  "rows": [
+    {
+      "path": "D:/Mind+/examples/arduinounoR3/Arduino/09.Obloq物联网.sb3",
+      "sha256": "99e1b33179863b005afb7cdc03ed002b3f5c20902fab46d18e9b4821b9dc2523",
+      "bytes": 182581,
+      "page": "page1",
+      "pageInfo": {
+        "writeCode": "/*!\n@file MAX.ino\n@brief DFRobot's Explorer MAX\n@n [Get the module here]()\n@n This example is a factory procedure, obstacle avoidance, patrol, search light, bluetooth remote control functions.\n@n [Connection and Diagram](http://wiki.dfrobot.com.cn/index.php?title=(SKU:ROB0137)_%E6%8E%A2%E7%B4%A2%E8%80%85MAX%E6%9C%BA%E5%99%A8%E4%BA%BA))_探索者MAX机器人)\n@copyright  [DFRobot](http://www.dfrobot.com), 2017\n@copyright GNU Lesser General Public License\n@author [lijun](ju.li@dfrobot.com)\n@debuggers[shichao](sc.mingyang@dfrobot.com)\n@version  V1.1\n@date  2018-08-16\n*/\n\n#include <DFRobot_MAX.h>\n#include \"GoBLE.h\"\nDFRobot_MAX myMax;\n\n#define DEFAULTSPEED 120\n\nunsigned char findLineflag; //巡线标志\nunsigned int  Distance;\nunsigned int  Mode = 1, Mode1 = 0; //小车模式\nunsigned int  Mark = 1, Mark_1 = 0; //当前状态\nunsigned long lasttime = 0, Modetime = 0, Musictime = 0, RGBtime = 0,Smiliestime = 0,Watchtime = 0;\nuint8_t  ExpressionCnt = 0x00;\nuint8_t  ExpressionColor = 0x01;\nuint8_t  Music = 1,Watch = 1;\nuint16_t findLinecnt=0;\nuint32_t a = 0, b = 1, c = 2, d = 3, e, f;\nint buttonState[6];\n\n\n///////////////////****巡线函数****////////////////////////\nvoid findLineControl(unsigned char Direction) \n{\nstatic uint8_t speedL = DEFAULTSPEED, speedR = DEFAULTSPEED; //定义左右轮的速度\nstatic uint8_t findLineFlag;\nuint8_t maxSpeed = 70, minSpeed =50; //定义左右两个轮子的最大值和最小值\nuint8_t fast = minSpeed;\n\nif (Direction) findLinecnt = 0;\nelse\n{\n findLinecnt++;\n if (findLinecnt > 100)\n {\n   findLinecnt = 101;\n   myMax.swerve(ADVANCE_L, 0, ADVANCE_R, 0);\n   return;\n }\n}\n\nswitch (Direction) //判断max方向与所巡路径的相对值，从而实行相应的方向调整\n{\n case 0x06:     //->left\n   speedR = DEFAULTSPEED + 50 ;\n   speedL = DEFAULTSPEED;\n   findLineFlag = Direction;\n   break;\n case 0x04:\n   speedR = DEFAULTSPEED + 50 ;\n   speedL = DEFAULTSPEED - 30 ;\n   findLineFlag = Direction;\n   break;\n case 0x03:     //->right\n   speedR = DEFAULTSPEED;\n   speedL = DEFAULTSPEED + 50;\n   findLineFlag = Direction;\n   break;\n case 0x01:\n   speedR = DEFAULTSPEED - 30 ;\n   speedL = DEFAULTSPEED + 50 ;\n   findLineFlag = Direction;\n   break;\n case 0x02:\n   speedR = DEFAULTSPEED;\n   speedL = DEFAULTSPEED;\n   findLineFlag = Direction;\n   break;\n case 0x00:   //no return\n   if (Mark == 1)\n   {\n     myMax.playSound(8);\n     Mark == 2;\n     Musictime = millis();\n   }\n\n   if (0x01 & findLineFlag) //调节MAX动作时运动速度，可以使运行更平稳\n   {\n     if (speedR > DEFAULTSPEED) speedR -= fast;\n     else if (speedL < maxSpeed) speedL += fast;\n     else if (speedR > minSpeed) speedR -= fast;\n   }\n   else\n   {\n     if (speedL > DEFAULTSPEED) speedL -= fast;\n     else if (speedR < maxSpeed) speedR += fast;\n     else if (speedL > minSpeed) speedL -= fast;\n   }\n\n   if (millis() - 500 > Musictime)\n   {\n     myMax.playSound(14);\n   }\n   break;\n default: break;\n}\nmyMax.swerve(ADVANCE_L, speedL, ADVANCE_R, speedR); \n}\n\n\n///////////////////****初始化****////////////////////////\nvoid setup()\n{\nmyMax.begin();\nGoble.begin();\nSerial.begin(115200); // 打开串口，设置速率为115200 bps\ndelay(500);\n\nmyMax.displayEmoticons(0x14);//显示表情符号\nmyMax.setColor(0x05); //设置颜色\nmyMax.rgbLed(-1,255, 0, 0);//所有led显示红色\nmyMax.playSound(13); //播放编号12音乐\ndelay(500);\nmyMax.rgbLed(-1,0, 255, 0);//所有led显示绿色\ndelay(500);\nmyMax.rgbLed(-1,0, 0, 255);//所有led显示蓝色\ndelay(1000);\nmyMax.rgbLed(-1,0, 0, 0);//关灯\nmyMax.playSound(13);\ndelay(1000);\nlasttime = millis();\n}\n\nvoid loop()\n{\nint a1 = 1,a2 = 1,a3 = 1,a4 = 1,a5 = 1,a6 = 1,a7 = 1;\nif (millis() - 150 > Modetime)//150ms检测一次是否按键按下改变模式\n{\n Modetime = millis();\n if (myMax.buttonValue())\n   if (myMax.buttonValue())\n     Mode += 1;\n if (Mode > 4)\n   Mode = 1;\n\n if (Mode1 != Mode) //检测到按键按下\n {\n   myMax.lineLED(0);//关巡线传感器LED灯\n   myMax.stopMotor();//停止\n   Mode1 = Mode;\n }\n\n while (myMax.buttonValue());\n}\n\n//1.避障程序模式\nif (Mode == 1)\n{\n myMax.rgbLed(a,255,0,0); myMax.rgbLed(b,255,0,0); //红色\n myMax.rgbLed(c,0, 0, 0); myMax.rgbLed(d,0, 0, 0);\n if (millis() - 150 > RGBtime)//150ms循环一次，灯光逆时针旋转\n {\n   a = a == 3 ? 0 : a + 1;\n   b = b == 3 ? 0 : b + 1;\n   c = c == 3 ? 0 : c + 1;\n   d = d == 3 ? 0 : d + 1;\n   RGBtime = millis();\n }\n\n if(millis() - 1000 > Watchtime)\n {\n   Watch = Watch == 4 ? 1 : Watch + 1;\n   Watchtime = millis();\n }\n\n Distance = myMax.distanceValue();//读取超声波的值 值赋给Distance\n if (Distance <= 105 && Distance > 95 && a1 == 1)\n {\n   myMax.playSound(0);//播放编号1音乐\n   a1=0; a2=1; a3=1; a4=1; a5=1; a6==1; a7==1;\n }\n\n else if (Distance <= 95 && Distance > 85 && a2 == 1)\n {\n  myMax.playSound(2);//播放编号2音乐\n  a1=1; a2=0; a3=1; a4=1; a5=1; a6==1; a7==1;\n }\n\n else if (Distance <= 85 && Distance > 75 && a3 == 1)\n {\n   myMax.playSound(2);//播放编号3音乐\n   a1=1; a2=1; a3=0; a4=1; a5=1; a6==1; a7==1;\n }\n\n else if (Distance <= 75 && Distance > 65 && a4 == 1)\n {\n   myMax.playSound(3);//播放编号4音乐\n   a1=1; a2=1; a3=1; a4=0; a5=1; a6==1; a7==1;\n }\n\n else if (Distance <= 65 && Distance > 55 && a5 == 1)\n {\n   myMax.playSound(4);//播放编号5音乐\n   a1=1; a2=1; a3=1; a4=1; a5=0; a6==1; a7==1;\n }\n\n else if (Distance <= 55 && Distance > 45 && a6 == 1)\n {\n   myMax.playSound(5);//播放编号6音乐\n   a1=1; a2=1; a3=1; a4=1; a5=1; a6==0; a7==1;\n }\n\n else if (Distance <= 45 && Distance > 35 && a7 == 1)\n {\n   myMax.playSound(6);//播放编号7音乐\n   a1=1; a2=1; a3=1; a4=1; a5=1; a6==1; a7==0;\n }\n\n else if (Distance <= 35 && Distance > 15)\n {\n   myMax.playSound(10);\n   if(Watch == 1)      { myMax.swerve(ADVANCE_L, 140, RETREAT_R, 140); delay(300); }\n   else if(Watch == 2) { myMax.swerve(RETREAT_L, 140, ADVANCE_R, 140); delay(300); }\n   else if(Watch == 3) { myMax.swerve(RETREAT_L, 60,  RETREAT_R, 140); delay(600); }\n   else if(Watch == 4) { myMax.swerve(RETREAT_L, 140, RETREAT_R, 60 ); delay(600); }\n }\n\n else if(Distance <= 15)\n {\n   myMax.swerve(ADVANCE_L, 100, RETREAT_R, 100); delay(1200);\n }\n\n else\n {\n     for(int j = 50;j < 120;j++) myMax.swerve(ADVANCE_L, j, ADVANCE_R, j);\n }\n\n if (millis() - 1000 > Smiliestime)//1s改变一次表情和色彩\n {\n   myMax.displayEmoticons(ExpressionCnt);\n   myMax.setColor(ExpressionColor);\n\n   ExpressionCnt = ExpressionCnt == 0x16 ? 0x00 : ExpressionCnt + 1;\n   ExpressionColor = ExpressionColor == 0x07 ? 0x01 : ExpressionColor + 1;\n\n   Smiliestime = millis();\n }\n}\n\n//2.巡线程序模式\nelse if (Mode == 2)\n{\n myMax.rgbLed(a,0,255,0); myMax.rgbLed(b,0,255,0); //绿色\n myMax.rgbLed(c,0, 0, 0); myMax.rgbLed(d,0, 0, 0);\n if (millis() - 150 > RGBtime)//150ms循环一次，灯光逆时针旋转\n {\n   a = a == 3 ? 0 : a + 1;\n   b = b == 3 ? 0 : b + 1;\n   c = c == 3 ? 0 : c + 1;\n   d = d == 3 ? 0 : d + 1;\n   RGBtime = millis();\n }\n myMax.lineLED(1); //开巡线传感器LED灯\n\n if (millis() - 1000 > Smiliestime)//循环表情和表情显示彩色\n {\n   myMax.displayEmoticons(ExpressionCnt);\n   myMax.setColor(ExpressionColor);\n\n   ExpressionCnt = ExpressionCnt == 0x16 ? 0x00 : ExpressionCnt + 1;\n   ExpressionColor = ExpressionColor == 0x07 ? 0x01 : ExpressionColor + 1;\n\n   Smiliestime = millis();\n }\n\n int16_t data = myMax.patrolValue();\n if (data != -1)//读取巡线传感器的值\n {\n   if (findLineflag == data)\n   {\n     findLineControl(findLineflag);\n     if (millis() - 500 > Musictime)//循环播放1号到8号音乐，500ms改变一次\n     {\n       myMax.playSound(Music-1);\n       Music = Music == 8 ? 1 : Music + 1;\n       Musictime = millis();\n       Mark = 1;\n     }\n   }\n   findLineflag = data;//将巡线值赋给findLineflag\n }\n}\n\n//3.追光程序模式\nelse if (Mode == 3)\n{\n myMax.rgbLed(a,30,144,255); myMax.rgbLed(b,30,144,255); //道奇蓝色\n myMax.rgbLed(c,0, 0,  0  ); myMax.rgbLed(d,0, 0,  0  );\n if (millis() - 150 > RGBtime)//150ms循环一次，灯光逆时针旋转\n {\n   a = a == 3 ? 0 : a + 1;\n   b = b == 3 ? 0 : b + 1;\n   c = c == 3 ? 0 : c + 1;\n   d = d == 3 ? 0 : d + 1;\n   RGBtime = millis();\n }\n\n int rightLed = myMax.lightValue(0);//右光敏传感器数据\n int leftLed =  myMax.lightValue(1);//左光敏传感器数据\n if (rightLed - leftLed > 130)//光线在右，向右移动\n {\n   myMax.swerve(ADVANCE_L, 150, ADVANCE_R, 50);\n   myMax.displayEmoticons(0x01);\n   myMax.setColor(0x02);;\n   myMax.playSound(12);\n }\n\n else if (leftLed - rightLed > 130)//光线在左，向左移动\n {\n   myMax.swerve(ADVANCE_L, 50, ADVANCE_R, 150);\n   myMax.displayEmoticons(0x02);\n   myMax.setColor(0x02);\n   myMax.playSound(12);\n }\n\n else if (abs(rightLed - leftLed) <= 130)//光线在前方，向前移动\n {\n   myMax.swerve(ADVANCE_L, 100, ADVANCE_R, 100);\n   myMax.displayEmoticons(0x14);\n   myMax.setColor(0x05);\n }\n\n else//未找到光线\n {\n   myMax.swerve(ADVANCE_L, 0, ADVANCE_R, 0);\n   myMax.displayEmoticons(0x00);\n   myMax.setColor(0x01);\n }\n}\n\n//4.蓝牙程序模式\nelse if (Mode == 4)\n{\n if (Goble.available())//读取蓝牙数据\n {\n   buttonState[SWITCH_UP]     = !Goble.readSwitchUp();\n   buttonState[SWITCH_DOWN]   = !Goble.readSwitchDown();\n   buttonState[SWITCH_LEFT]   = !Goble.readSwitchLeft();\n   buttonState[SWITCH_RIGHT]  = !Goble.readSwitchRight();\n   buttonState[SWITCH_SELECT] = !Goble.readSwitchSelect();\n   buttonState[SWITCH_START]  = !Goble.readSwitchStart();\n\n   for(int j = 1; j < 7; j++)\n     if (buttonState[j] == PRESSED) { Mark_1 = j; break; }//向前\n }\n\n switch (Mark_1)\n {\n   case 1:\n   {\n      myMax.rgbLed(a,255,245,245); myMax.rgbLed(b,0,  255,0  ); //RGB模式为正面两白灯，尾部两绿灯\n      myMax.rgbLed(c,0,  255,0  ); myMax.rgbLed(d,250,245,245);\n      for(int j = 60;j < 150;j++)  myMax.swerve(ADVANCE_L, j, ADVANCE_R, j);\n      a=2;b=3;c=0;d=1; //RGB灯分配的位置\n   } break; //前进\n   case 2:\n   {\n     myMax.rgbLed(a,255,128, 0 ); myMax.rgbLed(b,0,  255,255); //RGB模式为右前方为橙色灯，其余为兰色\n     myMax.rgbLed(c, 0, 255,255); myMax.rgbLed(d,0,  255,255);\n     for(int j = 100;j < 150;j++) myMax.swerve(ADVANCE_L, j, ADVANCE_R, 40);\n     a=1;b=2;c=0;d=3;\n   } break; //右转\n   case 3:\n   {\n     myMax.rgbLed(a,250,245,245); myMax.rgbLed(b,255, 0,  0 ); //RGB模式为正面两白灯，尾部两红灯灯\n     myMax.rgbLed(c,255, 0,  0 ); myMax.rgbLed(d,250,245,245);\n     myMax.rgbLed(e,30, 144,255); myMax.rgbLed(f,30, 144,255);\n     a=1;b=0;c=3;d=2;\n     if (millis() - 200 > RGBtime)//150ms循环一次，灯光逆时针旋转\n     {\n       b = b == 3 ? 0 : b + 3;\n       c = c == 3 ? 0 : c + 3;\n       e = e == 3 ? 0 : e + 3;\n       f = f == 3 ? 0 : f + 3;\n       RGBtime = millis();\n     }\n     for(int j = 90;j < 130; j++) myMax.swerve(RETREAT_L, j, RETREAT_R, j);//后退\n   } break;\n   case 4:\n   {\n     myMax.rgbLed(a,255,128, 0 ); myMax.rgbLed(b,0,255,255); //RGB模式为左前方为橙色灯，其余为兰色\n     myMax.rgbLed(c, 0, 255,255); myMax.rgbLed(d,0,255,255);\n     for(int j = 100;j < 150;j++) myMax.swerve(ADVANCE_L, 40, ADVANCE_R, j);\n     a=2;b=0;c=1;d=3;\n   } break; //左转\n   case 5:\n   {\n     myMax.swerve(ADVANCE_L, 0, ADVANCE_R, 0); //停止\n     myMax.rgbLed(a,255, 0, 0 ); myMax.rgbLed(b, 0, 255, 0 );\n     myMax.rgbLed(c, 0,  0,255); myMax.rgbLed(d,250,245,245);\n     if (millis() - 300 > RGBtime)//150ms循环一次，灯光逆时针旋转\n     {\n       a = a == 3 ? 0 : a + 1;\n       b = b == 3 ? 0 : b + 1;\n       c = c == 3 ? 0 : c + 1;\n       d = d == 3 ? 0 : d + 1;\n       RGBtime = millis();\n     }\n   } break;\n   case 6:\n   {\n     myMax.rgbLed(a,200,73, 0 ); myMax.rgbLed(b,30,144,255);\n     myMax.rgbLed(c,153,51,250); myMax.rgbLed(d,51,161,201);\n     if (millis() - 200> RGBtime)//150ms循环一次，灯光逆时针旋转\n     {\n       a = a == 0 ? 3 : a - 1;\n       b = b == 0 ? 3 : b - 1;\n       c = c == 0 ? 3 : c - 1;\n       d = d == 0 ? 3 : d - 1;\n       RGBtime = millis();\n     }\n     myMax.swerve(ADVANCE_L, 100, RETREAT_R, 100);\n   } break;//原地旋转\n   default:\n   {\n     myMax.rgbLed(a,200,73, 0 ); myMax.rgbLed(b,30,144,255);\n     myMax.rgbLed(c,153,51,250); myMax.rgbLed(d,0, 201,201);\n     a=0;b=1;c=2;d=3;\n   } break;\n }\n}\n}",
+        "page": 1,
+        "codeLanguage": "cpp"
+      },
+      "extensions": [
+        "arduinounor3",
+        "obloq"
+      ],
+      "targets": [
+        {
+          "index": 0,
+          "name": "Stage",
+          "isStage": true,
+          "variables": {
+            "PRMdSO-fv|~o+l^XGHUF": [
+              "G",
+              "0"
+            ],
+            "(krh7P-Gps_a]h)`Rv*]": [
+              "B",
+              0
+            ],
+            "Ch.l_MH_}%c5Yl6GLhe+": [
+              "R",
+              0
+            ],
+            "XpU`.sg|OOF@.oh-tuq{": [
+              "digitalValue",
+              0
+            ],
+            ",BBxu72Y6nu$LFroJ*+P": [
+              "message",
+              ""
+            ],
+            "-k,U;-F*Z:CZba=j6c)k": [
+              "MSG",
+              ""
+            ]
+          },
+          "mcvariables": {},
+          "lists": {},
+          "blocks": {}
+        },
+        {
+          "index": 1,
+          "name": "Sprite1",
+          "isStage": false,
+          "variables": {
+            "XpU`.sg|OOF@.oh-tuq{": [
+              "digitalValue",
+              0
+            ]
+          },
+          "mcvariables": {},
+          "lists": {},
+          "blocks": {
+            ".]Z#gLaa,lS^^Tokq{u+": {
+              "opcode": "data_setStringto",
+              "next": "1?n@,A!y:J7[Hi6ovTr%",
+              "parent": "6tSS:_#cSFKnW?:`h)4d",
+              "inputs": {
+                "VALUE": [
+                  3,
+                  "+%yZxB%#eelk_4c9.jo`",
+                  [
+                    10,
+                    "hello"
+                  ]
+                ]
+              },
+              "fields": {
+                "STRING": [
+                  "MSG",
+                  "-k,U;-F*Z:CZba=j6c)k"
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "t8-Dtq(2CJ!FQR4g^6Du": {
+              "opcode": "data_string",
+              "next": null,
+              "parent": "i?,Sr1uu-y8~I}X1|F*a",
+              "inputs": {},
+              "fields": {
+                "STRING": [
+                  "MSG",
+                  "-k,U;-F*Z:CZba=j6c)k"
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            ";(zU0Wh(~]}D!L41g)UA": {
+              "opcode": "data_string",
+              "next": null,
+              "parent": "Fxqx3%NA(n`ok;Fd/bD1",
+              "inputs": {},
+              "fields": {
+                "STRING": [
+                  "MSG",
+                  "-k,U;-F*Z:CZba=j6c)k"
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "path": "D:/Mind+/examples/esp32s3bit/Arduino/5 呼吸灯 - Breathing light.mp",
+      "sha256": "fb2916ffc0bdd02a1c5c8eb506b100fd2928cb5aa6d9300171d83c62603f3157",
+      "bytes": 172672,
+      "page": "page1",
+      "pageInfo": {
+        "page": 1,
+        "codeLanguage": "cpp",
+        "writeCode": ""
+      },
+      "extensions": [
+        "esp32s3bit"
+      ],
+      "targets": [
+        {
+          "index": 0,
+          "name": "Stage",
+          "isStage": true,
+          "variables": {
+            "`jEk@4|i[#Fk?(8x)AV.-my float variable": [
+              "my float variable",
+              0
+            ],
+            "lmIW{N-*vc^z[1n.vH=Y": [
+              "Red",
+              0
+            ],
+            "XwSX5#FpT:z0N0ZM.fx!": [
+              "green",
+              0
+            ],
+            "+tv6*fXuz)SHQFqk#wvT": [
+              "blue",
+              0
+            ]
+          },
+          "strings": {
+            "an#s.![f|QV7gYn=SK+=.-my string variable": [
+              "my string variable",
+              ""
+            ]
+          },
+          "mcvariables": {
+            "#Qc{he[SU_TG4m~~Ct0.-my variable": [
+              "my variable",
+              ""
+            ]
+          },
+          "lists": {},
+          "blocks": {}
+        },
+        {
+          "index": 1,
+          "name": "Mind+",
+          "isStage": false,
+          "variables": {},
+          "strings": {},
+          "mcvariables": {},
+          "lists": {},
+          "blocks": {
+            "WvMI:v06+i|8n6=!a/px": {
+              "opcode": "procedures_definition",
+              "next": "04_6}[m0eD^Be,KM].3u",
+              "parent": null,
+              "position": {
+                "x": 139,
+                "y": 679
+              },
+              "inputs": {
+                "custom_block": [
+                  1,
+                  "YiQ)q?V=AB(.wBN@Y1%n"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 139,
+              "y": 679,
+              "comment": "=|O1ccW|gxw,@^q7SrkU"
+            },
+            "YiQ)q?V=AB(.wBN@Y1%n": {
+              "opcode": "procedures_prototype",
+              "next": null,
+              "parent": "WvMI:v06+i|8n6=!a/px",
+              "inputs": {},
+              "fields": {},
+              "shadow": true,
+              "topLevel": false,
+              "mutation": {
+                "tagName": "mutation",
+                "children": [],
+                "proccode": "Brighten_R",
+                "argumentids": "[]",
+                "argumentnames": "[]",
+                "argumentdefaults": "[]",
+                "warp": "false"
+              }
+            },
+            "}/-23lc=An$ctVh=?~Ko": {
+              "opcode": "procedures_definition",
+              "next": "lSnNJJwH}a!56TdYO[v{",
+              "parent": null,
+              "position": {
+                "x": 1324,
+                "y": 731
+              },
+              "inputs": {
+                "custom_block": [
+                  1,
+                  "{XiDl@a5KrUQ|Zmm0Ob|"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 1325,
+              "y": 731,
+              "comment": ";^K3w-ldh3}EHlf#voJ^"
+            },
+            "{XiDl@a5KrUQ|Zmm0Ob|": {
+              "opcode": "procedures_prototype",
+              "next": null,
+              "parent": "}/-23lc=An$ctVh=?~Ko",
+              "inputs": {},
+              "fields": {},
+              "shadow": true,
+              "topLevel": false,
+              "mutation": {
+                "tagName": "mutation",
+                "children": [],
+                "proccode": "Dimmed_R",
+                "argumentids": "[]",
+                "argumentnames": "[]",
+                "argumentdefaults": "[]",
+                "warp": "false"
+              }
+            },
+            "^6T|6YT=q|1in?]flUB4": {
+              "opcode": "procedures_definition",
+              "next": ";$Y?/oBxLzUb0[p_aPrW",
+              "parent": null,
+              "position": {
+                "x": 135,
+                "y": 1011
+              },
+              "inputs": {
+                "custom_block": [
+                  1,
+                  "J5rnA|+,6V{W+yBz{u%i"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 136,
+              "y": 1010
+            },
+            "J5rnA|+,6V{W+yBz{u%i": {
+              "opcode": "procedures_prototype",
+              "next": null,
+              "parent": "^6T|6YT=q|1in?]flUB4",
+              "inputs": {},
+              "fields": {},
+              "shadow": true,
+              "topLevel": false,
+              "mutation": {
+                "tagName": "mutation",
+                "children": [],
+                "proccode": "Brighten_G",
+                "argumentids": "[]",
+                "argumentnames": "[]",
+                "argumentdefaults": "[]",
+                "warp": "false"
+              }
+            },
+            "ilGswNS27?^n{G7ofFGW": {
+              "opcode": "procedures_definition",
+              "next": ":A7;;)}Szq6lT/unnOp7",
+              "parent": null,
+              "position": {
+                "x": 120,
+                "y": 1364
+              },
+              "inputs": {
+                "custom_block": [
+                  1,
+                  "O+OR`6_lZ._4!x/C-ViY"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 119,
+              "y": 1364
+            },
+            "O+OR`6_lZ._4!x/C-ViY": {
+              "opcode": "procedures_prototype",
+              "next": null,
+              "parent": "ilGswNS27?^n{G7ofFGW",
+              "inputs": {},
+              "fields": {},
+              "shadow": true,
+              "topLevel": false,
+              "mutation": {
+                "tagName": "mutation",
+                "children": [],
+                "proccode": "Brighten_B",
+                "argumentids": "[]",
+                "argumentnames": "[]",
+                "argumentdefaults": "[]",
+                "warp": "false"
+              }
+            },
+            "X@yCOItDCZ|E*f@@cPWw": {
+              "opcode": "procedures_definition",
+              "next": "oXJH35;lIz_u$+-TZ4zK",
+              "parent": null,
+              "position": {
+                "x": 1333,
+                "y": 1035
+              },
+              "inputs": {
+                "custom_block": [
+                  1,
+                  "Qx@$^gpbIg$w#,6xn%p%"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 1332,
+              "y": 1035
+            },
+            "Qx@$^gpbIg$w#,6xn%p%": {
+              "opcode": "procedures_prototype",
+              "next": null,
+              "parent": "X@yCOItDCZ|E*f@@cPWw",
+              "inputs": {},
+              "fields": {},
+              "shadow": true,
+              "topLevel": false,
+              "mutation": {
+                "tagName": "mutation",
+                "children": [],
+                "proccode": "Dimmed_G",
+                "argumentids": "[]",
+                "argumentnames": "[]",
+                "argumentdefaults": "[]",
+                "warp": "false"
+              }
+            },
+            "^JhAVW#Zn8I:kUihh,7P": {
+              "opcode": "procedures_definition",
+              "next": "Jr|owuUX3IKo6c~Ao%c+",
+              "parent": null,
+              "position": {
+                "x": 1333,
+                "y": 1382
+              },
+              "inputs": {
+                "custom_block": [
+                  1,
+                  "E$V7sK`;|L=:gptY($4X"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 1333,
+              "y": 1382
+            },
+            "E$V7sK`;|L=:gptY($4X": {
+              "opcode": "procedures_prototype",
+              "next": null,
+              "parent": "^JhAVW#Zn8I:kUihh,7P",
+              "inputs": {},
+              "fields": {},
+              "shadow": true,
+              "topLevel": false,
+              "mutation": {
+                "tagName": "mutation",
+                "children": [],
+                "proccode": "Dimmed_B",
+                "argumentids": "[]",
+                "argumentnames": "[]",
+                "argumentdefaults": "[]",
+                "warp": "false"
+              }
+            },
+            "6GKgw=znL:izZUG5AZ@L": {
+              "opcode": "procedures_call",
+              "next": "{2nQ8/CSX!5n9`Xv*xX.",
+              "parent": "#L5!;;[YR/GQHgstJ9mF",
+              "position": {
+                "x": 198,
+                "y": 318
+              },
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": false,
+              "mutation": {
+                "tagName": "mutation",
+                "children": [],
+                "proccode": "Brighten_B",
+                "argumentids": "[]",
+                "warp": "false"
+              }
+            },
+            "{2nQ8/CSX!5n9`Xv*xX.": {
+              "opcode": "procedures_call",
+              "next": null,
+              "parent": "6GKgw=znL:izZUG5AZ@L",
+              "position": {
+                "x": 173,
+                "y": 427
+              },
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": false,
+              "mutation": {
+                "tagName": "mutation",
+                "children": [],
+                "proccode": "Dimmed_B",
+                "argumentids": "[]",
+                "warp": "false"
+              }
+            },
+            "0O$/@|4GF7~JVf84]ccV": {
+              "opcode": "procedures_call",
+              "next": "G?x!i*OPB9)f_.9YA8^5",
+              "parent": "CH[oO)ZwNwREtnio6z!T",
+              "position": {
+                "x": 164,
+                "y": 354
+              },
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": false,
+              "mutation": {
+                "tagName": "mutation",
+                "children": [],
+                "proccode": "Brighten_R",
+                "argumentids": "[]",
+                "warp": "false"
+              }
+            },
+            "G?x!i*OPB9)f_.9YA8^5": {
+              "opcode": "procedures_call",
+              "next": "x-*|X2e+{U5)s:D~F_Xr",
+              "parent": "0O$/@|4GF7~JVf84]ccV",
+              "position": {
+                "x": 186,
+                "y": 45
+              },
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": false,
+              "mutation": {
+                "tagName": "mutation",
+                "children": [],
+                "proccode": "Dimmed_R",
+                "argumentids": "[]",
+                "warp": "false"
+              }
+            },
+            "x-*|X2e+{U5)s:D~F_Xr": {
+              "opcode": "procedures_call",
+              "next": "#L5!;;[YR/GQHgstJ9mF",
+              "parent": "G?x!i*OPB9)f_.9YA8^5",
+              "position": {
+                "x": 192,
+                "y": 143
+              },
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": false,
+              "mutation": {
+                "tagName": "mutation",
+                "children": [],
+                "proccode": "Brighten_G",
+                "argumentids": "[]",
+                "warp": "false"
+              }
+            },
+            "#L5!;;[YR/GQHgstJ9mF": {
+              "opcode": "procedures_call",
+              "next": "6GKgw=znL:izZUG5AZ@L",
+              "parent": "x-*|X2e+{U5)s:D~F_Xr",
+              "position": {
+                "x": 171,
+                "y": 233
+              },
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": false,
+              "mutation": {
+                "tagName": "mutation",
+                "children": [],
+                "proccode": "Dimmed_G",
+                "argumentids": "[]",
+                "warp": "false"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "boundary": "Original page1 static JSON only; whole Obloq/S3 projects outside current C3 source board/module scope; no conversion/execution. No original C++ list example established."
+}

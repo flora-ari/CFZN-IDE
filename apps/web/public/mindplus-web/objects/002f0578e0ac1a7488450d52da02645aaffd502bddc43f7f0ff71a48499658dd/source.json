@@ -1,0 +1,36 @@
+{
+  "id": "json",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "json解析",
+    "en": "json"
+  },
+  "description": {
+    "zh-cn": "json是一种轻量级的数据交换格式",
+    "en": "json"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "libraryConfig": [
+    "DFRobot_Mindplus_ArduinoJson@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "compatibilityId": "yuntian-json-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

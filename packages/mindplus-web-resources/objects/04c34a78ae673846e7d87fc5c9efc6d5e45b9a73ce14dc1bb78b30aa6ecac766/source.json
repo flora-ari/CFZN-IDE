@@ -1,0 +1,36 @@
+{
+    "id": "BOS0004",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "环境光传感器",
+        "en": "Light Sensor"
+    },
+    "description": {
+        "zh-cn": "检测环境光强度",
+        "en": "Detection of ambient light intensity"
+    },
+    "cover": "images/BOS0004.jpg",
+    "author": "DFRobot",
+    "feature": [
+        "sensor"
+    ],
+    "supportDevices": {
+        "dev-DFRobot-calliopeMini": "^0.0.1",
+        "dev-DFRobot-calliopeMini3": "^0.0.1"
+    },
+    "isSupportStage": false,
+    "compatibilityId": "bos0004",
+    "sku": "BOS0004",
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64",
+        "macos-arm64"
+    ],
+    "isDevice": false,
+    "main": "main.js",
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

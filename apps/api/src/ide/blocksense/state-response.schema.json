@@ -1,0 +1,22 @@
+{
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": "2"
+    },
+    "state": {
+      "enum": [
+        "soft_deleted",
+        "stale",
+        "ignored"
+      ]
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "state"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flora-ari.github.io/CFZN-BlockSense/contracts/state-response.schema.json"
+}

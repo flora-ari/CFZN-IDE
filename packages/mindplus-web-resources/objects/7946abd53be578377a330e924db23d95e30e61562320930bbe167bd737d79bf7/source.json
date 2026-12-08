@@ -1,0 +1,30 @@
+{
+	"id": "safeList",
+	"version": "4.0.0",
+	"name": {
+		"zh-cn": "FACEFUTURE 数组库",
+		"en": "FACEFUTURE Safe List Library"
+	},
+	"description": {
+		"zh-cn": "为FACEFUTURE机器人项目设计的数组库，与电机控制库完全兼容，避免内存冲突，支持字最多5个INT数组的相关操作",
+		"en": "Interrupt-safe list library designed for FACEFUTURE robot projects, fully compatible with motor control library, avoiding memory conflicts, supports multiple data types including string, integer, float, boolean"
+	},
+	"cover": "cover.png",
+	"author": "DFRobot",
+	"compatibilityId": "facefuture-tsc-safelist-thirdex",
+	"feature": [
+		"function"
+	],
+	"isDevice": false,
+	"sku": "",
+	"main": "main.js",
+	"libraryConfig": [],
+	"supportDevices": {
+		"dev-DFRobot-arduinoUno": "^0.0.1",
+		"dev-DFRobot-arduinoNano": "^0.0.1"
+	},
+	"mode": "upload",
+	"meta": {
+		"extVersion": "0.1"
+	}
+}

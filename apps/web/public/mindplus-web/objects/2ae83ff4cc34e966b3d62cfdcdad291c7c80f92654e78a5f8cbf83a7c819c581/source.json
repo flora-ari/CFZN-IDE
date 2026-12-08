@@ -1,0 +1,55 @@
+{
+  "id": "SEN0250",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "BMI160 6轴惯性运动传感器",
+    "en": "BMI160 6 axis inertial motion sensor"
+  },
+  "description": {
+    "zh-cn": "16位3轴加速度+超低功耗3轴陀螺仪",
+    "en": "16-bit 3-axis acceleration + ultra-low power consumption 3-axis gyroscope"
+  },
+  "cover": "_images/SEN0250.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-handpyESP32S3": "^0.0.1",
+    "dev-DFRobot-Esp32": "^0.0.1",
+    "dev-DFRobot-Esp32C3": "^0.0.1",
+    "dev-DFRobot-Esp32S3": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_BMI160@1.0.0"
+  ],
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "compatibilityId": "sen0250",
+  "isDevice": false,
+  "sku": "SEN0250",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "result": "PASS",
+  "guiScopes": [
+    3029,
+    3397
+  ],
+  "generatorIds": [
+    1120,
+    586,
+    3415
+  ],
+  "registryCounts": [
+    167,
+    75,
+    89
+  ],
+  "desktopClasses": 89,
+  "methodSlots": 799,
+  "checkedSpans": 2486,
+  "commonJsExports": 4,
+  "groups": {
+    "module-or-constructor-review": 23,
+    "unresolved-free-binding": 1,
+    "pure-body-extraction-candidate": 64,
+    "no-method-class": 1
+  },
+  "boundary": "Static source only, no factories/Python execution; 1120 candidate is MicroPython only"
+}

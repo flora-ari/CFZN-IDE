@@ -1,0 +1,40 @@
+{
+  "id": "alcohol",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "Gravity: 酒精传感器",
+    "en": "Gravity: alcohol sensor"
+  },
+  "description": {
+    "zh-cn": "SEN0376: 出厂标定，无需校准，接线方便，0-5ppm",
+    "en": "SEN0376: Factory calibration, no calibration required,0-5ppm."
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_Alcohol@1.0.0"
+  ],
+  "compatibilityId": "nick-dfrobot_alcohol-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

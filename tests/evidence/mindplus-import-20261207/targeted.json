@@ -1,0 +1,28 @@
+{
+  "result": "PASS",
+  "tests": 9,
+  "freeze": {
+    "date": "2026-12-07",
+    "productFiles": [
+      {
+        "path": "apps/web/src/App.tsx",
+        "sha256": "300685226b1dca24e666de6b932d6c88a7c16c0d4c0da0c8f4c6208b5147bf2a"
+      },
+      {
+        "path": "apps/web/src/openblock.ts",
+        "sha256": "15bd18001bd901bf96408728ff8b34886827bbc4892177554dbfc5d1c870a837"
+      },
+      {
+        "path": "apps/web/src/project-import.ts",
+        "sha256": "b01e019394105f0d1e8a0fe2fd61c581411e39c84830ce70a4f716a35c4b478e"
+      },
+      {
+        "path": "apps/web/src/mindplus-project.ts",
+        "sha256": "5810d9d09ece5411f3a0e2ef3153686dbd8806dafd5d21ac63ff60af2657f420"
+      }
+    ],
+    "baselineRelease": "20261205T111316Z-653a6b31",
+    "catalog": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+  },
+  "scope": "Existing project-import.test.ts run independently; actual App function extraction with controlled bridge, real original samples plus explicitly synthetic descriptor fixtures. No original GUI or real generator claimed."
+}

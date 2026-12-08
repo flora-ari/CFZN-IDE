@@ -1,0 +1,37 @@
+{
+  "id": "Esp32S3",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "ESP32-S3",
+    "en": "ESP32-S3"
+  },
+  "description": {
+    "zh-cn": "基于ESP32-S3通用芯片的开发板",
+    "en": "Development board based on ESP32-S3 general-purpose chip"
+  },
+  "author": "DFRobot",
+  "cover": "./_images/esp32s3.png",
+  "main": "main.js",
+  "supportPlatforms": [
+    "win",
+    "web",
+    "macos-x64",
+    "macos-arm64",
+    "linux-x64",
+    "linux-arm64"
+  ],
+  "boardConfig": {
+    "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json",
+    "board": "esp32:esp32s3:esp32s3",
+    "fqbn": "esp32:esp32s3:esp32s3:UploadSpeed=921600,USBMode=hwcdc,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,CPUFreq=240,FlashMode=qio,FlashSize=8M,PartitionScheme=huge_app,DebugLevel=none,PSRAM=opi,LoopCore=1,EventsCore=1,EraseFlash=none,JTAGAdapter=default,ZigbeeMode=default",
+    "version": "3.3.7-df",
+    "showMenu": true
+  },
+  "libraryConfig": [],
+  "isDevice": true,
+  "sku": "",
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

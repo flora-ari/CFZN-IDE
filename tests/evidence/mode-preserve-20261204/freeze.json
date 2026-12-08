@@ -1,0 +1,17 @@
+{
+  "result": "PASS",
+  "files": {
+    "apps/web/scripts/openblock-hooks.mjs": "5ef444feec3c52be46d0d8033b4945c6ce96109bb42f1ea1fb3bd69b9981daf1",
+    "apps/web/src/extensions/adapter.ts": "783d00e789cd13e01e2ffc50711a51aadf7f90cc1810918b963359e73cf2535d",
+    "apps/web/src/openblock.ts": "21a991f8bd59fe037487ab27d5eb183f895364885dc791e35894314cfebce75c",
+    "apps/web/src/upload-progress.ts": "afcd16b2be3dfc35f7217d6d1ebce1f2fa9d7677e798d0697714504a9932a1cc",
+    "apps/web/src/mode-controller.ts": "926275087858a823aeaf5b63f5ff33d9c389b01e0c52849ab918b156d1ab34d8",
+    "apps/web/src/mode-ui.ts": "24bbc496188fa5ce9ff0293a3c2f32d29bd300182a6244aa92180c2fd739da95",
+    "apps/web/src/native-hardware.ts": "db14d039f35929dee2306b8ad196e6b477081e3dca3f5c0b4f9685ecb4ced11d",
+    "apps/web/src/hardware-controller.ts": "14627d47d7d6b5c327d80d6119ab2c9ba4874ed704969cfab5acf374efcf254c"
+  },
+  "vm": 178,
+  "blockly": 15,
+  "scope": "read-only frozen source hashes, in-memory hook application",
+  "increment": "mode-ui programming settings entry only; other seven product files unchanged"
+}

@@ -1,0 +1,44 @@
+{
+    "id": "dfr0063",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "LCD1602模块（I2C接口）",
+        "en": "LCD1602 Display"
+    },
+    "description": {
+        "zh-cn": "液晶显示器，可显示2行，每行16个字符",
+        "en": "LCD module which can show 2 lines and 16 characters in each line"
+    },
+    "cover": "images/lcd1602.png",
+    "author": "DFRobot",
+    "feature": [
+        "display"
+    ],
+    "supportDevices": {
+        "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+        "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+        "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+        "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+        "dev-DFRobot-microbitV2": "^0.0.1",
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+        "dev-DFRobot-arduinoNano": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32E": "^0.0.1"
+    },
+    "isSupportStage": false,
+    "compatibilityId": "LCD1602",
+    "sku": "DFR0063",
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64",
+        "macos-arm64"
+    ],
+    "isDevice": false,
+    "main": "main.js",
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

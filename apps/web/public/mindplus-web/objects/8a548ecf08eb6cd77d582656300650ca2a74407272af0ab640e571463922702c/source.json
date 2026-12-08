@@ -1,0 +1,42 @@
+{
+  "id": "handpyEsp32",
+  "version": "0.0.7",
+  "name": {
+    "zh-cn": "掌控板",
+    "en": "handpy"
+  },
+  "description": {
+    "zh-cn": "基于ESP32的主控板",
+    "en": "Main control board based on ESP32"
+  },
+  "author": "DFRobot",
+  "cover": "./_images/esp32.png",
+  "main": "main.js",
+  "boardConfig": {
+    "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json",
+    "board": "mindplus:esp32:mpython",
+    "fqbn": "mindplus:esp32:mpython:FlashMode=dio,FlashFreq=80,UploadSpeed=1500000,DebugLevel=none",
+    "showMenu": true,
+    "version": "0.0.4"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_MPython@1.0.1",
+    "DFRobot_Mindplus_DFString@1.0.0",
+    "DFRobot_Mindplus_SimpleList@1.0.0"
+  ],
+  "supportPlatforms": [
+    "win",
+    "web",
+    "macos-x64",
+    "macos-arm64",
+    "linux-x64",
+    "linux-arm64"
+  ],
+  "isDevice": true,
+  "compatibilityId": "esp32",
+  "sku": "DFR0608",
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

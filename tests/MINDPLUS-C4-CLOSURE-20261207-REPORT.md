@@ -1,0 +1,15 @@
+# C4实际注册class独立静态审计（2026-12-07）
+
+结论：已声明的静态来源盘点范围PASS；不等于模块可执行提取、传递闭包、ABI/板型/编译或运行通过。
+
+JSON SHA441e8577c08e37c8a8f2443afcdd083c5301e3a076b55ea90d83b7b2bc728e12、MD70eebef019af029db227512fcc9079dd77dea2a7e1cfb3987535bfa751ec2ff3、audit脚本3179e960ebae7bcd89e4ca6bf9a82328e4a64abc71979965f917261b2d02b15f精确匹配。未执行原factory/脚本或重hash总ASAR。
+
+独立核167注册键全集对应实际默认export/class，AST精确_createClass callee与static/instance descriptor槽位1463逐位置对应；4389个descriptor/function/body范围从原ASAR源码回读SHA全部匹配，方法1421instance+42static。首轮自制AST探针对IIFE callee宽匹配误计createClass调用，修正精确callee后通过，产品无变化。
+
+class分区130纯体候选/31模块或构造绑定待审/4自由绑定未闭合/1无输出instance/1无方法，与原报告一致。方法1235显式上下文纯体/217模块绑定/1生成期非确定性/10未闭合自由引用，不能直接当功能数。
+
+四heuristic旧漏项：dfr0027实际1方法有event/setup等输出，不要求addCode才算定义；sen0628实际5方法（2空体，5均无输出）；dfr1181实际0方法；bluetooth8方法，7处threadName未声明。microbit/esp32/radio各1处name未声明，浏览器可能取Window.name，不假称已复现ReferenceError。
+
+48直接binding节点（10delegate/27import/10模块函数/1状态）只表示身份与直接边。字体provider含Buffer/document及更深依赖不能一并判纯；MOTUCAMERA serial是生成期符号状态需事务隔离，不是COM句柄。MQTT方法与getClientId使用Math.random，非确定性必须另冻结策略，不能擅改常量。144header/8动态include仅需求记录，非已供应库或可编译。
+
+证据tests/evidence/mindplus-full-20261207/c4/audit.json。C2/C3既有全套未重复；未测未冻modules、前端、网络/用户项目/硬件或部署。

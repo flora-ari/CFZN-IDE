@@ -1,0 +1,28 @@
+{
+    "id": "sentry2",
+    "version": "1.0.1",
+    "name": {
+        "zh-cn": "Sentry2",
+        "en": "Sentry2"
+    },
+    "description": {
+        "zh-cn": "Sentry2 库文件。",
+        "en": "Sentry2 libraries."
+    },
+    "author": "aitosee",
+    "cover": "cover.png",
+    "isDevice": false,
+    "compatibilityId": "aitosee-sentry2-thirdex",
+    "sku": "",
+    "supportDevices": {
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-arduinoNano": "^0.0.1",
+        "dev-DFRobot-arduinoMega2560": "^0.0.1",
+        "dev-DFRobot-microbitV2": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+        "dev-DFRobot-telloEsp32": "^0.0.1",
+        "dev-DFRobot-arduinoLeonardo": "^0.0.1"
+    },
+    "main": "main.js",
+    "mode": "upload"
+}

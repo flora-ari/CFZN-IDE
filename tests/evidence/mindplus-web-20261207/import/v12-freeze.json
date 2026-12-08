@@ -1,0 +1,24 @@
+{
+  "result": "PASS",
+  "results": [
+    {
+      "freeze": ".runtime/mindplus-web-import-frontend-20261207/source-freeze-v12.json",
+      "sha256": "d404d49a46b0dad5106d4e6164ceba242074b15e5fd06e32e8b9db76cbb58a4c",
+      "products": 5,
+      "tests": 2
+    },
+    {
+      "freeze": ".runtime/mindplus-web-selector-frontend-20261207/source-freeze.json",
+      "sha256": "703245193fa41f7ff687488b7a20eb2904a0b0745f979a3549364584097ba5ee",
+      "products": 3,
+      "tests": 1
+    }
+  ],
+  "identity": "9fdd854ee08ea9e371f8760a1b8888d76b5913f63d75c91895f3cda699b78c1c",
+  "importTests": 13,
+  "historyRoundtripTests": 1,
+  "selectorTests": 7,
+  "noEmit": true,
+  "recipeGuard": true,
+  "boundary": "source/functions/fake bridge/fixed fake fetch; no GUI or hardware"
+}

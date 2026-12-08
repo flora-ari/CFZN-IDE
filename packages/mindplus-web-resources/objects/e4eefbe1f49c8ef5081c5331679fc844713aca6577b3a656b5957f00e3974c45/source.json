@@ -1,0 +1,36 @@
+{
+  "id": "FLY",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "兔行教育无人机",
+    "en": "TX_FLY"
+  },
+  "description": {
+    "zh-cn": "江苏兔行教育科技有限公司",
+    "en": "TX_MODE"
+  },
+  "cover": "_images/FLY.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "compatibilityId": "txjy-fly-thirdex",
+  "sku": "",
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

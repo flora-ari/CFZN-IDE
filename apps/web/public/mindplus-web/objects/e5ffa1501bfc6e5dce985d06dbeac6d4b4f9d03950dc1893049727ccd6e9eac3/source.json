@@ -1,0 +1,26 @@
+{
+  "id": "HJBOX2609",
+  "version": "0.1.1",
+  "name": {
+    "zh-cn": "HJBOX-ESP32",
+    "en": "HJBOX-ESP32"
+  },
+  "description": {
+    "zh-cn": "适合中小学机器人四驱小车，并集成AI和IoT等多功能的主控板",
+    "en": "AI & IoT Integrated Main Control Board for Primary and Secondary School Intelligent Vehicles"
+  },
+  "cover": "cover.png",
+  "author": "SHJ",
+  "supportDevices": {
+    "dev-DFRobot-Esp32S3": "^0.0.2"
+  },
+  "libraryConfig": [],
+  "compatibilityId": "",
+  "isDevice": false,
+  "sku": "HJBOX2609",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

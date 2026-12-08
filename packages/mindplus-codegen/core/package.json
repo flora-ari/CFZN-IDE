@@ -1,0 +1,14 @@
+{
+  "name": "@ccraft/mindplus-codegen-core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pinned Mind+ C++ core methods; requires an explicit generator context",
+  "exports": { ".": { "types": "./index.d.ts", "import": "./index.mjs" } },
+  "scripts": {
+    "generate": "node build/generate.mjs",
+    "check:source": "node build/generate.mjs --check",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": { "node": ">=22.12.0" }
+}

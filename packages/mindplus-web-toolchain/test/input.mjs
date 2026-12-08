@@ -1,0 +1,2 @@
+import {resourceIdentity,sha256} from '../index.mjs';
+export async function snapshot(board='dev-DFRobot-arduinoUno@0.0.7'){const data=new TextEncoder().encode('void setup(){}\nvoid loop(){}\n');return{documentId:'doc',editVersion:1,activePageId:'page',mode:'upload',board:resourceIdentity('upload','device',board),modules:[],menus:[],entryPath:'tmp_upload.ino',files:[{path:'tmp_upload.ino',bytes:data,sha256:await sha256(data),sizeBytes:data.length}],projectAssets:[]};}

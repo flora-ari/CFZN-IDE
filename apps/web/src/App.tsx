@@ -10,9 +10,16 @@ import type { Notice } from './ProjectNotice';
 import { ProjectDrawer } from './ProjectDrawer';
 import type { ProjectBatchFeedback } from './ProjectDrawer';
 import { installSaveShortcut } from './save-shortcut';
-import { checkIdeSession, ideLogout, ideProjectAttempt, subscribeIdeSession, watchIdeSession } from './ide-auth';
+import { checkIdeSession, ideLogout, ideProjectAttempt, markIdeAccountChanged, subscribeIdeSession, watchIdeSession } from './ide-auth';
 import type { IdeUser } from './ide-auth';
 import { guestProjectHint, projectMaxBytes, projectTooLarge } from './ide-config';
+import { casesApi } from './cases-api';
+import { openCaseProject } from './case-open';
+import type { CaseOpenRequest, CaseOpenResult } from './editor-protocol';
+import { installCompletionGateway } from './blocksense/integrations/ide-web/src/parent';
+import { importProjectTitle, selectImportPage } from './project-import';
+import { analyzeCompleteImport, normalizeCompleteImport } from './mindplus-document/session.ts';
+import type { PageId } from './mindplus-document/types.ts';
 
 type ImportFile = { bytes: ArrayBuffer; name: string };
 type Drawer = 'projects' | null;
@@ -36,6 +43,8 @@ export function App({ account, guest = false }: { account?: IdeUser; guest?: boo
   const busyRef = useRef(false);
   const listEpoch = useRef(0);
   const importFromEditor = useRef<(file: ImportFile) => void>(() => undefined);
+  const caseFromEditor = useRef<(input: CaseOpenRequest) => Promise<CaseOpenResult>>(async () => ({ outcome: 'cancelled' }));
+  const caseAbort = useRef<AbortController | null>(null);
   const toolbarAction = useRef<(action: ProjectToolbarAction) => void>(() => undefined);
   const hasBeenReady = useRef(false);
   const allowNav = useRef(false);
@@ -53,6 +62,9 @@ export function App({ account, guest = false }: { account?: IdeUser; guest?: boo
   const [listError, setListError] = useState('');
   const [session, setSession] = useState<'active' | 'expired' | 'changed'>('active');
   const [checkingSession, setCheckingSession] = useState(false);
+  const completionGateway = useRef<ReturnType<typeof installCompletionGateway> | null>(null);
+  const completionAuth = useRef({ guest, accountId: account?.id, session, ready: boot.phase === 'ready' });
+  completionAuth.current = { guest, accountId: account?.id, session, ready: boot.phase === 'ready' };
 
   function receive(state: EditorSnapshot) {
     if (snapshotRef.current && state.editVersion < snapshotRef.current.editVersion) return;
@@ -115,8 +127,8 @@ export function App({ account, guest = false }: { account?: IdeUser; guest?: boo
     }
   }
 
-  async function confirmReplacement(message = '当前项目有未保存的更改。放弃更改并继续吗？') {
-    const state = await bridge.current!.request('GET_STATE', undefined);
+  async function confirmReplacement(message = '当前项目有未保存的更改。放弃更改并继续吗？', captured?: EditorSnapshot) {
+    const state = captured ?? await bridge.current!.request('GET_STATE', undefined);
     receive(state);
     return !state.dirty || window.confirm(message);
   }
@@ -186,12 +198,22 @@ export function App({ account, guest = false }: { account?: IdeUser; guest?: boo
 
   function importProject(file: ImportFile | File) {
     return action('正在导入…', async () => {
-      if (!/\.(ob|sb3)$/i.test(file.name)) throw new Error('请选择 .ob 或 .sb3 项目文件。');
       if ((file instanceof File ? file.size : file.bytes.byteLength) > projectMaxBytes) throw new Error(projectTooLarge);
+      const original = file instanceof File ? await file.arrayBuffer() : file.bytes;
+      const analysis = analyzeCompleteImport(file.name, original);
+      const readMode = async () => JSON.parse((await bridge.current!.request('GET_PROJECT_JSON', undefined)).json).programMode;
+      const mode = analysis.format === 'original' ? undefined : await readMode();
+      const pageId = selectImportPage(analysis, mode);
+      const bytes = analysis.requiresWebAbi ? original : await normalizeCompleteImport(analysis, pageId, original, file.name);
+      if (analysis.format !== 'original') {
+        const currentMode = await readMode();
+        if (currentMode !== mode) throw new Error('导入期间编程模式已变化，请重新导入。');
+        selectImportPage(analysis, currentMode);
+      }
       if (!await confirmReplacement()) return;
-      const title = file.name.replace(/\.(ob|sb3)$/i, '').trim().slice(0, 100) || '导入项目';
-      const bytes = file instanceof File ? await file.arrayBuffer() : file.bytes;
-      receive(await bridge.current!.request('LOAD_PROJECT', { bytes, title, dirty: true }));
+      const title = importProjectTitle(file.name);
+      receive(await bridge.current!.request('LOAD_PROJECT', { bytes, title, dirty: true,
+        ...(analysis.requiresWebAbi ? {import: {fileName: file.name, pageId: pageId as import('./mindplus-document/types').PageId, mode: mode as 'upload'|'realtime'}} : {}) }));
       select(null);
       setDrawer(null);
       setNotice({ level: 'info', message: guest ? '项目已导入，点击导出可保存到本机。' : '项目已导入，点击保存后将加入项目列表。' });
@@ -199,6 +221,36 @@ export function App({ account, guest = false }: { account?: IdeUser; guest?: boo
   }
 
   importFromEditor.current = (file) => { void importProject(file); };
+
+  caseFromEditor.current = async (input) => {
+    let result: CaseOpenResult = { outcome: 'failed', message: '编辑器正在处理其他操作，请稍后重试。' };
+    if (busyRef.current || !bridge.current || !snapshotRef.current) return result;
+    const client = bridge.current, request = new AbortController();
+    caseAbort.current = request;
+    const current = () => {
+      request.signal.throwIfAborted();
+      if (bridge.current !== client) throw new Error('CCraft 编辑器已关闭。');
+    };
+    await action('正在打开案例…', async () => {
+      try {
+        result = await openCaseProject(input, {
+          api: casesApi, maxBytes: projectMaxBytes, signal: request.signal,
+          state: async () => { current(); const state = await client.request('GET_STATE', undefined); current(); return state; },
+          confirmReplacement: state => confirmReplacement(undefined, state),
+          load: (bytes, title) => { current(); return client.request('LOAD_PROJECT', { bytes, title, dirty: true }); },
+          commit: state => {
+            current(); receive(state); select(null); setDrawer(null);
+            setNotice({ level: 'info', message: `已打开案例「${state.title}」。` });
+          },
+        });
+      } catch (error) {
+        result = { outcome: 'failed', message: error instanceof Error ? error.message : String(error) };
+        throw error;
+      }
+    });
+    if (caseAbort.current === request) caseAbort.current = null;
+    return result;
+  };
 
   function saveProject(asNew = false) {
     if (guest || session !== 'active') return;
@@ -360,9 +412,17 @@ export function App({ account, guest = false }: { account?: IdeUser; guest?: boo
       setNotice({ level: 'info', message: `已导出 ${archive.fileName}。` });
     });
   }
+  function switchDocumentPage(pageId: PageId) {
+    return action('正在切换页面…', async () => {
+      const current = snapshotRef.current;
+      if (!current?.document || current.document.activePageId === pageId) return;
+      receive(await bridge.current!.request('SWITCH_DOCUMENT_PAGE', { documentId: current.documentId, editVersion: current.editVersion, pageId }));
+      setNotice(null);
+    });
+  }
 
   toolbarAction.current = (intent) => {
-    if (guest && (intent === 'projects' || intent === 'save')) {
+    if (guest && (intent === 'save' || intent === 'projects' && (snapshotRef.current?.document?.pages.length ?? 0) < 2)) {
       setNotice({ level: 'info', message: guestProjectHint });
       return;
     }
@@ -371,7 +431,7 @@ export function App({ account, guest = false }: { account?: IdeUser; guest?: boo
     else if (intent === 'verify-session') void checkSessionFromToolbar();
     else if (intent === 'projects') {
       setDrawer(current => current === 'projects' ? null : 'projects');
-      if (drawer !== 'projects' && session === 'active') void list();
+      if (!guest && drawer !== 'projects' && session === 'active') void list();
     } else if (snapshotRef.current && !busyRef.current) {
       if (intent === 'new') void newProject();
       else if (intent === 'save') void saveProject();
@@ -394,6 +454,7 @@ export function App({ account, guest = false }: { account?: IdeUser; guest?: boo
       onReplace(state) { receive(state); select(null); setNotice(null); },
       onBootState: (state) => { if (state.phase === 'ready') hasBeenReady.current = true; setBoot(state); },
       onImport: (file) => importFromEditor.current(file),
+      onCaseOpen: (input) => caseFromEditor.current(input),
       onImportError: (message) => setNotice({ level: 'error', message }),
       onToolbarAction: (intent) => toolbarAction.current(intent),
     });
@@ -406,11 +467,27 @@ export function App({ account, guest = false }: { account?: IdeUser; guest?: boo
       () => !guest && !!snapshotRef.current && !busyRef.current);
     return () => {
       stopSave();
+      caseAbort.current?.abort();
       client.dispose();
       if (bridge.current === client) bridge.current = null;
       window.removeEventListener('beforeunload', warn);
     };
   }, [guest, startupAttempt]);
+
+  useEffect(() => {
+    if (!frame.current || guest || !account) return;
+    const gateway = installCompletionGateway(frame.current, () => ({
+      ...completionAuth.current, busy: busyRef.current, snapshot: snapshotRef.current,
+      project: activeRef.current ? { kind: 'cloud', id: activeRef.current.id, baseRevision: activeRef.current.revision } : { kind: 'draft' },
+    }), code => {
+      if (code === 'ACCOUNT_CHANGED') { markIdeAccountChanged(); return; }
+      return checkIdeSession(true).then(state => state === 'active', () => false);
+    });
+    completionGateway.current = gateway;
+    return () => { gateway.dispose(); if (completionGateway.current === gateway) completionGateway.current = null; };
+  }, [guest, account, startupAttempt]);
+
+  useEffect(() => { completionGateway.current?.refresh(); }, [snapshot, active, busy, session, boot.phase]);
 
   useEffect(() => {
     if (guest || !account) return;
@@ -462,8 +539,9 @@ export function App({ account, guest = false }: { account?: IdeUser; guest?: boo
         </div>}
       </ProjectNotice>}
       <main ref={workspace} className="workspace" onKeyDown={event => { if (event.key === 'Escape' && drawer) setDrawer(null); }}>
-        <iframe key={startupAttempt} ref={frame} src="/openblock.html" title="CCraft 编辑器" data-testid="openblock-frame" inert={busy === '正在打开…' || busy === '正在导入…' || busy === '正在新建…'} />
-        {!guest && drawer === 'projects' && <ProjectDrawer title={snapshot?.title ?? 'CCraft作品'} activeId={active?.id}
+        <iframe key={startupAttempt} ref={frame} src="/openblock.html" title="CCraft 编辑器" data-testid="openblock-frame" inert={busy === '正在打开…' || busy === '正在导入…' || busy === '正在新建…' || busy === '正在切换页面…'} />
+        {drawer === 'projects' && (!guest || (snapshot?.document?.pages.length ?? 0) > 1) && <ProjectDrawer title={snapshot?.title ?? 'CCraft作品'} activeId={active?.id}
+          guest={guest} document={snapshot?.document} pageDisabled={disabled} onSwitchPage={id => { void switchDocumentPage(id); }}
           account={Boolean(account)} ready={session === 'active'} disabled={cloudDisabled}
           renameDisabled={active ? cloudDisabled : disabled} busy={busy} loading={listLoading}
           error={session === 'active' ? listError : '恢复登录后可查看账号项目。'} feedback={batchFeedback}

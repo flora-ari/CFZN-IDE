@@ -1,0 +1,13 @@
+{
+  "result": "PASS software component",
+  "freezeSha256": "44948d159fc98ef10cc7fa526b7a95b37d01626cbb012e66c1fd8b070077aa8f",
+  "files": 17,
+  "metadata": 464,
+  "trees": 4,
+  "treeMembers": 13,
+  "tests": 21,
+  "strictNoEmit": true,
+  "sourceSnapshot": "49d01df76c78993fb0eb3b73d6eed44dbbee7822b697ec670bb1ff3284cb8bc7",
+  "clientFreeze": "460bae9840e228732044182bb6094e9ff7876e496312943aa90030e28450913a",
+  "boundary": "real client/server/ownership/Native validation, fake CLI/archive/unzip; no SDK/GUI/hardware"
+}

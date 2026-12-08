@@ -1,0 +1,35 @@
+{
+  "id": "Stepper",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "步进电机驱动库",
+    "en": "Stepper libraries"
+  },
+  "description": {
+    "zh-cn": "步进电机库的图形化编程",
+    "en": "Graphical programming of stepper motor library"
+  },
+  "cover": "_images/Stepper.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "libraryConfig": [
+    "DFRobot_User_Stepper@1.0.0"
+  ],
+  "compatibilityId": "liliang-stepper-thirdex",
+  "sku": "",
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

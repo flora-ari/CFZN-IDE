@@ -1,0 +1,21 @@
+{
+  "result": "PASS",
+  "actual": "nativeHardware alert wiring, modeUi and renderUploadProgress callbacks",
+  "renderer": "React static render to obtain actual callbacks, not browser/native GUI mount",
+  "prompts": [
+    "主板未选择；串口未选择",
+    "主板未选择",
+    "主板未选择",
+    "主板未选择；串口未选择",
+    "串口未选择"
+  ],
+  "network": [],
+  "modeControls": {
+    "programmingSettingsButtons": 0,
+    "uploadModeDuplicates": 0,
+    "workspaceSettingsPreserved": true,
+    "workspaceUploadPreserved": true
+  },
+  "missingButtonsClickable": true,
+  "sourceUnchanged": true
+}

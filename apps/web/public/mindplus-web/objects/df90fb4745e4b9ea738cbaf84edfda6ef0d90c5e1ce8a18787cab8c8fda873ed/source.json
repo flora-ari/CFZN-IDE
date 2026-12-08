@@ -1,0 +1,51 @@
+{
+  "id": "SEN0248",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "BME680环境传感器",
+    "en": "BME680 environmental sensor"
+  },
+  "description": {
+    "zh-cn": "可测量VOC（挥发性有机物）、温度、湿度、气压这四个参数",
+    "en": "VOC (volatile organic compounds), temperature, humidity and air pressure can be measured"
+  },
+  "cover": "_images/SEN0248.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_BME680_I2C@1.0.0"
+  ],
+  "compatibilityId": "sen0248",
+  "isDevice": false,
+  "sku": "SEN0248",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "espnow",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "ESP-NOW 无线通信",
+    "en": "ESP-NOW Wireless Communication"
+  },
+  "description": {
+    "zh-cn": "使用 ESP-NOW 在 ESP32 系列主板之间发送和接收无线文本消息。",
+    "en": "Send and receive wireless text messages between ESP32 family boards with ESP-NOW."
+  },
+  "author": "Hinar",
+  "sku": "",
+  "cover": "cover.png",
+  "main": "main.js",
+  "mode": "upload",
+  "isDevice": false,
+  "libraryConfig": [],
+  "supportDevices": {
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-Esp32": "^0.0.1",
+    "dev-DFRobot-handpyESP32S3": "^0.0.1",
+    "dev-DFRobot-Esp32S3": "^0.0.1"
+  },
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "verificationSha256": "764d3893853111b77d5651aac2e91a8ac3601c8fab247541fa1a5a80e87ea8e8",
+  "frozenFiles": 77,
+  "classes": 64,
+  "methodSlots": 340,
+  "protectedCount": 211,
+  "sourceCheck": true,
+  "tests": 4,
+  "strictNoEmit": true,
+  "boundary": "Extracted JS text emission only; no Python collector/interpreter/firmware/GUI execution"
+}

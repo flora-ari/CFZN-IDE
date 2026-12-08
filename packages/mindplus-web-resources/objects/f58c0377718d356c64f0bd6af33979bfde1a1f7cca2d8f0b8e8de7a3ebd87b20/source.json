@@ -1,0 +1,40 @@
+{
+  "id": "SEN0237",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "模拟DO计",
+    "en": "Analog Dissolved Oxygen Sensor"
+  },
+  "description": {
+    "zh-cn": "测量水中的氧含量，评估水质",
+    "en": "Measure the DO(Dissolved Oxygen) of liquid to evaluate the water quality"
+  },
+  "cover": "_images/SEN0237.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_DO@1.0.0"
+  ],
+  "compatibilityId": "sen0237",
+  "isDevice": false,
+  "sku": "SEN0237",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

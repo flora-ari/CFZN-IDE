@@ -1,0 +1,46 @@
+{
+  "id": "SEN0334",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "SHT31-F数字温湿度传感器",
+    "en": "SHT31-F digital temperature and humidity sensor"
+  },
+  "description": {
+    "zh-cn": "可测量温湿度，低功耗、响应速度快、抗干扰能力强",
+    "en": "Measurable temperature and humidity"
+  },
+  "cover": "_images/SEN0334.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-handpyESP32S3": "^0.0.1",
+    "dev-DFRobot-Esp32": "^0.0.1",
+    "dev-DFRobot-Esp32C3": "^0.0.1",
+    "dev-DFRobot-Esp32S3": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_User_SHT3x@1.0.0"
+  ],
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "compatibilityId": "sen0334",
+  "isDevice": false,
+  "sku": "SEN0334",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

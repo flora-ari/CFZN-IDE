@@ -1,0 +1,23 @@
+{
+    "id": "C400124G",
+    "version": "0.0.2",
+    "name": {
+        "zh-cn": "毫米波雷达传感器",
+        "en": " Millimeter Wave Radar Sensor"
+    },
+    "description": {
+        "zh-cn": "C4001 24G毫米波雷达传感器，可检测物体运动和测量距离速度",
+        "en": "C4001 24G millimeter wave radar sensor for motion detection and range/velocity measurement"
+    },
+    "author": "DFRobot",
+    "cover": "cover.png",
+    "isDevice": false,
+    "compatibilityId": "DFRobot_C4001",
+    "sku": "SEN0610",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-unihikerK10": "^0.0.1"
+    },
+    "main": "main.js",
+    "mode": "upload"
+}

@@ -1,6 +1,7 @@
 import { join } from 'node:path';
+import { MAX_ARCHIVE_BYTES } from '../config';
 
-export const MAX_IDE_ARCHIVE_BYTES = 64 * 1024 ** 2;
+export const MAX_IDE_ARCHIVE_BYTES = MAX_ARCHIVE_BYTES;
 
 export interface IdeConfig {
   stateDir: string;
@@ -17,6 +18,7 @@ export interface IdeConfig {
   minioBucket: string;
   minioAccessKey: string;
   minioSecretKey: string;
+  caseLibraryVersion?: string;
 }
 
 export function readIdeConfig(dataDir: string, env = process.env): IdeConfig | undefined {
@@ -72,5 +74,6 @@ export function readIdeConfig(dataDir: string, env = process.env): IdeConfig | u
     minioBucket: required('IDE_MINIO_BUCKET'),
     minioAccessKey: required('IDE_MINIO_ACCESS_KEY'),
     minioSecretKey: required('IDE_MINIO_SECRET_KEY'),
+    caseLibraryVersion: env.IDE_CASE_LIBRARY_VERSION,
   };
 }

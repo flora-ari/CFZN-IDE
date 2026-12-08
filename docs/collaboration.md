@@ -1,8 +1,172 @@
 # CFZN-IDE 需求与会话分工
 
-更新日期：2026-11-25（Asia/Shanghai）。当前交付为创客账号与 MinIO 项目存储。
+## 2026-12-08 10:32：备份后部署已完成（最新状态）
+
+两个 GitHub `v0.1.5` 分支已备份并核远端全部 blobs。IDE 已部署 `20261208T022549Z-653a6b31`，安装 exit0/API9113；29 项公网逐字节 SHA/鉴权检查通过，health 为 maker/minio。发布包 SHA `bbc764c004c0836c0d5bb368d81e4eed165b34a1adcb4813fc951f0f71df2f1f`。证据 `docs/evidence/mindplus-web-release-20261208.json`，GitHub 证据 `docs/evidence/github-v015-backups-20261208.json`。
+
+最终真实 GUI 已核 editor-2jm6Tt1-：原 chooser 导入、200/131 参数显示、真实滑块改201、自动代码同步、导出重开保持；用户气体原件 .mp 导入并生成 Serial9600/analogRead36>=0。实际两份 GUI 导出经 API 与两 store 精确保存/防降级通过。新目录及封面/固定代码资源已发布；四个受审 factory 已接入不等于全部523模块运行兼容，实时 SerialFacade 尚未接线，未新增 Python 编辑器。原 VM/Blockly 全 GUI 字节保持，未执行真实 SDK/CLI/串口/烧录。Link 官网下载已为轻量0.1.9，用户本机0.1.5安装未替换。所有本轮自建页面/QA监听已关闭，原分支 idle；以下未上线、待 R3、暂停或旧重宿主记录均为历史，不构成新派工。
+
+## 2026-12-08：用户要求先备份再部署（当前有效）
+
+GitHub 两仓库 `v0.1.5` 历史备份已推送并独立/远端核验通过，证据 `docs/evidence/github-v015-backups-20261208.json`。服务器仍是 20261207T081610Z-653a6b31。原前端继续已批准 C1 包投影和 webProgram/原硬件 UI 接线，原后端只补 ABI 代码身份与封面资源分离，独立测试验冻结纯组件与候选增量；Native 原主控基于 .15 薄桥准备唯一 0.1.9 包。主控负责资源提升、完整构建与 GUI/公网验收、最后服务器切换。不覆盖用户模型/档位，不恢复历史重引擎/Python，不操作实体端口或自动安装 Link。具体本轮决定见 docs/design/mindplus-web-c1-hardware-integration-contract-20261208.md；历史暂停与旧派工不作为新启动依据。
+
+## 用户恢复任务（2026-12-07，当前有效）
+
+最新用户已明确“继续任务”，覆盖下方暂停。复用原前端／后端／独立测试／Native 主控聊天，不覆盖模型档位；前端收口导入候选并准备原 UI 全目录接入，后端完成固定资源包和原包通用 ABI，测试先核单 INO 冻结，Native 先交最终四点与 .15 来源组成供统一冻结。主控负责契约、集成与最终构建部署；不恢复重引擎或 Python 编辑器。
+
+## 当前状态：用户要求记录并暂停（2026-12-07）
+
+最新用户指令覆盖下方所有接续派工：先记录当前任务，然后暂停，之后由用户叫开始。已通知原前端、后端、独立测试及 Native 主控（同步其三聊天）停止新增工作，仅安全收口自有任务并记录；保留修改与证据，不回退删除，不构建部署或启停服务。准确状态与恢复顺序见 `docs/mindplus-web-task-state-20261207.md`。不得因迟到报告或历史许可自动恢复。
+
+## 本轮接续派工（2026-12-07）
+
+用户已继续任务并批准仅补原版轻量 Link 桥接；项目导入无需先选择上传模式。前端立即实施已审两文件 .15 单 INO 正常编译修复，后端追原网页真实导入流程和固定目录／资源供应，Native 原主控先交最小三组桥接协议，独立测试等冻结源码后验收。原聊天保留用户当前模型和档位。统一契约见 api-contract.md 顶部；全量网页扩展仍继续，历史桌面引擎／Python 方向不恢复。
+
+## 当前状态：按 Mind+ 网页功能恢复开发（2026-12-07，覆盖下方暂停）
+
+用户最新明确恢复 IDE 修改，参考 `https://ide.mindplus.top/upload/projects/editor` 与 `/realtime/projects/editor`，主控／模块扩展和项目导入按实际网页逻辑补齐，现有 UI 保持。工具链缺失由 IDE 侧组织部署；必须核实原网页调用层次，不把资源分发误称浏览器／云编译。不恢复桌面 ASAR/B2/EngineHost/Python 编辑器方向，CCraft Link 保持原版轻量桥接边界。用户手动调低的模型／effort 保留，不自动改回 Ultra。主控独占网页 REA／Craft 调查，原前端、后端、测试聊天沿当前设置分工，冻结契约后实施。回退记录和旧候选继续保留。
+
+## 当前状态：已按用户要求回退本地并暂停（2026-12-07）
+
+用户最终指令为“先回退本地 CFZN-IDE 项目到最后部署到服务器上的版本，然后暂停”。本地活动产品源与生成器依赖恢复到认证 C3 源快照 `20261207T073659Z-653a6b31`，公共文件和 dist 对齐服务器当前发布 `20261207T081610Z-653a6b31`。234 个源文件逐摘要恢复，未发布传感器／sink 变更已隔离备份，报告 `.runtime/local-rollback-current.json`。服务器安装未执行；`093234` 下载回退上传在安装前中断，服务器没有切换。
+
+所有设计、开发、测试、构建和发布暂停，下面所有“批准实施”“当前安排”和自动接续均为历史，不构成继续工作的指令。后续只有用户明确恢复后再推进。用户已收窄目标为 IDE 网页的 Mind+ 项目导入兼容；CCraft Link 以原版 `D:/Mind+ Link` 的现有能力为边界，本机现有 0.1.5 满足需要，不扩展桌面编译引擎／Python 运行器，不新增 Python 代码编辑功能。未发布候选和证据保留，不继续合入。
+
+更新日期：2026-12-07（Asia/Shanghai）。当前错误清单第 1 项已修复并发布，其余场景等待用户测试。
 
 ## 当前安排
+
+2026-12-07 当前主控接续：线上 `20261207T081610Z-653a6b31` 保持已认证 C3 网页，仅更新正式 Link 0.1.7 下载及元数据（完整公网 SHA 已验）；三传感器最终网页候选 `090509` 已构建，原前端跑最终 GUI，原测试独立核源，主控待真实生成 Work 同板编译后发布。原后端在隔离候选实现基础 provider 30 个 forwarder。原 Link 三分支按 `engine-host-b2-deploy-contract-20261207.md` 实施 0.1.8 软件候选，只用假端口／工具验收，不自动烧录。桌面 Python 3415 与 MicroPython 1120 已确认独立，两套源码组件与 collector 分别推进。下面早期日期记录仅是历史，不是当前分派或待办状态。临时 QA 默认项目 `.runtime/qa/`，必要短路径只用 `D:/CCraft-QA/`，不依赖已允许用户删除的旧 D 盘 CCL 临时目录。
+
+最新下载更新发布为 `20261207T055531Z-653a6b31`（包SHA `52cba06d6a92fa905fda9a46e2ef5f5c0a5a39ea5da4d6aa4aaa393de8504ff7`，install0/API9111）：只替换Link安装包与latest元数据，另外813个文件逐摘要保持下述C1认证版本，没有纳入正在开发的C3网页源。官网下载Link0.1.6为53978668B/SHA `3cc1c57f5612649317e3b80fe87c9314d0de0c179bb375f10fac96c6f6f47da7`，完整公网字节及Range/ETag/no-cache验证通过，证据 `docs/evidence/link-016-release-20261207.json`。本机用户旧Link进程未安装替换。C3纯程序独立验收完成，前端按 `docs/design/mindplus-cpp-program-frontend-contract-20261207.md` 实施；C4实际注册生成器闭包由原后端核对，全部模块和后续引擎持续推进。
+
+最新认证发布为C1 `20261207T051911Z-653a6b31`，包SHA `0bfdf9c14b7bde87fce401bf4450818cc5388d77970c327213be076e7d9c0afc`，安装exit0/API9113。22冻结文件及原GUI整SHA核对、真实App多页导入编辑导出重开、独立两store完整归档/防降级、公网18项资源全字节均通过；案例223项保持。证据 `docs/evidence/mindplus-c1-release-20261207.json` 与 `tests/MINDPLUS-DOCUMENT-C1-20261207-REPORT.md`。原前端继续C3 canonical graph→IR设计，原后端实施typed program组件，原测试等冻结后独立验证；Link主控在其原分支完成EngineHost0.1.6及固定Python资源，不自动替换用户安装。
+
+### Mind+ 全量积木/模块与文件引擎（2026-12-07，推进中）
+
+用户追加全量目标。主控用REA/Craft继续原安装包完整枚举并限定308个namespace，308条静态加载绑定已闭合；根静态候选和衍生能力表/剩余工作见 `docs/mindplus-full-compatibility.md`；原前后端写全量设计，原测试独立核源位置、getter、统计口径并维护验收矩阵。静态定义不等于运行兼容，原生有legacy no-op的滚动/拉伸明确登记为待实现。
+
+先批准C0闭包：本站已有五类舞台扩展的精确旧Mind+映射/菜单/monitor、可验证触碰事件和原C++<=，不泛化任意prefix/版本。更完整的多页保全/类型生成/全部板型模块/Python和MicroPython运行继续后续合同及实现；不能用C0代替全部。前端实施网页，后端继续多文件/运行时宿主具体契约，测试独立验收，主控统一接口/构建/发布。此处不是允许自动执行用户工程、操作串口或改VM工厂。
+
+C0已冻结7文件，40项相关与类型检查通过，主控认证构建中，开发仅继续隔离GUI脚本。C1完整文档A1–A6已批准并独立冻结为 `docs/design/mindplus-document-v1-contract-20261207.md`：全部来源/原页保全、按内容寻址文件表、活动页投影、整文档保存与切页事务、API同revision防降级。后端实施校验/原子提交保护；前端在C0 GUI收口后实施文档层。运行时B仅草案；全量目标不缩为这两批。
+
+C0现已认证发布 `20261207T041826Z-653a6b31`，包SHA `8a45d13cdae5e27d429d57d64018abda9feafc09eccee074167c37b6a61a8df7`，安装exit0/API9111。真实App从实际chooser导入40条映射、字段/菜单/monitor、OB往返、Pen/Music/Core可控执行、触碰保持只触发一次且离开重碰再触发、原GUI的<=代码生成均通过；独立原VM/定向回归/CPP断言通过。TTS/translate/video未触发真实网络/摄像/音频权限，不冒称实际外设运行。原GUI整个JS/API63文件/9保护文件同旧033354；公网App/editor/converter/CSS/兼容模块完整字节同包，HTML no-cache/health和223案例保持。证据 `docs/evidence/mindplus-c0-release-20261207.json`、`.runtime/mindplus-full-20261207/c0-package-verification.json`、`tests/MINDPLUS-C0-20261207-REPORT.md`。此后前后端可实施C1，不逆改已认证旧包。
+
+原Link主控会话01a20c71-f43d-7033-8286-beaf0b1eb13f已只读完成7平台/73boards声明、工具和Python/MicroPython宿主调查；root随后冻结 `docs/design/engine-host-v1-contract-20261207.md` 并批准独立EngineHost产品实施。首CPP复用原真实5Profile多文件build并交真实buildId，次Python固定3.8.5-x64环境；资源发布之前明确不可用，过程不接管用户.15服务或串口。允许独立QA解包/打印/输入/取消树/暖复用及已有隔离SDK真实多文件编译，禁止实体操作、重冷下载和自动覆盖安装。原Mind+ builder/其余板/MPY固件后续继续，不能据这两runtime缩小全量目标。
+
+### Mind+ 自定义传感器及旧 FireBeetle 导入（2026-12-07，已发布）
+
+用户提供 `模拟气体传感器.mp` 与 `cfzn-insensor-thirdex-V0.0.1.mpext` 原件，明确要求 REA/Craft Anything 调查 Mind+ 加载/注册机制后修复独有块。用户重装结束后实际读取 D:/Mind+/resources/app.asar（SHA48c783ff…ee1f59）。主控完成两工具静态取证及契约；原后端核自有扩展和 C++ 类型/比较参数链；原前端实现固定可信 mindplusCompat 模块与旧 FireBeetle alias；原测试独立核真实归档及回归。安装、原扩展脚本、VM 源/工厂和实体串口均未由代理运行或修改。证据及覆盖边界见 `docs/design/mindplus-sensor-import-investigation-20261207.md`，统一契约见 api-contract.md 顶部。
+
+GetSensorList 保留 Sensor/PIN 并生成 analogRead(PIN)，无需额外库。真实原项目两个 MQ2/36 reporter 分别留在输出和比较；比较空文本保持编辑值，按原 C++ getOpParameters 规则生成0，不重复求值。sourceOnly 模块不加入本机执行器模块 ID，不变 HTTP/Link/API。13文件源码冻结；类型检查/35相关/4真实兼容/App定向/独立原VM往返及真实C++断言通过。最终包实际App访客文件选择→page1→原GUI→OB导出重开通过，12ID连接/两个传感器/空阈值/模块与手动稿保持，0pageerror与实体端口/编译/烧录。首轮仅GUI测试把内联text误当blockID，修夹具后通过，产品不变。
+
+主控认证发布 `20261207T033354Z-653a6b31`，包SHA `f24fe5711ef6472e3c0dc64d80fb751546cf90dcc68a1d79f759db5f68b7dddc`，安装exit0/API9113。公网App/editor/converter/CSS、四兼容模块资源、loader和manifest完整字节同最终包，HTML no-cache/health ok/maker/minio/223案例f255ff…ade0保持；API63文件、原GUI整个JS、9保护文件逐SHA同旧020124。验证文件 `docs/evidence/mindplus-sensor-release-20261207.json`，包核对 `.runtime/mindplus-sensor-20261207/package-verification.json`，独立报告 `tests/MINDPLUS-SENSOR-20261207-REPORT.md`，GUI证据 `apps/web/evidence/mindplus-sensor-20261207/gui-sensor.json`。未操作原Mind+应用/项目代码或实体硬件，未更换Link包。
+
+### IDE 导入 Mind+ 两代项目（2026-12-07，已发布）
+
+用户明确同时需要 Mind+ 1.x `.mp/旧.sb3` 与 2.x `.mpcode`。复用原前端设计开发、后端格式调查、独立测试会话；主控统一契约与发布。两代真实官方项目已保存到 `.runtime/mindplus-import-20261207/samples/`，旧根 page0/1/2，新根 targets/config.appInfo；第三方扩展样本不作为已支持的正例。前端实施受限纯转换和导入选择，后端只读提供格式、块语义及真实基础样本；测试核对实际归档、原 VM、取消与不支持时保全。严禁 VM 补丁、隐式删除未知代码或自动操作实体。详细范围见 api-contract.md 顶部。
+
+本轮仅改 App.tsx、openblock.ts、新增 project-import.ts 与 mindplus-project.ts，四文件冻结见 `.runtime/mindplus-import-20261207/source-freeze.json`。类型检查、相关30项及最终导入9项回归通过；独立原始 UnoBlink .mp → converter → 原 VM 保存重载／媒体闭包通过。最终认证包的实际 App 访客模式由导入按钮、文件选择器和选页 prompt 加载至原 GUI，生成 pinMode13 OUTPUT、HIGH/LOW 和两次0.5秒延迟，独立 C++ 文本语义断言通过；重复同文件取消及未知 MPcode 拒绝均保持完整原稿 JSON／dirty，0 pageerror／实体串口／编译上传。首轮探针弹窗等待超时记录保留，产品源码未因该探针修改。官方2.x原件用于真实识别／拒绝路径，支持映射正例 descriptor fixture 不冒充真实工程。
+
+认证发布 `20261207T020124Z-653a6b31`，安装退出0／API9111，包SHA `613932e5ebd734531055cb7c3cd0f549f01d0cf6c094435dea16af2ebc5a93c3`。公网 app-CbMmE7z3.js、editor-CocHydll.js、project-import-DQ_cYXC8.js 和CSS完整字节与最终包相同，HTML no-cache、health ok/minio/maker；223案例目录 f255ff…ade0 保持，API63文件与此前111316逐字节相同，9项保护文件未变（含新建启动头和待测清单）。独立报告 `tests/MINDPLUS-IMPORT-20261207-REPORT.md`，GUI证据 `apps/web/evidence/mindplus-import-20261207/gui-import.json`，公网证据 `docs/evidence/mindplus-import-release-20261207.json`。
+
+### 代码 1—10 案例仅保留含积木项目（2026-12-05，已发布）
+
+用户澄清筛选依据为实际积木代码，并确认多个有代码项目分别独立卡片。原后端盘点 192 个本地归档并准备 117 项单变体映射，原测试独立核对代码、摘要及 React 卡片/打开请求；原前端复核现有单变体显示无需改 CSS。主控统一审核、发布新的 MinIO 元数据目录并核验公网。不删源文件或旧对象，不重采集外部资源，不操作硬件。
+
+最终目录 f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0 已发布，共 223 卡／223 单变体：本地 117，其他来源 106。75 个空白入口移除（74 个无积木、1 个仅 shadow）；两个 7-1 文件均有相同积木代码但归档元数据不同，按用户逐项目保留。独立验证实际 192 归档 SHA／代码、117 默认打开参数与原 React 卡片 select=0，CSS 不变。主控在部署锁内写新目录、备份并原子切配置，API 重启后公网目录与候选逐字段一致，抽取三个实际项目完整大小/SHA通过，旧目录请求409、空白变体404、Explore100、health200。前端仍为 20261205T060347Z-653a6b31，无需重构建。发布证据 docs/evidence/book-case-blocks-release-20261205.json，独立报告 tests/BOOK-CASE-BLOCKS-20261205-REPORT.md。
+
+### 移除编程模式顶栏编译烧录按钮（2026-12-05，已发布）
+
+用户明确不要编程模式红框“编译 / 烧录设置”。原前端只移除 mode-ui.renderControls 的 programming renderTools 追加项，原测试以实际 React 定向验证顶栏无该项、上传工作区原设置与上传入口仍在；不重跑硬件或 GUI 大场景，不改新建保留、启动帽子及其他待测清单。主控完成认证构建和部署。前端6项定向/typecheck、独立React控件与回调检查通过。认证发布20261205T060347Z-653a6b31，安装exit0/API9111，公网editor-DqS1nChY.js完整SHA c8bb041c86c38b3cf93b90fa0a2023c5266d278b76d71099423a0ce70e9fa355同产物，HTML no-cache、标准页面/API检查通过，API55文件无变；先前新建修复、启动头模板和清单摘要保持。证据docs/evidence/remove-program-settings-release-20261205.json。
+
+### 仅修复编号一：新建保留硬件与启动头（2026-12-05，已发布）
+
+用户明确先只修复编号一，其余场景之后测试、清单不得删除。原前端设计兼开发收窄此前三个未完成候选：保留机制仅由新建事务启用，不能改普通打开/导入/案例的全局板或 dirty 语义。原测试独立验证新建两入口、同会话、不重开、空白新项目；上传模式唯一 Arduino 启动头必须保留，实时模式不加。当前无硬件不自动选，未连接选择不自动连接。禁止 VM 源/工厂修改与实体串口/烧录，主控统一构建部署。详细冻结范围见 api-contract.md 顶部；manual-error-scenarios-20261205.md 全部保留。
+
+
+实现仅在两条新建事务内启用 withNewProjectDevice，保留原生板和外设实例，同时清旧模块、舞台扩展与监视器；finally 恢复临时适配。普通加载不启用，先前泛化全局绑定/兼容/dirty 候选已撤出。新建备份完成后清旧源码，必要失败恢复原手动稿；原 editor-archive 帽子模板 SHA c1c0 保持。前端类型检查与18项定向通过，独立实际 adapter/原VM/假wire、4项新建与受保护178VM/15Blockly摘要通过。
+
+最终认证产物实际 GUI/Redux/VM 验证 ESP32 上传/实时 × 顶栏桥接/原生新建四组合：同 COM11/serial-1/Profile/options，旧积木、变量、模块和手动源码清除，生成器可用，启动头1/0；模拟串口新建前后 open1/close0，主动断开后新建不重连，0 pageerror。主控查看上传/实时截图，证据 apps/web/evidence/new-project-session-20261205/gui-new-project.json；独立报告 tests/NEW-PROJECT-SESSION-20261205-REPORT.md 区分开发GUI来源。未操作物理串口、运行项目或烧录。旧012137包被GUI发现实时新建遗留手动稿后废弃，未上传/未发布。
+
+主控认证发布20261205T013036Z-653a6b31，包 SHA 9238ea70fc428f1cbc07f01dc474d0b166563a7065d2cc95c844b45fe8489371，安装exit0/API9113。公网editor-MZ7ekixf.js、app、GUI、CSS、协议完整摘要均与最终产物相同；HTML no-cache、health ok/maker/minio、192案例原版本保持，API55文件无变化，全部冻结摘要稳定。manual-error-scenarios-20261205.md 完整保留，SHA105b4529...20d12，其他场景仍待用户测试。发布证据 [记录](evidence/new-project-session-release-20261205.json)。
+
+### 全局硬件选择跨新建项目保持（2026-12-05，历史暂停记录）
+
+用户最新要求先列出进入错误场景的逻辑，由用户测试后再说明修改方向；本轮实现、构建和部署均暂缓，只做只读清单，保留既有文件。此前用户明确新建项目也必须保持已选主板和串口参数，选择在当前网页会话内保持到主动更换/取消或退出。此要求替代此前“新建清空主板”的旧行为。停止前，前端已保留 editor-archive.ts、extensions/controller-compatibility.ts、extensions/adapter.ts 三个未接完候选修改，当时尚未验证、构建或发布；泛化加载部分已在上述new-only恢复实现中撤出。用户测试清单以线上 20261204T090926Z-653a6b31 为准，后续按用户反馈确认修改方向。原前端设计兼开发会话负责 apps/web 的最小外部适配，原测试会话独立覆盖两种新建入口及真实 GUI/VM/假 RPC，主控冻结规则见 api-contract.md 最顶部。需要区分项目内容与硬件上下文，保留有效连接而非自动关闭重连；兼容项目替换也不暗中覆盖全局选择，首次无选择仍不自动选。禁止 VM 源/工厂补丁与 Link/API 更改，不操作用户物理串口或固件；主控最终统一构建部署。
+
+### 模式切换与编译上传选择校验（2026-12-04，已部署）
+
+用户要求切换编程/上传模式后保留已选主控、串口及配置；新增规则为交互进入上传模式必须已选主板和明确串口，缺少任一项弹窗提示并保留当前模式。选过端口不等于必须建立连接，不为切换模式强制连接或猜测 USB 映射；有效连接应保留，确实断开时不显示为已连接。普通项目加载/导入保存的 upload 模式不套用交互按钮守卫。编译检查需要主板，上传需要主板和明确 OS 端口；两类按钮缺项须可见弹窗提示，不能只有禁用而没有反馈。
+
+原前端设计兼开发与原独立测试会话继续处理 apps/web 外部适配，主控核统一方案后认证构建部署。需核实真实模式/原 GUI/设备与串口调用链，保留已有积木及手动代码，不把生成器异常隐藏当作修复设备丢失。禁止修改 VM 源码或产物 VM 工厂，不自动启停 Link、连接串口或实体烧录。
+
+
+已实现统一 selectionIssue/requireSelection 与 ModeController 切换前守卫，原适配层交互 setter 同校验，恢复/internal 绕过。缺项在 stopAll、Link 请求和作业提交前弹窗；缺项按钮可点击，busy 互斥保留。编程模式新增一个复用现有设置入口，上传模式不重复；已有有效源码可只编译、不切模式或要求端口。原 GUI 非空选板入口进入既有兼容事务，尚无设备/generator 时不将内部 TypeError 填入代码区，模式变化不清手动草稿，并确认实际模式结果。
+
+前端 51 项定向回归、类型检查、独立 26 项/真实 controller 与原 VM/实际 React 按钮回调和新增入口补验通过；178 VM/15 Blockly 原字节保持。原用户所述“模式事件立即清空设备/串口”的具体根因未复现，不以推测归因。开发在最终认证产物执行完整 GUI/Redux/VM/NativeSerialSocket 隔离探针：四种缺项弹窗实际出现；Uno、COM11、Profile、serial-1、手动源码及 Arduino 启动→广播积木在上传→编程→上传后保持，模拟串口仅打开一次，未清设备/重载项目/断开或关闭 socket，0 pageerror。原始证据 apps/web/evidence/mode-preservation-20261204/gui-roundtrip.json 与 gui-after-roundtrip.png；测试报告 tests/MODE-SELECTION-20261204-REPORT.md。仅模拟 RPC，不操作用户服务、实体串口或烧录。
+
+主控认证发布 `20261204T090926Z-653a6b31`，包 SHA `eebb0218e34fee51bb71eeb7af04f4650a5228ad100f96867759a1c882b14c53`，安装退出 0、API9111。公网 HTML 引用 editor-f-hPtsGP.js 与 GUI9f35751e，两者及 CSS/协议完整摘要逐字节匹配认证产物；HTML no-cache，health ok/maker/minio，192 案例原版本保持，API55文件与前生产相同。全部8源码摘要仍冻结。先前090218仅上传，最后安装 SSH 密码未输入并主动取消；不是服务器安装失败或审批拒绝，该旧候选未上线。实际发布证据见 [记录](evidence/mode-selection-release-20261204.json)。
+
+### 上传模式新项目默认启动头（2026-12-04，已上线）
+
+用户要求上传模式每次新建项目后，编辑区自动包含“当 Arduino 启动”积木。继续由原前端设计兼开发及原测试会话处理；实际 opcode 为 event_whenarduinobegin。只在真正新建的上传项目加入一个可见启动头，以新建前模式判断；实时新建、已有项目/案例/导入以及单纯切换模式不自动补加。通过外部归档/既有接口集成，禁止修改 VM 源码及打包 VM 工厂。主控确认最小初始化方案，完成定向验证后统一编译部署，不进行串口或实体烧录。
+
+实现基于默认归档副本设为 upload，在默认可编辑角色加入唯一 topLevel 启动头，位置 (64,64)，保留原本清空选板规则。桥接 NEW_PROJECT 与原生新建意图均接入，原生意图在 await 前消费，成功只提交一次，失败恢复原稿。3 项新定向、7 项归档检查及类型检查通过；独立原 VM/GUIStorage 的真实默认项目加载、保存重载后仍恰一个帽子并保持上传模式。未做浏览器/Blockly 视觉或绿旗运行；详见 [独立报告](../tests/NEW-PROJECT-HAT-20261204-REPORT.md)。
+
+最终源 SHA：editor-archive.ts `c1c0f77be65eafb2a17ee2ab9c15b063fcfdcba96835dc3c072b69bef9d57815`，openblock.ts `0bf49f2831a62b9f2bc721f213ebe818087887354460216449363b85047c1fc6`。先前 834c 摘要仅差 6 行缩进，当前摘要已被测试。主控认证候选 082319 构建成功，发布前发现较新的并行发布 082722 已包含此功能并上线，故在上传前中止旧候选，避免覆盖新版本。
+
+主控实际 SSH 确认服务器 current 为 `20261204T082722Z-653a6b31`、install.exit=0、API9113，包 SHA `34dad717dcf309575dc4e0f198e630755cc229d2fe7034e274d7fdc37536b407`。公网 editor-CFKJ1oq9.js 完整 SHA `07e2c6bcfb1f5d153c3121439edaa1c7992388a733724d33ab2c1ae42b71d9ee` 与该包相同，启动模板与 64/64 实现在内，app/共享协议字节同包。HTML no-cache、health ok/maker/minio，中文案例版本 ecf7d0ff/192 卡保持。实际记录 tests/evidence/new-project-hat-20261204/publication.json；这里记录主控核验较新并行发布，不冒称本会话执行其安装器。
+
+### 删除项目版本号显示（2026-12-04，已发布）
+
+用户要求移除顶栏保存状态和“我的项目”列表各行的 v15/v1 等版本号。继续由原前端设计兼开发及原测试会话处理，仅调整外部网页显示，保留保存状态、当前项目标记及更新时间。项目 revision 数据字段、If-Match 并发保护、保存/导出及 API 保持既有语义。只完成受影响的既有定向检查及类型检查，由主控统一编译部署。
+
+前端两处显示及既有断言最小修改；2 项工具栏测试、真实 ProjectDrawer React 静态渲染及类型检查通过，独立确认 revision=15/1 均无版本号、当前标记和日期保留。主控构建与当日已上线基线 `20261204T055204Z-653a6b31` 比较：API dist 无变化，GUI SHA 相同，editor 仅共享协议 chunk 引用变化，保留当天已发布的其他集成。
+
+认证部署 `20261204T073434Z-653a6b31`（包 SHA `d2c5ddb2d53dfb38038b384bf425bb2ebc14bd82bccf696c9c1791616f3b857d`）安装退出 0，API 9113。公网主页与编辑页已引用新 app/协议/editor 三个 JS，完整 SHA 与产物一致，HTML no-cache，health ok/maker/minio。实际结果见 [独立报告](../tests/HIDE-REVISIONS-20261204-REPORT.md) 和 tests/evidence/hide-revisions-20261204/publication.json；没有操作用户项目或实体硬件。
+
+### 案例卡片尺寸、图片对齐与中文简介（2026-12-03，已发布）
+
+用户要求保留案例/Explore 卡片原有尺寸、统一格式对齐，图片按比例缩放。继续由原前端设计兼开发和原测试分支处理。原 GUI featured 卡宽度为 300px（角色普通卡为 160px，不混用），图片原先只有 width:100%、卡高随内容变化。修复仅作用于案例卡片：保留原生宽度、网格和间距，封面统一区域内完整居中缩放，限制长标题/摘要对布局的影响，统一版本/来源区域对齐；保留来源可访问与原有打开动作。使用 ui-ux-pro-max 的组件布局指导，必须查看实际目录与不同比例图片的截图/几何结果后由主控统一部署。
+
+实际冻结为原生宽 300px、内部分区 168px 封面 / 100px 图文 / 64px 底部，含边框外高 336px；320px 窄屏缩至 288px 以免溢出。横竖方封面 contain 居中，标题和摘要各限两行，完整说明/来源在卡内受限滚动层，展开不撑高同行。开发使用原 GUI、React 16.14、真实封面及中文完整 192 卡验证；主控直接查看数学混排和窄屏截图，独立测试另核源码、几何及内容不变量。开发图与结果位于 apps/web/evidence/case-layout-zh-20261203/，独立结论见 [报告](../tests/CASE-LAYOUT-ZH-20261203-REPORT.md)。未控制用户 Chrome 或运行案例。
+
+用户追加英文介绍全部中文浓缩，由原后端分支仅译写数据。101 条介绍改为 32–50 字中文短句，移除推广外链及重复长文，保留真实玩法/按键，不承诺云多人可用；原空白 91 条保留。最终映射 docs/design/case-descriptions-zh-20261203.json，SHA `2c6d91564ee63d870fcdf46e68e9d0191860c027e25f318984ceb591455b7678`。主控经深比较仅 description 改变，真实发布新 MinIO 索引 `ecf7d0ff7410647fad1c2324e714996a7a867377e2d21bda95f97cee056d9587`；192 卡/298 版本、所有项目/封面/作者/许可/分类及默认版本保持，0 资源对象变更。原环境及前后目录备份在服务器 backups/case-descriptions-20261203/ 对应新版本目录。
+
+认证构建及部署 `20261203T082511Z-653a6b31` 通过，包 SHA `40e4f9f495373b054f57c02b23326726e139aeeb7a0a5521417d6e87192d5b05`，安装退出码 0、API 9113。公网 HTML 实际引用 `editor-DIBNw3K2.js` / `editor-DVflWqcD.css`，完整文件摘要与产物一致；公开目录逐字段匹配最终中文 DTO，Explore 100 项均中文简介，新版本项目/封面下载通过、旧版本请求 409、health ok/maker/minio。记录见 tests/evidence/case-layout-zh-20261203/publication.json 与 minio-publication.json。GUI/VM/Blockly、128 MiB 上限和账号/游客行为均未改。
+
+### 案例页打开崩溃修复（2026-12-03，已发布）
+
+用户现场点击案例后进入编辑器错误边界。继续由原前端设计兼开发和原测试会话处理，不新建分支。原 GUI React 为 16.14.0 且 hooks 可用；当前定位为案例适配把说明传入 `{id, defaultMessage}` 普通对象，而原生 LibraryItem 将 description 直接作为 React 子节点渲染。修复限外部案例适配，增加实际发布 React/GUI 卡片完整目录渲染回归；主控统一构建部署，案例目录与 MinIO 资源无需重发。浏览器 CUA 连接连续超时，未把此记为视觉验收通过。
+
+产品仅将说明改传字符串；源码 SHA `d91fc63a7799cccdc1b5c66d76b45dfa4501d5d0d04fb56ff261da0fd7d854f2`。独立原 React/NativeCard 检查完整 192 卡，旧版 101 个异常、新版 0 个；开发另外以原 React/ReactDOM、TipsLibrary/Library/LibraryItem 在隔离 headless Edge 完整挂载目录，分类、关闭重开及普通/答案/单版本事件通过。7 项定向测试、类型检查、认证生产构建通过。此前测试未穿透卡片实际渲染，本轮已补该回归。
+
+主控发布 `20261203T080014Z-653a6b31`（部署包 SHA `dcc88c4a0becafdb33d359f76039cebc43f203cbbe8081e154e3b309ca245479`），安装退出码 0、API `127.0.0.1:9111`。公网 HTML 已引用 `editor-C-zGmi8x.js`，完整 JS/CSS 与最终产物 SHA 一致，HTML 为 no-cache，案例目录仍为 192/298，Explore 100、health ok/maker/minio。GUI/VM/Blockly、MinIO 数据及 128 MiB 上限未改。详见 [独立报告](../tests/CASE-NATIVE-REACT-20261203-REPORT.md)、原前端设计文档的修复附记和 `tests/evidence/case-native-react-20261203/publication-fix.json`。
+
+### MinIO 案例库与 128 MiB 项目上限（2026-12-03，已发布）
+
+复用原前端设计兼开发、原后端开发和原测试会话，按 api-contract.md 本轮契约完成。教程入口改为“案例”，删除旧教程目录、旧分类及精确归属的教程资源；新分类按用户指定 README 为数学、语文、科学、音乐、游戏、动画。收录 192 个案例 / 298 个版本：本地 86 个最末级目录 / 192 个版本，GitHub 5 个，Scratch 101 个（Explore 与热门补足的去重集合 100 个，加指定项目去重后额外 1 个）。普通版优先，答案/习题版本保留在同一卡片；13 个 Scratch 2 项目经原 VM 导入再输出 SB3，不修改 VM factory。
+
+主控全量 CLI 校验通过后，真实发布 486 个去重资源及最后提交的目录至现有 MinIO；目录版本 `38835ef447056b82a013c884790c57abb4ff1a744e81fd5572535b88e985b463`。访客点击后经站内案例 API 下载并直接载入未保存作品，成功后才解绑原云项目，取消/失败保留原稿；不自动创建账号项目。新增 `GET /api/v1/explore/projects` 返回这批自有案例的 Explore 集合。所有单项目文件上限统一为 128 MiB（134217728 B）、展开上限 256 MiB、project.json 仍限 5 MiB；账号权限/总配额及游客限制保持。
+
+已认证构建并发布 `20261203T065757Z-653a6b31`，安装退出码 0，API 为 `127.0.0.1:9113`，运行 Node 24.14.0。服务器实际载入 `IDE_PROJECT_MAX_BYTES=134217728`，本站 Nginx 上传配置 129m 为 multipart 留出空间。公网页面、登录、SSO、模块、maker/minio health、案例目录和 Explore 通过；最终公网文件核对见 [案例验收报告](../tests/CASE-LIBRARY-20261203-REPORT.md)。发布报告和原环境备份保留在服务器本轮 backups 目录，仅删除已完成的案例导入临时目录。Link 0.1.5 无变更。
+
+### 角色库缺图（2026-12-03，已发布）
+
+用户要求选择角色页只留下有效卡片。原前端设计兼开发和原测试分支核实：340 个角色、1025 个独立造型/声音文件均在官方完整资源索引内；中文预览的 Gitee 来源返回 404，导致有资源的角色显示破图。仅修非 VM GUI 模块 1940 的预览 URL 和外部 assetHost，使预览与添加统一使用官方 GitHub Pages；保留 340 项、删除 0 项。类型检查、13 项相关测试、独立真实 SVG/PNG/WAV 请求及摘要核对通过；开发只读探针用原 VM/Storage 添加 Abby、Amon、Andie，10 次实际资源请求通过 MD5；178 VM、15 Blockly 和音频模块字节保持。未做浏览器视觉或播放验收。
+
+已认证构建并发布 `20261203T055820Z-653a6b31`，服务器安装退出码 0，API `127.0.0.1:9111`，公网页面/登录/SSO/模块/health 检查通过。公网 HTML 实际加载 `editor-Bs5I5LZn.js` 和 `openblock-gui.8980cfdef95b1891.js`，两文件完整字节 SHA 与最终产物一致。详见 [独立验收](../tests/SPRITE-ASSETS-20261203-REPORT.md)。
+
+### 选中串口同步与直接上传（2026-12-02，已发布）
+
+用户通过 Link 主控补充三项 IDE 修复：已选本机端口默认同步烧录端口、右上上传按钮直接编译并上传、删除设置窗指定的常驻说明。统一契约见 api-contract.md 最顶部。复用上轮前端设计兼开发 `01a1ec6b-55d1-7f40-be16-141be91bebf6`（gpt-6.1-sol / ultra）和原测试 `01a1ec83-9742-7903-ad99-8be8fbbc33eb`（low）；Link 主控仅做串口数据链只读核对，无 API 或安装包改动。
+
+前端只改外部适配及必要定向测试，保留既有 terminal release/upload/restore 和用户明确端口选择。测试使用模拟/假设备，不自动烧写用户固件、不启停本机服务、不改 VM 或打包 VM。主控统一认证构建并按既有授权部署，完成必要检查后结束，不扩大验证或添加额外产品说明。
+
+已发布 `20261202T072744Z-653a6b31` 至 https://ide.xiaodaiyang.top/，API 为 `127.0.0.1:9111`。前端全量 204 项、独立定向 44 项与真实 React SSR 验收通过；认证生产构建和服务器安装退出码为 0。公网 HTML 实际引用 `editor-Dr0XwoNt.js` / `editor-ku3V2vfm.css`，二者完整 SHA256 与本地产物一致，主页、编辑器、登录、SSO、模块和 maker/minio health 检查通过。Nginx 切换首次 health 短暂 502 后，既有重试自然通过。完整 GUI 保持本轮 HEAD 基线 SHA `5ee8ab02b3bb7dfd68621ab8980f9ebb74851615c38c882adbfefe7823647e9f`；Link 0.1.5 下载元数据保持原摘要。未进行实体烧录。独立报告见 [验收报告](../tests/DIRECT-UPLOAD-20261202-REPORT.md)。
+
+此前直接上传的日志显示增量于 2026-12-02 发布 `20261202T074512Z-653a6b31`：日志在 jobOnly 视图填满状态行和底部操作栏之间的空间，内部滚动，配置视图保持原规则。原开发类型检查、离线多尺寸布局及原测试 React 独立核查通过；生产构建、安装及公网页面/API 检查通过。公网 `editor-nXH_uXZG.js` 与 `editor-DIwuSaZO.css` 完整 SHA 与该发布产物一致，API 端口 `9113`。
 
 ### Mind+ 主控板状态与缓存识别（2026-11-26，已发布）
 

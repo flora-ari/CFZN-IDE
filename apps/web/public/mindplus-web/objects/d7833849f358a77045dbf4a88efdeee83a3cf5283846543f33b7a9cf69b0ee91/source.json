@@ -1,0 +1,31 @@
+{
+  "id": "bleKey",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "蓝牙键盘",
+    "en": "ESP32 BLE Keyboard"
+  },
+  "description": {
+    "zh-cn": "模拟蓝牙键盘",
+    "en": "This library allows you to make the ESP32 act as a Bluetooth Keyboard and control what it does."
+  },
+  "cover": "_images/BLEKEY.png",
+  "author": "DFRobot",
+  "feature": [
+    "communication"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_ESP32_BLE-Keyboard@1.0.0"
+  ],
+  "compatibilityId": "bleKey",
+  "isDevice": false,
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

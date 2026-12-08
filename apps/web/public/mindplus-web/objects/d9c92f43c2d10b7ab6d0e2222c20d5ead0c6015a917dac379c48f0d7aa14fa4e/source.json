@@ -1,0 +1,36 @@
+{
+    "id": "BOS0002",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "按钮模块",
+        "en": "Push Button"
+    },
+    "description": {
+        "zh-cn": "按下输出高电平，松开输出低电平",
+        "en": "Press to output high level, release to output low level"
+    },
+    "cover": "images/BOS0002.jpg",
+    "author": "DFRobot",
+    "feature": [
+        "sensor"
+    ],
+    "supportDevices": {
+        "dev-DFRobot-calliopeMini": "^0.0.1",
+        "dev-DFRobot-calliopeMini3": "^0.0.1"
+    },
+    "isSupportStage": false,
+    "compatibilityId": "bos0002",
+    "sku": "BOS0002",
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64",
+        "macos-arm64"
+    ],
+    "isDevice": false,
+    "main": "main.js",
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

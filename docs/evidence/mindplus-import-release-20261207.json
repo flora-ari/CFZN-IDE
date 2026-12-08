@@ -1,0 +1,44 @@
+{
+  "result": "PASS",
+  "release": "20261207T020124Z-653a6b31",
+  "serverInstallationExitCode": 0,
+  "apiPort": 9111,
+  "verifiedAt": "2026-12-07T02:11:55.690Z",
+  "archiveSha256": "613932e5ebd734531055cb7c3cd0f549f01d0cf6c094435dea16af2ebc5a93c3",
+  "assets": [
+    {
+      "name": "app-CbMmE7z3.js",
+      "bytes": 45568,
+      "sha256": "b4ac0d7ac53417a9a781019a6b78f84176cf55c4346136740ce8cfdc6effcea8"
+    },
+    {
+      "name": "editor-CocHydll.js",
+      "bytes": 326368,
+      "sha256": "84ed8743db54326378f018e0439e95df4e449ad178381974bc141c9a4c6010e7"
+    },
+    {
+      "name": "project-import-DQ_cYXC8.js",
+      "bytes": 87953,
+      "sha256": "2fb863f100614d2014e1a8ca89516d5057209dab34b5f4da7365572fe512024d"
+    },
+    {
+      "name": "editor-CkPJtFin.css",
+      "bytes": 44722,
+      "sha256": "c036444304e23ed8e688fca28c7acc2b5997285324a6ed6d76f4f80c4c325a41"
+    }
+  ],
+  "htmlCacheControl": "no-cache",
+  "health": {
+    "status": "ok",
+    "storage": "minio",
+    "auth": "maker"
+  },
+  "caseCount": 223,
+  "caseVersion": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0",
+  "apiFilesUnchanged": 63,
+  "protectedFilesUnchanged": 9,
+  "sourceFreeze": ".runtime/mindplus-import-20261207/source-freeze.json",
+  "independentReport": "tests/MINDPLUS-IMPORT-20261207-REPORT.md",
+  "guiEvidence": "apps/web/evidence/mindplus-import-20261207/gui-import.json",
+  "scope": "Full public bytes for App/editor/import converter/CSS, HTML references, health and catalog. GUI/VM validation executed against this same built bundle before deployment; no physical hardware."
+}

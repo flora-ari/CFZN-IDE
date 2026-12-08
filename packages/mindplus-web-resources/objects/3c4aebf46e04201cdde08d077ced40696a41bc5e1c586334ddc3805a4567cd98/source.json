@@ -1,0 +1,44 @@
+{
+    "id": "Mp3",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "DFPlayer MP3模块",
+        "en": "DFPlayer MP3 Module"
+    },
+    "description": {
+        "zh-cn": "播放MP3、WAV格式音频",
+        "en": "MP3 Player Module."
+    },
+    "cover": "images/b570d174160baaaf978819405e4f7827.png",
+    "author": "DFRobot",
+    "feature": [
+        "actuator"
+    ],
+    "supportDevices": {
+        "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+        "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+        "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+        "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+        "dev-DFRobot-microbitV2": "^0.0.1",
+        "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-arduinoNano": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32E": "^0.0.1"
+    },
+    "isSupportStage": false,
+    "compatibilityId": "mp3",
+    "sku": "DFR0299",
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64",
+        "macos-arm64"
+    ],
+    "isDevice": false,
+    "main": "main.js",
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

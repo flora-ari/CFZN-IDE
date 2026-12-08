@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "result": "PASS",
+  "bundle": "build/deploy/20261207T092314Z-653a6b31/bundle/web",
+  "source": {
+    "documentId": 2,
+    "editVersion": 2,
+    "pageId": "page1",
+    "pageEditRevision": 0,
+    "adapterId": "ccraft-mindplus-cpp-canonical",
+    "definitionSetSha256": "4fef413e76eabb8036c25bf3682610e228888346f6ad3cb99e08014cdfe30466"
+  },
+  "board": {
+    "sourceId": "arduino",
+    "profileId": "uno-avr",
+    "registryVersion": "mindplus-app585-c3-v1"
+  },
+  "dependencies": [
+    {
+      "id": "arduino-core",
+      "version": null,
+      "sourceSha256": null,
+      "resolution": "unresolved",
+      "requiredBy": [
+        "profile:uno-avr"
+      ]
+    },
+    {
+      "id": "SimpleList",
+      "version": null,
+      "sourceSha256": null,
+      "resolution": "unresolved",
+      "requiredBy": [
+        "symbol",
+        "n:9418efee9593da64afcd69fa899898ccc1815254ca679a4cf7f5dfcb71743086"
+      ]
+    },
+    {
+      "id": "DFString",
+      "version": null,
+      "sourceSha256": null,
+      "resolution": "unresolved",
+      "requiredBy": [
+        "n:95b6bb887c6856b00d6cddb6e66fa1354c0015c657b8fa3469d9f70c90051fb0"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "apps/web/evidence/mindplus-source-sensors-20261207/final-gui/gui-generated.ino",
+      "sizeBytes": 977,
+      "sha256": "d687d9ae852610e7ae3ffcdf3a14bc98cc47eb59325496402768446e868e17fb"
+    },
+    {
+      "path": "apps/web/evidence/mindplus-source-sensors-20261207/final-gui/gui-capture.json",
+      "sizeBytes": 35961,
+      "sha256": "63ec89df7d902f9df69e227df8c5aa0bd44c4a593552606919b2b959b269354d"
+    },
+    {
+      "path": "apps/web/evidence/mindplus-source-sensors-20261207/final-gui/gui-ir.json",
+      "sizeBytes": 20990,
+      "sha256": "5acab15fd2e7b41af487117bc77b575082f6b80bc8c36ff09abd275504eeb7c7"
+    },
+    {
+      "path": "apps/web/evidence/mindplus-source-sensors-20261207/final-gui/gui-program.json",
+      "sizeBytes": 19748,
+      "sha256": "17e5f223fb5af065502decf39c822b276df5a5c6c801f7009e3283c201eba0dd"
+    },
+    {
+      "path": "apps/web/evidence/mindplus-source-sensors-20261207/final-gui/gui-snapshot-parts.json",
+      "sizeBytes": 34994,
+      "sha256": "1c4b76353c6f719b9bff46d37f858bfdb46361554f29ec0df645f418eb5a0354"
+    },
+    {
+      "path": "apps/web/evidence/mindplus-source-sensors-20261207/final-gui/sensor-complete.ob",
+      "sizeBytes": 189100,
+      "sha256": "47416bfee18f661d94f44cdd96404d8a00edeee097532299093c7382d881e4a5"
+    },
+    {
+      "path": "apps/web/evidence/mindplus-source-sensors-20261207/final-gui/gui-source-sensors.json",
+      "sizeBytes": 173734,
+      "sha256": "8239a685cc9c77a7ca527c719070dcec567e943a065ef6a68fd18ec2e512c751"
+    },
+    {
+      "path": "apps/web/evidence/mindplus-source-sensors-20261207/final-gui/card-images.json",
+      "sizeBytes": 1706,
+      "sha256": "8c4b81a66feca8ab6681676ff041fb2cdb9dca08e850581df893f76fb7586204"
+    },
+    {
+      "path": "apps/web/evidence/mindplus-source-sensors-20261207/final-gui/module-cards.png",
+      "sizeBytes": 208828,
+      "sha256": "badd7be3f8c9507e1fc8c5127447c374189a26df3010ce87454ec899de3e3cbc"
+    },
+    {
+      "path": "apps/web/evidence/mindplus-source-sensors-20261207/final-gui/sensor-editor.png",
+      "sizeBytes": 169787,
+      "sha256": "6c4a101d7e16d607ea29c396bbcc124b042002e170e985da87325c3d0ca0e5b4"
+    },
+    {
+      "path": "apps/web/evidence/mindplus-source-sensors-20261207/final-gui/sensor-reopened.png",
+      "sizeBytes": 169930,
+      "sha256": "64f857276fb1e4c80cf588996454e7b7317fb05aa6ba76eaa8bfae647fa2ac06"
+    }
+  ],
+  "hostHandoff": {
+    "capture": "apps/web/evidence/mindplus-source-sensors-20261207/final-gui/gui-capture.json",
+    "ir": "apps/web/evidence/mindplus-source-sensors-20261207/final-gui/gui-ir.json",
+    "program": "apps/web/evidence/mindplus-source-sensors-20261207/final-gui/gui-program.json",
+    "snapshotParts": "apps/web/evidence/mindplus-source-sensors-20261207/final-gui/gui-snapshot-parts.json",
+    "entry": "apps/web/evidence/mindplus-source-sensors-20261207/final-gui/gui-generated.ino",
+    "entrySha256": "d687d9ae852610e7ae3ffcdf3a14bc98cc47eb59325496402768446e868e17fb",
+    "profile": "uno-avr",
+    "profileIdentity": "Host must bind its current verified profile/runtime identity; captured parts intentionally have null profileIdentitySha256",
+    "compileStatus": "PENDING_ROOT_NATIVE_FORMAL_016",
+    "physicalHardware": false
+  },
+  "boundary": "Final immutable 092314 App in guest mode, original captured GUI/React/VM and production Worker, no candidate overrides. New final bundle: actual raw MP import with all three exact aliases, colored cards with 200/complete/natural dimensions, complete OB export/reimport/raw/media/typed-function retention and current-version Worker capture. Full native card clicks/flyout drags/PIN/copy/undo-redo are retained separately in 090509-pre-icon; not re-claimed as repeated in this minimal rerun. Zero pageerrors/physical opens/jobs. No project execution or real compile/upload/API/service by this probe."
+}

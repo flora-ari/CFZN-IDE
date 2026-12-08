@@ -1,0 +1,40 @@
+{
+  "id": "SEN0177",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "PM2.5激光粉尘传感器",
+    "en": "Laser PM2.5 Air Quality Sensor"
+  },
+  "description": {
+    "zh-cn": "测量空气中颗粒物浓度，如PM2.5",
+    "en": "Measure PM1,PM2.5 and PM1O,Transfering data via serial port"
+  },
+  "cover": "_images/SEN0177.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "isDevice": false,
+  "compatibilityId": "sen0177",
+  "sku": "SEN0177",
+  "libraryConfig": [
+    "DFRobot_Mindplus_PM@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

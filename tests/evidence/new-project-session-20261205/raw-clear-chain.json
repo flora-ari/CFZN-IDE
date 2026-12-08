@@ -1,0 +1,27 @@
+{
+  "beforeDevice": "arduinoUno",
+  "afterDevice": null,
+  "closeBefore": 0,
+  "closeAfter": 1,
+  "calls": [
+    {
+      "op": "open"
+    },
+    {
+      "op": "rpc",
+      "method": "discover"
+    },
+    {
+      "op": "rpc",
+      "method": "connect"
+    },
+    {
+      "op": "rpc",
+      "method": "read"
+    },
+    {
+      "op": "close"
+    }
+  ],
+  "scope": "Actual bundled VM loadProject(default) + Arduino serial RPC; fake wire, not GUI or physical serial"
+}

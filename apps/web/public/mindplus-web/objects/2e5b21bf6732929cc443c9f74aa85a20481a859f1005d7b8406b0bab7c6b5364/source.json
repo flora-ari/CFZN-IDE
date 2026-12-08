@@ -1,0 +1,26 @@
+{
+	"id": "4roadsensor",
+	"author": "NEIL",
+	"mode": "upload",
+	"version": "0.2.1",
+	"name": {
+		"zh-cn": "亚博4路电机驱动板",
+		"en": "4-Channel Motor Driver Board"
+	},
+	"description": {
+		"zh-cn": "通过 I2C（地址 0x26）控制4路电机驱动板：可选电机类型（内置默认参数）或用减速比/磁环线/轮径/死区积木自定义组合，提供 PWM 与速度控制及实时/累计编码器读取积木。",
+		"en": "Control a 4-channel motor driver board via I2C (address 0x26). Pick a motor type with built-in defaults or combine reduction ratio, ring lines, wheel diameter and dead zone blocks; PWM and speed control plus real-time/total encoder reading blocks are included."
+	},
+	"cover": "cover.png",
+	"isDevice": false,
+	"sku": "",
+	"main": "main.js",
+	"libraryConfig": [],
+	"meta": {
+		"runtimeVersion": "0.0.1"
+	},
+	"supportDevices": {
+		"dev-DFRobot-arduinoUno": "^0.0.1"
+	},
+	"compatibilityId": ""
+}

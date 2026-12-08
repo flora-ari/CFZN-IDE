@@ -1,0 +1,32 @@
+{
+  "id": "MBT0016",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "键盘扩展板",
+    "en": "micro:TouchKey"
+  },
+  "description": {
+    "zh-cn": "集成4×4键盘和电机舵机驱动的扩展板",
+    "en": "Integrated 4×4 keyboard and motor servo drive expansion board"
+  },
+  "cover": "_images/MBT0016.png",
+  "author": "DFRobot",
+  "feature": [
+    "shield"
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_NeoPixel@1.0.1",
+    "DFRobot_Mindplus_MicroTouch@1.0.0"
+  ],
+  "compatibilityId": "microTouch",
+  "sku": "MBT0016",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

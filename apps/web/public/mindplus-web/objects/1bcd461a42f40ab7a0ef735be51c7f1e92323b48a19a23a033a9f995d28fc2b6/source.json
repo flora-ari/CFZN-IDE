@@ -1,0 +1,41 @@
+{
+  "id": "SEN0014",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "红外测距传感器",
+    "en": "GP2Y0A21 IR Distance Sensor"
+  },
+  "description": {
+    "zh-cn": "探测距离，范围10～80cm",
+    "en": "IR sensor based on GP2Y0A21 with 10~80cm measuring range"
+  },
+  "cover": "_images/SEN0014.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_Libraries@1.0.0"
+  ],
+  "compatibilityId": "sen0014",
+  "isDevice": false,
+  "sku": "SEN0014",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

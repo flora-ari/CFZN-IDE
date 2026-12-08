@@ -312,7 +312,7 @@ test('health checks do not release an active job or browser port when status pol
     const pending = deferred<Response>(); polls.push(pending); return pending.promise;
   };
   const hardware = new HardwareController(session, source, base, () => { stopped++; }, request, async () => {});
-  await hardware.refresh(); hardware.start(false);
+  await hardware.refresh(); hardware.configure('esp32','COM-MOCK'); hardware.start(false);
   await until(() => polls.length > 0);
   failHealth = true; await hardware.refresh(); await hardware.cancel();
   assert.equal(hardware.busy, true); assert.equal(hardware.use, 'build'); assert.equal(hardware.job?.state, 'running');

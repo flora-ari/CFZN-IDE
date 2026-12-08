@@ -1,5 +1,6 @@
 // Read the pinned boards' pure description getters. Never construct their peripheral classes.
 export const modulePinOpcodes: Record<string, string> = {
+  mindplusCompat_GetSensorList: 'arduino_pin_readAnalogPin',
   activeBuzzer_init: 'arduino_pin_setDigitalOutput', atomizer_init: 'arduino_pin_setDigitalOutput',
   pirSensor_init: 'arduino_pin_readDigitalPin', flameSensor_readDigital: 'arduino_pin_readDigitalPin',
   raindropSensor_readDigital: 'arduino_pin_readDigitalPin', flameSensor_readAnalog: 'arduino_pin_readAnalogPin',

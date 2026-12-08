@@ -1,0 +1,30 @@
+{
+  "id": "SNR9816TTS",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "SNR9816语音合成模块"
+  },
+  "description": {
+    "zh-cn": "SNR9816语音合成模块"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "supportDevices": {
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "compatibilityId": "hznupeter-snr9816tts-thirdex",
+  "isDevice": false,
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

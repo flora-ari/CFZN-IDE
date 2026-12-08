@@ -1,0 +1,28 @@
+{
+  "id": "maqueenautonomousdriving",
+  "version": "1.2.2",
+  "name": {
+    "zh-cn": "麦昆plus自动驾驶",
+    "en": "Maqueen_AutonomousDriving"
+  },
+  "description": {
+    "zh-cn": "支持麦昆PLUS V3和行空板K10的自动驾驶训练套件",
+    "en": "Autonomous driving training kit for Maqueen Plus V3 and UNIHIKER K10"
+  },
+  "author": "ZRZ",
+  "compatibilityId": "zrz-maqueenautonomousdriving-thirdex",
+  "cover": "cover.png",
+  "isDevice": false,
+  "sku": "EDU0233",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [
+    "DFRobot_Mindplus_MaqueenPlusV2@1.0.1"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-unihikerK10": "^0.0.7"
+  },
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

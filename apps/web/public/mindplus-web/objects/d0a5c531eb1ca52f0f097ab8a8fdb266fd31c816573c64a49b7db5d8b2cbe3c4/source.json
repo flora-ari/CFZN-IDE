@@ -1,0 +1,37 @@
+{
+	"id": "YFRobotGPS",
+	"version": "0.0.3",
+	"name": {
+		"zh-cn": "北斗/GPS定位模块",
+		"en": "BDS/GPS Positioning Sensor"
+	},
+	"description": {
+		"zh-cn": "V0.0.3，YFROBOT 北斗/GPS定位模块。",
+		"en": "V0.0.3，YFROBOT BDS/GPS Positioning Sensor."
+	},
+	"cover": "cover.png",
+	"author": "DFRobot",
+	"compatibilityId": "yfrobot-yfrobot_gps-thirdex",
+	"feature": [
+		"function"
+	],
+	"isDevice": false,
+	"sku": "",
+	"main": "main.js",
+	"libraryConfig": [],
+	"supportDevices": {
+		"dev-DFRobot-arduinoUno": "^0.0.1",
+		"dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+		"dev-DFRobot-arduinoNano": "^0.0.1",
+		"dev-DFRobot-arduinoLeonardo": "^0.0.1",
+		"dev-DFRobot-arduinoMega2560": "^0.0.1",
+		"dev-DFRobot-handpyEsp32": "^0.0.1",
+		"dev-DFRobot-microbitV2": "^0.0.1",
+		"dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+		"dev-DFRobot-piPico": "^0.0.1"
+	},
+	"mode": "upload",
+	"meta": {
+		"extVersion": "0.1"
+	}
+}

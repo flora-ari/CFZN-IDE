@@ -1,0 +1,613 @@
+{
+  "schemaVersion": 1,
+  "scope": "仅静态读取用户给定文件和已保留源码，不执行扩展、不编译、不访问硬件",
+  "sources": {
+    "extension": {
+      "path": "C:\\Users\\flora\\Documents\\WXWork\\1688855910953915\\Cache\\File\\2026-12\\cfzn-insensor-thirdex-V0.0.1.mpext",
+      "bytes": 21388,
+      "sha256": "302dc94af532ef49ac1e5feaf971b1f462704b66a29eef68c22466bd49c53735"
+    },
+    "project": {
+      "path": "C:\\Users\\flora\\Documents\\WXWork\\1688855910953915\\Cache\\File\\2026-12\\模拟气体传感器.mp",
+      "bytes": 191794,
+      "sha256": "d1d76d65f01355401648aa2d17036819c1036a539a46e80b04f4fca3bc4e0993",
+      "projectJsonSha256": "907dfcc8fbd6e212648319088761a988b59af2a0a6cfcec7aed59f77786bd0b2"
+    }
+  },
+  "extension": {
+    "config": {
+      "name": {
+        "zh-cn": "ADC传感器模块"
+      },
+      "description": {
+        "zh-cn": "读取雨水传感器，光敏传感器，空气传感器数据"
+      },
+      "author": "CFZN",
+      "email": "MindPlus@dfrobot.com",
+      "license": "MIT",
+      "isBoard": false,
+      "id": "INSensor",
+      "platform": [
+        "win"
+      ],
+      "version": "0.0.1",
+      "asset": {
+        "arduinoC": {
+          "dir": "arduinoC/",
+          "version": "0.0.1",
+          "board": [
+            "firebeetleesp32e",
+            "firebeetleesp32"
+          ],
+          "main": "main.ts",
+          "files": [
+            "_images/featured.png",
+            "_images/icon.svg",
+            "_locales/zh-cn.json",
+            "_menus/arduino.json",
+            "_menus/arduinonano.json",
+            "_menus/arduinounor3.json",
+            "_menus/esp32.json",
+            "_menus/esp8266.json",
+            "_menus/firebeetleesp32.json",
+            "_menus/leonardo.json",
+            "_menus/maqueen.json",
+            "_menus/maxbot.json",
+            "_menus/mega2560.json",
+            "_menus/microbit.json",
+            "_menus/pico.json",
+            "_menus/romeo.json",
+            "_menus/telloesp32.json",
+            "libraries/libraries.zip"
+          ]
+        }
+      }
+    },
+    "mainSha256": "3452b9710b5e235b90c113f8d925a00e0fb5ed1d9ceedc0cb673f5cae6776e87",
+    "members": [
+      {
+        "name": "config.json",
+        "bytes": 1122,
+        "sha256": "be07480a1f609051891e989ad7ffe340708cffbccda0c67a176ebfd6a5d6a8fc",
+        "embeddedEqual": true
+      },
+      {
+        "name": "arduinoC/_images/icon.svg",
+        "bytes": 3431,
+        "sha256": "9fdf2bdfba1f808633214729c0bbf7862bf7dba74e2ae22d69115e97838445da",
+        "embeddedEqual": true
+      },
+      {
+        "name": "arduinoC/_locales/zh-cn.json",
+        "bytes": 599,
+        "sha256": "f490548e6e4ab995b8ce860b055c75603ef02760e5ed7904f6b70e22de5100fd",
+        "embeddedEqual": true
+      },
+      {
+        "name": "arduinoC/_menus/arduinonano.json",
+        "bytes": 1259,
+        "sha256": "09864d11bdb1624f6d84058ba22a0472afce7230ed99726ef800326125752f00",
+        "embeddedEqual": true
+      },
+      {
+        "name": "arduinoC/_menus/arduino.json",
+        "bytes": 1259,
+        "sha256": "09864d11bdb1624f6d84058ba22a0472afce7230ed99726ef800326125752f00",
+        "embeddedEqual": true
+      },
+      {
+        "name": "arduinoC/_images/featured.png",
+        "bytes": 4791,
+        "sha256": "3542bd6fd3f9ecf9e39ba7f99adb1e8b2e90d91618244baee15a84d5d8e30717",
+        "embeddedEqual": true
+      },
+      {
+        "name": "arduinoC/_menus/arduinounor3.json",
+        "bytes": 1259,
+        "sha256": "09864d11bdb1624f6d84058ba22a0472afce7230ed99726ef800326125752f00",
+        "embeddedEqual": true
+      },
+      {
+        "name": "arduinoC/_menus/esp8266.json",
+        "bytes": 735,
+        "sha256": "cb394debffcbc726f39ce2d1835f748f2f100e0c71c02ed18ae45bffcd3bf811",
+        "embeddedEqual": true
+      },
+      {
+        "name": "arduinoC/_menus/esp32.json",
+        "bytes": 1743,
+        "sha256": "21a071daa1f7d8f027bf1f618c02ad268b97a33a83981dae86d59d6c214631b7",
+        "embeddedEqual": true
+      },
+      {
+        "name": "arduinoC/_menus/leonardo.json",
+        "bytes": 1320,
+        "sha256": "675ef5a5fc7fd969c39dc3f62dcbc41b089deebd5a3015ef79a8b34774b23ba2",
+        "embeddedEqual": true
+      },
+      {
+        "name": "arduinoC/_menus/firebeetleesp32.json",
+        "bytes": 859,
+        "sha256": "cbaddd21984b6e92760b63c2a3caaa0fea97bf469929345733be4ff6f266cc95",
+        "embeddedEqual": true
+      },
+      {
+        "name": "arduinoC/_menus/maqueen.json",
+        "bytes": 1560,
+        "sha256": "a62f4d4a6904a5f84752358926c43194ee5a9653b4cf40a3d4813fc85e2b7c70",
+        "embeddedEqual": true
+      },
+      {
+        "name": "arduinoC/_menus/maxbot.json",
+        "bytes": 1560,
+        "sha256": "a62f4d4a6904a5f84752358926c43194ee5a9653b4cf40a3d4813fc85e2b7c70",
+        "embeddedEqual": true
+      },
+      {
+        "name": "arduinoC/_menus/mega2560.json",
+        "bytes": 2839,
+        "sha256": "2b80b2ce6aed022ebc14e06c36db342d6089329edc92a0720e36d2038fef0cdc",
+        "embeddedEqual": true
+      },
+      {
+        "name": "arduinoC/_menus/romeo.json",
+        "bytes": 1259,
+        "sha256": "09864d11bdb1624f6d84058ba22a0472afce7230ed99726ef800326125752f00",
+        "embeddedEqual": true
+      },
+      {
+        "name": "arduinoC/_menus/telloesp32.json",
+        "bytes": 1072,
+        "sha256": "2001b9cb24b5136d762b06edc07d09ccb357ba1efc120ae932c0e1bb2b43937d",
+        "embeddedEqual": true
+      },
+      {
+        "name": "arduinoC/main.ts",
+        "bytes": 1478,
+        "sha256": "3452b9710b5e235b90c113f8d925a00e0fb5ed1d9ceedc0cb673f5cae6776e87",
+        "embeddedEqual": true
+      },
+      {
+        "name": "arduinoC/_menus/pico.json",
+        "bytes": 1933,
+        "sha256": "387b2e94ad8e489558fb270552a6c54ec8f581f37e5f79a5e603760896c9bc80",
+        "embeddedEqual": true
+      },
+      {
+        "name": "arduinoC/_menus/microbit.json",
+        "bytes": 1560,
+        "sha256": "a62f4d4a6904a5f84752358926c43194ee5a9653b4cf40a3d4813fc85e2b7c70",
+        "embeddedEqual": true
+      },
+      {
+        "name": "arduinoC/libraries/libraries.zip",
+        "bytes": 7300,
+        "sha256": "2e7cb3e5d6e39d30eb34e7994ba086320a19d0721d83139dd4f15173dad4593a",
+        "embeddedEqual": false
+      }
+    ],
+    "getSensorList": {
+      "opcode": "cfzn-insensor-thirdex.GetSensorList",
+      "blockType": "reporter",
+      "arguments": {
+        "Sensor": {
+          "kind": "dropdown",
+          "values": [
+            "LightSensor",
+            "rainSensor",
+            "MQ2"
+          ],
+          "usedByGenerator": false
+        },
+        "IO": {
+          "kind": "dropdown",
+          "values": [
+            "34",
+            "36",
+            "39"
+          ],
+          "usedByGenerator": true
+        }
+      },
+      "source": "export function GetSensorList(parameter: any, block: any) {\n        let sensorIO = parameter.IO.code;\n        Generator.addCode(`analogRead(${sensorIO})`)\n    }",
+      "generatedCode": "analogRead(IO)",
+      "addInclude": false,
+      "addSetup": false,
+      "hasSensorCalibration": false,
+      "notes": [
+        "按IO生成代码，不能按Sensor推断或覆盖IO",
+        "两次读取保持两次调用，不缓存为一次读取",
+        "注释中的SetControlList不是已激活的导出积木"
+      ]
+    },
+    "nestedLibraries": {
+      "archiveSha256": "2e7cb3e5d6e39d30eb34e7994ba086320a19d0721d83139dd4f15173dad4593a",
+      "embeddedArchiveSha256": "510370047d35840c9bc76273bedf4c212ca8fb0525368e29dda05a38312aa9c1",
+      "archivesByteEqual": false,
+      "contentsEqual": true,
+      "files": [
+        {
+          "name": "GD5800_Serial.cpp",
+          "bytes": 6558,
+          "sha256": "4922f318e9197055a6681885950248ed798e72009cab3f44f10e688703c1984e",
+          "embeddedContentEqual": true
+        },
+        {
+          "name": "GD5800_Serial.h",
+          "bytes": 2198,
+          "sha256": "5eb5bb1b0ee0518bbef586f6d651e00f1285668ddd25acf94ce6001b078bb49a",
+          "embeddedContentEqual": true
+        },
+        {
+          "name": "SoftwareSerial.cpp",
+          "bytes": 7709,
+          "sha256": "be16f810eeef9ba177193322199e8d0c424e7d6c4ab1ec69c23f4ee8f7efad41",
+          "embeddedContentEqual": true
+        },
+        {
+          "name": "SoftwareSerial.h",
+          "bytes": 2553,
+          "sha256": "21a478482866a322a1786fb19308648c7b4b481897b2ba330c5785a5854c5767",
+          "embeddedContentEqual": true
+        }
+      ],
+      "dependencyOfGetSensorList": "生成器未引用这些MP3/SoftwareSerial库；规范化analogRead不需要拷贝或执行它们"
+    }
+  },
+  "projectPage": {
+    "id": "page1",
+    "pageIndex": 1,
+    "version": "1.8.1",
+    "pageInfo": {
+      "page": 1,
+      "codeLanguage": "cpp",
+      "writeCode": ""
+    },
+    "extensions": [
+      "fireBeetleEsp32E"
+    ],
+    "thirdExtensions": [
+      "cfzn-insensor-thirdex"
+    ],
+    "targets": [
+      {
+        "name": "Stage",
+        "isStage": true,
+        "blocks": {}
+      },
+      {
+        "name": "Mind+",
+        "isStage": false,
+        "blocks": {
+          "wU7s./ci)-Ixa5e^Xj`k": {
+            "opcode": "fireBeetleEsp32E.fireBeetleEsp32E_functions",
+            "next": "MB(IW[K{|Y/0e:^Q4!}d",
+            "parent": null,
+            "position": {
+              "x": 105,
+              "y": 178
+            },
+            "inputs": {},
+            "fields": {},
+            "shadow": false,
+            "topLevel": true,
+            "x": 105,
+            "y": 178
+          },
+          "MB(IW[K{|Y/0e:^Q4!}d": {
+            "opcode": "fireBeetleEsp32E.firebeetle_set_serial",
+            "next": "ucf8yauMo;9w^1{ZX+@+",
+            "parent": "wU7s./ci)-Ixa5e^Xj`k",
+            "inputs": {},
+            "fields": {
+              "BAUD": [
+                "9600",
+                null
+              ]
+            },
+            "shadow": false,
+            "topLevel": false
+          },
+          ")*mHip_*:@Dv?0m^:I2/": {
+            "opcode": "control_loop",
+            "next": null,
+            "parent": "ucf8yauMo;9w^1{ZX+@+",
+            "position": {
+              "x": 114,
+              "y": 350
+            },
+            "inputs": {
+              "SUBSTACK": [
+                2,
+                "[v.[C?R!m:cut%-0OiQ0"
+              ]
+            },
+            "fields": {},
+            "shadow": false,
+            "topLevel": false
+          },
+          "[v.[C?R!m:cut%-0OiQ0": {
+            "opcode": "control_wait",
+            "next": "MEw!QNwV/R2/T5!KCxOl",
+            "parent": ")*mHip_*:@Dv?0m^:I2/",
+            "position": {
+              "x": 201,
+              "y": 240
+            },
+            "inputs": {
+              "DURATION": [
+                1,
+                [
+                  5,
+                  "5"
+                ]
+              ]
+            },
+            "fields": {},
+            "shadow": false,
+            "topLevel": false
+          },
+          "VeEj}/A$AP]Q^f`tqk+t": {
+            "opcode": "fireBeetleEsp32E.firebeetle_serial_send",
+            "next": "=~)2.fNH6`w7$-avi)JV",
+            "parent": "MEw!QNwV/R2/T5!KCxOl",
+            "position": {
+              "x": 121,
+              "y": 670
+            },
+            "inputs": {
+              "STRING": [
+                3,
+                "nzShnqnVL?A:|9-VLy?0",
+                [
+                  10,
+                  "模拟气体"
+                ]
+              ]
+            },
+            "fields": {
+              "WAY": [
+                "string output",
+                null
+              ],
+              "LINE": [
+                "No-Wrap",
+                null
+              ]
+            },
+            "shadow": false,
+            "topLevel": false
+          },
+          "MEw!QNwV/R2/T5!KCxOl": {
+            "opcode": "fireBeetleEsp32E.firebeetle_serial_send",
+            "next": "VeEj}/A$AP]Q^f`tqk+t",
+            "parent": "[v.[C?R!m:cut%-0OiQ0",
+            "position": {
+              "x": 113,
+              "y": 665
+            },
+            "inputs": {
+              "STRING": [
+                1,
+                [
+                  10,
+                  "气体指数"
+                ]
+              ]
+            },
+            "fields": {
+              "WAY": [
+                "string output",
+                null
+              ],
+              "LINE": [
+                "Wrap",
+                null
+              ]
+            },
+            "shadow": false,
+            "topLevel": false
+          },
+          "nzShnqnVL?A:|9-VLy?0": {
+            "opcode": "cfzn-insensor-thirdex.GetSensorList",
+            "next": null,
+            "parent": "VeEj}/A$AP]Q^f`tqk+t",
+            "position": {
+              "x": 396,
+              "y": 822
+            },
+            "inputs": {},
+            "fields": {
+              "Sensor": [
+                "MQ2",
+                null
+              ],
+              "IO": [
+                "36",
+                null
+              ]
+            },
+            "shadow": false,
+            "topLevel": false
+          },
+          "Eu4U::-=AC+EZDXA0sKs": {
+            "opcode": "operator_gt_equals",
+            "next": null,
+            "parent": "=~)2.fNH6`w7$-avi)JV",
+            "position": {
+              "x": 588,
+              "y": 487
+            },
+            "inputs": {
+              "OPERAND1": [
+                3,
+                "A0]9wz]vDv7]a`e]Eju$",
+                [
+                  10,
+                  ""
+                ]
+              ],
+              "OPERAND2": [
+                1,
+                [
+                  10,
+                  ""
+                ]
+              ]
+            },
+            "fields": {},
+            "shadow": false,
+            "topLevel": false
+          },
+          "ucf8yauMo;9w^1{ZX+@+": {
+            "opcode": "data_setvariableto",
+            "next": ")*mHip_*:@Dv?0m^:I2/",
+            "parent": "MB(IW[K{|Y/0e:^Q4!}d",
+            "position": {
+              "x": 111,
+              "y": 295
+            },
+            "inputs": {
+              "VALUE": [
+                1,
+                [
+                  4,
+                  "0"
+                ]
+              ]
+            },
+            "fields": {
+              "VARIABLE": [
+                "my float variable",
+                "`jEk@4|i[#Fk?(8x)AV.-my float variable"
+              ]
+            },
+            "shadow": false,
+            "topLevel": false
+          },
+          "-`/800rJ0/E]jLs~RK#W": {
+            "opcode": "data_changevariableby",
+            "next": null,
+            "parent": "=~)2.fNH6`w7$-avi)JV",
+            "position": {
+              "x": 557,
+              "y": 548
+            },
+            "inputs": {
+              "VALUE": [
+                1,
+                [
+                  4,
+                  "1"
+                ]
+              ]
+            },
+            "fields": {
+              "VARIABLE": [
+                "my float variable",
+                "`jEk@4|i[#Fk?(8x)AV.-my float variable"
+              ]
+            },
+            "shadow": false,
+            "topLevel": false
+          },
+          "=~)2.fNH6`w7$-avi)JV": {
+            "opcode": "control_if",
+            "next": null,
+            "parent": "VeEj}/A$AP]Q^f`tqk+t",
+            "position": {
+              "x": 108,
+              "y": 671
+            },
+            "inputs": {
+              "CONDITION": [
+                2,
+                "Eu4U::-=AC+EZDXA0sKs"
+              ],
+              "SUBSTACK": [
+                2,
+                "-`/800rJ0/E]jLs~RK#W"
+              ]
+            },
+            "fields": {},
+            "shadow": false,
+            "topLevel": false
+          },
+          "A0]9wz]vDv7]a`e]Eju$": {
+            "opcode": "cfzn-insensor-thirdex.GetSensorList",
+            "next": null,
+            "parent": "Eu4U::-=AC+EZDXA0sKs",
+            "position": {
+              "x": 154,
+              "y": 680
+            },
+            "inputs": {},
+            "fields": {
+              "Sensor": [
+                "MQ2",
+                null
+              ],
+              "IO": [
+                "36",
+                null
+              ]
+            },
+            "shadow": false,
+            "topLevel": false
+          }
+        }
+      }
+    ]
+  },
+  "confirmedFields": {
+    "fireBeetleEsp32E.fireBeetleEsp32E_functions": {},
+    "fireBeetleEsp32E.firebeetle_set_serial": {
+      "BAUD": "9600"
+    },
+    "fireBeetleEsp32E.firebeetle_serial_send": {
+      "WAY": [
+        "string output"
+      ],
+      "LINE": [
+        "Wrap",
+        "No-Wrap"
+      ],
+      "STRING": "输入；实际包含文本与GetSensorList报告值"
+    },
+    "cfzn-insensor-thirdex.GetSensorList": {
+      "Sensor": "MQ2",
+      "IO": "36"
+    },
+    "operator_gt_equals": {
+      "OPERAND1": "GetSensorList(IO=36)",
+      "OPERAND2": [
+        1,
+        [
+          10,
+          ""
+        ]
+      ],
+      "note": "同日原1.x C++补证：空text参数先生成带引号空串，parType=text；getOpParameters明确转换为数字0。"
+    }
+  },
+  "knownExpectedCxx": {
+    "serialBaud": 9600,
+    "delayMsInLoop": 5000,
+    "serialOrder": [
+      "Serial.println(\"气体指数\");",
+      "Serial.print(analogRead(36));"
+    ],
+    "separateComparisonRead": "analogRead(36)",
+    "comparisonRhs": "0（旧C++生成器空text规则，非人为阈值）",
+    "sensorCustomLibraryRequired": false,
+    "comparison": "analogRead(36)>=0"
+  },
+  "limitations": [
+    "本报告不声称已运行原Mind+生成器或完成物理硬件验证",
+    "旧C++比较参数与空text已由同日完整原renderer静态补证确认；详见mindplus-gte-emptytext-semantics-20261207.json，不外推其它模式"
+  ],
+  "supplementalEvidence": {
+    "path": "docs/design/mindplus-gte-emptytext-semantics-20261207.json",
+    "sha256": "d4916f0cafb5727d117eaee366aa1e78dbbb800b279223dd878fa00672409e0e"
+  }
+}

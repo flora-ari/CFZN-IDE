@@ -1,0 +1,278 @@
+{
+  "ok": true,
+  "schemaVersion": 1,
+  "source": {
+    "documentId": 2,
+    "editVersion": 18,
+    "pageId": "page1",
+    "pageEditRevision": 1,
+    "adapterId": "ccraft-mindplus-cpp-canonical",
+    "definitionSetSha256": "0870c46c8661d5d1b603765a0940af6d3fa70163f07157bf3397376832a035a9"
+  },
+  "board": {
+    "sourceId": "arduino",
+    "profileId": "uno-avr",
+    "registryVersion": "mindplus-app585-c3-v1"
+  },
+  "namingRule": "ccraft-symbol-id-naming-v1",
+  "entryPoint": "sketch.ino",
+  "files": [
+    {
+      "path": "sketch.ino",
+      "language": "cpp",
+      "content": "#include <Arduino.h>\n#include <DFString.h>\n#include <SimpleList.h>\nString mind_s_symbol_119d9c3727645bbbbbd0 = \"\";\nString mind_s_symbol_2551fc93c3546e1b6b33 = \"\";\nSimpleList<String> mind_l_symbol_616020bccb2a14a7c7b6;\nvoid DF_s_a2b5b3aaf6e4cadc0b06(String mind_s_symbol_16f3a57f6379d706aa0a);\nvoid setup() {\nSerial.begin(9600);\nmind_s_symbol_2551fc93c3546e1b6b33 = (dfstring.substring(\"hello\",0,1,0,3));\nmind_l_symbol_616020bccb2a14a7c7b6.push_back(mind_s_symbol_2551fc93c3546e1b6b33);\nmind_s_symbol_119d9c3727645bbbbbd0 = mind_l_symbol_616020bccb2a14a7c7b6.size();\nDF_s_a2b5b3aaf6e4cadc0b06(\"中文\");\n}\nvoid loop() {\n}\nvoid DF_s_a2b5b3aaf6e4cadc0b06(String mind_s_symbol_16f3a57f6379d706aa0a) {\nSerial.println(mind_s_symbol_16f3a57f6379d706aa0a);\n}\n",
+      "sizeBytes": 751,
+      "sha256": "f0e26a56e2ba0af17b570390a729a368c420525be05e9c3718ecd7ebbb5e14d9"
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "arduino-core",
+      "version": null,
+      "sourceSha256": null,
+      "resolution": "unresolved",
+      "requiredBy": [
+        "profile:uno-avr"
+      ]
+    },
+    {
+      "id": "SimpleList",
+      "version": null,
+      "sourceSha256": null,
+      "resolution": "unresolved",
+      "requiredBy": [
+        "symbol",
+        "n:75e770d4594d4594aea65599cc3c23149de25891699080bf58844d6fbfce2b57",
+        "n:eed47f662b8d66a9ff497ffead16bd3f751acd7a829588e697d3bc16445b9440"
+      ]
+    },
+    {
+      "id": "DFString",
+      "version": null,
+      "sourceSha256": null,
+      "resolution": "unresolved",
+      "requiredBy": [
+        "n:b8d10fba3d544e7772d354780b2a2a6a09d81367a3117a5b2d3259b408c3c553"
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "DEPENDENCY_UNRESOLVED",
+      "message": "Native resource not resolved by this pure generator: arduino-core",
+      "dependencyId": "arduino-core"
+    },
+    {
+      "severity": "warning",
+      "code": "DEPENDENCY_UNRESOLVED",
+      "message": "Native resource not resolved by this pure generator: SimpleList",
+      "dependencyId": "SimpleList"
+    },
+    {
+      "severity": "warning",
+      "code": "DEPENDENCY_UNRESOLVED",
+      "message": "Native resource not resolved by this pure generator: DFString",
+      "dependencyId": "DFString"
+    }
+  ],
+  "nodeSpans": [
+    {
+      "nodeId": "n:b8d10fba3d544e7772d354780b2a2a6a09d81367a3117a5b2d3259b408c3c553",
+      "sourceOpcode": "operator_textsrobotseven",
+      "startUtf16": 21,
+      "endUtf16": 42,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 2,
+      "lineEnd": 2
+    },
+    {
+      "nodeId": "n:7b1fd177081a20d34158b084a89ca35759f6dc5ce7c7899d1af85e885198d460",
+      "sourceOpcode": "arduino_serial_serialBegin",
+      "startUtf16": 308,
+      "endUtf16": 327,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 9,
+      "lineEnd": 9
+    },
+    {
+      "nodeId": "n:8eaf4442e344dfcf4c743d3973ae0bf9ae845bdcbc371e97e286e760af248f47",
+      "sourceOpcode": "data_setStringto",
+      "startUtf16": 328,
+      "endUtf16": 403,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 10,
+      "lineEnd": 10
+    },
+    {
+      "nodeId": "n:b8d10fba3d544e7772d354780b2a2a6a09d81367a3117a5b2d3259b408c3c553",
+      "sourceOpcode": "operator_textsrobotseven",
+      "startUtf16": 366,
+      "endUtf16": 401,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 10,
+      "lineEnd": 10
+    },
+    {
+      "nodeId": "n:1f853cd82351ef35c0354950ec88c5c476364f8ee4884bfa3a4c16551fa539f6",
+      "sourceOpcode": "text",
+      "startUtf16": 385,
+      "endUtf16": 392,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 10,
+      "lineEnd": 10
+    },
+    {
+      "nodeId": "n:22448d19849f1602ccf324f18e1330987765ebaf435ca7de0766b371c57f8ed9",
+      "sourceOpcode": "math_number",
+      "startUtf16": 395,
+      "endUtf16": 396,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 10,
+      "lineEnd": 10
+    },
+    {
+      "nodeId": "n:8d13815c58ae589eaa9df28d477f4a24ab4c3c50d14a5e63637eb82b2dde4c9d",
+      "sourceOpcode": "math_number",
+      "startUtf16": 399,
+      "endUtf16": 400,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 10,
+      "lineEnd": 10
+    },
+    {
+      "nodeId": "n:75e770d4594d4594aea65599cc3c23149de25891699080bf58844d6fbfce2b57",
+      "sourceOpcode": "data_addtolist",
+      "startUtf16": 404,
+      "endUtf16": 485,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 11,
+      "lineEnd": 11
+    },
+    {
+      "nodeId": "n:eaf12581ccdae49cbf00aaa3b234f06f8d76aa18602e2f1d82f2b699a424d8eb",
+      "sourceOpcode": "data_string",
+      "startUtf16": 449,
+      "endUtf16": 483,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 11,
+      "lineEnd": 11
+    },
+    {
+      "nodeId": "n:59513896c41a27b7ab201278609e0d9a7ecc32d253d9eb6fded22a15916554e3",
+      "sourceOpcode": "data_setStringto",
+      "startUtf16": 486,
+      "endUtf16": 565,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 12,
+      "lineEnd": 12
+    },
+    {
+      "nodeId": "n:eed47f662b8d66a9ff497ffead16bd3f751acd7a829588e697d3bc16445b9440",
+      "sourceOpcode": "data_lengthoflist",
+      "startUtf16": 523,
+      "endUtf16": 564,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 12,
+      "lineEnd": 12
+    },
+    {
+      "nodeId": "n:0659219ee568314de5c0af4bd88cdf94959402f965a0759d3aef1280ed1e59a7",
+      "sourceOpcode": "procedures_call",
+      "startUtf16": 566,
+      "endUtf16": 598,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 13,
+      "lineEnd": 13
+    },
+    {
+      "nodeId": "n:748ca3de7235530f37f32b7fade442bde52c13efb8e89015e2923a9dbdf65897",
+      "sourceOpcode": "text",
+      "startUtf16": 592,
+      "endUtf16": 596,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 13,
+      "lineEnd": 13
+    },
+    {
+      "nodeId": "n:d0dd1005651b6a95a44e3d7efa9c79d7e61a23df9b26d4f1ed1b6792cf934981",
+      "sourceOpcode": "procedures_definition",
+      "startUtf16": 617,
+      "endUtf16": 746,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 17,
+      "lineEnd": 19
+    },
+    {
+      "nodeId": "n:d253393cd547edbd86894825630556958a8d942cf383610817d603cb6a3adf4b",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "startUtf16": 693,
+      "endUtf16": 744,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 18,
+      "lineEnd": 18
+    },
+    {
+      "nodeId": "n:c638d5d09f6e2e33c99a8bfb843d75eb0978e470aa9da74610e7c278e465d201",
+      "sourceOpcode": "argument_reporter_string_number",
+      "startUtf16": 708,
+      "endUtf16": 742,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 18,
+      "lineEnd": 18
+    }
+  ],
+  "symbols": [
+    {
+      "symbolKey": "s:1b675fca6b662feed5569b7f293cf0c773ec549bb174c3402a066e4d3ca8b8cb",
+      "scopeId": "global",
+      "displayName": "计数",
+      "typeId": "string",
+      "cppName": "mind_s_symbol_119d9c3727645bbbbbd0"
+    },
+    {
+      "symbolKey": "s:610de685daa78a3b13c436f802e29ddf3a6a183c069eadf2191636754aa03280",
+      "scopeId": "global",
+      "displayName": "消息",
+      "typeId": "string",
+      "cppName": "mind_s_symbol_2551fc93c3546e1b6b33"
+    },
+    {
+      "symbolKey": "s:644faa38dba5ac2488e22dfb002462667cebb050ee15b29301365472956336ae",
+      "scopeId": "global",
+      "displayName": "项目列表",
+      "typeId": "list-string",
+      "cppName": "mind_l_symbol_616020bccb2a14a7c7b6"
+    },
+    {
+      "symbolKey": "a:85725e5b75d4dd6c951dcc7c0a5623b9a0ff58b9bf8ad6f9cb311b72dee48f84",
+      "scopeId": "procedure:p:d0dd1005651b6a95a44e3d7efa9c79d7e61a23df9b26d4f1ed1b6792cf934981",
+      "displayName": "内容",
+      "typeId": "string",
+      "cppName": "mind_s_symbol_16f3a57f6379d706aa0a"
+    }
+  ],
+  "procedures": [
+    {
+      "procedureKey": "p:d0dd1005651b6a95a44e3d7efa9c79d7e61a23df9b26d4f1ed1b6792cf934981",
+      "displayName": "显示 %s",
+      "cppName": "DF_s_a2b5b3aaf6e4cadc0b06"
+    }
+  ]
+}

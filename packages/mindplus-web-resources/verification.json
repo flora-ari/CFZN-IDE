@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "result": "PASS",
+  "candidate": ".runtime/qa/mindplus-web-resources-r2/package",
+  "catalogVersion": "7590e2f592be079b2098e851c0912d46575f2aad83434d2a14cff330ccecb79b",
+  "catalogPath": "catalog/7590e2f592be079b2098e851c0912d46575f2aad83434d2a14cff330ccecb79b/index.json",
+  "sourceLockSha256": "3ba0a3f57a0917f70d39f39916ee62c2fae2d663a4cadf65045491863fbeff0a",
+  "sourceFreezeSha256": "dc984469ef24595106753a5f6099d77aa1e12429eea0f476055a709b6bc3fea3",
+  "files": 1096,
+  "coverage": {
+    "versions": 1059,
+    "codePinned": 523,
+    "descriptorOnly": 536,
+    "objectReferences": 1072,
+    "uniqueObjects": 1068,
+    "totalBytes": 38917775,
+    "indexBytes": 757509
+  },
+  "groups": {
+    "realtime/device": {
+      "versions": 39,
+      "codePinned": 15,
+      "descriptorOnly": 24
+    },
+    "realtime/extension": {
+      "versions": 109,
+      "codePinned": 50,
+      "descriptorOnly": 59
+    },
+    "upload/device": {
+      "versions": 110,
+      "codePinned": 25,
+      "descriptorOnly": 85
+    },
+    "upload/extension": {
+      "versions": 801,
+      "codePinned": 433,
+      "descriptorOnly": 368
+    }
+  },
+  "checks": {
+    "tests": {
+      "pass": 11,
+      "fail": 0,
+      "skip": 0
+    },
+    "buildCheck": "PASS",
+    "appendSelfContained": "PASS",
+    "allRefsAndNoOrphans": "PASS",
+    "historicalCatalogByteExact": "PASS",
+    "all1059EntryDeltaExactly59": "PASS",
+    "historical464And26RawMetadataNativeReferencesUnchanged": "PASS",
+    "all118CapturedBodyRefs": "PASS",
+    "oldActiveFrozenFilesUnchanged": 962,
+    "producerDelta": "only fixed-count guard 464 -> [464,523]",
+    "networkRequests": 0,
+    "sourceExecutions": 0,
+    "productPromotions": 0
+  },
+  "historical": {
+    "catalogVersion": "4d6f8c0fb6243081eb77369334b2e80a0a13e0fcb8c68b387f83f4f736e00b52",
+    "sourceLockSha256": "49d01df76c78993fb0eb3b73d6eed44dbbee7822b697ec670bb1ff3284cb8bc7",
+    "sourceFreezeSha256": "0518be2b897a02bf622c5655493b40673d328033f8427b5da48fb38fa78c684d"
+  },
+  "limits": {
+    "index": 8388608,
+    "json": 8388608,
+    "main": 8388608,
+    "total": 100663296
+  },
+  "developmentHarnessCorrections": [
+    "Initial Windows absolute import failed before lock/catalog generation; changed to file URL and resumed interrupted candidate only.",
+    "Initial PowerShell quoting of test-edit command failed before mutation; used apply_patch.",
+    "Resumed copy initially reported existing additions as duplicates; counts recomputed against immutable active package: 117 new/1 reused."
+  ],
+  "notVerified": [
+    "ABI or source execution",
+    "SDK or package-tree runtime availability",
+    "GUI/reader integration",
+    "web publication",
+    "physical hardware"
+  ]
+}

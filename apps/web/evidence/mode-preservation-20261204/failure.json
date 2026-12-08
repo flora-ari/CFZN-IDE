@@ -1,0 +1,189 @@
+{
+  "error": "Error: frame.evaluate: Error: Variable type doesn't match this field!  Type was \n    at Blockly.FieldVariable.setValue (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:314652:245)\n    at Blockly.Xml.domToFieldVariable_ (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:313681:8)\n    at Blockly.Xml.domToField_ (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:313681:158)\n    at Blockly.Xml.domToBlockHeadless_ (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:313676:187)\n    at Blockly.Xml.domToBlockHeadless_ (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:313676:383)\n    at Blockly.Xml.domToBlockHeadless_ (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:313677:332)\n    at Blockly.Xml.domToBlock (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:313671:237)\n    at Blockly.Xml.domToWorkspace (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:313667:13)\n    at eval (eval at evaluate (:370:30), <anonymous>:5:11)\n    at UtilityScript.evaluate (<anonymous>:372:16)",
+  "capturedAssets": [
+    {
+      "name": "/assets/app-hwydauJW.js",
+      "sha256": "14595d161d08d32117824abb0436978c8aa9773e0b6eda956f9f328b551000e3"
+    },
+    {
+      "name": "/assets/editor-f-hPtsGP.js",
+      "sha256": "c608a83b00060558ec1fa73b2f4317782dfabedfd478095e45c0e076c6940051"
+    },
+    {
+      "name": "/assets/protocol-B4fCTMbD.js",
+      "sha256": "c7b63749efa1adaaed5c39971c66e0c90d9f6ab068ba803817788bac4d03b595"
+    }
+  ],
+  "errors": [
+    "TypeError: Cannot read properties of null (reading 'setEnabled')"
+  ],
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/ports"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/hardware/serial/clients"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/serial/devices"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/ports"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/ports"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/ports"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/ports"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/serial/devices"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/serial/devices"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/hardware/serial/sessions"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/serial/sessions/session-1/read"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/serial/sessions/session-1/read"
+    }
+  ],
+  "dialogs": [
+    "主板未选择；串口未选择",
+    "主板未选择",
+    "主板未选择；串口未选择",
+    "串口未选择"
+  ],
+  "trace": [
+    {
+      "method": "loadProject",
+      "args": [
+        "{\"targets\":[{\"isStage\":true,\"name\":\"Stage\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"cd21514d0531fdffb22204e0ec5ed84a\",\"name\":\"背景1\",\"md5ext\":\"cd21514d0531fdffb22204e0ec5ed84a.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":240,\"rotationCenterY\":180}],\"sounds\":[{\"assetId\":\"83a9787d4cb6f3b7632b4ddfebf74367\",\"name\":\"啵\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":11025,\"sampleCount\":258,\"md5ext\":\"83a9787d4cb6f3b7632b4ddfebf74367.wav\"}],\"volume\":100},{\"isStage\":false,\"name\":\"角色1\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"5de48e72637db4d7fc7f6bb526354114\",\"name\":\"造型1\",\"bitmapResolution\":1,\"md5ext\":\"5de48e72637db4d7fc7f6bb526354114.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80},{\"assetId\":\"48bbc82a10af3d0e0b7d5c677097df0e\",\"name\":\"造型2\",\"bitmapResolution\":1,\"md5ext\":\"48bbc82a10af3d0e0b7d5c677097df0e.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80}],\"sounds\":[{\"assetId\":\"4e080acae1c3dc65eef30f07c2b0d4a5\",\"name\":\"啁啾\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":22050,\"sampleCount\":18688,\"md5ext\":\"4e080acae1c3dc65eef30f07c2b0d4a5.wav\"}],\"volume\":100,\"visible\":true,\"x\":0,\"y\":0,\"size\":100,\"direction\":90,\"draggable\":false,\"rotationStyle\":\"all around\"}],\"meta\":{\"semver\":\"3.0.0\",\"vm\":\"0.1.0\",\"agent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36\"}}"
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at R.loadProject (http://127.0.0.1:51999/assets/editor-f-hPtsGP.js:25:69742)\n    at VMManager.loadProject (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:339482:30)\n    at VMManager.wrapper [as loadProject] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:25957:15)\n    at VMManager.componentDidUpdate (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:339469:16)\n    at oj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:127:150)\n    at Aj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:160:448)\n    at unstable_runWithPriority (http://127.0.0.1:51999/openblock-vendor/react-16.min.js:25:260)\n    at Da (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:60:280)\n    at ab (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:154:190)"
+    },
+    {
+      "method": "setRealtimeMode",
+      "args": [
+        false
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at Jn.s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-f-hPtsGP.js:2:9671)\n    at mo.chooseMode (http://127.0.0.1:51999/assets/editor-f-hPtsGP.js:23:38362)\n    at onClick (http://127.0.0.1:51999/assets/editor-f-hPtsGP.js:25:1019)\n    at Object.ki (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:176:167)\n    at ji (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:49)\n    at mi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:103)\n    at lf (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:13:276)\n    at wi (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:187:99)\n    at Kd (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:32:229)"
+    }
+  ],
+  "text": "English\nРусский\n简体中文\n繁體中文\n编辑\nArduino Uno\nCOM11\n项目\n新建\n导入\n导出\n保存\n鏈繚瀛樼殑鏇存敼\n官网\n案例\n上传固件\n编程模式\n上传模式\n代码\n事件\n控制\n运算\n变量\n自制积木\nArduino Uno\n当 Arduino 启动\n1\n等待\n秒\n10\n重复执行\n次\n重复执行\n如果\n那么\n如果\n那么\n否则\n等待\n重复执行直到\n0\n0\n+\n0\n0\n-\n0\n0\n*\n0\n0\n/\n1\n10\n在\n和\n之间取随机数\n \n50\n>\n \n50\n<\n \n50\n=\n与\n或\n不成立\n苹果\n香蕉\n连接\n和\n1\n苹果\n的第\n个字符\n苹果\n的字符数\n苹果\n果\n包含\n?\n0\n0\n除以\n的余数\n0\n四舍五入\n0\n绝对值\n消息1\n0\n将\n消息1\n设为\n1\n将\n消息1\n增加\n设置引脚\n0\n模式\n输入\n高\n设置引脚\n0\n输出为\n255\n设置引脚\n3\npwm为\n读取数字引脚\n0\n读取模拟引脚\nA0\n90\n设置舵机引脚\n3\n输出\n设置中断引脚\n3\n模式\n上升沿\n执行\n取消中断引脚\n3\n串口启动波特率\n9600\nHello OpenBlock\n串口打印\n换行\n串口可读取字节数\n串口读取1个字节\n50\n1\n100\n1\n1000\n映射\n从 (\n,\n) 到 (\n,\n)\n50\n1\n100\n约束\n介于 (\n,\n)\n123\n转换\n为\n整数\n97\n转换\n为 ASCII 字符\na\n转换\n为 ASCII 编码\n事件\n控制\n运算\n变量\n建立一个变量\n建立一个列表\n自制积木\n制作新的积木\nArduino Uno\n引脚\n串口\n数据\n搜索\n角色\nx\ny\n显示\n大小\n方向\n角色1\n复制\n导出\n删除\n舞台\n背景\n1\n↑ 上传到设备\n设置 / 编译\n▣ 代码区\n自动生成\n手动编辑\n1\n2\n3\n4\n5\n6\n7\n// generated by OpenBlock\nvoid setup() {\n}\n \nvoid loop() {\n}\n \n串口终端\n已连接 · 115200\n断开\n暂停\n清空\n波特率 \n应用\n接收 \n文本\nHEX\n文本\nHEX\n无行尾\nLF\nCR\nCRLF\n发送"
+}

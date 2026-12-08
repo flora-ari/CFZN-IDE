@@ -1,0 +1,52 @@
+{
+  "id": "dfrobotKitEdu0047",
+  "version": "0.0.6",
+  "name": {
+    "zh-cn": "arduino uno开源硬件套件",
+    "en": "ArduinounoR3"
+  },
+  "description": {
+    "zh-cn": "与武汉创客课程结合基于arduino uno主控板的套件。",
+    "en": " Wuhan Maker Course custom Arduino Uno main control board kit."
+  },
+  "author": "DFRobot",
+  "cover": "./_images/arduinoR3.jpg",
+  "main": "main.js",
+  "boardConfig": {
+    "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json",
+    "board": "mindplus:avr:uno",
+    "fqbn": "",
+    "version": "0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_URM10@1.0.1",
+    "DFRobot_Mindplus_SimpleList@1.0.0",
+    "DFRobot_Mindplus_DFString@1.0.0",
+    "DFRobot_Mindplus_Libraries@1.0.0",
+    "DFRobot_Mindplus_DHT@1.0.0",
+    "DFRobot_Mindplus_IRremote@1.0.0",
+    "DFRobot_Mindplus_Servo@1.0.1",
+    "DFRobot_Mindplus_TM1650@1.0.0",
+    "DFRobot_Mindplus_TCS34725@1.0.0",
+    "DFRobot_Mindplus_NeoPixel@1.0.1",
+    "DFRobot_Mindplus_PlayerMini@1.0.1",
+    "DFRobot_Mindplus_LedControl@1.0.0",
+    "DFRobot_Mindplus_SSD1306@1.0.2",
+    "DFRobot_Mindplus_LiquidCrystal@1.0.0"
+  ],
+  "supportPlatforms": [
+    "win",
+    "web",
+    "macos-x64",
+    "macos-arm64",
+    "linux-x64",
+    "linux-arm64"
+  ],
+  "isDevice": true,
+  "compatibilityId": "arduinounor3",
+  "sku": "EDU0047|EDU0048",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

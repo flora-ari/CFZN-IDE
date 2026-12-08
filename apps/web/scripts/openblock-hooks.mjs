@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import { patchAudioUnlock } from './audio-unlock-hook.mjs';
+import { emptyTutorialCatalog } from './tutorial-assets.mjs';
 
 // These exact fragments belong to the pinned official release, not an arbitrary minified bundle.
 // Source locations are retained here so upgrading the release is an explicit review.
@@ -43,6 +44,70 @@ const nativeDeviceControls = `/*#__PURE__*/external_react_default.a.createElemen
         id: "gui.menuBar.noConnection"
       })))`;
 const patches = [
+  {
+    source: 'src/containers/tips-library.jsx / external cases keep the native library and modal',
+    before: 'var decksLibraryThumbnailData = Object.keys(decks["a" /* default */])',
+    after: `if (window.CFZNOpenBlock) return this.props.visible ? window.CFZNOpenBlock.renderCases(external_react_default.a, library_library, this.props) : null;
+      var decksLibraryThumbnailData = Object.keys(decks["a" /* default */])`,
+  },
+  {
+    source: 'src/lib/libraries/tutorial-tags.js / remove the old tutorial categories only',
+    before: `var tutorial_tags = ([{
+  tag: 'animation',
+  intlLabel: tag_messages.animation
+}, {
+  tag: 'art',
+  intlLabel: tag_messages.art
+}, {
+  tag: 'music',
+  intlLabel: tag_messages.music
+}, {
+  tag: 'games',
+  intlLabel: tag_messages.games
+}, {
+  tag: 'stories',
+  intlLabel: tag_messages.stories
+}]);`,
+    after: 'var tutorial_tags = [];',
+  },
+  {
+    source: 'src/containers/tips-library.jsx / empty page without search or an All category',
+    before: `filterable: true,
+        data: decksLibraryThumbnailData,
+        id: "tipsLibrary",
+        tags: tutorial_tags,`,
+    after: `filterable: false,
+        data: decksLibraryThumbnailData,
+        id: "tipsLibrary",
+        tags: tutorial_tags.length ? tutorial_tags : undefined,`,
+  },
+  {
+    source: 'src/lib/libraries/decks/translate-image.js / stop loading removed tutorial language chunks',
+    before: `var loadImageData = function loadImageData(locale) {
+  if (translations.hasOwnProperty(locale)) {
+    translations[locale]().then(function (newImages) {
+      savedImages = newImages;
+      savedLocale = locale;
+    });
+  }
+};`,
+    after: 'var loadImageData = function loadImageData() {};',
+  },
+  {
+    source: 'src/lib/tutorial-from-url.js / old tutorial URLs cannot activate removed content',
+    before: `var detectTutorialId = function detectTutorialId(queryParams) {
+  var tutorialID = Array.isArray(queryParams.tutorial) ? queryParams.tutorial[0] : queryParams.tutorial;
+  if (typeof tutorialID === 'undefined') return null;
+  if (tutorialID === 'all') return tutorialID;
+  return tutorial_from_url_getDeckIdFromUrlId(tutorialID);
+};`,
+    after: 'var detectTutorialId = function detectTutorialId() { return null; };',
+  },
+  {
+    source: 'src/containers/library-item.jsx / valid official asset URLs in every locale',
+    before: `var iconURL = iconMd5 ? this.props.intl.locale === 'zh-cn' ? "https://openblockcc.gitee.io/openblock-assets/assets/".concat(iconMd5) : "https://openblockcc.github.io/openblock-assets/assets/".concat(iconMd5) : this.props.iconRawURL;`,
+    after: `var iconURL = iconMd5 ? "https://openblockcc.github.io/openblock-assets/assets/".concat(iconMd5) : this.props.iconRawURL;`,
+  },
   {
     source: 'src/components/menu-bar/menu-bar.jsx / one local brand image for both native overflow states',
     before: `alt: "OpenBlock",
@@ -255,6 +320,11 @@ const patches = [
     after: 'var hardware_HardwareComponent = function HardwareComponent(props) {\n  if (window.CFZNOpenBlock) return window.CFZNOpenBlock.renderUploadWorkspace(external_react_default.a, containers_code_editor, props);',
   },
   {
+    source: 'src/components/alerts/alerts.jsx / omit informational code-lock alerts at the view boundary',
+    before: 'className: alerts_default.a.alertsInnerContainer\n  }, alertsList.map(function (a, index) {',
+    after: 'className: alerts_default.a.alertsInnerContainer\n  }, alertsList.map(function (a, index) {\n    if (window.CFZNOpenBlock && !window.CFZNOpenBlock.shouldShowNativeAlert(a.alertId)) return null;',
+  },
+  {
     source: 'src/components/hardware-header/hardware-header.jsx / remove duplicate bottom header',
     before: 'var hardware_header_HardwareHeaderComponent = function HardwareHeaderComponent(props) {',
     after: 'var hardware_header_HardwareHeaderComponent = function HardwareHeaderComponent(props) {\n  if (window.CFZNOpenBlock) return null;',
@@ -263,6 +333,29 @@ const patches = [
     source: 'src/components/menu-bar/menu-bar.jsx / selected controller label',
     before: 'this.props.deviceName ? /*#__PURE__*/external_react_default.a.createElement("span", null, this.props.deviceName)',
     after: 'this.props.deviceName ? /*#__PURE__*/external_react_default.a.createElement("span", { "data-cfzn-current-device": true }, this.props.deviceName)',
+  },
+  {
+    source: 'src/components/menu-bar/menu-bar.jsx / nonempty projects use the external controller compatibility transaction',
+    before: 'value: function handleSelectDeviceMouseUp() {',
+    after: 'value: function handleSelectDeviceMouseUp() {\n      if (window.CFZNOpenBlock) { this.props.onOpenDeviceLibrary(); return; }',
+  },
+  {
+    source: 'src/containers/blocks.jsx / preserve the manual draft while switching workspace mode',
+    before: "// Clear possible errors witch print in to code editor.\n        this.props.onSetCodeEditorValue('');",
+    after: "// Clear generated errors without discarding the manual draft.\n        if (!window.CFZNOpenBlock || this.props.isCodeEditorLocked) this.props.onSetCodeEditorValue('');",
+  },
+  {
+    source: 'src/containers/blocks.jsx / route reviewed complete C++ pages through the external program worker',
+    before: 'this.props.onSetCodeEditorValue(this.workspaceToCode());',
+    after: 'if (window.CFZNOpenBlock && window.CFZNOpenBlock.requestCppProgram && window.CFZNOpenBlock.requestCppProgram()) return;\n          this.props.onSetCodeEditorValue(this.workspaceToCode());',
+  },
+  {
+    source: 'src/containers/blocks.jsx / wait for an actual selected-device generator before generating code',
+    before: 'var generatorName = code_generator_getGeneratorNameFromDeviceType(this.props.deviceType);\n        code = this.ScratchBlocks[generatorName].workspaceToCode(this.workspace);',
+    after: `if (window.CFZNOpenBlock && (!this.props.deviceId || !this.props.deviceType)) return '';
+        var generatorName = code_generator_getGeneratorNameFromDeviceType(this.props.deviceType);
+        if (window.CFZNOpenBlock && (!this.ScratchBlocks[generatorName] || typeof this.ScratchBlocks[generatorName].workspaceToCode !== 'function')) return '';
+        code = this.ScratchBlocks[generatorName].workspaceToCode(this.workspace);`,
   },
   {
     source: 'src/components/menu-bar/menu-bar.jsx / connect Link in the board and serial slot',
@@ -279,16 +372,6 @@ const patches = [
     source: 'src/containers/blocks.jsx / external UI mode choice does not fabricate device capabilities',
     before: 'if (supportUploadMode && supportRealtimeMode) {\n          this.props.onSetSupportSwitchMode(true);',
     after: 'if (window.CFZNOpenBlock) { this.props.onSetSupportSwitchMode(true); } else if (supportUploadMode && supportRealtimeMode) {\n          this.props.onSetSupportSwitchMode(true);',
-  },
-  {
-    source: 'src/containers/blocks.jsx / preserve retained draft during actual runtime mode change',
-    before: "this.props.onSetCodeEditorValue('');\n        this.onProgramModeUpdate();",
-    after: "if (!window.CFZNOpenBlock) this.props.onSetCodeEditorValue('');\n        this.onProgramModeUpdate();",
-  },
-  {
-    source: 'src/containers/blocks.jsx / use original Arduino generator with truthful errors',
-    before: 'value: function onCodeNeedUpdate() {\n      if (this.props.isCodeEditorLocked) {',
-    after: 'value: function onCodeNeedUpdate() {\n      if (window.CFZNOpenBlock) { if (!this.props.isRealtimeMode) window.CFZNOpenBlock.generateCode(this.ScratchBlocks, this.workspace); return; }\n      if (this.props.isCodeEditorLocked) {',
   },
   {
     source: 'src/containers/connection-modal.jsx / native modal shell, external serial body',
@@ -545,7 +628,7 @@ export function patchOpenBlock(original) {
     if (patched.split(patch.before).length !== (patch.matches ?? 1) + 1) throw new Error(`OpenBlock hook match count changed: ${patch.source}`);
     patched = patched.split(patch.before).join(patch.after);
   }
-  return patchAudioUnlock(patched);
+  return patchAudioUnlock(emptyTutorialCatalog(patched));
 }
 
 export function moduleSource(source, kind) {

@@ -1,0 +1,18 @@
+{
+  "origin": "Root CUA actual original webpage save/download and filechooser replay, not synthetic export",
+  "results": [
+    {
+      "mode": "upload",
+      "result": "PASS",
+      "sourceEntries": 3,
+      "rawPreserved": true
+    },
+    {
+      "mode": "realtime",
+      "result": "PASS",
+      "sourceEntries": 9,
+      "rawPreserved": true
+    }
+  ],
+  "boundary": "Current converter/C1 functions only; original browser observations belong to root"
+}

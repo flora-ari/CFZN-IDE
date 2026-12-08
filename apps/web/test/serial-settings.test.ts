@@ -84,6 +84,7 @@ test('failed old close retains ownership and prevents target open and uploader s
   const f = await fixture(); await f.session.open(f.aId, options(115200)); f.a.failClose = true;
   await assert.rejects(f.hardware.applySerialSettings({ browserPortId: f.bId, options: options(9600) }), /close denied/);
   assert.equal(f.session.portId, f.aId); assert.equal(f.b.opens, 0); assert.equal(f.session.status, 'error');
+  f.hardware.portId = 'COM3'; // Satisfy selection before testing the held-handle rejection.
   assert.throws(() => f.hardware.start(true), /仍被持有/);
   f.a.failClose = false; await f.session.close(); assert.equal(f.owners.size, 0);
 });

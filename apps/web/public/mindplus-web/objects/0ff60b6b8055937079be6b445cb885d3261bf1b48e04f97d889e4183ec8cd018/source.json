@@ -1,0 +1,44 @@
+{
+    "id": "dfr0486",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "OLED-12864显示屏",
+        "en": "OLED-12864 Display"
+    },
+    "description": {
+        "zh-cn": "小体积显示屏，可用于智能穿戴设备的显示器",
+        "en": "I2C OLED-12864 Display Module"
+    },
+    "cover": "images/DFR0486.png",
+    "author": "DFRobot",
+    "feature": [
+        "display"
+    ],
+    "supportDevices": {
+        "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+        "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+        "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+        "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+        "dev-DFRobot-microbitV2": "^0.0.1",
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+        "dev-DFRobot-arduinoNano": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32E": "^0.0.1"
+    },
+    "isSupportStage": false,
+    "compatibilityId": "oled",
+    "sku": "DFR0486",
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64",
+        "macos-arm64"
+    ],
+    "isDevice": false,
+    "main": "main.js",
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

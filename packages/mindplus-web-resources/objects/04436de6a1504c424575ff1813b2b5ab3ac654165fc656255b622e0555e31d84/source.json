@@ -1,0 +1,31 @@
+{
+  "id": "udp",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "UDP",
+    "en": "UDP broadcast"
+  },
+  "description": {
+    "zh-cn": "让设备与设备通过UDP通信",
+    "en": "Let devices and devices in the local area network realize multi-machine broadcast communication through UDP protocol"
+  },
+  "cover": "_images/udp.jpg",
+  "author": "DFRobot",
+  "feature": [
+    "internetService"
+  ],
+  "isSupportStage": true,
+  "compatibilityId": "udp",
+  "main": "main.js",
+  "isDevice": false,
+  "mode": "Scratch",
+  "supportMode": [
+    "online"
+  ],
+  "supportPlatforms": [
+    "win"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

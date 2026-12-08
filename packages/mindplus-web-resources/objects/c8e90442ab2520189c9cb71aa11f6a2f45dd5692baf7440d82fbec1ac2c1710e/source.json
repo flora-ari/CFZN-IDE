@@ -1,0 +1,32 @@
+{
+  "id": "machinelearning",
+  "version": "0.0.6",
+  "name": {
+    "zh-cn": "机器学习(ML5)",
+    "en": "Machine Learning"
+  },
+  "description": {
+    "zh-cn": "基于机器学习算法，可以脱离网络实现人工智能应用",
+    "en": " Based on machine learning algorithms, AI applications can be implemented independently of the network. "
+  },
+  "cover": "_images/machinelearning.png",
+  "author": "DFRobot",
+  "feature": [
+    "functionalModule"
+  ],
+  "supportDevices": {},
+  "isSupportStage": true,
+  "compatibilityId": "machinelearning",
+  "main": "main.js",
+  "isDevice": false,
+  "mode": "Scratch",
+  "supportMode": [
+    "online"
+  ],
+  "supportPlatforms": [
+    "win"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

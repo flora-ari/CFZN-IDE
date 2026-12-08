@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "documentId": 1,
+    "editVersion": 0,
+    "pageId": "page1",
+    "pageEditRevision": 0,
+    "adapterId": "ccraft-c3-fixed-fixture",
+    "definitionSetSha256": "1111111111111111111111111111111111111111111111111111111111111111"
+  },
+  "board": {
+    "sourceId": "arduino",
+    "profileId": "uno-avr",
+    "registryVersion": "mindplus-app585-c3-v1"
+  },
+  "scopes": [
+    {
+      "id": "global",
+      "parentId": null,
+      "ownerTargetId": null
+    }
+  ],
+  "symbols": [
+    {
+      "key": "counter",
+      "scopeId": "global",
+      "sourceVariableId": "counter",
+      "sourceTable": "variables",
+      "displayName": "计数器",
+      "type": {
+        "id": "number"
+      },
+      "initialValue": {
+        "kind": "number",
+        "value": 0
+      }
+    }
+  ],
+  "nodes": {
+    "node1": {
+      "id": "node1",
+      "sourceOpcode": "math_number",
+      "reviewedRuleId": "c3:math_number:v1",
+      "fields": {
+        "NUM": {
+          "value": 1,
+          "sourceType": null
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "global"
+    },
+    "node2": {
+      "id": "node2",
+      "sourceOpcode": "data_setvariableto",
+      "reviewedRuleId": "c3:data_setvariableto:v1",
+      "fields": {},
+      "inputs": {
+        "VALUE": {
+          "valueId": "node1",
+          "shadowId": null,
+          "kind": "value",
+          "expectedTypeIds": []
+        }
+      },
+      "nextId": null,
+      "scopeId": "global",
+      "symbolKey": "counter"
+    },
+    "node3": {
+      "id": "node3",
+      "sourceOpcode": "math_number",
+      "reviewedRuleId": "c3:math_number:v1",
+      "fields": {
+        "NUM": {
+          "value": 1,
+          "sourceType": null
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "global"
+    },
+    "node4": {
+      "id": "node4",
+      "sourceOpcode": "data_changevariableby",
+      "reviewedRuleId": "c3:data_changevariableby:v1",
+      "fields": {},
+      "inputs": {
+        "VALUE": {
+          "valueId": "node3",
+          "shadowId": null,
+          "kind": "value",
+          "expectedTypeIds": []
+        }
+      },
+      "nextId": "node6",
+      "scopeId": "global",
+      "symbolKey": "counter"
+    },
+    "node5": {
+      "id": "node5",
+      "sourceOpcode": "math_number",
+      "reviewedRuleId": "c3:math_number:v1",
+      "fields": {
+        "NUM": {
+          "value": "0.1",
+          "sourceType": null
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "global"
+    },
+    "node6": {
+      "id": "node6",
+      "sourceOpcode": "control_wait",
+      "reviewedRuleId": "c3:control_wait:v1",
+      "fields": {},
+      "inputs": {
+        "DURATION": {
+          "valueId": "node5",
+          "shadowId": null,
+          "kind": "value",
+          "expectedTypeIds": []
+        }
+      },
+      "nextId": null,
+      "scopeId": "global"
+    }
+  },
+  "procedures": [],
+  "roots": [
+    {
+      "nodeId": "node2",
+      "phase": "setup",
+      "order": 0
+    },
+    {
+      "nodeId": "node4",
+      "phase": "loop",
+      "order": 1
+    }
+  ],
+  "packages": []
+}

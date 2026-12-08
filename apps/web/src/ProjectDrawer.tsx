@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Project } from './api';
+import type { DocumentSummary, PageId } from './mindplus-document/types.ts';
 
 const formatDate = new Intl.DateTimeFormat('zh-CN', { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
 
@@ -9,6 +10,10 @@ export interface ProjectBatchFeedback {
 }
 
 interface ProjectDrawerProps {
+  guest?: boolean;
+  document?: DocumentSummary;
+  pageDisabled?: boolean;
+  onSwitchPage?(id: PageId): void;
   title: string;
   activeId?: string;
   account: boolean;
@@ -58,7 +63,7 @@ function ConfirmProjectRemoval({ count, includesActive, onClose, onConfirm }: {
   </dialog>;
 }
 
-export function ProjectDrawer({ title, activeId, account, ready, disabled, renameDisabled, busy, loading, error,
+export function ProjectDrawer({ title, activeId, account, ready, disabled, renameDisabled, busy, loading, error, guest = false, document: complete, pageDisabled, onSwitchPage,
   feedback, projects, selected, onSelection, onClose, onRefresh, onOpen, onRename, onRenameCurrent, onRemove,
   onRemoveSelected, onExportSelected }: ProjectDrawerProps) {
   const selectAll = useRef<HTMLInputElement>(null);
@@ -87,8 +92,20 @@ export function ProjectDrawer({ title, activeId, account, ready, disabled, renam
     </div>
     <div className="current-project-row">
       <div><span>当前项目</span><strong>{title}</strong></div>
-      <button type="button" className="button" disabled={renameDisabled} onClick={onRenameCurrent}>重命名当前项目</button>
+      {!guest && <button type="button" className="button" disabled={renameDisabled} onClick={onRenameCurrent}>重命名当前项目</button>}
     </div>
+    {complete && complete.pages.length > 1 && <section className="document-pages" aria-labelledby="document-pages-title">
+      <h3 id="document-pages-title">工程页面</h3>
+      <div role="group" aria-label="工程页面">
+        {complete.pages.map(page => <button type="button" className={`button${page.id === complete.activePageId ? ' primary' : ''}`} key={page.id}
+          aria-current={page.id === complete.activePageId ? 'page' : undefined} disabled={pageDisabled || page.id === complete.activePageId}
+          onClick={() => onSwitchPage?.(page.id)}>
+          {({ realtime: '实时模式', cpp: '上传模式', python: 'Python', micropython: 'MicroPython', unknown: '未知模式' })[page.mode]} · {page.id}
+          {page.id === complete.activePageId ? ' · 当前' : page.state === 'raw-only' ? ' · 已保全' : ''}
+        </button>)}
+      </div>
+    </section>}
+    {!guest && <>
     <div className="projects-heading">
       <div><h3>已保存项目</h3><p className="drawer-copy">{account ? '当前创客账号' : '本机项目'}</p></div>
       <button type="button" className="button quiet" disabled={loading || !ready || Boolean(busy)} onClick={onRefresh}>刷新列表</button>
@@ -128,7 +145,7 @@ export function ProjectDrawer({ title, activeId, account, ready, disabled, renam
           </label>
           <div className="project-row-details">
             <strong>{project.name}</strong>
-            <small>{current && <span className="project-current-label">当前</span>}v{project.revision} · {formatDate.format(new Date(project.updatedAt))}</small>
+            <small>{current && <span className="project-current-label">当前</span>}{formatDate.format(new Date(project.updatedAt))}</small>
           </div>
           <div className="project-actions">
             <button type="button" className="button" disabled={disabled} onClick={() => onOpen(project.id)}>打开</button>
@@ -138,6 +155,7 @@ export function ProjectDrawer({ title, activeId, account, ready, disabled, renam
         </li>;
       })}
     </ul>
+    </>}
     {pendingRemoval && <ConfirmProjectRemoval count={pendingRemoval.length}
       includesActive={pendingRemoval.some(project => project.id === activeId)}
       onClose={() => setPendingRemoval(null)} onConfirm={() => { setPendingRemoval(null); onRemoveSelected(pendingRemoval); }} />}

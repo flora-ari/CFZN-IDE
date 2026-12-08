@@ -1,0 +1,38 @@
+{
+  "id": "MPU6050",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "MPU6050 6 轴陀螺仪",
+    "en": "MPU6050 6 Axis Gyro Sensor"
+  },
+  "description": {
+    "zh-cn": "MPU6050六轴陀螺仪模块",
+    "en": "MPU6050 Six axis gyro sensor"
+  },
+  "author": "JasonWang",
+  "isDevice": false,
+  "compatibilityId": "jasonwang-mpu6050-thirdex",
+  "cover": "cover.png",
+  "sku": "",
+  "libraryConfig": [],
+  "supportDevices": {
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-Esp32": "^0.0.1",
+    "dev-DFRobot-Esp32C3": "^0.0.1",
+    "dev-DFRobot-Esp32S3": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

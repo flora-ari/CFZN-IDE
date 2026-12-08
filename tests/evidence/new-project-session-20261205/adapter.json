@@ -1,0 +1,47 @@
+{
+  "noBoardDoesNotAutoSelect": true,
+  "scopeClearedOnNoBoardFailure": true,
+  "result": "PASS",
+  "records": [
+    {
+      "upload": true,
+      "hatCount": 1,
+      "deviceSameInstance": true,
+      "closeCount": 0,
+      "oldModuleCleared": true
+    },
+    {
+      "upload": false,
+      "hatCount": 0,
+      "deviceSameInstance": true,
+      "closeCount": 0,
+      "oldModuleCleared": true
+    }
+  ],
+  "calls": [
+    {
+      "op": "open"
+    },
+    {
+      "op": "rpc",
+      "method": "discover"
+    },
+    {
+      "op": "rpc",
+      "method": "connect"
+    },
+    {
+      "op": "rpc",
+      "method": "read"
+    },
+    {
+      "op": "rpc",
+      "method": "updateBaudrate"
+    },
+    {
+      "op": "close"
+    }
+  ],
+  "boundary": "Actual adapter and bundled VM loading default archives; fake RPC wire, store/Blockly readiness facade; no GUI mount, hardware session, manual-source UI or browser claim. old-module registered via public runtime API, not full module toolbox loading.",
+  "adapterSha": "51412c3259c035e51562b24201a15df54e3228455f7666e7f9a945b487da1056"
+}

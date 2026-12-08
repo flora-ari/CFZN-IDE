@@ -1,0 +1,129 @@
+{
+  "result": "PASS",
+  "verifiedAt": "2026-12-07T07:34:54.925Z",
+  "units": 6,
+  "files": [
+    {
+      "unitId": "platform-mpython-shipped",
+      "role": "manifest",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/62043731417d5b8633fee2db97599a2dcd0dacd6b141f717918c68de2dc3f8e1.json",
+      "bytes": 499765,
+      "sha256": "62043731417d5b8633fee2db97599a2dcd0dacd6b141f717918c68de2dc3f8e1",
+      "elapsedMs": 1585,
+      "contentType": "application/json",
+      "cacheControl": "max-age=31536000, public, immutable"
+    },
+    {
+      "unitId": "platform-mpython-shipped",
+      "role": "archive",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/2cb3fc2815602400d72e11b0e665e9295c3fa386d001d1a2de9380ab563fdbeb.zip",
+      "bytes": 28751517,
+      "sha256": "2cb3fc2815602400d72e11b0e665e9295c3fa386d001d1a2de9380ab563fdbeb",
+      "elapsedMs": 82388,
+      "contentType": "application/zip",
+      "cacheControl": "max-age=31536000, public, immutable"
+    },
+    {
+      "unitId": "tool-mpython-shipped",
+      "role": "manifest",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/c407a0ca4e391dbcaa98785d9678dd070196ee8c41825ff7cd725d60c082ae76.json",
+      "bytes": 349209,
+      "sha256": "c407a0ca4e391dbcaa98785d9678dd070196ee8c41825ff7cd725d60c082ae76",
+      "elapsedMs": 2152,
+      "contentType": "application/json",
+      "cacheControl": "max-age=31536000, public, immutable"
+    },
+    {
+      "unitId": "tool-mpython-shipped",
+      "role": "archive",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/c894e67dff01ce909aa57068eed485037ac148c90c289812caa9a87fc999bb42.zip",
+      "bytes": 104874242,
+      "sha256": "c894e67dff01ce909aa57068eed485037ac148c90c289812caa9a87fc999bb42",
+      "elapsedMs": 204503,
+      "contentType": "application/zip",
+      "cacheControl": "max-age=31536000, public, immutable"
+    },
+    {
+      "unitId": "official-library-dfstring-mpython-shipped",
+      "role": "manifest",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/72a8f259fdc8f8b366222057272501258fae97ba499933b052ef7b9366c0bf0b.json",
+      "bytes": 2022,
+      "sha256": "72a8f259fdc8f8b366222057272501258fae97ba499933b052ef7b9366c0bf0b",
+      "elapsedMs": 153,
+      "contentType": "application/json",
+      "cacheControl": "max-age=31536000, public, immutable"
+    },
+    {
+      "unitId": "official-library-dfstring-mpython-shipped",
+      "role": "archive",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/8a8a59c5d6b49f7a8e45c385e77e236224c06af1f29fe2b88e45a79d2c5fe85d.zip",
+      "bytes": 1170,
+      "sha256": "8a8a59c5d6b49f7a8e45c385e77e236224c06af1f29fe2b88e45a79d2c5fe85d",
+      "elapsedMs": 153,
+      "contentType": "application/zip",
+      "cacheControl": "max-age=31536000, public, immutable"
+    },
+    {
+      "unitId": "official-library-simplelist-mpython-shipped",
+      "role": "manifest",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/0ace4dad1ba08e1557f27a34ee998d13ee577a51f2843fffa3e8cb0ec1de3760.json",
+      "bytes": 2643,
+      "sha256": "0ace4dad1ba08e1557f27a34ee998d13ee577a51f2843fffa3e8cb0ec1de3760",
+      "elapsedMs": 153,
+      "contentType": "application/json",
+      "cacheControl": "max-age=31536000, public, immutable"
+    },
+    {
+      "unitId": "official-library-simplelist-mpython-shipped",
+      "role": "archive",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/e7daec0b0b516a943481874078a74b6cc378b7581d1c5423ec4e40d6de2d8e05.zip",
+      "bytes": 3899,
+      "sha256": "e7daec0b0b516a943481874078a74b6cc378b7581d1c5423ec4e40d6de2d8e05",
+      "elapsedMs": 154,
+      "contentType": "application/zip",
+      "cacheControl": "max-age=31536000, public, immutable"
+    },
+    {
+      "unitId": "static-firebeetle-e",
+      "role": "manifest",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/9c933cf7fe419fbb51527c0b7cac5a8c3eecfc06d74c949d2e93048ec34c4d3c.json",
+      "bytes": 1249,
+      "sha256": "9c933cf7fe419fbb51527c0b7cac5a8c3eecfc06d74c949d2e93048ec34c4d3c",
+      "elapsedMs": 154,
+      "contentType": "application/json",
+      "cacheControl": "max-age=31536000, public, immutable"
+    },
+    {
+      "unitId": "static-firebeetle-e",
+      "role": "archive",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/0c44e0bd58886cb322b2c1f39ed2ba53920ecf8dd5a6257824239fd389e1a155.zip",
+      "bytes": 7406220,
+      "sha256": "0c44e0bd58886cb322b2c1f39ed2ba53920ecf8dd5a6257824239fd389e1a155",
+      "elapsedMs": 33684,
+      "contentType": "application/zip",
+      "cacheControl": "max-age=31536000, public, immutable"
+    },
+    {
+      "unitId": "static-dfstring-firebeetle-e",
+      "role": "manifest",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/1ceb12bced73bbbad539340d5d4ffe727932b45e006546424615f879590f5929.json",
+      "bytes": 1277,
+      "sha256": "1ceb12bced73bbbad539340d5d4ffe727932b45e006546424615f879590f5929",
+      "elapsedMs": 156,
+      "contentType": "application/json",
+      "cacheControl": "max-age=31536000, public, immutable"
+    },
+    {
+      "unitId": "static-dfstring-firebeetle-e",
+      "role": "archive",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/e095ae722d09e460ef717c4c14e720d44de0ba0b9cbf90fa6f49f2bb545d9595.zip",
+      "bytes": 206975,
+      "sha256": "e095ae722d09e460ef717c4c14e720d44de0ba0b9cbf90fa6f49f2bb545d9595",
+      "elapsedMs": 1663,
+      "contentType": "application/zip",
+      "cacheControl": "max-age=31536000, public, immutable"
+    }
+  ],
+  "sourceManifestSha256": "eb73c9941b46a31b885759a70755cdb2e18f0d82105c27855f6aec72f92ba242",
+  "boundary": "Complete production HTTPS bytes for six original FireBeetle-E units and manifests. Actual resource preparation/build and new v2 service publication are separate checks; no user software or hardware operated."
+}

@@ -1,0 +1,31 @@
+{
+    "id": "bleserial",
+    "version": "0.0.7",
+    "name": {
+        "zh-cn": "BLE蓝牙串口透传",
+        "en": "BLE Bluetooth Serial Pass-through"
+    },
+    "description": {
+        "zh-cn": "可以实现低功耗蓝牙(BLE)的收发及其它功能，支持ESP系列芯片组",
+        "en": "enable BLE transmission and reception as well as other functions, supports the ESP series of chipsets."
+    },
+    "author": "nick",
+    "cover": "cover.png",
+    "main": "main.js",
+    "mode": "upload",
+    "isDevice": false,
+    "compatibilityId": "nick-ble_serial-thirdex",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-unihikerK10": "^0.0.1",
+        "dev-DFRobot-handpyEsp32": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+        "dev-DFRobot-Esp32": "^0.0.1",
+        "dev-DFRobot-handpyESP32S3": "^0.0.1",
+        "dev-DFRobot-Esp32S3": "^0.0.1"
+    },
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

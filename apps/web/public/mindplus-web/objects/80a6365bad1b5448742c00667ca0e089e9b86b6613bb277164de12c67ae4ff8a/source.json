@@ -1,0 +1,41 @@
+{
+  "id": "Actuator",
+  "version": "0.1.9",
+  "name": {
+    "zh-cn": "执行器 V0.1.9",
+    "en": "Actuator V0.1.9"
+  },
+  "description": {
+    "zh-cn": "YFROBOT 执行类-V0.1.9：LED模块、蜂鸣器、风扇模块、振动模块、继电器、交通灯模块、语音播报模块（含播报数字、整句连码、数字按位取值）、音频播放模块、录放模块、水泵、MP3 V3音频播放器；积木按「基础」「MP3」二级菜单与功能标签分组",
+    "en": "YFROBOT actuator-V0.1.9: LED module, buzzer, fan module, vibration module, relay, traffic light module, voice broadcasting module (number reading, whole-sentence concatenated playback, per-digit value), audio broadcasting module, recording and playback module, water pump, MP3 V3 audio player; blocks grouped into Basic and MP3 submenus with function labels"
+  },
+  "cover": "cover.png",
+  "author": "DFRobot",
+  "feature": [],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.4",
+    "dev-DFRobot-handpyEsp32": "^0.0.3",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.3",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.3",
+    "dev-DFRobot-piPico": "^0.0.3",
+    "dev-DFRobot-arduinoUno": "^0.0.3",
+    "dev-DFRobot-arduinoNano": "^0.0.3",
+    "dev-DFRobot-arduinoMega2560": "^0.0.3",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.3",
+    "dev-DFRobot-unihikerK10": "^0.0.7",
+    "dev-DFRobot-Esp32": "^0.0.2",
+    "dev-DFRobot-Esp32C3": "^0.0.2",
+    "dev-DFRobot-Esp32S3": "^0.0.2",
+    "dev-DFRobot-handpyESP32S3": "^0.0.2"
+  },
+  "compatibilityId": "yfrobot-yfrobot_actuator-thirdex",
+  "sku": "YFROBOT",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [],
+  "meta": {
+    "extVersion": "0.1",
+    "runtimeVersion": "0.0.2"
+  }
+}

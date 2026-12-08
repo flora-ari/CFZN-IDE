@@ -1,0 +1,26 @@
+{
+  "id": "esp8266iot",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "ESP8266物联网编程套装",
+    "en": "ESP8266 IoT Programming Kit"
+  },
+  "description": {
+    "zh-cn": "ESP8266 IOT编程套装配套的OLED屏、电机图形化编程语句",
+    "en": "Graphic programming statements for the OLED screen and motors that come with the ESP8266 IOT Programming Kit"
+  },
+  "author": "DJKJ",
+  "compatibilityId": "djkj-esp8266-iot-thirdex",
+  "cover": "cover.png",
+  "isDevice": false,
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [],
+  "supportDevices": {
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1"
+  },
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  }
+}

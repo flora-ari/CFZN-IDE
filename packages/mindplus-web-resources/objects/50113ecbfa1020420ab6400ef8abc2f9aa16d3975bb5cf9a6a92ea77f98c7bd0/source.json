@@ -1,0 +1,33 @@
+{
+  "id": "asr",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "离线语音识别模块",
+    "en": "ASR-THREE"
+  },
+  "description": {
+    "zh-cn": "好好搭搭-离线语音识别模块扩展",
+    "en": "ASR-THREE"
+  },
+  "author": "DFRobot",
+  "cover": "./_images/featured.png",
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1"
+  },
+  "compatibilityId": "haohaodada-asr-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

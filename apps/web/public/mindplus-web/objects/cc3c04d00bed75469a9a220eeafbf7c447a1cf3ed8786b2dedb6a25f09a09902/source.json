@@ -1,0 +1,25 @@
+{
+    "id": "Buzzer",
+    "version": "0.0.2",
+    "name": {
+        "zh-cn": "带功放喇叭模块",
+        "en": "Buzzer with Amplifier"
+    },
+    "description": {
+        "zh-cn": "用于发出声音的带功放喇叭模块",
+        "en": "Buzzer module with amplifier for producing sound"
+    },
+    "author": "Nick",
+    "cover": "cover.png",
+    "isDevice": false,
+    "sku": "FIT0449",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-unihikerK10": "^0.0.1"
+    },
+    "main": "main.js",
+    "mode": "upload",
+    "meta": {
+        "runtimeVersion": "0.0.1"
+    }
+}

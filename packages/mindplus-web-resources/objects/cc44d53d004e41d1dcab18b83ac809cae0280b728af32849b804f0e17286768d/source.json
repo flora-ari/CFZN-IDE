@@ -1,0 +1,46 @@
+{
+  "id": "sen0364",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "可见光谱传感器",
+    "en": "Visible Spectrum Sensor"
+  },
+  "description": {
+    "zh-cn": "测量可见光光谱，识别光谱颜色",
+    "en": "Measure the visible spectrum and identify the spectral color"
+  },
+  "cover": "_images/SEN0364.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "isDevice": false,
+  "compatibilityId": "sen0364",
+  "sku": "SEN0364",
+  "libraryConfig": [
+    "DFRobot_Mindplus_AS7341_I2C@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

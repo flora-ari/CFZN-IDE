@@ -1,0 +1,35 @@
+{
+  "id": "espone",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "小荧星科创入门主控板",
+    "en": "小荧星科创入门主控板"
+  },
+  "description": {
+    "zh-cn": "小荧星科创入门主控板：电机驱动、按键、电压读取、OLED显示。V0.0.2",
+    "en": "小荧星科创入门主控板 main control board: Motor drive, keys, voltage reading, OLED display. V0.0.2"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_U8g2@1.0.0"
+  ],
+  "compatibilityId": "xyxkc-xyxkc_espone-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

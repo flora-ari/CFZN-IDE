@@ -1,0 +1,36 @@
+{
+    "id": "BOS0012",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "电导开关",
+        "en": "Conductivity Switch"
+    },
+    "description": {
+        "zh-cn": "检测物体是否导体",
+        "en": "Check whether the object is conductive"
+    },
+    "cover": "images/BOS0012.jpg",
+    "author": "DFRobot",
+    "feature": [
+        "sensor"
+    ],
+    "supportDevices": {
+        "dev-DFRobot-calliopeMini": "^0.0.1",
+        "dev-DFRobot-calliopeMini3": "^0.0.1"
+    },
+    "isSupportStage": false,
+    "compatibilityId": "bos0012",
+    "sku": "BOS0012",
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64",
+        "macos-arm64"
+    ],
+    "isDevice": false,
+    "main": "main.js",
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "TelloGroup",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "RoboMaster TT(组队)",
+    "en": "RoboMaster TT(team)"
+  },
+  "description": {
+    "zh-cn": "搭载大疆顶级飞控算法的教育无人机，极强的安全性与稳定性。",
+    "en": "Educational drone with DJI top flight control algorithms, safe & stable."
+  },
+  "cover": "_images/tello-group.png",
+  "author": "DFRobot",
+  "feature": [
+    "functionalModule"
+  ],
+  "supportDevices": {},
+  "isSupportStage": true,
+  "compatibilityId": "telloGroup",
+  "main": "main.js",
+  "isDevice": false,
+  "mode": "Scratch",
+  "supportMode": [
+    "online"
+  ],
+  "supportPlatforms": [
+    "win"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

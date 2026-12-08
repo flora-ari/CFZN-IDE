@@ -1,0 +1,45 @@
+{
+  "id": "DFR0063",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "LCD1602模块(I2C接口)",
+    "en": "LCD1602 Display"
+  },
+  "description": {
+    "zh-cn": "液晶显示屏,可显示两行,每行16个字符",
+    "en": "LCD module which can show 2 lines and 16 characters each line."
+  },
+  "cover": "_images/eeeb4bfb3d759d37aa3a46d39dacf7a4.png",
+  "author": "DFRobot",
+  "feature": [
+    "display"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_LiquidCrystal@1.0.0"
+  ],
+  "isDevice": false,
+  "compatibilityId": "LCD1602",
+  "sku": "DFR0063",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "SEN0314",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "视觉识别摄像头",
+    "en": "MU sensor board"
+  },
+  "description": {
+    "zh-cn": "支持各种智能图像识别的摄像头模块",
+    "en": "description for the MU sensor board extension"
+  },
+  "cover": "_images/SEN0314.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "isDevice": false,
+  "compatibilityId": "motucamera",
+  "sku": "SEN0314",
+  "libraryConfig": [
+    "DFRobot_Mindplus_MuVisionSensor@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

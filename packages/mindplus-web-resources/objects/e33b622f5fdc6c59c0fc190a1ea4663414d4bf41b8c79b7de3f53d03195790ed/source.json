@@ -1,0 +1,26 @@
+{
+  "id": "ScEmMakerEsp32Thirdex",
+  "version": "1.0.1",
+  "name": {
+    "zh-cn": "思创 maker32",
+    "en": "SC maker32"
+  },
+  "description": {
+    "zh-cn": "智能主控器四路电机",
+    "en": "SC maker32"
+  },
+  "author": "SC",
+  "cover": "cover.png",
+  "isDevice": false,
+  "compatibilityId": "sc-em_maker_esp32-thirdex",
+  "sku": "",
+  "libraryConfig": [  ],
+  "supportDevices": {
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.2",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload"
+}

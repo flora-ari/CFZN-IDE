@@ -1,0 +1,17 @@
+{
+  "result": "PASS",
+  "freeze": {
+    "docs/manual-error-scenarios-20261205.md": "105b45292322baf8c8793ff7657c784920817822e6e07dd00768a35832b20d12",
+    "apps/web/src/openblock.ts": "2f4c838437997e1791cbfc92d6629fcfab2d693e33a9692622655332240bd81e",
+    "apps/web/scripts/openblock-hooks.mjs": "5ef444feec3c52be46d0d8033b4945c6ce96109bb42f1ea1fb3bd69b9981daf1",
+    "apps/web/src/extensions/adapter.ts": "51412c3259c035e51562b24201a15df54e3228455f7666e7f9a945b487da1056",
+    "apps/web/src/extensions/toolbox-presentation.ts": "012337ac8f679b36bfc8746b66c785197aac7c2c1ffc3bcff298075439b42004",
+    "apps/web/src/editor-archive.ts": "c1c0f77be65eafb2a17ee2ab9c15b063fcfdcba96835dc3c072b69bef9d57815",
+    "apps/web/src/extensions/controller-compatibility.ts": "eff3b3a95a0810afab3b3a9aaedbe4a72fd0ab3fca050a1d9c1c0389a8a3d729"
+  },
+  "vm": 178,
+  "blockly": 15,
+  "archiveOriginalHatSha": "c1c0f77be65eafb2a17ee2ab9c15b063fcfdcba96835dc3c072b69bef9d57815",
+  "adapterMatchesExecutedProbe": true,
+  "protectedEvidenceReused": "Prior 178/15 check applies; GUI hooks and original archive SHA unchanged in this increment"
+}

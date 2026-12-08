@@ -1,0 +1,32 @@
+{
+  "id": "unihikerK10",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "行空板 K10",
+    "en": "UNIHIKER K10"
+  },
+  "description": {
+    "zh-cn": "集成人工智能和物联网的学习板",
+    "en": "A mainboard integrating AI and IOT"
+  },
+  "author": "DFRobot",
+  "cover": "./_images/esp32s3bit.png",
+  "main": "main.js",
+  "boardConfig": {
+    "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json",
+    "board": "mindplus:esp32s3:esp32s3bit",
+    "fqbn": "mindplus:esp32s3:esp32s3bit:JTAGAdapter=default,PSRAM=opi,FlashMode=qio,FlashSize=16M,LoopCore=1,EventsCore=1,USBMode=hwcdc,CDCOnBoot=cdc,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,PartitionScheme=app3M_fat9M_16MB,CPUFreq=240,UploadSpeed=921600,DebugLevel=none,EraseFlash=none,Model=None",
+    "version": "1.0.0"
+  },
+  "isDevice": true,
+  "compatibilityId": "esp32s3bit",
+  "sku": "DFR0992",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

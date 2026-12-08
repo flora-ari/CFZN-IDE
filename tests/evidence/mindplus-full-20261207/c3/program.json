@@ -1,0 +1,22 @@
+{
+  "result": "PASS",
+  "verificationSha": "b41b68a6470cd64b80a6ef1453cc9b36f0c9303b70222523107b9f14a90c14f6",
+  "freezeFiles": 20,
+  "coreFrozenFiles": 19,
+  "tests": 31,
+  "sourceCheck": true,
+  "noEmit": true,
+  "counter": {
+    "bytes": 202,
+    "sha256": "8f860d6893927b79c47a7f1ee9c16cce590cb8ad7af4d7ab367320137a6e0131",
+    "deterministic": true,
+    "inputUnchanged": true
+  },
+  "abi": {
+    "instance": 54,
+    "staticDefinitions": 53,
+    "dynamicCount": 1,
+    "staticHelpers": 9
+  },
+  "boundary": "Fixed IR low-level full-program generation, not canonical graph/GUI. ADC test emitter is fixture. Link Host ESP32 compilation separately supplied evidence, no compile rerun here."
+}

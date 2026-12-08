@@ -1,0 +1,25 @@
+{
+    "id": "k10webserver",
+    "version": "0.1.3",
+    "name": {
+        "zh-cn": "行空板网页服务器",
+        "en": "unihiker Web Server"
+    },
+    "description": {
+        "zh-cn": "在行空板上部署网页后端",
+        "en": "Deploy web backend on unihiker"
+    },
+    "author": "mengchangfeng",
+    "cover": "cover.png",
+    "main": "main.js",
+    "mode": "upload",
+    "isDevice": false,
+    "compatibilityId": "mengchangfeng-unihiker_web_server-thirdex",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-unihikerK10": "^0.0.1",
+        "dev-DFRobot-handpyEsp32": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32E": "^0.0.1"
+    }
+}

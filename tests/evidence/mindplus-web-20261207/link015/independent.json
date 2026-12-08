@@ -1,0 +1,9 @@
+{
+  "result": "PASS targeted runtime",
+  "existingTests": 6,
+  "additionalCases": 5,
+  "fixtureOrigin": "existing real source/controller fake HTTP helpers, test registrations excluded using AST",
+  "freezeStable": true,
+  "webTypecheck": "blocked by unfrozen project-import.test.ts:65 TS7006 message/initial",
+  "boundary": "no service, real serial, SDK or actual compilation"
+}

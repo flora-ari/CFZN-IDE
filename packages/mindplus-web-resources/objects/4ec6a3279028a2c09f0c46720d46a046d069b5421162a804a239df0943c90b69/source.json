@@ -1,0 +1,45 @@
+{
+    "id": "SEN0001",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "超声波测距传感器",
+        "en": "Ultrasonic Sensor"
+    },
+    "description": {
+        "zh-cn": "准确测距，量程2~800cm，兼容urm及SR04超声波",
+        "en": "Accurate distance detection with the range 2~800cm, compatible with urm and SR04 ultrasonic."
+    },
+    "cover": "images/0a4fb38bca079d7af2ed525adc442d5f.png",
+    "author": "DFRobot",
+    "feature": [
+        "sensor"
+    ],
+    "supportDevices": {
+        "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+        "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+        "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+        "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+        "dev-DFRobot-microbitV2": "^0.0.1",
+        "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-arduinoNano": "^0.0.1",
+        "dev-DFRobot-handpyEsp32": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32E": "^0.0.1"
+    },
+    "isSupportStage": false,
+    "compatibilityId": "sen0001",
+    "sku": "SEN0001|SEN0199",
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64",
+        "macos-arm64"
+    ],
+    "isDevice": false,
+    "main": "main.js",
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

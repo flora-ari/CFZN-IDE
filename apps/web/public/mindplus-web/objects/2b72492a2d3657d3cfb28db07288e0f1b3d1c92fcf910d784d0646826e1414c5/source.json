@@ -1,0 +1,42 @@
+{
+  "id": "SEN0307",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "模拟超声波测距传感器",
+    "en": "Analog ultrasonic ranging sensor"
+  },
+  "description": {
+    "zh-cn": "开放式双探头模拟超声波测距传感器",
+    "en": "Open dual probe analog ultrasonic ranging module"
+  },
+  "cover": "_images/SEN0307.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_Ultrasonic@1.0.0"
+  ],
+  "compatibilityId": "sen0307",
+  "isDevice": false,
+  "sku": "SEN0307",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

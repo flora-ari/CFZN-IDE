@@ -1,0 +1,26 @@
+{
+  "result": "PASS revision3 scoped check",
+  "freezeRevision": 3,
+  "freezeFiles": 33,
+  "graphTests": 6,
+  "skipped": 0,
+  "retiredSlots": {
+    "COUNT": "1e",
+    "CONDITION2": [
+      3,
+      null,
+      [
+        4,
+        "0"
+      ]
+    ],
+    "SUBSTACK2": [
+      1,
+      null
+    ]
+  },
+  "sourceInputUnchanged": true,
+  "unknownActiveNonzeroExtrasRejected": true,
+  "guiEvidence": "apps/web/evidence/mindplus-c3-20261207/revision3-component/gui-cpp.json",
+  "guiSource": "Frontend component preflight, only external blocks replaced in memory against old bundle; not final replacement package or this branch browser run"
+}

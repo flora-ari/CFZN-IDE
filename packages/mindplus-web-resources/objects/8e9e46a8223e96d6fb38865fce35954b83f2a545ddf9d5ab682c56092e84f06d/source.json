@@ -1,0 +1,39 @@
+{
+    "id": "piPico",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "Raspberry Pi Pico",
+        "en": "Raspberry Pi Pico"
+    },
+    "description": {
+        "zh-cn": "Raspberry Pi Pico主控板控制的设备",
+        "en": "Raspberry Pi Pico main control board"
+    },
+    "author": "DFRobot",
+    "cover": "./images/pico.png",
+    "main": "main.js",
+    "boardConfig": {
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json",
+        "board": "mindplus:rp2040:rpipico",
+        "version": "3.9.3"
+    },
+    "firmware": {
+        "online": "./firmware/firmata.uf2"
+    },
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64",
+        "macos-arm64"
+    ],
+    "isDevice": true,
+    "compatibilityId": "pico",
+    "sku": "DFR0817",
+    "feature": [
+        "board"
+    ],
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

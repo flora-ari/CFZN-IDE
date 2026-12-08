@@ -1,0 +1,28 @@
+{
+  "result": "PASS single static object builder",
+  "namespace": "speechRecognition",
+  "helperKeys": [
+    "name",
+    "extensionParent",
+    "menuIconURI",
+    "blockIconURI",
+    "blockIconHeight",
+    "blockIconWidth",
+    "blocks",
+    "menus"
+  ],
+  "addedOpcodes": [
+    "voiceTutorial",
+    "speechToTextInitUserToken",
+    "whenIHearHat",
+    "listenAndWait",
+    "getSpeech",
+    "setRecordTime",
+    "stopRecord",
+    "controlSonogram",
+    "setServer"
+  ],
+  "qualified": 2870,
+  "definitionKeys": 2867,
+  "boundary": "AST literal defineProperty key expansion only, no helper calls or target execution; not UI or speech/network runtime support"
+}

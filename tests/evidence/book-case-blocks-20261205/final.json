@@ -1,0 +1,603 @@
+{
+  "result": "PASS",
+  "actualArchives": 192,
+  "valid": 117,
+  "excluded": 75,
+  "totalCards": 223,
+  "totalVariants": 223,
+  "externalDeepEqual": 106,
+  "publisherSha": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0",
+  "react": "16.14.0",
+  "nativeCards": 117,
+  "selects": 0,
+  "defaultOpenRequests": 117,
+  "requests": [
+    {
+      "caseId": "book-1-1-1",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-1-1-2",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-1-1-3",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-1-1-4",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-1-1-5",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-1-1-6",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-1-1-7",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-1-xiti1",
+      "variantId": "exercise-1",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-1-xiti1-exercise-2",
+      "variantId": "exercise-2",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-1-xiti1-exercise-3",
+      "variantId": "exercise-3",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-1-xiti1-exercise-4",
+      "variantId": "exercise-4",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-2-2-1",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-2-2-2",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-2-2-3",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-2-2-4",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-2-2-5",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-2-2-6",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-2-2-7",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-2-2-8",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-2-xiti2",
+      "variantId": "exercise-1",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-2-xiti2-exercise-2",
+      "variantId": "exercise-2",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-2-xiti2-exercise-3",
+      "variantId": "exercise-3",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-2-xiti2-exercise-4",
+      "variantId": "exercise-4",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-3-3-1",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-3-3-2",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-3-3-3",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-3-3-4",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-3-3-5",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-3-3-6",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-3-3-7",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-3-3-8",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-3-3-9",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-3-xiti3",
+      "variantId": "exercise-1",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-3-xiti3-exercise-2",
+      "variantId": "exercise-2",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-3-xiti3-exercise-3",
+      "variantId": "exercise-3",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-3-xiti3-exercise-4",
+      "variantId": "exercise-4",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-4-4-1",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-4-4-2",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-4-4-3",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-4-4-4",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-4-4-5",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-4-4-6",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-4-4-7",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-4-xiti4",
+      "variantId": "exercise-1",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-4-xiti4-exercise-2",
+      "variantId": "exercise-2",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-4-xiti4-exercise-3",
+      "variantId": "exercise-3",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-4-xiti4-exercise-4",
+      "variantId": "exercise-4",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-5-5-1",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-5-5-2",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-5-5-3",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-5-5-4",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-5-5-5",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-5-5-6",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-5-5-7",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-5-5-8",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-5-xiti5",
+      "variantId": "exercise-1",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-5-xiti5-exercise-2",
+      "variantId": "exercise-2",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-5-xiti5-exercise-3",
+      "variantId": "exercise-3",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-5-xiti5-exercise-4",
+      "variantId": "exercise-4",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-6-6-1",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-6-6-2",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-6-6-3",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-6-6-4",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-6-6-5",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-6-6-6",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-6-6-7",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-6-xiti6",
+      "variantId": "exercise-1",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-6-xiti6-exercise-2",
+      "variantId": "exercise-2",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-6-xiti6-exercise-3",
+      "variantId": "exercise-3",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-6-xiti6-exercise-4",
+      "variantId": "exercise-4",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-7-7-1",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-7-7-1-normal",
+      "variantId": "normal",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-7-7-2",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-7-7-3",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-7-7-4",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-7-7-5",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-7-7-6",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-7-7-7",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-7-7-8",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-7-xiti7",
+      "variantId": "exercise-1",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-7-xiti7-exercise-2",
+      "variantId": "exercise-2",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-7-xiti7-exercise-3",
+      "variantId": "exercise-3",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-7-xiti7-exercise-4",
+      "variantId": "exercise-4",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-8-8-1",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-8-8-2",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-8-8-3",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-8-8-4",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-8-8-5",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-8-8-6",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-8-8-7",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-8-xiti8",
+      "variantId": "exercise-1",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-8-xiti8-exercise-2",
+      "variantId": "exercise-2",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-8-xiti8-exercise-3",
+      "variantId": "exercise-3",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-8-xiti8-exercise-4",
+      "variantId": "exercise-4",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-9-9-1",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-9-9-2",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-9-9-3",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-9-9-4",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-9-9-5",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-9-9-6",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-9-9-7",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-9-9-8",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-9-xiti9",
+      "variantId": "exercise-1",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-9-xiti9-exercise-2",
+      "variantId": "exercise-2",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-9-xiti9-exercise-3",
+      "variantId": "exercise-3",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-9-xiti9-exercise-4",
+      "variantId": "exercise-4",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-10-10-1",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-10-10-2",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-10-10-3",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-10-10-4",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-10-10-5",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-10-10-6",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-10-10-7",
+      "variantId": "answer",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-10-xiti10",
+      "variantId": "exercise-1",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-10-xiti10-exercise-2",
+      "variantId": "exercise-2",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-10-xiti10-exercise-3",
+      "variantId": "exercise-3",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    },
+    {
+      "caseId": "book-10-xiti10-exercise-4",
+      "variantId": "exercise-4",
+      "version": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0"
+    }
+  ],
+  "cssSha": "c402e6fd79cdfc31bc65b3e6fdf035db3d7809c14897b5e57941539e32dfc39e",
+  "boundary": "Offline actual SB3 project.json, publisher pure construction, shipped React16 and NativeCard children plus actual model.open; no browser DOM, API/network/archive download or publication."
+}

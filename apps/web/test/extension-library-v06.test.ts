@@ -29,7 +29,7 @@ test('controller removal candidate changes only device and preserves complete en
   assert.throws(() => archiveWithoutController(zipSync({ 'project.json': strToU8(JSON.stringify({ ...project, deviceExtensions: ['atomizer'] })) }).buffer as ArrayBuffer), /先移除/);
 });
 test('library types are explicit actual catalog entries', () => {
-  assert.deepEqual(modules.map(module => module.type), ['actuator', 'actuator', 'sensor', 'sensor', 'sensor', 'function']);
+  assert.deepEqual(modules.map(module => module.type), ['actuator', 'actuator', 'sensor', 'sensor', 'sensor', 'function', 'sensor', 'function']);
   assert.equal(controllerIds.length, 5);
   assert.equal(selectableControllerIds.length, 20);
 });

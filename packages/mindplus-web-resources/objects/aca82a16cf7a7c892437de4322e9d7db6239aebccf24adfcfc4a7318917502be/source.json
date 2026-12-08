@@ -1,0 +1,32 @@
+{
+  "id": "WULinkPython",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "WULink-Python",
+    "en": "WULink-Python"
+  },
+  "description": {
+    "zh-cn": "好好搭搭 WULink-Python扩展：包含电机驱动和超声波。",
+    "en": "WULink-Python"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "compatibilityId": "haohaodada-wulinkpython-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

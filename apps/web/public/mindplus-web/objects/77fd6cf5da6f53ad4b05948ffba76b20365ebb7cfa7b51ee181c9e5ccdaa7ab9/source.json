@@ -1,0 +1,41 @@
+{
+  "id": "SEN0244",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "模拟TDS传感器",
+    "en": "Analog TDS Sensor"
+  },
+  "description": {
+    "zh-cn": "测量溶液的TDS（溶解性固体总量），反应水洁净度",
+    "en": "Measure the TDS(Total Dissolved Solids) of liquid which suggests the cleanliness of water"
+  },
+  "cover": "_images/SEN0244.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_TDS@1.0.0"
+  ],
+  "compatibilityId": "tds",
+  "isDevice": false,
+  "sku": "SEN0244",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

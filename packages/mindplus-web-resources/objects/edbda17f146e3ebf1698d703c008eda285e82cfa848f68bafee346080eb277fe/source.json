@@ -1,0 +1,39 @@
+{
+    "id": "arduinoLeonardo",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "Leonardo",
+        "en": "Leonardo"
+    },
+    "description": {
+        "zh-cn": "Leonardo主控板控制的设备",
+        "en": "Device controlled by Leonardo"
+    },
+    "author": "DFRobot",
+    "cover": "./images/leonardo.png",
+    "main": "main.js",
+    "boardConfig": {
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json",
+        "board": "mindplus:avr:leonardo",
+        "version": "0.0.1"
+    },
+    "firmware": {
+        "online": "./firmware/firmata.hex"
+    },
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64",
+        "macos-arm64"
+    ],
+    "isDevice": true,
+    "sku": "DFR0221",
+    "compatibilityId": "leonardo",
+    "feature": [
+        "board"
+    ],
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

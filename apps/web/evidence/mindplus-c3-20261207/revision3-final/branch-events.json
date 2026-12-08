@@ -1,0 +1,308 @@
+[
+  {
+    "type": "create",
+    "blockId": "c3-editable-condition",
+    "group": "[{5~H2Yy0o7xXN5!XH8G",
+    "recordUndo": true
+  },
+  {
+    "type": "move",
+    "blockId": "c3-editable-condition",
+    "group": "",
+    "recordUndo": true,
+    "newParentId": "c3-loop",
+    "newInputName": "SUBSTACK"
+  },
+  {
+    "type": "toolBoxFinish",
+    "blockId": "fakeId",
+    "group": "",
+    "recordUndo": false
+  },
+  {
+    "type": "ui",
+    "blockId": null,
+    "element": "selected",
+    "group": "",
+    "recordUndo": false,
+    "oldValue": null,
+    "newValue": "c3-editable-condition"
+  },
+  {
+    "type": "change",
+    "blockId": "c3-editable-condition",
+    "element": "mutation",
+    "name": null,
+    "group": "4*?5{9Uf,!PQ,{th]kHL",
+    "recordUndo": true,
+    "oldValue": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" count=\"1e\"></mutation>",
+    "newValue": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" count=\"2\"></mutation>"
+  },
+  {
+    "type": "change",
+    "blockId": "c3-editable-condition",
+    "element": "field",
+    "name": "COUNT",
+    "group": "4*?5{9Uf,!PQ,{th]kHL",
+    "recordUndo": true,
+    "oldValue": "1e",
+    "newValue": "2"
+  },
+  {
+    "type": "toolBoxFinish",
+    "blockId": "fakeId",
+    "group": "",
+    "recordUndo": false
+  },
+  {
+    "type": "change",
+    "blockId": "c3-editable-condition",
+    "element": "mutation",
+    "name": null,
+    "group": "a6w2XI9rtVH+-bfsFRE-",
+    "recordUndo": true,
+    "oldValue": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" count=\"2\"></mutation>",
+    "newValue": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" count=\"2e\"></mutation>"
+  },
+  {
+    "type": "create",
+    "blockId": "kh`S*xSXKT)aa5lB2,}3",
+    "group": "a6w2XI9rtVH+-bfsFRE-",
+    "recordUndo": false
+  },
+  {
+    "type": "move",
+    "blockId": "kh`S*xSXKT)aa5lB2,}3",
+    "group": "a6w2XI9rtVH+-bfsFRE-",
+    "recordUndo": false,
+    "newParentId": "c3-editable-condition",
+    "newInputName": "CONDITION2"
+  },
+  {
+    "type": "change",
+    "blockId": "c3-editable-condition",
+    "element": "field",
+    "name": "COUNT",
+    "group": "a6w2XI9rtVH+-bfsFRE-",
+    "recordUndo": true,
+    "oldValue": "2",
+    "newValue": "2e"
+  },
+  {
+    "type": "toolBoxFinish",
+    "blockId": "fakeId",
+    "group": "",
+    "recordUndo": false
+  },
+  {
+    "type": "change",
+    "blockId": "c3-editable-condition",
+    "element": "mutation",
+    "name": null,
+    "group": "",
+    "recordUndo": false,
+    "oldValue": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" count=\"2e\"></mutation>",
+    "newValue": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" count=\"2\"></mutation>"
+  },
+  {
+    "type": "move",
+    "blockId": "kh`S*xSXKT)aa5lB2,}3",
+    "group": "",
+    "recordUndo": false,
+    "oldParentId": "c3-editable-condition",
+    "oldInputName": "CONDITION2"
+  },
+  {
+    "type": "delete",
+    "blockId": "kh`S*xSXKT)aa5lB2,}3",
+    "group": "",
+    "recordUndo": false
+  },
+  {
+    "type": "change",
+    "blockId": "c3-editable-condition",
+    "element": "field",
+    "name": "COUNT",
+    "group": "",
+    "recordUndo": false,
+    "oldValue": "2e",
+    "newValue": "2"
+  },
+  {
+    "type": "toolBoxFinish",
+    "blockId": "fakeId",
+    "group": "",
+    "recordUndo": false
+  },
+  {
+    "type": "change",
+    "blockId": "c3-editable-condition",
+    "element": "mutation",
+    "name": null,
+    "group": "",
+    "recordUndo": false,
+    "oldValue": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" count=\"2\"></mutation>",
+    "newValue": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" count=\"2e\"></mutation>"
+  },
+  {
+    "type": "create",
+    "blockId": "SeG.A0vGFs`0kqp(]}=r",
+    "group": "",
+    "recordUndo": false
+  },
+  {
+    "type": "move",
+    "blockId": "SeG.A0vGFs`0kqp(]}=r",
+    "group": "",
+    "recordUndo": false,
+    "newParentId": "c3-editable-condition",
+    "newInputName": "CONDITION2"
+  },
+  {
+    "type": "change",
+    "blockId": "c3-editable-condition",
+    "element": "field",
+    "name": "COUNT",
+    "group": "",
+    "recordUndo": false,
+    "oldValue": "2",
+    "newValue": "2e"
+  },
+  {
+    "type": "toolBoxFinish",
+    "blockId": "fakeId",
+    "group": "",
+    "recordUndo": false
+  },
+  {
+    "type": "create",
+    "blockId": "c3-user-branch-wait",
+    "group": "",
+    "recordUndo": true
+  },
+  {
+    "type": "move",
+    "blockId": "c3-user-branch-wait",
+    "group": "",
+    "recordUndo": true,
+    "newParentId": "c3-editable-condition",
+    "newInputName": "SUBSTACK2"
+  },
+  {
+    "type": "toolBoxFinish",
+    "blockId": "fakeId",
+    "group": "",
+    "recordUndo": false
+  },
+  {
+    "type": "ui",
+    "blockId": null,
+    "element": "selected",
+    "group": "",
+    "recordUndo": false,
+    "oldValue": null,
+    "newValue": "c3-editable-condition"
+  },
+  {
+    "type": "change",
+    "blockId": "c3-editable-condition",
+    "element": "mutation",
+    "name": null,
+    "group": "pm(9hP~+s6iU2@^y!zz3",
+    "recordUndo": true,
+    "oldValue": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" count=\"2e\"></mutation>",
+    "newValue": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" count=\"1e\"></mutation>"
+  },
+  {
+    "type": "move",
+    "blockId": "SeG.A0vGFs`0kqp(]}=r",
+    "group": "pm(9hP~+s6iU2@^y!zz3",
+    "recordUndo": false,
+    "oldParentId": "c3-editable-condition",
+    "oldInputName": "CONDITION2"
+  },
+  {
+    "type": "delete",
+    "blockId": "SeG.A0vGFs`0kqp(]}=r",
+    "group": "pm(9hP~+s6iU2@^y!zz3",
+    "recordUndo": false
+  },
+  {
+    "type": "move",
+    "blockId": "c3-user-branch-wait",
+    "group": "pm(9hP~+s6iU2@^y!zz3",
+    "recordUndo": true,
+    "oldParentId": "c3-editable-condition",
+    "oldInputName": "SUBSTACK2"
+  },
+  {
+    "type": "change",
+    "blockId": "c3-editable-condition",
+    "element": "field",
+    "name": "COUNT",
+    "group": "pm(9hP~+s6iU2@^y!zz3",
+    "recordUndo": true,
+    "oldValue": "2e",
+    "newValue": "1e"
+  },
+  {
+    "type": "toolBoxFinish",
+    "blockId": "fakeId",
+    "group": "",
+    "recordUndo": false
+  },
+  {
+    "type": "change",
+    "blockId": "c3-editable-condition",
+    "element": "mutation",
+    "name": null,
+    "group": "",
+    "recordUndo": false,
+    "oldValue": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" count=\"1e\"></mutation>",
+    "newValue": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" count=\"2e\"></mutation>"
+  },
+  {
+    "type": "create",
+    "blockId": "6/QkK;7Rc%Z1tAW{6yL#",
+    "group": "",
+    "recordUndo": false
+  },
+  {
+    "type": "move",
+    "blockId": "6/QkK;7Rc%Z1tAW{6yL#",
+    "group": "",
+    "recordUndo": false,
+    "newParentId": "c3-editable-condition",
+    "newInputName": "CONDITION2"
+  },
+  {
+    "type": "move",
+    "blockId": "c3-user-branch-wait",
+    "group": "",
+    "recordUndo": false
+  },
+  {
+    "type": "change",
+    "blockId": "c3-editable-condition",
+    "element": "field",
+    "name": "COUNT",
+    "group": "",
+    "recordUndo": false,
+    "oldValue": "1e",
+    "newValue": "2e"
+  },
+  {
+    "type": "move",
+    "blockId": "c3-user-branch-wait",
+    "group": "",
+    "recordUndo": false,
+    "newParentId": "c3-editable-condition",
+    "newInputName": "SUBSTACK2"
+  },
+  {
+    "type": "toolBoxFinish",
+    "blockId": "fakeId",
+    "group": "",
+    "recordUndo": false
+  }
+]

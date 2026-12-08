@@ -1,0 +1,617 @@
+{
+  "schemaVersion": 1,
+  "status": "proposal-not-enabled",
+  "sourceRootSha256": "48c783ff8b907f98728179b9abf8311b5e4d05db7a570165101147f9b0ee1f59",
+  "sourceRendererSha256": "8474711b476369ea3b3ceec5e51df9f40930b88b40704f48632a22d50c2cb213",
+  "evidenceInputs": [
+    {
+      "path": ".runtime/mindplus-full-20261207/v2/registrations-realms.json",
+      "sha256": "05674235bf6bdb48f128a83146c45d12aff63e1745b4189be723781b2b152eb3"
+    },
+    {
+      "path": ".runtime/mindplus-full-20261207/v2/generator-registrations.json",
+      "sha256": "24e0f322ef6c53758f5ae600b1aa93a30113ce4f99341a3fd46a1beb9bf63636"
+    },
+    {
+      "path": ".runtime/mindplus-full-20261207/v2/getInfos-resolved-object.json",
+      "sha256": "a9cc20a91d947742a041be328d288f5fb78513b2ce3c01ea6b0456fa9e3b655f"
+    },
+    {
+      "path": ".runtime/mindplus-full-20261207/v2/language-context-source.js",
+      "sha256": "49ba400321e39b8e930d2837c0e2484a59b3cf37e5310e2e61f1baeddf1b74c0"
+    },
+    {
+      "path": ".runtime/mindplus-full-20261207/v2/language-filter-source.js",
+      "sha256": "18801d484da2d701d5dde8cda80b5483ec3e39128242f5cc6127c174ca9ff65d"
+    },
+    {
+      "path": ".runtime/mindplus-full-20261207/v2/units.json",
+      "sha256": "cd8beeb14215ff291773dcdfdfcea16fc3c8d824506a2ac47961d7ac9a07eb70"
+    }
+  ],
+  "moduleManifestSha256": "afb182808789c4258c6dd974741519a0d3db00d5d234713ce3e2849e8ab5cbf7",
+  "items": [
+    {
+      "sourceOpcode": "dfr0022_readGrayscale",
+      "reviewedRuleId": "c3:dfr0022_readGrayscale:v1",
+      "vmRegistration": {
+        "registrationId": "dfr0022",
+        "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+        "registryOffsetUtf16": 8558506,
+        "chunks": [
+          221
+        ],
+        "constructorModuleCandidates": [
+          695
+        ],
+        "sourceMatches": [
+          {
+            "sourcePath": "dist/chunks/2c2db2a91749ed26981d.chunk.js",
+            "realm": "webpackJsonpVirtualMachine",
+            "chunkIds": [
+              221
+            ],
+            "constructors": [
+              {
+                "moduleId": 695,
+                "start": 99,
+                "end": 16157,
+                "getInfos": [
+                  {
+                    "namespace": "dfr0022",
+                    "functionStartUtf16": 14473,
+                    "unitId": "145507996385bcb55dc8"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "namespaces": [
+          "dfr0022"
+        ],
+        "status": "static-loader-constructor-identity-joined"
+      },
+      "getInfo": {
+        "unitId": "145507996385bcb55dc8",
+        "sourcePath": "dist/chunks/2c2db2a91749ed26981d.chunk.js",
+        "moduleId": null,
+        "namespace": "dfr0022",
+        "identityExpression": "'dfr0022'",
+        "functionStartUtf16": 14473,
+        "functionEndUtf16": 15827,
+        "blocksStartUtf16": 14789,
+        "blocksEndUtf16": 15793,
+        "blocksExpression": null,
+        "sourceSha256": "061ff5ccae4d2f700a0b76218d6766bc068b8840994d4ea8e9df6d845c02e504",
+        "functionSha256": "5d966f2399b5d23ca52150172dd7ffbb807f71bab75eedd630e8785251c9c082",
+        "argument": {
+          "PIN": {
+            "type": "STRING",
+            "onlyField": true
+          }
+        },
+        "result": {
+          "blockType": "REPORTER",
+          "cppDataType": "UINT32_T"
+        },
+        "specials": null
+      },
+      "languageBoard": {
+        "language": "cpp",
+        "sourceBoard": "arduino",
+        "filter": "VM230: absent specials returns true",
+        "menuRealm": "webpackJsonpVirtualMachine",
+        "menuModuleChain": [
+          19,
+          245,
+          264
+        ],
+        "menuStartUtf16": 7285133,
+        "menuEndUtf16": 7285322,
+        "menuSha256": "292fe4c33f08c8f87504d48d2ff1acb4589c7706aeed720519aa85e86f5fb789",
+        "sourcePinValues": [
+          "A0",
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6",
+          "A7"
+        ],
+        "acceptedHostPinValues": [
+          "A0",
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "hostProfileId": "uno-avr",
+        "explicitPinRequired": true
+      },
+      "cppRegistration": {
+        "id": "dfr0022",
+        "offsetUtf16": 20786539,
+        "chunks": [
+          76
+        ],
+        "constructors": [
+          3716
+        ],
+        "matches": [
+          {
+            "sourcePath": "dist/chunks/acfead1cf9368f9e5cc5.chunk.js",
+            "sourceSha256": "5ebb17c4253d716fd98b6076f95d63b82e857717d06e583936b91bcb12252710",
+            "moduleId": 3716,
+            "startUtf16": 70,
+            "endUtf16": 1054
+          }
+        ],
+        "status": "app-registry-factory-joined"
+      },
+      "cppMethod": {
+        "provider": {
+          "sourcePath": "dist/chunks/acfead1cf9368f9e5cc5.chunk.js",
+          "sourceSha256": "5ebb17c4253d716fd98b6076f95d63b82e857717d06e583936b91bcb12252710",
+          "realm": "app/webpackJsonp",
+          "moduleId": 3716,
+          "factoryStartUtf16": 89,
+          "factoryEndUtf16": 1047,
+          "factorySha256": "399b4d9743a49e3ad3bbfc6f3803205a557f3e2d58df89527cae5086f91adca4"
+        },
+        "name": "readGrayscale",
+        "scope": "instance",
+        "kind": "value",
+        "function": {
+          "startUtf16": 700,
+          "endUtf16": 984,
+          "sha256": "e15eff291118a0971573aa637987f2ba7754616e0ee283f34d3ee651bef55f1b"
+        },
+        "body": {
+          "startUtf16": 741,
+          "endUtf16": 984,
+          "sha256": "fe8ce09cb0171192bc187ad76ebeec0c60d068725bed6455c3c9003008d2830f"
+        },
+        "parameterNames": [
+          "block",
+          "parameter"
+        ],
+        "contextMethods": [
+          "addCode",
+          "getPin"
+        ],
+        "contextProperties": [
+          "ORDER_ATOMIC",
+          "board"
+        ],
+        "freeBindings": [],
+        "libraries": []
+      },
+      "adapterABI": {
+        "fields": {
+          "PIN": "exact ASCII menu string; no fallback/coercion"
+        },
+        "inputs": {},
+        "parameter": {
+          "PIN": {
+            "code": "<PIN>",
+            "parType": "menu",
+            "codeType": "string"
+          }
+        },
+        "block": {
+          "id": "node.id",
+          "opcode": "dfr0022_readGrayscale"
+        },
+        "output": {
+          "channel": "addCode",
+          "code": [
+            "analogRead(<PIN>)",
+            0
+          ],
+          "rawReturn": "undefined",
+          "type": "number",
+          "sourceCppDataType": "UINT32_T"
+        },
+        "resources": {
+          "methodHeaders": [],
+          "required": [
+            "Arduino.h",
+            "arduino-core/profile:uno-avr"
+          ],
+          "resolution": "unresolved"
+        }
+      }
+    },
+    {
+      "sourceOpcode": "sen0114_readMoisture",
+      "reviewedRuleId": "c3:sen0114_readMoisture:v1",
+      "vmRegistration": {
+        "registrationId": "sen0114",
+        "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+        "registryOffsetUtf16": 8569730,
+        "chunks": [
+          243
+        ],
+        "constructorModuleCandidates": [
+          733
+        ],
+        "sourceMatches": [
+          {
+            "sourcePath": "dist/chunks/ea2dbd36a6b2048ef43b.chunk.js",
+            "realm": "webpackJsonpVirtualMachine",
+            "chunkIds": [
+              243
+            ],
+            "constructors": [
+              {
+                "moduleId": 733,
+                "start": 99,
+                "end": 16753,
+                "getInfos": [
+                  {
+                    "namespace": "sen0114",
+                    "functionStartUtf16": 15061,
+                    "unitId": "cba0342339c72c6c1381"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "namespaces": [
+          "sen0114"
+        ],
+        "status": "static-loader-constructor-identity-joined"
+      },
+      "getInfo": {
+        "unitId": "cba0342339c72c6c1381",
+        "sourcePath": "dist/chunks/ea2dbd36a6b2048ef43b.chunk.js",
+        "moduleId": null,
+        "namespace": "sen0114",
+        "identityExpression": "'sen0114'",
+        "functionStartUtf16": 15061,
+        "functionEndUtf16": 16425,
+        "blocksStartUtf16": 15377,
+        "blocksEndUtf16": 16391,
+        "blocksExpression": null,
+        "sourceSha256": "4522b05227e6bb5958233d61cf5f49563f373005aaa9a2746cabf6238d5e05ba",
+        "functionSha256": "7769275257c154b6a731ac04a94690074d7d32b5324b30b62f7d96ca6b080acd",
+        "argument": {
+          "PIN": {
+            "type": "STRING",
+            "onlyField": true
+          }
+        },
+        "result": {
+          "blockType": "REPORTER",
+          "cppDataType": "UINT32_T"
+        },
+        "specials": null
+      },
+      "languageBoard": {
+        "language": "cpp",
+        "sourceBoard": "arduino",
+        "filter": "VM230: absent specials returns true",
+        "menuRealm": "webpackJsonpVirtualMachine",
+        "menuModuleChain": [
+          19,
+          245,
+          264
+        ],
+        "menuStartUtf16": 7290041,
+        "menuEndUtf16": 7290230,
+        "menuSha256": "924095035979d3c33f5c7ffec87ae47d74efe30b721e71634655ec8fb78e1045",
+        "sourcePinValues": [
+          "A0",
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6",
+          "A7"
+        ],
+        "acceptedHostPinValues": [
+          "A0",
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "hostProfileId": "uno-avr",
+        "explicitPinRequired": true
+      },
+      "cppRegistration": {
+        "id": "sen0114",
+        "offsetUtf16": 20789859,
+        "chunks": [
+          105
+        ],
+        "constructors": [
+          3740
+        ],
+        "matches": [
+          {
+            "sourcePath": "dist/chunks/47c6eb730a86f1c858ef.chunk.js",
+            "sourceSha256": "a7b2fa58703a7cbf670363d055cae1643061c589faf01d6165a27ae9b419198a",
+            "moduleId": 3740,
+            "startUtf16": 71,
+            "endUtf16": 1083
+          }
+        ],
+        "status": "app-registry-factory-joined"
+      },
+      "cppMethod": {
+        "provider": {
+          "sourcePath": "dist/chunks/47c6eb730a86f1c858ef.chunk.js",
+          "sourceSha256": "a7b2fa58703a7cbf670363d055cae1643061c589faf01d6165a27ae9b419198a",
+          "realm": "app/webpackJsonp",
+          "moduleId": 3740,
+          "factoryStartUtf16": 90,
+          "factoryEndUtf16": 1076,
+          "factorySha256": "b1c3a3ccbd09b5943d71d75187ed99447e447a35ae85bdc3a4f51d360952e31b"
+        },
+        "name": "readMoisture",
+        "scope": "instance",
+        "kind": "value",
+        "function": {
+          "startUtf16": 699,
+          "endUtf16": 1013,
+          "sha256": "050a70f12a099867f8ce08137d8a7f3255ebec563fb6d54aa9c981fcb1301fcf"
+        },
+        "body": {
+          "startUtf16": 739,
+          "endUtf16": 1013,
+          "sha256": "6d5eca878998be9de99d57406b16f3c1647e1c14bdd661fb2a1b586d8316a6d2"
+        },
+        "parameterNames": [
+          "block",
+          "parameter"
+        ],
+        "contextMethods": [
+          "addCode",
+          "getPin"
+        ],
+        "contextProperties": [
+          "ORDER_ATOMIC",
+          "board"
+        ],
+        "freeBindings": [],
+        "libraries": []
+      },
+      "adapterABI": {
+        "fields": {
+          "PIN": "exact ASCII menu string; no fallback/coercion"
+        },
+        "inputs": {},
+        "parameter": {
+          "PIN": {
+            "code": "<PIN>",
+            "parType": "menu",
+            "codeType": "string"
+          }
+        },
+        "block": {
+          "id": "node.id",
+          "opcode": "sen0114_readMoisture"
+        },
+        "output": {
+          "channel": "addCode",
+          "code": [
+            "analogRead(<PIN>)",
+            0
+          ],
+          "rawReturn": "undefined",
+          "type": "number",
+          "sourceCppDataType": "UINT32_T"
+        },
+        "resources": {
+          "methodHeaders": [],
+          "required": [
+            "Arduino.h",
+            "arduino-core/profile:uno-avr"
+          ],
+          "resolution": "unresolved"
+        }
+      }
+    },
+    {
+      "sourceOpcode": "dfr0076_readFlameSensor",
+      "reviewedRuleId": "c3:dfr0076_readFlameSensor:v1",
+      "vmRegistration": {
+        "registrationId": "dfr0076",
+        "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+        "registryOffsetUtf16": 8568300,
+        "chunks": [
+          233
+        ],
+        "constructorModuleCandidates": [
+          728
+        ],
+        "sourceMatches": [
+          {
+            "sourcePath": "dist/chunks/aa94661e32e213e457dd.chunk.js",
+            "realm": "webpackJsonpVirtualMachine",
+            "chunkIds": [
+              233
+            ],
+            "constructors": [
+              {
+                "moduleId": 728,
+                "start": 99,
+                "end": 16164,
+                "getInfos": [
+                  {
+                    "namespace": "dfr0076",
+                    "functionStartUtf16": 14473,
+                    "unitId": "d7649ba1093d26288185"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "namespaces": [
+          "dfr0076"
+        ],
+        "status": "static-loader-constructor-identity-joined"
+      },
+      "getInfo": {
+        "unitId": "d7649ba1093d26288185",
+        "sourcePath": "dist/chunks/aa94661e32e213e457dd.chunk.js",
+        "moduleId": null,
+        "namespace": "dfr0076",
+        "identityExpression": "'dfr0076'",
+        "functionStartUtf16": 14473,
+        "functionEndUtf16": 15830,
+        "blocksStartUtf16": 14789,
+        "blocksEndUtf16": 15796,
+        "blocksExpression": null,
+        "sourceSha256": "fc5b333adc027939314dec548eda9d872367ef06c7faecac035ebf8c088f179b",
+        "functionSha256": "17c5a1ba240a3b860eecb2d9f71754ea9eaedb0949ed4fa32e79e3626cc30202",
+        "argument": {
+          "PIN": {
+            "type": "STRING",
+            "onlyField": true
+          }
+        },
+        "result": {
+          "blockType": "REPORTER",
+          "cppDataType": "UINT32_T"
+        },
+        "specials": null
+      },
+      "languageBoard": {
+        "language": "cpp",
+        "sourceBoard": "arduino",
+        "filter": "VM230: absent specials returns true",
+        "menuRealm": "webpackJsonpVirtualMachine",
+        "menuModuleChain": [
+          19,
+          245,
+          264
+        ],
+        "menuStartUtf16": 7287445,
+        "menuEndUtf16": 7287634,
+        "menuSha256": "e9ec61f9f012e2da83ba81f4df1482b6883925b701965c4a3e75dda481a56046",
+        "sourcePinValues": [
+          "A0",
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6",
+          "A7"
+        ],
+        "acceptedHostPinValues": [
+          "A0",
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5"
+        ],
+        "hostProfileId": "uno-avr",
+        "explicitPinRequired": true
+      },
+      "cppRegistration": {
+        "id": "dfr0076",
+        "offsetUtf16": 20789583,
+        "chunks": [
+          89
+        ],
+        "constructors": [
+          3738
+        ],
+        "matches": [
+          {
+            "sourcePath": "dist/chunks/91417de48bf3760acda6.chunk.js",
+            "sourceSha256": "03fe7a227a4e69399302115bb01379b45fcb0ef409cf261aac72594ac93724c8",
+            "moduleId": 3738,
+            "startUtf16": 70,
+            "endUtf16": 1119
+          }
+        ],
+        "status": "app-registry-factory-joined"
+      },
+      "cppMethod": {
+        "provider": {
+          "sourcePath": "dist/chunks/91417de48bf3760acda6.chunk.js",
+          "sourceSha256": "03fe7a227a4e69399302115bb01379b45fcb0ef409cf261aac72594ac93724c8",
+          "realm": "app/webpackJsonp",
+          "moduleId": 3738,
+          "factoryStartUtf16": 89,
+          "factoryEndUtf16": 1112,
+          "factorySha256": "a09a851702ddf42f6cafa473b99f12b5cfeca8563a63b64ee6323a606f2096e5"
+        },
+        "name": "readFlameSensor",
+        "scope": "instance",
+        "kind": "value",
+        "function": {
+          "startUtf16": 704,
+          "endUtf16": 1049,
+          "sha256": "bb089f0a06097565ab34435a885b5d552dcbc0f3404eb31f1ca79043491f256f"
+        },
+        "body": {
+          "startUtf16": 747,
+          "endUtf16": 1049,
+          "sha256": "2ec6b8a1fbda9e4783d08b9d9053c9e7f8a15b39c7d826625f6adb87ec31a3fe"
+        },
+        "parameterNames": [
+          "block",
+          "parameter"
+        ],
+        "contextMethods": [
+          "addCode",
+          "getPin"
+        ],
+        "contextProperties": [
+          "ORDER_ATOMIC",
+          "board"
+        ],
+        "freeBindings": [],
+        "libraries": []
+      },
+      "adapterABI": {
+        "fields": {
+          "PIN": "exact ASCII menu string; no fallback/coercion"
+        },
+        "inputs": {},
+        "parameter": {
+          "PIN": {
+            "code": "<PIN>",
+            "parType": "menu",
+            "codeType": "string"
+          }
+        },
+        "block": {
+          "id": "node.id",
+          "opcode": "dfr0076_readFlameSensor"
+        },
+        "output": {
+          "channel": "addCode",
+          "code": [
+            "analogRead(<PIN>)",
+            0
+          ],
+          "rawReturn": "undefined",
+          "type": "number",
+          "sourceCppDataType": "UINT32_T"
+        },
+        "resources": {
+          "methodHeaders": [],
+          "required": [
+            "Arduino.h",
+            "arduino-core/profile:uno-avr"
+          ],
+          "resolution": "unresolved"
+        }
+      }
+    }
+  ]
+}

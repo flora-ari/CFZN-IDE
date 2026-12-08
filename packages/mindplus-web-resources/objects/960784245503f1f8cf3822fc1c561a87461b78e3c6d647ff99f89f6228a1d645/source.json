@@ -1,0 +1,24 @@
+{
+  "id": "armcontrolextension",
+  "version": "0.1.1",
+  "name": {
+    "zh-cn": "机械臂控制扩展",
+    "en": "arm control extension"
+  },
+  "description": {
+    "zh-cn": "机械臂控制扩展",
+    "en": "arm control extension"
+  },
+  "author": "Yang",
+  "isDevice": false,
+  "compatibilityId": "yang-arm_control_extension-thirdex",
+  "cover": "cover.png",
+  "sku": "",
+  "libraryConfig": [],
+  "supportDevices": {
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload"
+}

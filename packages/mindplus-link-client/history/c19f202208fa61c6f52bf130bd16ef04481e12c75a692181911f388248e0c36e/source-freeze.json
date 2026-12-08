@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "package": "@ccraft/mindplus-link-client",
+  "runtime": "browser-esm",
+  "files": [
+    {
+      "path": "README.md",
+      "size": 4279,
+      "sha256": "0fd8fb4a805121fe7d83af33a1b14e3a3dc3a8c180ad8787aa27851114ec632c"
+    },
+    {
+      "path": "index.mjs",
+      "size": 23953,
+      "sha256": "0977da62b0015bca2cb6a976784b40e7fd37d41a3e0f5e03351f364f7a234def"
+    },
+    {
+      "path": "index.d.mts",
+      "size": 4856,
+      "sha256": "ed5550e0c8d1d55c9cb29380a57f66d604677f1e0e815cbbf92ac490c6d19c28"
+    },
+    {
+      "path": "package.json",
+      "size": 239,
+      "sha256": "16c41006abb01c49396296d740fbfd2c39b7f7604d36808f34e69bc31dd66c12"
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 220,
+      "sha256": "cc49a3791210a799f7e593658410c576c92cf66c5fc0b1128edccd73841414fc"
+    },
+    {
+      "path": "test/client.test.mjs",
+      "size": 17501,
+      "sha256": "a1199bd041cf7acb02fb2af9b5d574c1671e072e5b7f0a906dc4c9d5419316b5"
+    },
+    {
+      "path": "test/types.ts",
+      "size": 980,
+      "sha256": "6dcea387505a62bf78ce67ba10884f45e70eec08b1c62f0b171c9de65dafc446"
+    },
+    {
+      "path": "tools/freeze.mjs",
+      "size": 1267,
+      "sha256": "7240b2bbc3ca69f72d0aa49fdceba86255458389013b9e3ea4f17547dd8b946b"
+    },
+    {
+      "path": "tools/verify.mjs",
+      "size": 2839,
+      "sha256": "4292d6608bc65cff5a55215e8185d1ca40dda71f98ea0509f5b16b12b2d8d605"
+    }
+  ],
+  "sources": [
+    {
+      "path": "docs/design/mindplus-link-browser-client-v1-contract-20261207.md",
+      "sha256": "6e5a7c467bf055584fe9b7677e2cd72521680c37e4e5e9f599e36102f7f2bf6c"
+    },
+    {
+      "path": "docs/design/mindplus-link-bridge-v1-spec-20261207.md",
+      "sha256": "0e3a061cf62190e4fe7744da4ab145766b447fc49db2fab7b6481bf42ebcf57c"
+    }
+  ]
+}

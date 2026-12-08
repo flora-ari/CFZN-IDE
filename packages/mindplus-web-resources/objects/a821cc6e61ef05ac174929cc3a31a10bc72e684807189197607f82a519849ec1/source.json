@@ -1,0 +1,37 @@
+{
+  "id": "humanpose",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "AI手势姿势识别传感器",
+    "en": "AI Gesture & Pose Sensor"
+  },
+  "description": {
+    "zh-cn": "Gravity AI视觉手势和姿势识别传感器，支持固定手势、自定义手势与人体姿态识别，可读出手部21点与人体17点关键点坐标",
+    "en": "Gravity AI vision gesture and pose recognition sensor with fixed gesture, learned gesture and human pose detection, including 21 hand and 17 body keypoints"
+  },
+  "author": "liliang",
+  "compatibilityId": "",
+  "cover": "cover.png",
+  "isDevice": false,
+  "sku": "SNE0670",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [],
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-Esp32": "^0.0.1",
+    "dev-DFRobot-Esp32C3": "^0.0.1",
+    "dev-DFRobot-Esp32S3": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-handpyESP32S3": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  }
+}

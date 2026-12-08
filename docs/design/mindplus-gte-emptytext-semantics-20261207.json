@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "scope": "只读静态调用链推导；未执行原生成器/项目/插件或硬件",
+  "renderer": {
+    "path": ".runtime/mindplus-sensor-20261207/shipped/dist__chunks__d499c0b3eabcd3c5bbad.chunk.js",
+    "bytes": 60021929,
+    "sha256": "8474711b476369ea3b3ceec5e51df9f40930b88b40704f48632a22d50c2cb213",
+    "offsetUnits": "JavaScript UTF-16 code unit indices; 0-based"
+  },
+  "registration": {
+    "source": ".runtime/mindplus-sensor-20261207/modules/3029-42584334.js",
+    "sha256": "a7927bbcb1ff2f0c768938f59773f477fbe73ba8c33a60aa7921f7e5c24692f5",
+    "cppConstructor": "new _index2.default('Arduino')",
+    "cppImport": "_index2 = require(586)",
+    "operatorImport": "module586 -> require3037",
+    "operatorRegistry": "module586.extensions.operator = _operator.default",
+    "sourceExcerpt": "key: \"updateGenerator\",\n    value: function updateGenerator() {\n      var language = this.props.vm.runtime.manageProduct.product.getProductLanguage();\n      if (!(this.generator && (this.generator.name === 'Arduino' && language === _boardAndLanguageState.LanguageCpp || this.generator.name === 'Micropython' && language === _boardAndLanguageState.LanguageMicropython))) {\n        if (language === _boardAndLanguageState.LanguageMicropython) {\n          this.generator = new _index.default('Micropython');\n        } else {\n          this.generator = new _index2.default('Arduino');\n          this.generator.getCodeType = this.getCodeLanguage;\n        }\n      }\n      // 按需加载\n\n      var boardName = this.props.vm.runtime.manageProduct.product.getBoardName();\n      if (boardName !== 'noboard') {\n        var extensionList = this.props.vm.runtime.manageProduct.product.board.getAllExtensions();\n        this.importPromise = this.generator.importModules(extensionList);\n      } else {\n        this.generator.importModules([]);\n      }\n    }\n  }, {\n    "
+  },
+  "evidence": [
+    {
+      "name": "primitive10IsText",
+      "startUtf16": 5966968,
+      "endUtf16": 5966993,
+      "source": "var TEXT_PRIMITIVE = 10;\n"
+    },
+    {
+      "name": "primitive10Deserialization",
+      "startUtf16": 5992611,
+      "endUtf16": 5992879,
+      "source": "case TEXT_PRIMITIVE:\n      {\n        primitiveObj.opcode = 'text';\n        primitiveObj.fields = {\n          TEXT: {\n            name: 'TEXT',\n            value: inputDescOrId[1]\n          }\n        };\n        primitiveObj.topLevel = false;\n        break;\n      }\n    "
+    },
+    {
+      "name": "cppParameterTypeAndDispatch",
+      "startUtf16": 20822723,
+      "endUtf16": 20826055,
+      "source": "key: \"getParameter\",\n    value: function getParameter(block) {\n      var input = null;\n      var parameter = {};\n      var dfCheck_ = undefined;\n      var parameterCount = block.inputList.length;\n      for (var i = 0; i < parameterCount; i++) {\n        var parameterName = block.inputList[i].name;\n        //参数为 _TEMP_COLLAPSED_INPUT ，是block折叠时的图标，不参与代码生成\n        if (parameterName && parameterName != \"_TEMP_COLLAPSED_INPUT\") {\n          parameter[parameterName] = {};\n          parameter[parameterName].code = '';\n          parameter[parameterName].parType = undefined;\n          parameter[parameterName].codeType = undefined;\n          parameter[parameterName].checkType = undefined;\n          input = block.getInputTargetBlock(parameterName);\n          if (input && input.outputConnection && input.outputConnection.dfCheck_) {\n            dfCheck_ = input.outputConnection.dfCheck_;\n          }\n          if (input) {\n            var type = input.type;\n            if (input.category_ || input.type === 'procedures_call') {\n              input = this.valueToCode(input, this.ORDER_UNARY_POSTFIX);\n            } else {\n              if (input.type === \"argument_reporter_string_number\" || input.type === \"argument_reporter_boolean\" || input.type === \"argument_reporter_number\") {\n                var prefix = _procedures.default.getVariablePrefix(input.type);\n                input = prefix + this.transTextForVar(String(input));\n              } else {\n                input = this.argumentParsing(input, type);\n              }\n            }\n            parameter[parameterName].code = input;\n            parameter[parameterName].parType = type;\n            parameter[parameterName].codeType = (0, _typeof2.default)(input);\n            parameter[parameterName].checkType = dfCheck_;\n          } else {\n            if (block.type === \"control_wait_until\" || block.type === \"control_repeat_until\" || block.type === \"control_if\" || block.type === \"control_if_else\" || block.type === \"control_if_else_special\" || block.type === \"operator_and\" || block.type === \"operator_or\" || block.type === \"operator_not\" || block.type === \"procedures_call\") {\n              parameter[parameterName].code = false;\n              parameter[parameterName].parType = \"bool\";\n              parameter[parameterName].codeType = \"number\";\n              parameter[parameterName].checkType = dfCheck_;\n            } else if (block.type === \"control_loop\") {\n              parameter[parameterName].code = \"\";\n              parameter[parameterName].parType = \"string\";\n              parameter[parameterName].codeType = \"string\";\n              parameter[parameterName].checkType = dfCheck_;\n            }\n          }\n        }\n        var fieldRowParameterCount = block.inputList[i].fieldRow.length;\n        for (var j = 0; j < fieldRowParameterCount; j++) {\n          parameterName = block.inputList[i].fieldRow[j].name;\n          if (parameterName) {\n            input = block.getFieldValue(parameterName);\n            parameter[parameterName] = {};\n            parameter[parameterName].code = input;\n            parameter[parameterName].parType = \"menu\";\n            parameter[parameterName].codeType = (0, _typeof2.default)(input);\n            parameter[parameterName].checkType = dfCheck_;\n          }\n        }\n      }\n      return parameter;\n    }\n\n    "
+    },
+    {
+      "name": "textIsQuoted",
+      "startUtf16": 20866564,
+      "endUtf16": 20866906,
+      "source": "case \"text\":\n          {\n            input = input.inputList[0].fieldRow[0].text_;\n            if (isNaN(Number(input))) {\n              input = this.escapeCharacter(input, [/\\\\/g, /\\\"/g], [\"\\\\\\\\\", \"\\\\\\\"\"]);\n              input = '\\\"' + input + '\\\"';\n            } else {\n              input = '\\\"' + input + '\\\"';\n            }\n\n            "
+    },
+    {
+      "name": "cppOperatorGte",
+      "startUtf16": 42971584,
+      "endUtf16": 42971958,
+      "source": "key: \"operator_gt_equals\",\n    value: function operator_gt_equals(block, parameter) {\n      var p1 = parameter.OPERAND1.code;\n      var p2 = parameter.OPERAND2.code;\n      var par = Operator.getOpParameters(p1, p2, parameter.OPERAND1.parType, parameter.OPERAND2.parType);\n      var code = par[0] + \">=\" + par[1];\n      this.addCode([code, this.ORDER_RELATIONAL]);\n    }\n    "
+    },
+    {
+      "name": "comparisonTextNormalization",
+      "startUtf16": 42981508,
+      "endUtf16": 42982406,
+      "source": "key: \"getOpParameters\",\n    value: function getOpParameters(p1, p2, type1, type2) {\n      if (type1 === \"text\") {\n        p1 = p1.substr(1, p1.length - 2);\n        p1 = p1 === \"\" ? 0 : p1;\n        if (!isNaN(Number(p1))) {\n          p1 = Number(p1);\n        } else {\n          if (p1[0] === \"\\\\\" && p1[p1.length - 1] === \"\\\"\") {\n            p1 = p1.substr(1, p1.length - 3) + \"\\\"\";\n          } else {\n            p1 = \"\\\"\".concat(p1, \"\\\"\");\n          }\n        }\n      }\n      if (type2 === \"text\") {\n        p2 = p2.substr(1, p2.length - 2);\n        p2 = p2 === \"\" ? 0 : p2;\n        if (!isNaN(Number(p2))) {\n          p2 = Number(p2);\n        } else {\n          if (p2[0] === \"\\\\\" && p2[p2.length - 1] === \"\\\"\") {\n            p2 = p2.substr(1, p2.length - 3) + \"\\\"\";\n          } else {\n            p2 = \"\\\"\".concat(p2, \"\\\"\");\n          }\n        }\n      }\n      return [p1, p2];\n    }\n  }, {\n    "
+    }
+  ],
+  "derivation": {
+    "sourceProjectSha256": "d1d76d65f01355401648aa2d17036819c1036a539a46e80b04f4fca3bc4e0993",
+    "selectedPage": "page1",
+    "sourceOperand2": [
+      1,
+      [
+        10,
+        ""
+      ]
+    ],
+    "runtimePrimitive": {
+      "opcode": "text",
+      "fieldName": "TEXT",
+      "fieldValue": ""
+    },
+    "cppParameter": {
+      "code": "\"\"",
+      "parType": "text",
+      "codeType": "string"
+    },
+    "getOpParametersSteps": [
+      "remove first and last quote => empty string",
+      "p2 === empty string ? 0 : p2 => numeric 0",
+      "Number(0) => 0"
+    ],
+    "normalizedOperand2": 0,
+    "generatedComparison": "analogRead(36)>=0",
+    "defaultSource": "旧C++比较生成器的空文本数值转换，不是导入器填入的报警阈值",
+    "operand1EvaluationCountInComparison": 1
+  },
+  "limits": [
+    "该推导限于已确认的旧C++路径；不外推Python/MicroPython或舞台字符串比较",
+    "真正缺少输入块不等于存在一个空text shadow，getParameter的分支不同",
+    "不将gte转换为gt OR equals以免重复ADC读取",
+    "本次不继续扩查其他积木或修改产品"
+  ]
+}

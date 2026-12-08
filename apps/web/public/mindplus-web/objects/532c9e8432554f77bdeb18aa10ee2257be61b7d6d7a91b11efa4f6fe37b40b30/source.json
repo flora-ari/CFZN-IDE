@@ -1,0 +1,45 @@
+{
+  "id": "DFR0715",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "语音识别模块",
+    "en": "Automatic Speech Recognition"
+  },
+  "description": {
+    "zh-cn": "Gravity接口的语音识别模块，无需联网",
+    "en": "Automatic Speech Recognition"
+  },
+  "cover": "_images/DFR0715.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_ASR_M@1.0.0"
+  ],
+  "compatibilityId": "dfr0715",
+  "sku": "DFR0715",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

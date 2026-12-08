@@ -1,0 +1,39 @@
+{
+    "id": "arduinoNano",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "Arduino Nano",
+        "en": "Arduino Nano"
+    },
+    "description": {
+        "zh-cn": "Arduino Nano主控板控制的设备",
+        "en": "Device controlled by Arduino Nano"
+    },
+    "author": "DFRobot",
+    "cover": "./images/d57c37ec13192a4cf107e955547dbf20.png",
+    "main": "main.js",
+    "boardConfig": {
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json",
+        "board": "mindplus:avr:nano",
+        "version": "0.0.1"
+    },
+    "firmware": {
+        "online": "./firmware/firmata.hex"
+    },
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64",
+        "macos-arm64"
+    ],
+    "isDevice": true,
+    "compatibilityId": "arduinonano",
+    "sku": "DFR0010",
+    "feature": [
+        "board"
+    ],
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

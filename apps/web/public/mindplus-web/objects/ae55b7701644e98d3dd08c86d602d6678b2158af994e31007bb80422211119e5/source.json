@@ -1,0 +1,29 @@
+{
+  "id": "max30102",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "MAX30102心率传感器",
+    "en": "MAX30102 Heart Rate Sensor"
+  },
+  "description": {
+    "zh-cn": "MAX30102脉搏心率检测模块(稳定版)",
+    "en": "MAX30102 Pulse Sensor"
+  },
+  "author": "Boss",
+  "compatibilityId": "boss-max30102-thirdex",
+  "cover": "cover.png",
+  "isDevice": false,
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [],
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  }
+}

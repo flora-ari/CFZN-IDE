@@ -1,0 +1,41 @@
+{
+  "result": "PASS",
+  "at": "2026-12-04T07:38:19.588Z",
+  "release": "20261204T073434Z-653a6b31",
+  "apiPort": 9113,
+  "sourceHashes": {
+    "apps/web/src/editor-protocol.ts": "11dda3cef17b791b2289fb89b67b86ef299bad0d6707f4df5d954ae2120e5058",
+    "apps/web/src/ProjectDrawer.tsx": "108dbf5d56d023bb3bd80b8ba67755c6f890b112dc67c2e8f4161dfb0a0de023"
+  },
+  "checks": [
+    {
+      "check": "updated-html",
+      "rootCacheControl": "no-cache",
+      "editorCacheControl": "no-cache"
+    },
+    {
+      "check": "compiled-asset",
+      "path": "/assets/app-B3zBdj-Z.js",
+      "bytes": 34301,
+      "sha256": "f8bcccbc63bb619f8c3830d0589cf2dec587cfde5b3f1c55a96b37fdbbed1d8f"
+    },
+    {
+      "check": "compiled-asset",
+      "path": "/assets/protocol-B29mtE-x.js",
+      "bytes": 17402,
+      "sha256": "d5a2d9cac02a047906d1c8aaa5b7f3bde64dbf46a24c8ad0376ef4cd54a5cd92"
+    },
+    {
+      "check": "compiled-asset",
+      "path": "/assets/editor-BL9_7YKC.js",
+      "bytes": 266256,
+      "sha256": "c6d05166e8297b1a4dd5b90eab5371cf4e0571b5d99b5514ede6a081353b0d6d"
+    },
+    {
+      "check": "health",
+      "status": "ok",
+      "auth": "maker",
+      "storage": "minio"
+    }
+  ]
+}

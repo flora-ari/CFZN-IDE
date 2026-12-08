@@ -1,0 +1,24 @@
+[
+  {
+    "value": {
+      "kind": "text",
+      "prefix": "你好\n😀",
+      "suffix": "\"\\",
+      "offset": 5
+    },
+    "canonical": "{\"kind\":\"text\",\"offset\":5,\"prefix\":\"你好\\n😀\",\"suffix\":\"\\\"\\\\\"}",
+    "sha256": "5ce57ce21b65b2cd7cb5cf881800dfe2750b15f28d70c50dd2b0a2107245cdf9"
+  },
+  {
+    "value": {
+      "z": [],
+      "a": {
+        "b": true,
+        "a": null
+      },
+      "n": 0
+    },
+    "canonical": "{\"a\":{\"a\":null,\"b\":true},\"n\":0,\"z\":[]}",
+    "sha256": "049e95f6bd02df9eb0d442ae24b9da4885aade506a1e809f935c130028f76d4f"
+  }
+]

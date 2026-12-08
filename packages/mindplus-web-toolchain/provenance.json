@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "scope": "Self-contained metadata and complete root-captured inert tree ledger; production has no research-directory input",
+  "inputs": [
+    {
+      "path": "docs/design/mindplus-web-cli-orchestration-v1-contract-20261207.md",
+      "sha256": "f95b4b19e34df0b8c01f2129a45ece6b76fe90c1188e341158af37efd09d948e"
+    },
+    {
+      "path": "docs/design/mindplus-web-cli-orchestration-evidence-20261207.json",
+      "sha256": "c1962ad21e67f8eba8b083d35ac259d2054b812920fc086885ae46e787111811"
+    },
+    {
+      "path": "packages/mindplus-web-resources/source-lock.json",
+      "sha256": "49d01df76c78993fb0eb3b73d6eed44dbbee7822b697ec670bb1ff3284cb8bc7",
+      "capturedCopy": "input-source-lock.json"
+    },
+    {
+      "path": "packages/mindplus-web-supply/supply-map.json",
+      "sha256": "d33424ba86dacc9d04a70c91e371304d662f274579515d9bacdfcfbd4ee7e5a9"
+    },
+    {
+      "path": "packages/mindplus-web-supply/provenance.json",
+      "sha256": "8e81aff8ab179e4945fa305a08afe8bc9804c7a985b5044fa684707a64042c53"
+    },
+    {
+      "path": ".runtime/mindplus-web-20261207/package-archives/INVENTORY.json",
+      "sha256": "bf8d71f6053d540ccd799dd21f2ac2d856d643766b29c5c0e6489c8de37708c5"
+    },
+    {
+      "path": ".runtime/mindplus-web-backend-20261207/modules/upload-157-4059438.js",
+      "sha256": "a1de521be6b162bc66d15011e9e409d034c724e44804f16c250a7c9d8c39e2f3"
+    }
+  ],
+  "dataSha256": "0d6babeff27534268ac69f3679b87c40fc6d1b1166abada6b82feec1bdf60554",
+  "treeLedgerSha256": "237bc8ab6f6ba89e96cf6807572463054480f57d43e6f312043caf2e8659fbae",
+  "resources": 464,
+  "trees": 4,
+  "originalMainExecuted": false,
+  "archivesBundled": false,
+  "captureNote": "Original 464-row source-lock bytes pinned by 49d01...bc7; later upstream 523-row source-lock is not silently substituted. Exact original bytes reconstructed by filtering matching identities and verified against the pre-existing SHA."
+}

@@ -1,0 +1,29 @@
+{
+	"id": "TDSSensor",
+	"version": "0.0.1",
+	"name": {
+		"zh-cn": "模拟TDS传感器-K10",
+		"en": "TDS Sensor K10"
+	},
+	"description": {
+		"zh-cn": "为K10写的模拟TDS传感器用户库",
+		"en": "TDS Sensor K10 User Library"
+	},
+	"cover": "cover.png",
+	"author": "DFRobot",
+	"compatibilityId": "xiao-tds-thirdex",
+	"feature": [
+		"function"
+	],
+	"isDevice": false,
+	"sku": "",
+	"main": "main.js",
+	"libraryConfig": [],
+	"supportDevices": {
+		"dev-DFRobot-unihikerK10": "^0.0.1"
+	},
+	"mode": "upload",
+	"meta": {
+		"extVersion": "0.1"
+	}
+}

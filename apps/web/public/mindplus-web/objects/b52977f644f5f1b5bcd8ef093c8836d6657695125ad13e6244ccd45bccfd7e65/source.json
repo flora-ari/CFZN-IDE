@@ -1,0 +1,27 @@
+{
+    "id": "arduinoCar",
+    "version": "0.0.1",
+    "name": {
+        "zh-cn": "智趣小车",
+        "en": "ArduinoCar"
+    },
+    "description": {
+        "zh-cn": "一款有趣、简易的图形化编程小车",
+        "en": "A fun and easy graphical programming car"
+    },
+    "author": "DJKJ",
+    "cover": "cover.png",
+    "main": "main.js",
+    "isDevice": false,
+    "compatibilityId": "djkj-arduinocar-thirdex",
+    "sku": "",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-arduinoUno": "^0.0.1"
+    },
+    "mode": "upload",
+    "supportPlatforms": [
+        "win",
+        "web"
+    ]
+}

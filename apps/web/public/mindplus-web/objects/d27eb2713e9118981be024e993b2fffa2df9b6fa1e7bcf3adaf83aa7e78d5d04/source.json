@@ -1,0 +1,41 @@
+{
+  "id": "DFR0182",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "PS2手柄",
+    "en": "PS2 handle"
+  },
+  "description": {
+    "zh-cn": "PS2通用手柄接收器",
+    "en": "PS2 universal handle receiving module"
+  },
+  "cover": "_images/871012f92114896dae58882474e4ba99.png",
+  "author": "DFRobot",
+  "feature": [
+    "communication"
+  ],
+  "isDevice": false,
+  "libraryConfig": [
+    "DFRobot_Mindplus_PS2X@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1"
+  },
+  "compatibilityId": "ps2",
+  "sku": "DFR0182",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

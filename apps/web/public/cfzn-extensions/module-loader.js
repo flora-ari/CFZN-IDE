@@ -2,7 +2,7 @@
   'use strict';
 
   const moduleIds = new Set([
-    'activateBuzzer', 'atomizer', 'pirSensor', 'flameSensor', 'raindropSensor', 'moreComments',
+    'activateBuzzer', 'atomizer', 'pirSensor', 'flameSensor', 'raindropSensor', 'moreComments', 'mindplusCompat', 'mindplusCppCore',
   ]);
   const moduleKinds = ['toolbox', 'translations', 'generator', 'blocks'];
   const modules = new Map();
@@ -30,7 +30,7 @@
     if (modules.has(key)) return modules.get(key);
 
     const query = `?v=${encodeURIComponent(version)}&retry=${encodeURIComponent(String(attempt))}`;
-    const pending = Promise.all(moduleKinds.map(async (kind) => {
+    const pending = Promise.all(moduleKinds.filter(kind => id !== 'mindplusCppCore' || kind !== 'generator').map(async (kind) => {
       // This classic public script stays outside Vite's source import transformation.
       const path = `/cfzn-extensions/extensions/${id}/${kind}.mjs${query}`;
       let loaded;

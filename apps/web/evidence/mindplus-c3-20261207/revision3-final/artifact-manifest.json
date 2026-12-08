@@ -1,0 +1,107 @@
+{
+  "result": "PASS",
+  "bundle": "D:\\CFZN\\CFZN-IDE\\build\\deploy\\20261207T073659Z-653a6b31\\bundle\\web",
+  "graphDefinitionSetSha256": "fffd229828733f6f12f7bbae634e44ac89a0f8da5158ae224a5e041bae36ea59",
+  "importDefinitionSetSha256": "95c7a19da5ad845b5818980aa292e7432fed405d5901f724715193aa93a944a3",
+  "source": {
+    "documentId": 3,
+    "editVersion": 66,
+    "pageId": "page1",
+    "pageEditRevision": 1,
+    "adapterId": "ccraft-mindplus-cpp-canonical",
+    "definitionSetSha256": "fffd229828733f6f12f7bbae634e44ac89a0f8da5158ae224a5e041bae36ea59"
+  },
+  "board": {
+    "sourceId": "arduino",
+    "profileId": "uno-avr",
+    "registryVersion": "mindplus-app585-c3-v1"
+  },
+  "dependencies": [
+    {
+      "id": "arduino-core",
+      "version": null,
+      "sourceSha256": null,
+      "resolution": "unresolved",
+      "requiredBy": [
+        "profile:uno-avr"
+      ]
+    },
+    {
+      "id": "SimpleList",
+      "version": null,
+      "sourceSha256": null,
+      "resolution": "unresolved",
+      "requiredBy": [
+        "symbol",
+        "n:75e770d4594d4594aea65599cc3c23149de25891699080bf58844d6fbfce2b57",
+        "n:eed47f662b8d66a9ff497ffead16bd3f751acd7a829588e697d3bc16445b9440"
+      ]
+    },
+    {
+      "id": "DFString",
+      "version": null,
+      "sourceSha256": null,
+      "resolution": "unresolved",
+      "requiredBy": [
+        "n:b8d10fba3d544e7772d354780b2a2a6a09d81367a3117a5b2d3259b408c3c553"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "apps/web/evidence/mindplus-c3-20261207/revision3-final/gui-cpp.json",
+      "sizeBytes": 96019,
+      "sha256": "da9d7b049844ea2dfa35f99c6e982799af00bac229ed152abcc5a8cdc0a22c6c"
+    },
+    {
+      "path": "apps/web/evidence/mindplus-c3-20261207/revision3-final/gui-generated.ino",
+      "sizeBytes": 795,
+      "sha256": "a07686818b1940e98f3ae0e1bad5e0586b42b32547df35c0fdf5c6e534305d0c"
+    },
+    {
+      "path": "apps/web/evidence/mindplus-c3-20261207/revision3-final/gui-capture.json",
+      "sizeBytes": 32264,
+      "sha256": "cac58b1841f3ee6d9c6885aefe8c4182af31f5c831658d070328793d60bc83c2"
+    },
+    {
+      "path": "apps/web/evidence/mindplus-c3-20261207/revision3-final/gui-ir.json",
+      "sizeBytes": 18150,
+      "sha256": "a110c5db23a0debf2ad03cff09f41eec06b4c41430bca02e7052fad2824fdd65"
+    },
+    {
+      "path": "apps/web/evidence/mindplus-c3-20261207/revision3-final/gui-program.json",
+      "sizeBytes": 10108,
+      "sha256": "bb0fe3b11f0da12af66415152890cfceb3836a018f579eb058af88fd10b54ca9"
+    },
+    {
+      "path": "apps/web/evidence/mindplus-c3-20261207/revision3-final/gui-snapshot-parts.json",
+      "sizeBytes": 31791,
+      "sha256": "20f518b26d6954ec64ae28f118b58301edb626619e7941afb9898b7c39672b4a"
+    },
+    {
+      "path": "apps/web/evidence/mindplus-c3-20261207/revision3-final/typed-complete.ob",
+      "sizeBytes": 188689,
+      "sha256": "97514820b19a94811861155274c9657f7c228f48b9153b485584805a14161557"
+    },
+    {
+      "path": "apps/web/evidence/mindplus-c3-20261207/revision3-final/branch-events.json",
+      "sizeBytes": 7224,
+      "sha256": "d118538696b7ad24ec71e26056114c264b2e15f58da837d9932ce43a02a921e4"
+    },
+    {
+      "path": "apps/web/evidence/mindplus-c3-20261207/revision3-final/board-boundary.json",
+      "sizeBytes": 27319,
+      "sha256": "0eb76e9b2183ca39e3cec461c66a89f694398798c73da14487f77029b96c6b3a"
+    }
+  ],
+  "eventSettings": {
+    "enabled": true,
+    "recordUndo": true,
+    "group": ""
+  },
+  "errors": [],
+  "physicalOpens": 0,
+  "jobs": 0,
+  "hostHandoff": "Use these actual production Worker capture/IR/program/SnapshotParts. Insert current verified native .16 Uno engine/runtime/Profile identity into SnapshotParts and createCppWork; do not substitute the previous preflight source or ESP32 profile.",
+  "boundary": "Final immutable authentication-build App in guest mode, no candidate memory replacement. Original GUI/React/VM plus production Worker; real Uno and explicitly derived typed graph. Native Host compile/public release pending."
+}

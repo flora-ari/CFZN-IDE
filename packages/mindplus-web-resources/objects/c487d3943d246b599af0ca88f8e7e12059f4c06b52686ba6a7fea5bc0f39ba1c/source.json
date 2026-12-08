@@ -1,0 +1,43 @@
+{
+  "id": "DFR0052",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "模拟压电陶瓷震动传感器",
+    "en": "Analog Piezo Disk Vibration Sensor"
+  },
+  "description": {
+    "zh-cn": "检测振动信号，输出模拟信号",
+    "en": "To detect dynamic and Quasi-static stress and output analog signal"
+  },
+  "cover": "_images/DFR0052.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1"
+  },
+  "compatibilityId": "dfr0052",
+  "isDevice": false,
+  "sku": "DFR0052",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

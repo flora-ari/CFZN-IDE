@@ -1,12 +1,15 @@
 import type { Readable } from 'node:stream';
+import { createHash } from 'node:crypto';
 import { crc32 } from 'node:zlib';
 import { fromBuffer, type Entry, type ZipFile } from 'yauzl';
 import { ApiError, invalidProject, tooLarge } from '../common/api-error';
 import { MAX_ARCHIVE_BYTES, MAX_EXPANDED_BYTES, MAX_PROJECT_JSON_BYTES } from '../config';
+import { assertDocumentSourcePreserved, MINDPLUS_DOCUMENT_ENTRY, validateMindplusDocument,
+  type ArchiveMember, type DocumentIdentity } from './mindplus-document.validator';
 
 function openZip(archive: Buffer): Promise<ZipFile> {
   return new Promise((resolve, reject) => {
-    fromBuffer(archive, { lazyEntries: true, strictFileNames: true }, (error, zip) => {
+    fromBuffer(archive, { lazyEntries: true, strictFileNames: true, autoClose: false }, (error, zip) => {
       if (error) reject(error);
       else resolve(zip);
     });
@@ -66,7 +69,7 @@ function checkAssets(project: unknown, files: ReadonlySet<string>): void {
 }
 
 /** Inspect ZIP entries in memory and preserve the uploaded archive unchanged. */
-export async function validateProjectArchive(archive: Buffer, maxBytes = MAX_ARCHIVE_BYTES): Promise<void> {
+export async function validateProjectArchive(archive: Buffer, maxBytes = MAX_ARCHIVE_BYTES): Promise<DocumentIdentity | undefined> {
   if (archive.length > maxBytes) {
     const label = maxBytes % (1024 ** 2) === 0 ? (maxBytes / (1024 ** 2)) + ' MiB' : maxBytes + ' bytes';
     throw tooLarge('The project archive exceeds ' + label + '.');
@@ -77,6 +80,9 @@ export async function validateProjectArchive(archive: Buffer, maxBytes = MAX_ARC
     zip = opened;
     const entries = new Set<string>();
     const files = new Set<string>();
+    const members = new Map<string, ArchiveMember>();
+    const zipEntries = new Map<string, Entry>();
+    const cached = new Map<string, Buffer>();
     const projectChunks: Buffer[] = [];
     let expandedBytes = 0;
 
@@ -84,31 +90,42 @@ export async function validateProjectArchive(archive: Buffer, maxBytes = MAX_ARC
       const filename = entry.fileName;
       if (entries.has(filename)) throw invalidProject('The archive contains duplicate ZIP entries.');
       entries.add(filename);
+      zipEntries.set(filename, entry);
       if (!filename.endsWith('/')) files.add(filename);
 
       const isProjectJson = filename === 'project.json';
+      const isManifest = filename === MINDPLUS_DOCUMENT_ENTRY;
       if (isProjectJson && entry.uncompressedSize > MAX_PROJECT_JSON_BYTES) {
         throw tooLarge('project.json exceeds 5 MiB.');
       }
+      if (isManifest && entry.uncompressedSize > MAX_PROJECT_JSON_BYTES) throw tooLarge('Mind+ document manifest exceeds 5 MiB.');
       if (entry.uncompressedSize > MAX_EXPANDED_BYTES - expandedBytes) {
-        throw tooLarge('The expanded project archive exceeds 100 MiB.');
+        throw tooLarge('The expanded project archive exceeds 256 MiB.');
       }
 
       const stream = await openEntry(opened, entry);
       let crc = 0;
       let entryBytes = 0;
+      const sha = createHash('sha256');
+      const retained: Buffer[] = [];
       for await (const chunk of stream) {
         const bytes: Buffer = chunk;
         crc = crc32(bytes, crc);
         entryBytes += bytes.length;
         expandedBytes += bytes.length;
-        if (expandedBytes > MAX_EXPANDED_BYTES) throw tooLarge('The expanded project archive exceeds 100 MiB.');
+        sha.update(bytes);
+        if (expandedBytes > MAX_EXPANDED_BYTES) throw tooLarge('The expanded project archive exceeds 256 MiB.');
         if (isProjectJson) {
           if (entryBytes > MAX_PROJECT_JSON_BYTES) throw tooLarge('project.json exceeds 5 MiB.');
           projectChunks.push(bytes);
         }
+        if (isProjectJson || isManifest) retained.push(bytes);
       }
       if (crc !== entry.crc32) throw invalidProject('The archive contains a damaged ZIP entry.');
+      if (isProjectJson || isManifest) cached.set(filename, Buffer.concat(retained));
+      const mode = (entry.externalFileAttributes >>> 16) & 0xf000;
+      members.set(filename, { path: filename, sizeBytes: entryBytes, sha256: sha.digest('hex'),
+        directory: filename.endsWith('/'), link: mode !== 0 && mode !== 0x8000 && mode !== 0x4000 });
     });
 
     if (!files.has('project.json')) throw invalidProject('The archive must contain project.json at its root.');
@@ -119,10 +136,35 @@ export async function validateProjectArchive(archive: Buffer, maxBytes = MAX_ARC
       throw invalidProject('project.json is not valid UTF-8 JSON.');
     }
     checkAssets(project, files);
+    return await validateMindplusDocument({ members, async read(path, limit) {
+      const cache = cached.get(path); if (cache) return cache;
+      const entry = zipEntries.get(path); if (!entry) throw invalidProject('A document entry is missing.');
+      if (entry.uncompressedSize > limit) throw tooLarge('Document metadata entry exceeds its size limit.');
+      const chunks: Buffer[] = []; let length = 0;
+      for await (const chunk of await openEntry(opened, entry)) {
+        const bytes: Buffer = chunk; length += bytes.length;
+        if (length > limit) throw tooLarge('Document metadata entry exceeds its size limit.'); chunks.push(bytes);
+      }
+      const bytes = Buffer.concat(chunks); cached.set(path, bytes); return bytes;
+    } });
   } catch (error) {
     if (error instanceof ApiError) throw error;
     throw invalidProject('The project archive is not a readable ZIP file.');
   } finally {
     zip?.close();
   }
+}
+
+/** Inspect the current persisted archive only after its revision/owner lock is held. */
+async function documentIdentity(archive: Buffer): Promise<DocumentIdentity | undefined> {
+  const zip = await openZip(archive);
+  let found = false;
+  try { await eachEntry(zip, async entry => { if (entry.fileName === MINDPLUS_DOCUMENT_ENTRY) found = true; }); }
+  finally { zip.close(); }
+  return found ? validateProjectArchive(archive) : undefined;
+}
+
+export async function assertProjectDocumentUpgrade(previous: Buffer, next: Buffer): Promise<void> {
+  const prior = await documentIdentity(previous);
+  if (prior) assertDocumentSourcePreserved(prior, await documentIdentity(next));
 }

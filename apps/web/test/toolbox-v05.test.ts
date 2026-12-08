@@ -40,7 +40,10 @@ test('controller presentation merges groups, keeps target/hide filters, disables
   assert.equal(upload.controller?.groups[0].blocks.length, 2); assert.equal(upload.modules[0].disabled, false);
   assert.equal(view.plan('arduinoEsp32S3', 'zh-cn', true, true, []).controller, undefined);
   assert.equal(view.plan('arduinoEsp32', 'en', true, true, []).controller, undefined);
-  view.reset(); assert.equal(view.plan('arduinoEsp32', 'zh-cn', true, true, ['atomizer']).modules.length, 0);
+  view.reset(true);
+  assert.ok(view.plan('arduinoEsp32', 'zh-cn', true, true, []).controller, 'new projects retain the selected board description');
+  assert.equal(view.plan('arduinoEsp32', 'zh-cn', true, true, ['atomizer']).modules.length, 0, 'old project modules do not carry over');
+  view.reset(); assert.equal(view.plan('arduinoEsp32', 'zh-cn', true, true, ['atomizer']).controller, undefined);
 });
 test('Uno actual realtime metadata stays enabled while its upload-only blocks and all modules are restricted', () => {
   const view = new ToolboxPresentation();

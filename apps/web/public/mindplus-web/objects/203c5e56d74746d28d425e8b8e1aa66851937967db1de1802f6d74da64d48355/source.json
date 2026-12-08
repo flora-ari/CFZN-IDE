@@ -1,0 +1,43 @@
+{
+  "id": "DFR0034",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "模拟声音传感器",
+    "en": "Analog Sound Sensor"
+  },
+  "description": {
+    "zh-cn": "测量环境中声音强度",
+    "en": "Detect the loudness in ambient"
+  },
+  "cover": "_images/DFR0034.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1"
+  },
+  "compatibilityId": "dfr0034",
+  "isDevice": false,
+  "sku": "DFR0034",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

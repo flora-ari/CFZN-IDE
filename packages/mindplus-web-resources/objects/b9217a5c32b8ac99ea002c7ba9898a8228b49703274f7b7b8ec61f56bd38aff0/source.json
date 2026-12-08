@@ -1,0 +1,32 @@
+{
+  "id": "ValonESP32",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "Valon-I智能车-掌控板",
+    "en": "Valon-I Smart car-mpython"
+  },
+  "description": {
+    "zh-cn": "YFROBOT Valon-I 智能编程小车（掌控板）",
+    "en": "YFROBOT Valon-I Smart Programming Car（mpython）"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "compatibilityId": "yfrobot-yfrobot_valon_mpython-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

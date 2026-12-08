@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "sourceSha256": "d1d76d65f01355401648aa2d17036819c1036a539a46e80b04f4fca3bc4e0993",
+  "originalBlocks": 12,
+  "retainedOriginalIDs": true,
+  "sensors": 2,
+  "sensor": "MQ2",
+  "pin": "36",
+  "thresholdUI": "",
+  "mediaReferences": 7,
+  "modulePersisted": true,
+  "boundary": "Actual converter + original VM + site-owned deviceRegistration; module identity registered via public runtime API, no original extension execution, no GUI/Blockly workspace or full adapter/toolbox claim, no green flag.",
+  "mediaBoundary": "7 saved archive media references close; no-renderer original VM substituted SVG fallback identities. Exact original media byte preservation is verified at converter boundary by real sample test, not this VM probe."
+}

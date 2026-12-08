@@ -1,0 +1,11 @@
+{
+  "result": "PASS",
+  "file": "C:/Users/flora/Downloads/模拟气体传感器.ob",
+  "sha256": "7f6b54727351f873d10abbf2d8ff47ca349dc80712663e096f852226db02cc9d",
+  "bytes": 200319,
+  "actualValidator": true,
+  "anonymousBytesExact": true,
+  "accountFakeObjectBytesExact": true,
+  "downgradeBlockedBoth": true,
+  "boundary": "Actual frontend session-produced archive, actual API validator/localstore/account store with temporary SQLite and fake objects; not HTTP/browser authentication or real MinIO."
+}

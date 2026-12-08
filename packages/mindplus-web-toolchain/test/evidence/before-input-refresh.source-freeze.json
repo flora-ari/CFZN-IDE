@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "package": "@ccraft/mindplus-web-toolchain",
+  "files": [
+    {
+      "path": "README.md",
+      "sizeBytes": 5865,
+      "sha256": "92b991e7db5cfa3e577fa84e248346ce9a1dcd78a82c287eaab3d82c3ea3d2ac"
+    },
+    {
+      "path": "data.mjs",
+      "sizeBytes": 1770037,
+      "sha256": "0d6babeff27534268ac69f3679b87c40fc6d1b1166abada6b82feec1bdf60554"
+    },
+    {
+      "path": "index.mjs",
+      "sizeBytes": 29973,
+      "sha256": "1e2be663d9f4088634cd03e7bdff08638205eb6662bd2499ae7065a21ffce53c"
+    },
+    {
+      "path": "index.d.mts",
+      "sizeBytes": 5226,
+      "sha256": "5ad595beaf8ee40b7acf7654cce97fac9d03f43d5baa42e3233d0c0902300a3e"
+    },
+    {
+      "path": "zip.mjs",
+      "sizeBytes": 3940,
+      "sha256": "19a8350918f6718fcb88c820b65f15178203330a0e631c7e88918ad282dec227"
+    },
+    {
+      "path": "tree-ledger.json",
+      "sizeBytes": 4474,
+      "sha256": "237bc8ab6f6ba89e96cf6807572463054480f57d43e6f312043caf2e8659fbae"
+    },
+    {
+      "path": "provenance.json",
+      "sizeBytes": 1634,
+      "sha256": "92db6e1553df95696c39015ce490b6e8a6cf40b388e58ebf646829c3683f1f1b"
+    },
+    {
+      "path": "package.json",
+      "sizeBytes": 205,
+      "sha256": "8e8571203e4cd76996a91ec5977c1dbdc80df26afee5c14a12263ade57344b5b"
+    },
+    {
+      "path": "tsconfig.json",
+      "sizeBytes": 212,
+      "sha256": "a7df3b7ce6430620eb707ec00445cf40e40c29fef63a825cdc72df4b15e19bee"
+    },
+    {
+      "path": "test/fixture.mjs",
+      "sizeBytes": 8551,
+      "sha256": "d33f516f077d9c7e915d465ef2cd6fe275381b7bed6c38cf530cb989d528c43d"
+    },
+    {
+      "path": "test/flow.test.mjs",
+      "sizeBytes": 10676,
+      "sha256": "9813093f1e77b572b865ab3bd5b23644eadea671d872b7e88d8bbdbd39b9ef1e"
+    },
+    {
+      "path": "test/pure.test.mjs",
+      "sizeBytes": 6132,
+      "sha256": "d3d1c1142236e961a3ffdfd60d7d8b5767e3f6ebf4ec49969bc49e24899550a1"
+    },
+    {
+      "path": "test/input.mjs",
+      "sizeBytes": 472,
+      "sha256": "ab3cef80666ffa4baac144c8ab79942270ea7f3be1b175de01024e2a92977188"
+    },
+    {
+      "path": "test/types.ts",
+      "sizeBytes": 1079,
+      "sha256": "c4f79b530102225ae19eb38b59fb12a7a2054f42b8102d77eab08fc1d8083861"
+    },
+    {
+      "path": "tools/freeze.mjs",
+      "sizeBytes": 1434,
+      "sha256": "bb2879f12128e6a96a55b87ba7346a7ffa34dd5d5e94b2f5532e986da9f7ae07"
+    },
+    {
+      "path": "tools/verify.mjs",
+      "sizeBytes": 4209,
+      "sha256": "d260357414f44bf6d45571183a09be406b279b2c15ddd5370655eec998262521"
+    }
+  ],
+  "sources": [
+    {
+      "path": "docs/design/mindplus-web-cli-orchestration-v1-contract-20261207.md",
+      "sha256": "f95b4b19e34df0b8c01f2129a45ece6b76fe90c1188e341158af37efd09d948e"
+    },
+    {
+      "path": "docs/design/mindplus-link-bridge-v1-spec-20261207.md",
+      "sha256": "0e3a061cf62190e4fe7744da4ab145766b447fc49db2fab7b6481bf42ebcf57c"
+    },
+    {
+      "path": "packages/mindplus-link-client/source-freeze.json",
+      "sha256": "460bae9840e228732044182bb6094e9ff7876e496312943aa90030e28450913a"
+    },
+    {
+      "path": "packages/mindplus-web-supply/provenance.json",
+      "sha256": "8e81aff8ab179e4945fa305a08afe8bc9804c7a985b5044fa684707a64042c53"
+    }
+  ]
+}

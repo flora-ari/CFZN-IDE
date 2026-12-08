@@ -1,0 +1,19 @@
+{
+  "result": "PASS static bytes only",
+  "frozenFiles": 962,
+  "originalPayloads": 928,
+  "payloadBytes": 34721390,
+  "rawMetadataAndIndexes": 26,
+  "catalogVersion": "4d6f8c0fb6243081eb77369334b2e80a0a13e0fcb8c68b387f83f4f736e00b52",
+  "coverage": {
+    "versions": 1059,
+    "codePinned": 464,
+    "descriptorOnly": 595,
+    "objectReferences": 954,
+    "uniqueObjects": 951,
+    "totalBytes": 36656041,
+    "indexBytes": 718257
+  },
+  "deterministic": true,
+  "boundary": "no source execution/network/ABI/runtime/GUI/publication validation"
+}

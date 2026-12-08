@@ -1,0 +1,42 @@
+{
+  "id": "GravityDigitalAmbientLight",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "数字环境光传感器模块",
+    "en": "Gravity Digital Ambient Light Sensor "
+  },
+  "description": {
+    "zh-cn": "测量精度高，量程较广",
+    "en": "It has high precision and wide range "
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_User_VEML7700_1@1.0.0"
+  ],
+  "compatibilityId": "nick-dfrobot_veml7700_1-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

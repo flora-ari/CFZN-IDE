@@ -1,0 +1,11 @@
+{
+  "result": "PASS",
+  "freezeSha256": "1a9ff721ddeb3b0fbd9bb716d99b4407c3ac6df0ac50bb0df9fa7c04068ba2c3",
+  "changed": [
+    "apps/web/src/extensions/catalog.ts",
+    "apps/web/vendor/mindplus/import-v1.2-definition-set.json"
+  ],
+  "dependenciesUnchanged": true,
+  "history11Unchanged": true,
+  "finalGui": "pending"
+}

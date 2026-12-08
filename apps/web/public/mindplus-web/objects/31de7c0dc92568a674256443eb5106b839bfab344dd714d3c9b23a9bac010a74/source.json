@@ -1,0 +1,30 @@
+{
+	"id": "systemInitNew",
+	"version": "4.0.0",
+	"name": {
+		"zh-cn": "FACEFUTURE 系统初始化",
+		"en": "FACEFUTURE-SYSTEMINIT"
+	},
+	"description": {
+		"zh-cn": "FACEFUTURE机器人完整系统初始化模块，包含硬件初始化、校准检查、欢迎界面显示、按钮交互和LED状态控制",
+		"en": "Complete system initialization module for FACEFUTURE robots, including hardware init, calibration check, welcome screen, button interaction and LED status control"
+	},
+	"cover": "cover.png",
+	"author": "DFRobot",
+	"compatibilityId": "facefuture-tsc-systeminitnew-thirdex",
+	"feature": [
+		"function"
+	],
+	"isDevice": false,
+	"sku": "",
+	"main": "main.js",
+	"libraryConfig": [],
+	"supportDevices": {
+		"dev-DFRobot-arduinoUno": "^0.0.1",
+		"dev-DFRobot-arduinoNano": "^0.0.1"
+	},
+	"mode": "upload",
+	"meta": {
+		"extVersion": "0.1"
+	}
+}

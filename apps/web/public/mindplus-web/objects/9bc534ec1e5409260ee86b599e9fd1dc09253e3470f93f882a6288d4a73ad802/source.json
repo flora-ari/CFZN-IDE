@@ -1,0 +1,33 @@
+{
+  "id": "oled12864",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "OLED-12864显示屏",
+    "en": "OLED-12864 screen"
+  },
+  "description": {
+    "zh-cn": "小体积显示屏，可用于智能穿戴设备的显示器.",
+    "en": "I2C OLED-2864 Display Module"
+  },
+  "cover": "_images/oled12864.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "compatibilityId": "dfrobot-oled12864-thirdex",
+  "sku": "",
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

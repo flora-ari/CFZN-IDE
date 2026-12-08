@@ -1,0 +1,76 @@
+{
+  "result": "PASS",
+  "sourceSha256": "69b73abc17d3201345200effc75866dd946b2c52af4de51dd45f0014bf97979f",
+  "results": [
+    {
+      "scenario": "A-edit",
+      "error": "无法读取 CCraft 项目：读取准备期间项目已变化，请重试。",
+      "events": [
+        "dirty:true"
+      ],
+      "final": {
+        "documentId": 7,
+        "editVersion": 12
+      }
+    },
+    {
+      "scenario": "A-document",
+      "error": "无法读取 CCraft 项目：读取准备期间项目已变化，请重试。",
+      "events": [
+        "dirty:false"
+      ],
+      "final": {
+        "documentId": 8,
+        "editVersion": 11
+      }
+    },
+    {
+      "scenario": "B-edit",
+      "error": "无法读取 CCraft 项目：备份期间项目已变化，请重试。",
+      "events": [
+        "dirty:true"
+      ],
+      "final": {
+        "documentId": 7,
+        "editVersion": 12
+      }
+    },
+    {
+      "scenario": "genuine-failure",
+      "error": "无法读取 CCraft 项目：source rejects",
+      "events": [
+        "p/START_LOADING_VM_FILE_UPLOAD",
+        "m/OPEN_MODAL",
+        "stopAll",
+        "load-candidate",
+        "load-backup",
+        "p/RETURN_TO_SHOWING",
+        "m/CLOSE_MODAL",
+        "dirty:false"
+      ],
+      "final": {
+        "documentId": 7,
+        "editVersion": 11
+      }
+    },
+    {
+      "scenario": "success",
+      "error": "",
+      "events": [
+        "p/START_LOADING_VM_FILE_UPLOAD",
+        "m/OPEN_MODAL",
+        "stopAll",
+        "load-candidate",
+        "title",
+        "p/DONE_LOADING_VM_WITHOUT_ID",
+        "m/CLOSE_MODAL",
+        "dirty:true"
+      ],
+      "final": {
+        "documentId": 8,
+        "editVersion": 12
+      }
+    }
+  ],
+  "boundary": "Actual frozen function extraction with controlled lexical facade/stub VM, not real GUI/VM"
+}

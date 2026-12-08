@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "sourceUnit": {
+    "path": ".runtime/mindplus-sensor-20261207/modules/586-20773009.js",
+    "sha256": "c9cddf62e99ccadf09852b2c24101b70a8a35a9302662a52df926c4b8210a2a0"
+  },
+  "formatter": [
+    {
+      "name": "formatCodeInBraces",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "realm": "app/webpackJsonp",
+      "startUtf16": 20827783,
+      "endUtf16": 20827904,
+      "bodySha256": "53377fc7eed41b83e8fda8416bf7c4e717ebadfdb2bb5bf5d73163914068e74c"
+    },
+    {
+      "name": "trimItem",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "realm": "app/webpackJsonp",
+      "startUtf16": 20827987,
+      "endUtf16": 20828155,
+      "bodySha256": "faf748d2c0fc64910dc3addd5fe35e8e0875514243a44c58249d5e153614e3fb"
+    },
+    {
+      "name": "formatArrCode",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "realm": "app/webpackJsonp",
+      "startUtf16": 20828268,
+      "endUtf16": 20828990,
+      "bodySha256": "06c8dd04ce8537735396c81924999540f8d69eed6c86354dd481d6281604fd32"
+    }
+  ],
+  "contextMethods": [
+    {
+      "name": "init",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "realm": "app/webpackJsonp",
+      "startUtf16": 20807659,
+      "endUtf16": 20809607,
+      "bodySha256": "2cbd9948ec687d71c6a194e5730d5f56d95f10b5441332cce8f96308fc98b11b"
+    },
+    {
+      "name": "getParameter",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "realm": "app/webpackJsonp",
+      "startUtf16": 20822784,
+      "endUtf16": 20826049,
+      "bodySha256": "a2d541a6fb0520b5de4ef24b579afc01d37257f156cfc78d7413efa7e555dca5"
+    },
+    {
+      "name": "valueToCode",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "realm": "app/webpackJsonp",
+      "startUtf16": 20826275,
+      "endUtf16": 20827262,
+      "bodySha256": "1160821b334ec44df008d277ed3f9522ac4cf37404c98bdd00f58a134addb8b0"
+    },
+    {
+      "name": "getVariableCode",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "realm": "app/webpackJsonp",
+      "startUtf16": 20832782,
+      "endUtf16": 20834404,
+      "bodySha256": "9cd5140f3f842039dc737f7f63759e4511d5c6bc7517bfd5020c139c928afb5a"
+    },
+    {
+      "name": "addInclude",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "realm": "app/webpackJsonp",
+      "startUtf16": 20843520,
+      "endUtf16": 20843875,
+      "bodySha256": "9db7060cf41ea260006ad50a310118bdb49d94162ab44bbcfa3029847540b3eb"
+    },
+    {
+      "name": "addVariable",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "realm": "app/webpackJsonp",
+      "startUtf16": 20844716,
+      "endUtf16": 20845338,
+      "bodySha256": "cb49678fab8ce85db12878f93185417c60eef7cad0b413b495ddb366cbbb1abf"
+    },
+    {
+      "name": "addUserCustomFunction",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "realm": "app/webpackJsonp",
+      "startUtf16": 20845450,
+      "endUtf16": 20846417,
+      "bodySha256": "804f152b6dbf56d793cc1e4fb6e01f2bd8fa29aee286658baef4fc7dd973b366"
+    },
+    {
+      "name": "getUserCustomFunction",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "realm": "app/webpackJsonp",
+      "startUtf16": 20846505,
+      "endUtf16": 20846585,
+      "bodySha256": "540af18cd8156dde3f0394fcb1e782595c08783fb061060c9110f5516c4a3e68"
+    },
+    {
+      "name": "addCode",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "realm": "app/webpackJsonp",
+      "startUtf16": 20849864,
+      "endUtf16": 20850815,
+      "bodySha256": "01609f429962d33616d9beeeeacb4deffe2264564192967ed6cf97d38b5c57c4"
+    },
+    {
+      "name": "addSetupMainTop",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "realm": "app/webpackJsonp",
+      "startUtf16": 20851574,
+      "endUtf16": 20851989,
+      "bodySha256": "8619d3b700823236cc87b5c84e5c799cd82a91310bf93a94ed70a1a030c6f816"
+    },
+    {
+      "name": "getBoardSeries",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "realm": "app/webpackJsonp",
+      "startUtf16": 20862737,
+      "endUtf16": 20863361,
+      "bodySha256": "070323b71308a567f1545db163d15c2f0a479cc07368a615bd5b1566a7a305ed"
+    },
+    {
+      "name": "argumentParsing",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "realm": "app/webpackJsonp",
+      "startUtf16": 20864424,
+      "endUtf16": 20872666,
+      "bodySha256": "25aadffe10f4914e88b8a72ac344c92ad56a217b264a848d907cd4ff59823a31"
+    },
+    {
+      "name": "getCodeId",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "moduleId": 586,
+      "realm": "app/webpackJsonp",
+      "startUtf16": 20877717,
+      "endUtf16": 20877802,
+      "bodySha256": "4ead1e90357bd9b4d1cd71a90b5b58867f0ac15ed697506d209977cbdf89a542"
+    }
+  ]
+}

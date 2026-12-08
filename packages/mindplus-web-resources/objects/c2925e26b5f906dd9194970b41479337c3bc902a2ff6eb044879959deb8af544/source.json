@@ -1,0 +1,46 @@
+{
+    "category": { 
+        "name": "分类",
+        "order": 1, 
+        "checkbox": false, 
+        "items": [       
+            {
+                "label": "工具", 
+                "value": "tool", 
+                "order": 1
+            },
+            {
+                "label": "硬件", 
+                "value": "hardware", 
+                "order": 2
+            },
+            {
+                "label": "互动", 
+                "value": "interaction", 
+                "order": 3
+            },
+            {
+                "label": "通讯", 
+                "value": "Communication", 
+                "order": 4
+            },
+            {
+                "label": "AI", 
+                "value": "ai", 
+                "order": 5
+            },
+            {
+                "label": "IoT", 
+                "value": "iot", 
+                "order": 6
+            },
+            {
+                "label": "其他", 
+                "value": "other", 
+                "order": 7
+            }
+        ]
+
+    }
+
+}

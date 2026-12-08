@@ -20,7 +20,7 @@ test('native extension metadata validates before replacement and only the docume
   assert.deepEqual(validateProjectExtensions({ targets: [] }, available), { targets: [] });
   for (const module of modules) {
     assert.ok(supportsModule(module, 'arduinoUno'));
-    assert.ok(supportsModule(module, 'aijiteEsp32S3'));
+    assert.equal(supportsModule(module, 'aijiteEsp32S3'), module.codegen !== 'mindplus-c3');
     assert.equal(supportsModule(module, 'microbit'), false);
   }
 });
@@ -41,7 +41,10 @@ test('Aijite inherits the official implementation and excludes IO3 without chang
   assert.equal(new Base().PINS_MENU.length, 3);
 });
 
-test('six vendored modules have independent exports, original opcodes and parameter-sensitive Arduino generators', async () => {
+test('bundled modules have independent exports and use the declared native or whole-program code generator', async t => {
+  const previous=(globalThis as any).window;
+  (globalThis as any).window={CFZNOpenBlock:{cppBlockDefinitions:JSON.parse(await readFile(new URL('../vendor/mindplus/cpp-core-ui.json',import.meta.url),'utf8'))}};
+  t.after(()=>{if(previous===undefined)delete(globalThis as any).window;else(globalThis as any).window=previous;});
   const Blockly: any = {
     Blocks: {}, Msg: {}, Device: { getPinOptions: () => [['IO2', '2'], ['IO4', '4']] },
     ScratchMsgs: { locales: { en: {}, ru: {}, 'zh-cn': {}, 'zh-tw': {} } },
@@ -49,7 +52,7 @@ test('six vendored modules have independent exports, original opcodes and parame
       valueToCode: () => '"test comment"', statementToCode: () => '  digitalWrite(4, HIGH);\n  delay(10);\n' },
   };
   for (const module of modules) {
-    for (const kind of ['translations', 'generator', 'blocks', 'toolbox']) {
+    for (const kind of ['translations', 'generator', 'blocks', 'toolbox'].filter(kind => module.codegen !== 'mindplus-c3' || kind !== 'generator')) {
       const source = await readFile(new URL(`../vendor/extensions/${module.extensionId}/${kind}.js`, import.meta.url), 'utf8');
       const result = await import(`data:text/javascript;base64,${Buffer.from(moduleSource(source, kind)).toString('base64')}`);
       assert.equal(typeof result.default, 'function');
@@ -58,7 +61,7 @@ test('six vendored modules have independent exports, original opcodes and parame
     }
     for (const opcode of module.opcodes) {
       assert.ok(Blockly.Blocks[opcode], `${opcode} definition`);
-      assert.equal(typeof Blockly.Arduino[opcode], 'function', `${opcode} generator`);
+      assert.equal(typeof Blockly.Arduino[opcode], module.codegen === 'mindplus-c3' ? 'undefined' : 'function', `${opcode} uses its declared generator`);
     }
   }
   const block = { getFieldValue: (name: string) => name === 'STATE' ? 'LOW' : '4' };

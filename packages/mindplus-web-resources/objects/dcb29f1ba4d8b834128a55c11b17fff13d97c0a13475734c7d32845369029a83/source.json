@@ -1,0 +1,22 @@
+{
+    "id": "deepseek",
+    "version": "1.1.4",
+    "name": {
+        "zh-cn": "Deepseek大语言模型",
+        "en": "Deepseek LLM"
+    },
+    "description": {
+        "zh-cn": "Deepseek大模型API调用扩展库，支持智能对话、对话历史和摄像头附图。",
+        "en": "Deepseek large language model API extension with chat history and camera image attach."
+    },
+    "author": "DFRobot",
+    "cover": "cover.png",
+    "isDevice": false,
+    "compatibilityId": "mengchangfeng-deepseek-thirdex",
+    "sku": "",
+    "supportDevices": {
+        "dev-DFRobot-unihikerK10": "^0.0.1"
+    },
+    "main": "main.js",
+    "mode": "upload"
+}

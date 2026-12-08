@@ -1,0 +1,19 @@
+{
+  "result": "PASS fixed source-method component",
+  "freezeFiles": 142,
+  "tests": 6,
+  "sourceCheck": true,
+  "noEmit": true,
+  "classes": 130,
+  "methods": 615,
+  "registryEntries": 167,
+  "accepted": 130,
+  "rejected": {
+    "MODULE_BINDINGS_UNRESOLVED": 31,
+    "SOURCE_FREE_BINDING_UNRESOLVED": 4,
+    "SOURCE_STUB_CLASS": 1,
+    "SOURCE_NO_METHODS": 1
+  },
+  "independentAst": "all descriptor owners/static slots/function/body/parameters SHA",
+  "boundary": "No empty context substitutes: existing tests use Maps collecting real event/include/setup/object output. Return channel not automatically addCode. No program/context/GUI/compiler/native runtime proof."
+}

@@ -1,0 +1,40 @@
+{
+    "id": "SEN0497",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "DHT20温湿度传感器",
+        "en": "Temperature&Humidity Sensor"
+    },
+    "description": {
+        "zh-cn": "I2C通信的新一代温湿度传感器，是DHT11的升级产品",
+        "en": "A new generation of temperature and humidity sensor for I2C communication, an upgraded product of DHT11"
+    },
+    "cover": "images/SEN0497.png",
+    "author": "DFRobot",
+    "feature": [
+        "sensor"
+    ],
+    "supportDevices": {
+        "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+        "dev-DFRobot-arduinoNano": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32E": "^0.0.1"
+    },
+    "isSupportStage": false,
+    "compatibilityId": "sen0497",
+    "sku": "SEN0497",
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64",
+        "macos-arm64"
+    ],
+    "isDevice": false,
+    "main": "main.js",
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

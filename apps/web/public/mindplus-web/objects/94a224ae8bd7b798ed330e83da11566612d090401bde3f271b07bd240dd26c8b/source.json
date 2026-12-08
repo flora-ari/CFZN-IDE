@@ -1,0 +1,26 @@
+{
+  "id": "baiduai",
+  "version": "0.0.9",
+  "name": {
+    "zh-cn": "玄极工坊百度智能云",
+    "en": "Baidu AI Cloud for K10"
+  },
+  "description": {
+    "zh-cn": "行空板K10调用千帆大模型、OCR、图像技术、人脸与人体识别；异步提交+事件回调；千帆/百度AI云分齿轮弹窗配置密钥",
+    "en": "K10 Baidu Qianfan LLM, OCR, image and face APIs with async events and gear-popup credentials"
+  },
+  "author": "DeepXuan",
+  "compatibilityId": "deepxuan-baiduai-thirdex",
+  "cover": "cover.png",
+  "isDevice": false,
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [],
+  "supportDevices": {
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  }
+}

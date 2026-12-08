@@ -1,0 +1,49 @@
+{
+  "id": "DFR0999",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "Gravity SCI 采集模块",
+    "en": "Gravity SCI"
+  },
+  "description": {
+    "zh-cn": "SCI采集模块是一款多功能数据采集模块，可连接多种传感器，自动识别统一数据输出。",
+    "en": "SCI acquisition module is a multi-functional data acquisition module, which can be connected to a variety of sensors and automatically identify unified data output."
+  },
+  "cover": "_images/DFR0999.png",
+  "author": "DFRobot",
+  "feature": [
+    "function"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-handpyESP32S3": "^0.0.1",
+    "dev-DFRobot-Esp32": "^0.0.1",
+    "dev-DFRobot-Esp32C3": "^0.0.1",
+    "dev-DFRobot-Esp32S3": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_User_RP2040_SCI@1.0.0"
+  ],
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "compatibilityId": "dfr0999",
+  "isDevice": false,
+  "sku": "DFR0999",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "result": "PASS source increment",
+  "snapshotSha256": "427d0fa95903e3be8d5442a4e1cba8aaebf1512ecbbb11c15cfcabbdd7e5d69a",
+  "products": 29,
+  "tests": 10,
+  "dependencies": 3,
+  "verifiedSnapshotFiles": 42,
+  "currentProductsMatch": true,
+  "executedProjectionTests": 4,
+  "executedReaderTests": 1,
+  "skipped": 0,
+  "wholeTypecheck": false,
+  "artifact": {
+    "file": ".runtime/mindplus-web-frontend-projection-20261207/c1-20261208/frontend-web-complete.ob",
+    "sha256": "9d568e042c74fef9dcc7be27a1432faaa7493984d1e30617c5d38b0167e81490"
+  },
+  "boundaries": [
+    "Actual source factory/original VM registration + metadata-only Blockly observer",
+    "One embedded Uno C1 produced by directed test, not four-package archive",
+    "No final GUI, production SerialFacade/createSerial wiring or real RT I/O",
+    "Only four exact factories admitted; not all 523 executable"
+  ]
+}

@@ -1,80 +1,75 @@
 import type { EditorMetadata } from './editor-archive';
 import { defaultEditorMetadata, validateEditorMetadata } from './editor-archive.ts';
-import { brandGeneratedSource } from './branding.ts';
+import type{CppPreviewController}from'./cpp-preview-controller.ts';
+import type{cppTypeEditor}from'./compat/cpp/type-editor.ts';
+import type{Diagnostic}from'./compat/cpp/types.ts';
 
 export type EditorMode = 'programming' | 'upload';
 export class ModeController {
-  codeMode: EditorMetadata['codeMode'] = 'generated';
-  manualSource: string | undefined;
-  generatedSource = '';
-  generationError = '';
+  private observedCode?: { locked: boolean; value: string };
   transitioning = false;
   error = '';
   codeVisible = true;
+  cpp?:CppPreviewController;
+  cppTypes?:ReturnType<typeof cppTypeEditor>;
+  locateCpp?:(diagnostic:Diagnostic)=>void;
   private suppress = 0;
   private listeners = new Set<() => void>();
-  private changingCode = false;
   private vm: any;
   private getStore: () => any;
   private busy: () => string;
   private changed: () => void;
-  constructor(vm: any, getStore: () => any, busy: () => string, changed: () => void) {
-    this.vm = vm; this.getStore = getStore; this.busy = busy; this.changed = changed;
+  private beforeChange: (mode: EditorMode) => string;
+  constructor(vm: any, getStore: () => any, busy: () => string, changed: () => void, beforeChange: (mode: EditorMode) => string = () => '') {
+    this.vm = vm; this.getStore = getStore; this.busy = busy; this.changed = changed; this.beforeChange = beforeChange;
   }
   get editorMode(): EditorMode { return this.vm.runtime.isRealtimeMode() ? 'programming' : 'upload'; }
-  get selectedSource() { return this.codeMode === 'manual' ? this.manualSource ?? '' : this.generatedSource; }
+  private nativeCode() { return this.getStore()?.getState().scratchGui.code; }
+  get codeMode(): EditorMetadata['codeMode'] { return this.nativeCode()?.isCodeEditorLocked === false ? 'manual' : 'generated'; }
+  get selectedSource(): string { return this.nativeCode()?.codeEditorValue ?? ''; }
   get protocolActive() { return this.vm.runtime.getDevice().deviceId === 'arduinoUno' && this.editorMode === 'programming' && this.vm.getPeripheralIsConnected('arduinoUno'); }
   subscribe(fn: () => void) { this.listeners.add(fn); return () => { this.listeners.delete(fn); }; }
   publish = () => this.listeners.forEach(fn => fn());
-  metadata(): EditorMetadata { return { version: 1, codeMode: this.codeMode, ...(this.manualSource === undefined ? {} : { manualSource: this.manualSource }) }; }
-  private setNativeCode() {
-    const store = this.getStore(); if (!store || this.changingCode) return;
-    const code = store.getState().scratchGui.code;
-    this.changingCode = true;
-    try {
-      if (code.isCodeEditorLocked !== (this.codeMode === 'generated')) store.dispatch({ type: 'scratch-gui/code/TOGGLE_LOCK' });
-      if (store.getState().scratchGui.code.codeEditorValue !== this.selectedSource) store.dispatch({ type: 'scratch-gui/code/UPDATE_CODE', value: this.selectedSource });
-    } finally { this.changingCode = false; }
-  }
-  generate(Blockly: any, workspace: any) {
-    if (!workspace) return;
-    try {
-      const code = Blockly.Arduino.workspaceToCode(workspace);
-      this.generatedSource = brandGeneratedSource(code); this.generationError = '';
-    } catch (e) { this.generationError = `代码生成失败：${e instanceof Error ? e.message : String(e)}`; }
-    this.setNativeCode(); this.publish();
-  }
-  editManual(value: string) {
-    if (this.changingCode || this.codeMode !== 'manual' || value === this.manualSource) return;
-    if (new TextEncoder().encode(value).length > 1024 * 1024) { this.error = '手动源码最多 1 MiB。'; this.setNativeCode(); this.publish(); return; }
-    this.manualSource = value; this.error = ''; this.setNativeCode();
-    if (!this.suppress) this.changed(); this.publish();
-  }
-  chooseCode(codeMode: EditorMetadata['codeMode']) {
-    if (codeMode === this.codeMode) return;
-    const reason = this.busy(); if (reason) { this.error = reason; this.publish(); return; }
-    if (codeMode === 'manual' && this.manualSource === undefined) this.manualSource = this.generatedSource;
-    this.codeMode = codeMode; this.setNativeCode(); this.error = ''; if (!this.suppress) this.changed(); this.publish();
-  }
+  metadata(): EditorMetadata { return { version: 1, codeMode: this.codeMode, ...(this.codeMode === 'manual' ? { manualSource: this.selectedSource } : {}) }; }
   async chooseMode(mode: EditorMode) {
     if (mode === this.editorMode || this.transitioning) return;
     const reason = this.busy(); if (reason) { this.error = reason; this.publish(); return; }
+    try {
+      const issue = this.beforeChange(mode);
+      if (issue) { this.error = issue; this.publish(); return; }
+    } catch (error) { this.error = String(error); this.publish(); return; }
     this.transitioning = true; this.error = ''; this.publish();
     try {
       this.vm.stopAll(); this.vm.runtime.setRealtimeMode(mode === 'programming');
       await new Promise(resolve => setTimeout(resolve, 40));
-      this.setNativeCode(); window.dispatchEvent(new Event('resize'));
+      if (this.editorMode !== mode) throw new Error('模式切换未完成。');
+      window.dispatchEvent(new Event('resize'));
     } catch (e) { this.error = String(e); }
     finally { this.transitioning = false; this.publish(); }
   }
   async restore(metadata: EditorMetadata = defaultEditorMetadata()) {
     const state = validateEditorMetadata(metadata); this.suppress++;
     try {
-      this.codeMode = state.codeMode; this.manualSource = state.manualSource; this.error = ''; this.generationError = '';
-      // Loading dispatches generator/toolbox effects in a later GUI commit.
-      await new Promise(resolve => setTimeout(resolve, 50)); this.setNativeCode(); this.publish();
+      this.error = '';
+      // The archive sidecar can restore an explicitly saved edited value. Normal
+      // lock/unlock and mode changes remain entirely owned by the native GUI.
+      await new Promise(resolve => setTimeout(resolve, 50));
+      const store = this.getStore();
+      if (store) {
+        if (this.nativeCode().isCodeEditorLocked !== (state.codeMode === 'generated')) store.dispatch({ type: 'scratch-gui/code/TOGGLE_LOCK' });
+        if (state.codeMode === 'manual') store.dispatch({ type: 'scratch-gui/code/UPDATE_CODE', value: state.manualSource });
+      }
+      this.nativeUpdated();
     } finally { this.suppress--; }
   }
-  nativeUpdated() { this.setNativeCode(); this.publish(); }
+  nativeUpdated() {
+    const code = this.nativeCode(); if (!code) return;
+    const current = { locked: !!code.isCodeEditorLocked, value: code.codeEditorValue };
+    const before = this.observedCode;
+    if (before?.locked === current.locked && before.value === current.value) return;
+    this.observedCode = current;
+    if (before && !this.suppress && (before.locked !== current.locked || !current.locked && before.value !== current.value)) this.changed();
+    this.publish();
+  }
   get disabledReason() { return this.transitioning ? '正在切换模式…' : this.busy(); }
 }

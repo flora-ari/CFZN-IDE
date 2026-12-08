@@ -1,0 +1,33 @@
+{
+  "id": "DFR0997",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "2英寸彩色显示屏",
+    "en": "2 inch Color display screen"
+  },
+  "description": {
+    "zh-cn": "内置图标、动态控件等丰富显示效果的彩色显示屏，简单易用",
+    "en": "A colorful display screen with built-in icons, dynamic controls, and other rich display effects, which is easy to use"
+  },
+  "cover": "_images/dfr0997.png",
+  "author": "DFRobot",
+  "feature": [
+    "display"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_LcdDisplay@1.0.0"
+  ],
+  "compatibilityId": "dfr0997",
+  "isDevice": false,
+  "sku": "DFR0997",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

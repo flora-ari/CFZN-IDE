@@ -1,0 +1,37 @@
+{
+  "id": "haodamidi",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "haodamidi音乐模块",
+    "en": "haodamidi"
+  },
+  "description": {
+    "zh-cn": "haodamidi音乐模块",
+    "en": "haodamidi"
+  },
+  "cover": "_images/haodamidi.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "compatibilityId": "liliang-haodamidi-thirdex",
+  "sku": "",
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

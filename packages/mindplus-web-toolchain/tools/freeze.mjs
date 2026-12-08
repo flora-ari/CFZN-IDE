@@ -1,0 +1,7 @@
+import {readFile,writeFile} from 'node:fs/promises';import {createHash} from 'node:crypto';
+const root=new URL('../',import.meta.url),repo=new URL('../../../',import.meta.url),sha=b=>createHash('sha256').update(b).digest('hex');
+const paths=['README.md','data.mjs','index.mjs','index.d.mts','zip.mjs','tree-ledger.json','input-source-lock.json','provenance.json','package.json','tsconfig.json','test/fixture.mjs','test/flow.test.mjs','test/pure.test.mjs','test/fetch-receiver.test.mjs','test/input.mjs','test/types.ts','tools/freeze.mjs','tools/verify.mjs'];
+const files=[];for(const path of paths){const bytes=await readFile(new URL(path,root));files.push({path,sizeBytes:bytes.length,sha256:sha(bytes)});}
+const sources=[];for(const path of ['docs/design/mindplus-web-cli-orchestration-v1-contract-20261207.md','docs/design/mindplus-link-bridge-v1-spec-20261207.md','packages/mindplus-link-client/source-freeze.json','packages/mindplus-web-supply/provenance.json']){const bytes=await readFile(new URL(path,repo));sources.push({path,sha256:sha(bytes)});}
+const bytes=JSON.stringify({schemaVersion:1,package:'@ccraft/mindplus-web-toolchain',files,sources},null,2)+'\n',target=new URL('source-freeze.json',root);
+if(process.argv.includes('--check')){if(await readFile(target,'utf8')!==bytes)throw Error('Toolchain source freeze mismatch');console.log(`PASS ${files.length} files ${sha(bytes)}`);}else{await writeFile(target,bytes);console.log(`FROZEN ${files.length} files ${sha(bytes)}`);}

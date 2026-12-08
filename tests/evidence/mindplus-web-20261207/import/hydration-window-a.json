@@ -1,0 +1,27 @@
+{
+  "result": "REPRODUCED A-window",
+  "snapshotSha256": "b1f51aea2304287f51a01690be971de57ef67a179848e1f8342313d0f8db19c8",
+  "functionSha256": "310ea40966949e66aaae1acc7d3acacb6fe6cf11944604ba68d606cef45b334a",
+  "initial": {
+    "documentId": 7,
+    "editVersion": 11
+  },
+  "injectedEditVersion": 12,
+  "after": {
+    "documentId": 8,
+    "editVersion": 13
+  },
+  "events": [
+    "prepareArchive",
+    "prepareCustomProject",
+    "lateEdit:12",
+    "project/START_LOADING_VM_FILE_UPLOAD",
+    "modal/OPEN_MODAL",
+    "stopAll",
+    "vm.loadProject",
+    "setGuiTitle",
+    "project/DONE_LOADING_VM_WITHOUT_ID",
+    "modal/CLOSE_MODAL"
+  ],
+  "boundary": "Actual extracted loadProject with controlled lexical facade; prepareArchive/save/load are stubs, not GUI/VM or full archive proof; function has no detach call; B-window not tested"
+}

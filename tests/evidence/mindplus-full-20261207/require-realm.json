@@ -1,0 +1,16 @@
+{
+  "result": "PASS independent VM realm AST",
+  "bootstrapFunctionStart": 4760488,
+  "bootstrapParenthesisStart": 4760487,
+  "moduleTableStart": 4777793,
+  "entries": 637,
+  "factoryIDs": [
+    0,
+    19,
+    62,
+    230
+  ],
+  "factoriesOffsetsAndShaEqual": true,
+  "jsonpAndSharedRequireSameClosure": true,
+  "boundary": "Static closure only; C++ app realm and active palette/runtime not independently certified"
+}

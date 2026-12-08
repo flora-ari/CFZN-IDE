@@ -1,0 +1,46 @@
+{
+  "id": "serialPort",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "跨模式数据传输",
+    "en": "send data to real-time mode"
+  },
+  "description": {
+    "zh-cn": "便捷实现上传、实时、Python模式之间利用串口互相收发多组键值对数据",
+    "en": "Conveniently realize the function of sending multiple sets of data in upload mode, and receiving data through serial port in real-time mode"
+  },
+  "cover": "_images/serialPort.jpg",
+  "author": "DFRobot",
+  "feature": [
+    "function"
+  ],
+  "isDevice": false,
+  "compatibilityId": "serialPort",
+  "sku": "",
+  "libraryConfig": [
+    "DFRobot_Mindplus_SerialPort@1.0.1"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0116": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

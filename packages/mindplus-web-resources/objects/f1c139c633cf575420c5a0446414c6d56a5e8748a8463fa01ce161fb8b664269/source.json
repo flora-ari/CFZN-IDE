@@ -1,0 +1,41 @@
+{
+    "id": "dfr0024",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "DS18B20温度传感器",
+        "en": "DS18B20 Temperature Sensor"
+    },
+    "description": {
+        "zh-cn": "测量温度，范围－55～＋125℃",
+        "en": "Detect ambient temperature with large range of -55~+125℃"
+    },
+    "cover": "images/DFR01980024.png",
+    "author": "DFRobot",
+    "feature": [
+        "sensor"
+    ],
+    "supportDevices": {
+        "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+        "dev-DFRobot-arduinoNano": "^0.0.1",
+        "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+        "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1"
+    },
+    "isSupportStage": false,
+    "compatibilityId": "dsTSensor",
+    "sku": "DFR0024|kit0021|DFR0198",
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64",
+        "macos-arm64"
+    ],
+    "isDevice": false,
+    "main": "main.js",
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

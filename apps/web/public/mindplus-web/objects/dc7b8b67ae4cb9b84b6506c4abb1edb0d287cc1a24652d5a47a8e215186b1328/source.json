@@ -1,0 +1,48 @@
+{
+  "id": "DFR0646",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "TM1650八位数码管",
+    "en": "TM1650 Eight Digit Tube"
+  },
+  "description": {
+    "zh-cn": "显示模块,I2C接口,可用于计时器、仪表控制",
+    "en": "Eight Digit Tube"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    "display"
+  ],
+  "isDevice": false,
+  "compatibilityId": "dfr0646",
+  "sku": "DFR0646",
+  "libraryConfig": [
+    "DFRobot_Mindplus_LedDisplayModule@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-handpyESP32S3": "^0.0.1",
+    "dev-DFRobot-Esp32": "^0.0.1",
+    "dev-DFRobot-Esp32C3": "^0.0.1",
+    "dev-DFRobot-Esp32S3": "^0.0.1"
+  },
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

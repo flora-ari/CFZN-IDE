@@ -1,0 +1,748 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "status": "modules-source-component-frozen-candidate",
+  "classes": 130,
+  "methods": 615,
+  "registryEntries": 167,
+  "checks": [
+    {
+      "command": "node packages/mindplus-codegen/modules/tools/generate.mjs --check",
+      "exitCode": 0
+    },
+    {
+      "command": "node --test packages/mindplus-codegen/modules/test/*.test.mjs",
+      "exitCode": 0,
+      "tests": 6,
+      "passed": 6
+    },
+    {
+      "command": "node apps/api/node_modules/typescript/bin/tsc --noEmit --strict --lib es2022 packages/mindplus-codegen/modules/index.d.ts",
+      "exitCode": 0
+    }
+  ],
+  "files": [
+    {
+      "path": "packages/mindplus-codegen/modules/CONTEXT-PROPOSAL.md",
+      "sizeBytes": 6312,
+      "sha256": "e661ae51529080b2299d2b9b4cf9a01ac312f7a86889f69ac36d97367c8669b0"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/NOTICE.md",
+      "sizeBytes": 832,
+      "sha256": "6d48009a0570cfb8e950c7cc6cb30adb78bb3824ae5c5e3ed7165ff23a8e6652"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/README.md",
+      "sizeBytes": 3120,
+      "sha256": "4dbba1445d296b3ca24a5f359454dcf4275c586703618f6c1dd2f76acfcca3ab"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/catalog.mjs",
+      "sizeBytes": 869992,
+      "sha256": "4f0a9b8763a9eb0a0ee65bfcfa79937ac28af7f5e812622a644e0b3b793b92f0"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/classes.mjs",
+      "sizeBytes": 7599,
+      "sha256": "56b47301abbb232b5f138fcc72d8278c649c05a970315744fd985dd496e4918e"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/context-source.json",
+      "sizeBytes": 4145,
+      "sha256": "57f8d3f229a882ce0466399f3d1d3d30e295aa386e8df6c86fc3d62cbe903dc6"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/IICScan.mjs",
+      "sizeBytes": 521,
+      "sha256": "11020c97bfeabea08041b916320c8aff99daf3e586946837957d0560aef16640"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/LCD1602.mjs",
+      "sizeBytes": 2401,
+      "sha256": "190f3445c26a40d7cb7a21f704236b11d989727984b0425291f3578b6efb2e5d"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/arduino.mjs",
+      "sizeBytes": 13903,
+      "sha256": "bfaa30a8bfed87c839607d8c1ad1497db4cfef10718ddc1e27ea122fb25074a2"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/bleSerial.mjs",
+      "sizeBytes": 3643,
+      "sha256": "284438085b7d99f2483dcf11a9471601dca0fdd87315c93d4da38fadf984aaae"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/bmpTSensor.mjs",
+      "sizeBytes": 1400,
+      "sha256": "767e857a6d5719342272958a8763708fa61097105543223c78a835d2ded2f925"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0017.mjs",
+      "sizeBytes": 1091,
+      "sha256": "6252968a58b7b87fdc75a1718a4703e729005a6eba5e117c3df777efbe2e31db"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0021.mjs",
+      "sizeBytes": 755,
+      "sha256": "a16abaeb584d79c37e6a2d15656d80152ffa4e45f66a379a1d8f5137a48d818c"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0022.mjs",
+      "sizeBytes": 548,
+      "sha256": "d09b35455b311f0b35f3379b82487b5504f4792267cb80e33369291d4bdf4d53"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0023.mjs",
+      "sizeBytes": 917,
+      "sha256": "d4784ccdd5c455135a946f7d826940391d4d32b65a22e346f2ca8041d323f48e"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0026.mjs",
+      "sizeBytes": 585,
+      "sha256": "4d4fff1f3cabfc5fe0470e939b4b6dd408935f3ca66c6f59e101eadf08ae030d"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0027.mjs",
+      "sizeBytes": 1290,
+      "sha256": "7ecdfe1479341e4e26e03bcf43ae589a8787f73e0e90c284af7f9959334cd9e5"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0028.mjs",
+      "sizeBytes": 940,
+      "sha256": "de142032ebb44242d3084914ae7518027a260424001c258d49eb238123a83512"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0029.mjs",
+      "sizeBytes": 660,
+      "sha256": "a665a885f9615146d991ad6344d7c32e4a4bb33c8cda6cd6cab912917e1d038d"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0030.mjs",
+      "sizeBytes": 660,
+      "sha256": "f3f2e92199f0b34b5323b3bcced09f08289f4455ad7449c6a697d3b1e6e45e34"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0033.mjs",
+      "sizeBytes": 666,
+      "sha256": "a98a4ec19b93361c0e33355d18aaf91ed9d8f4881696118d7efe8d07b4822551"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0034.mjs",
+      "sizeBytes": 571,
+      "sha256": "e35b7c8432bf0a8dc12a6a8ac9e98ef5e996b99693d519886b5d44f7f6c4acea"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0051.mjs",
+      "sizeBytes": 749,
+      "sha256": "163f7b7b932bcead6790e8a0ebd60f506a177e4022c7e3788c0d7f3ea6d3d5fa"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0052.mjs",
+      "sizeBytes": 583,
+      "sha256": "76fe7d1f78ea50233676c3e624b114ee8cd988ee0ad620f7ed23ffd9b27d16b0"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0058.mjs",
+      "sizeBytes": 633,
+      "sha256": "e5962ce691caa35724bf90e2ec209b03faed241b139bc7f6d48fa98905223046"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0061.mjs",
+      "sizeBytes": 1126,
+      "sha256": "f0533ee72f24c67005a4b85250fe91b22971f060e9ce7c6bc566c145797d6ddb"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0072.mjs",
+      "sizeBytes": 1883,
+      "sha256": "e67a4472558d71b09da2cd0125eb3626e0f682cf2bcdbff076f34602103f3427"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0076.mjs",
+      "sizeBytes": 611,
+      "sha256": "2a0ff19024bd28aa27450aaf0886ad9cfce0230472aee34a8315b703c90ef0dd"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0094.mjs",
+      "sizeBytes": 774,
+      "sha256": "4743aaa69060e0cbce7a5c522ad249f3d909a0937f67a6f7455b094881158d27"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0117.mjs",
+      "sizeBytes": 5789,
+      "sha256": "55b365190d2191313618ad80f94d6a8c63eae72449a318b8df83b66cc488ea9e"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0126.mjs",
+      "sizeBytes": 1867,
+      "sha256": "96a370ed1ea03e818f091b0b37cfce013e5e8413f81210959078ac465b9b48af"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0143.mjs",
+      "sizeBytes": 447,
+      "sha256": "96a2e12119b868992527a37c448fab7d5e99cba3f0db16939111a3c4a27e07dd"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0151.mjs",
+      "sizeBytes": 2094,
+      "sha256": "2ab1cf6bc6679eb6f6129fd6835ddb073e85f87c30a7419ec7709cecaafe0174"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0231.mjs",
+      "sizeBytes": 8077,
+      "sha256": "8fecf2a0ce8fe0576198a4c37139133cdfce3b95702016ff14185cc2f16bc4fb"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0300.mjs",
+      "sizeBytes": 544,
+      "sha256": "f2cc6af64e3c40084d26710868b436b624c3982987bd4c8399f30a02ce6a0ecd"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0300_v2.mjs",
+      "sizeBytes": 723,
+      "sha256": "745eb2e87ed9a6b87aa88524e9b17480eb3b4e43c56ead6c04145af87b092299"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0469.mjs",
+      "sizeBytes": 2137,
+      "sha256": "5c051f23517447054cd6269b6a997158da3b606633b57f75be6d8548a351f6ac"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0552.mjs",
+      "sizeBytes": 2899,
+      "sha256": "dafa3601b35591604bbfaead7ea92ed410a7b8231d521866415989e74f7e3117"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0553.mjs",
+      "sizeBytes": 2129,
+      "sha256": "d30e1bbd1544fcaf99f8b6ea9be242e3fc32bc2e4a06dab02b4932a4fcc9ac0f"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0563.mjs",
+      "sizeBytes": 772,
+      "sha256": "0c6ec96a743f5c22adb5f131ca8202c74722f02350b4092a35c816d78bc6f550"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0576.mjs",
+      "sizeBytes": 1096,
+      "sha256": "5dd2a07939a777e748df3a0649f8bf91d85d9748167fb564b4456564fc4e2b1c"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0588.mjs",
+      "sizeBytes": 1418,
+      "sha256": "40e62fb767c25ae6ca8062c7a5544f7a0eef3d182a6cf9bce4fccea449dbb79d"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0646.mjs",
+      "sizeBytes": 2707,
+      "sha256": "835ffabbec28fb148e8e47fd19338b6585a8cb119f8555524b7f3dc5e40d87ed"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0699.mjs",
+      "sizeBytes": 3347,
+      "sha256": "807ebcc244f9179b704d526d339d787b7baba99891ea5e2b0ddd097bb26ffa93"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0715.mjs",
+      "sizeBytes": 1974,
+      "sha256": "305f2c41f84ce90057a8f02fbe962cd1ebb9f863567602de090e802f395359ab"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0760.mjs",
+      "sizeBytes": 6111,
+      "sha256": "b00101b6a3ae6bf9c527a0dfe0c170c01296ede56d529d4be333aaddada4234d"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dfr0997.mjs",
+      "sizeBytes": 23405,
+      "sha256": "d4daef3794fd9629ec2c159a1446d96bf16d3f08e9fd305648f0d920c33a439e"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dhtTHSensor.mjs",
+      "sizeBytes": 1031,
+      "sha256": "a09615ae9534767e90f15ae3c309077a2eac1fd9291310460e9c260dd8ca2df7"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/dsTSensor.mjs",
+      "sizeBytes": 745,
+      "sha256": "81a0a95655c8c8aba234c91b58ef5642891e39971c4c9ba19dbcf13f95cee031"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/eeprom.mjs",
+      "sizeBytes": 2920,
+      "sha256": "fd37279b5da659a54ccc38120771d1c35c5ef1480794e23285a788620ee72d3c"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/goble.mjs",
+      "sizeBytes": 1750,
+      "sha256": "64f8d26f8a4d8451059b6c615516df22b4b9cd3374288e5ad7dc9bc1ae7fa084"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/http.mjs",
+      "sizeBytes": 2331,
+      "sha256": "5ec5d596580a4a49c5b5039a32c59b4fbb66a9205a774aec96f8ea79acf39122"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/huskylens.mjs",
+      "sizeBytes": 18281,
+      "sha256": "81182636164be91497384e4336da44fbea1a20ace3304728635d55b5fdaf1685"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/infraredEmission.mjs",
+      "sizeBytes": 1098,
+      "sha256": "1060c8ce91a6d4b7f0f6c5017ce2585e15e4713f210bd42a5133384d9a673932"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/interrupt.mjs",
+      "sizeBytes": 1688,
+      "sha256": "2dde6ffcd345055d37dd988954235feca90fad91a3b3886b10dd29b534c7958a"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/kit0176.mjs",
+      "sizeBytes": 2472,
+      "sha256": "0c7810cd100d45ba76e2a0019dc5988856c9ee1abfa64331df3f68e1db83ff90"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/maqueenPlus.mjs",
+      "sizeBytes": 10649,
+      "sha256": "64f82410cca3e0cee15c1c98d4c4aed7a5bcaaa35ffe982e068ccba7ec98d61b"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/maqueenPlusV2.mjs",
+      "sizeBytes": 20517,
+      "sha256": "159b3d56866ea0ac137af93f474558d9ad5ad65f908f95b0b35ded8d42ce47c1"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/microNaturalScienceV2.mjs",
+      "sizeBytes": 18357,
+      "sha256": "03e480d2433f7f6fd8b72859e5aedf9f49247a9d1630b49d421112d05e4cee94"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/microTouch.mjs",
+      "sizeBytes": 9692,
+      "sha256": "64101d70b6e30f62d0962a685fc6139ec46336ac1cc7f689adf2c120141c489b"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/midi.mjs",
+      "sizeBytes": 6035,
+      "sha256": "8876dee0a26a3fccba91340f42c5b37a3a12f96c40735b7c003544de4e69d37d"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/motorbit.mjs",
+      "sizeBytes": 2290,
+      "sha256": "395b9bcd87471883800ad7f947afad6009316ce99479f6dbd473858a2c26ea4e"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/mp3.mjs",
+      "sizeBytes": 7977,
+      "sha256": "161e4bb29b063d4348cea9881946ad1debc0d86b66aeec98157d0ec51c432961"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/multithread.mjs",
+      "sizeBytes": 1439,
+      "sha256": "2a29d78d3977718fb1158980066198232cab74fd30453a3985ed1de36bbe415a"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/ntp.mjs",
+      "sizeBytes": 2461,
+      "sha256": "a3067d68638349604bc34391c4ff596aba4dc9c2596e8a25b1ada9ebc39f39b6"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/obloq.mjs",
+      "sizeBytes": 12032,
+      "sha256": "04c9764cd78cfbd8ca43afb007cb223ee98dafea302c1ee169e82131be74ea76"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/oled12832.mjs",
+      "sizeBytes": 3179,
+      "sha256": "d3c2bfd51a363879516318f72e3f7ce4bc258498435743abfd3b2595c573bbca"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/peristalticpump.mjs",
+      "sizeBytes": 890,
+      "sha256": "3a4c82c54bb3d330ab1cb7389e5f17ac08244a60411141986fc4c7a6fae52751"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/pico.mjs",
+      "sizeBytes": 13925,
+      "sha256": "6c50124164c113036b53bf53a059c3172b4114535b8c6029c4006ebeb5f4aef8"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/ps2.mjs",
+      "sizeBytes": 4871,
+      "sha256": "0644d37a49669a979ba5fd380cf1a6cafd14b245983e54602b31ad21e6b1473c"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/rgbbutton.mjs",
+      "sizeBytes": 2528,
+      "sha256": "35a59854ada5387c960c046fa2872cd3017e5cd27ddc39d1ffe6fa522eac298f"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sdcard.mjs",
+      "sizeBytes": 4171,
+      "sha256": "95808aaa6d490dae67f7b1ef9d7091b6a86e043dda99eabcb457ec1678781296"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0001.mjs",
+      "sizeBytes": 818,
+      "sha256": "e6a38ff8289bff3064e74ba05e7f7b265d31b3bb9b829e9aa95fa75d6bb51b31"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0014.mjs",
+      "sizeBytes": 574,
+      "sha256": "5fcf7cb9f8c168604df212c9c11fe0e1e6a7554b5306f4a0f7a9d3aba2d6c366"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0018.mjs",
+      "sizeBytes": 678,
+      "sha256": "dfae6e056236cfbc8cf25370ea223c2d2a1b61c9da67604b1719f6482201475f"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0097.mjs",
+      "sizeBytes": 947,
+      "sha256": "28215d611750743e30337d5aa4ef1888e813b8ae99bcc97669d92c3a04cf6d0c"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0114.mjs",
+      "sizeBytes": 577,
+      "sha256": "7d30438839d6c9bb6bfd2a5710db47f2a2b79dc48eab58324973137d9095562f"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0121.mjs",
+      "sizeBytes": 627,
+      "sha256": "5061c8e3ec8c623fd4f2685ed9b16c85a04887d3c079509444eadf99e4397d2e"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0132.mjs",
+      "sizeBytes": 638,
+      "sha256": "6f589e3610b58dfa75bbabf7dab0f0a07ae443d1c431e4b7f13092b2834a557f"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0160.mjs",
+      "sizeBytes": 1517,
+      "sha256": "15b8dd15a3974c4a579153778b5e95c0c0c2b7098a20cf2b91a6b8fd77718c56"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0161.mjs",
+      "sizeBytes": 537,
+      "sha256": "66376d9bd143341afa6acf376fa09f9091ba5028bc009ef647eb3517d31b9bf8"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0161_v2.mjs",
+      "sizeBytes": 550,
+      "sha256": "fcdd67a7644f09591b0b20929ece2c6187458ebef5689c52481cba417303cec4"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0165.mjs",
+      "sizeBytes": 546,
+      "sha256": "fb455d82569b6dd677fc29a9a9580ac041ec6eadc4c1156d1ce4328a0a6d6357"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0170.mjs",
+      "sizeBytes": 740,
+      "sha256": "3a4bdee43c993147ad983721fe9c5c9dfb7e8b79b1fae0263ff5b6f6dd054953"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0177.mjs",
+      "sizeBytes": 5385,
+      "sha256": "84e651b20a3d3e142996daf54b2452495867e095cd2d1dd435a9ec0af8c8b693"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0202.mjs",
+      "sizeBytes": 1651,
+      "sha256": "3b80a4a938cf313de9a7245441d7f444edfdf3ffcd4f49b377117b2d95f08635"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0203.mjs",
+      "sizeBytes": 1202,
+      "sha256": "042ce18cf81a969935dbb7715db386ebbc1b6885e3e970f1524c2365bec6c338"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0204.mjs",
+      "sizeBytes": 942,
+      "sha256": "f95b5d80507d044bb3caa6e8b8560ba8b070f791159c775e22e16c937d3ea7dc"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0206.mjs",
+      "sizeBytes": 2387,
+      "sha256": "783b54d3fc27a57f856c02be9df72e538f221baef60ec0f3ff3786271fe1a653"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0224.mjs",
+      "sizeBytes": 1060,
+      "sha256": "2174e84495fafa630fd992875b9e0bd4ee48f84a8fe501fea63d9c78d00513fc"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0228.mjs",
+      "sizeBytes": 975,
+      "sha256": "c2dbe81ac5ae0d2d159e779f4d763f5c7f62fe88909a873b2924a941b026e74a"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0236.mjs",
+      "sizeBytes": 1517,
+      "sha256": "85cb572724aeb4825d582c9209571a82b214bc7e2d0116140865b2925ccc7cac"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0237.mjs",
+      "sizeBytes": 544,
+      "sha256": "8afff664192f1c3f073d2ecc96e17e98ce2309a101879d738d4eda724fa01e86"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0245.mjs",
+      "sizeBytes": 1534,
+      "sha256": "65935bf33fb7f0118e2fbec5ae26826d5e21ea5b731a5c7697dc99d5be4f5252"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0248.mjs",
+      "sizeBytes": 1636,
+      "sha256": "91553b9ae8330b17bcc381e32901d8d763457cbf807baaa39d8018b8c75fe8b5"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0250.mjs",
+      "sizeBytes": 1999,
+      "sha256": "24450b19585689ec3bca3dcc14d32720c9f446368781e0c354182ea3616008bd"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0251.mjs",
+      "sizeBytes": 2002,
+      "sha256": "355d9d02b0837e061b00e1ccb62f09b5dc6fde4e1ac09b4d49bb4b2a51342871"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0253.mjs",
+      "sizeBytes": 5805,
+      "sha256": "171e4ec57928b2d1830702f7dca767be3080bd22f10e04d2f4abeed088574850"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0290.mjs",
+      "sizeBytes": 3581,
+      "sha256": "5f49e8a26e653caa4e780e9a0dde948dac605868e22952037827ff16cec05138"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0291.mjs",
+      "sizeBytes": 1853,
+      "sha256": "efc676950e8bbf62f27dd41be1e29bd958855f9e6b961cbc80b7a78f729c3cbb"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0304.mjs",
+      "sizeBytes": 2208,
+      "sha256": "bf81491d5861cb3b9cdca8043741552cf59a4f289596cfeea2619a5f1fe7e393"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0307.mjs",
+      "sizeBytes": 782,
+      "sha256": "65e951da375b8acee56d493f9566e1335dae233a7321af3fe7eff45a2f420acd"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0315.mjs",
+      "sizeBytes": 1603,
+      "sha256": "0d20dfffcc1fa158cbf7306814d1f19ee752dbe6c205dddb36e60d368df7cffc"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0318.mjs",
+      "sizeBytes": 2526,
+      "sha256": "3a6b9f84d9da204e432ec109f86078f8dd578aeb6ceb6e71cee388f6dfecf1ca"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0321.mjs",
+      "sizeBytes": 969,
+      "sha256": "ad20340bd498b6ba0e4209d53c84ccef4359addb8d4f1f1f342ef7720cd519c6"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0322.mjs",
+      "sizeBytes": 1043,
+      "sha256": "cb3f36358333f45f302da7eb2853070ec1d16eeab0095fc0da3f505cb64633e0"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0334.mjs",
+      "sizeBytes": 965,
+      "sha256": "5f4b51edc68f05c2d88d661d9803abd1810aff81ce655c92dbf8822f02dbbc5a"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0359.mjs",
+      "sizeBytes": 3893,
+      "sha256": "216137d4a62379bca58aca97f06b81f594071cec2bcf63ba721786ccedfc6ce0"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0364.mjs",
+      "sizeBytes": 3272,
+      "sha256": "dd20386e5822feed2aeffd1c28b7b6d1a198a982cb5d918361475896f91878f9"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0376.mjs",
+      "sizeBytes": 994,
+      "sha256": "beebf3c23d73109b1a07745ac1ea4a722d68608420a1490ee5ac6f90400fc692"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0460.mjs",
+      "sizeBytes": 2316,
+      "sha256": "15aa5ea026ee79ac2ea8248a2cfda882b52e723d47eb575f89da898ff5e7cd45"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0497.mjs",
+      "sizeBytes": 1047,
+      "sha256": "2c1107036abdc2a60a8f9d54176f6e3037a43d004d6e7608b2a60a758b8dd633"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0514.mjs",
+      "sizeBytes": 2315,
+      "sha256": "f83fb57d0b5a0e7e95de619fc3a4a98e7d13aa892eb3d3a43f5fcce3e122190e"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0517.mjs",
+      "sizeBytes": 1456,
+      "sha256": "355cd8bd59e45c0f24fe22961c10f65991aa637c2e9111439a79be008acbdcd1"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0518.mjs",
+      "sizeBytes": 3453,
+      "sha256": "24f78743de859f109d8f9ac54017a9efe3940d7345a8c9cb90d4946f091a183e"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0536.mjs",
+      "sizeBytes": 1958,
+      "sha256": "d297a9eb2e225bb40df7b459132b10fd27a6aa70c046b6f2384bebad9f5b5424"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0540.mjs",
+      "sizeBytes": 2396,
+      "sha256": "a055f5431a8c38331996f466eaa0bd1d85b8df815e262a82579704bb39cbdc96"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0575.mjs",
+      "sizeBytes": 1411,
+      "sha256": "5a6fbb8d8901784e95162998e72b51ec53f26cd4db3cf5359bcf47aff655d7a5"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/sen0619.mjs",
+      "sizeBytes": 2062,
+      "sha256": "d50dd339bcd9e65f3a1aec5cc21c25fc1013c4ce9f375195199620f01ffb4803"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/serialMp3.mjs",
+      "sizeBytes": 9236,
+      "sha256": "a7a74e8af0735deb3c29a8b25d0c0770c9de878fe964fc3077e5f1c9537ee9c6"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/serialPort.mjs",
+      "sizeBytes": 1958,
+      "sha256": "64b14a2e7c82c4dde0bfcfce13340db71e60452ced6e889110bef0afe6ab9c3f"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/servo360.mjs",
+      "sizeBytes": 901,
+      "sha256": "a753da0bb4cfba3358d11b61737a5b0eff4baa077e4ddfbcadd7a33de2c17a6b"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/spread.mjs",
+      "sizeBytes": 1167,
+      "sha256": "08290ef82712e701197b477f99104c6a98580f2af977d3da877b8f4f677dc820"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/spreadboson.mjs",
+      "sizeBytes": 1187,
+      "sha256": "6ffb67cc623ed8177a365d6287c12168938f3192366099f87ae5c16c2e553c33"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/spreadmaqueen.mjs",
+      "sizeBytes": 9489,
+      "sha256": "7735b17a4959af6cddb805b8e2f24d4ea7790b308365a1688fa49c146f2b922e"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/steer.mjs",
+      "sizeBytes": 741,
+      "sha256": "91ff966f86251f4b4c0228c44b33b4ddd482ca3c6ce4e4eb0974324d227edfd8"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/steppermotor.mjs",
+      "sizeBytes": 2947,
+      "sha256": "3dae65d041561a8e3a3c114b6febdb831408fc01f330f809dffd6e984efba913"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/tcs34725.mjs",
+      "sizeBytes": 1778,
+      "sha256": "b16fc4267205d81c7376e248416a8b8d3a0fce8f04d827efef8e18e96d9932bc"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/tds.mjs",
+      "sizeBytes": 715,
+      "sha256": "01cf9da30f4ad25d186bca22d5677d8815b5e278839c81a81f3bfb4b4214624e"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/tinywebdb.mjs",
+      "sizeBytes": 2550,
+      "sha256": "7fa5e4f96152c1d4a782f8fe0c33a7a4eef092b9a37f1a1b8e868e05664d2150"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/tm1650.mjs",
+      "sizeBytes": 2246,
+      "sha256": "fad6451eaf731d58f91212d546ee0aed23f9fc724c5d7347ae956eaa1fffd344"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/udp.mjs",
+      "sizeBytes": 4858,
+      "sha256": "d474ff81580eaae6121e7d4313f029b7b0bae9378edf37f74cd4b06b89bc9a81"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/vortex.mjs",
+      "sizeBytes": 16338,
+      "sha256": "61c3ff74565eef3a404962ea0675146b821b296fd222546b9ab0088763b6b9ab"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/weather.mjs",
+      "sizeBytes": 24315,
+      "sha256": "1436007cc26da03e112e00173da653cb28dccfbf38a7d7b158aab2d9c11b3cc3"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/wifi.mjs",
+      "sizeBytes": 6577,
+      "sha256": "a79eb5ff774a9f196ee79eed4061261490a3337ab785433a7078b0f3470841e8"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/generated/ws2812.mjs",
+      "sizeBytes": 8025,
+      "sha256": "4658a52db9dae9767cd218a855ba01bc3f4a193f7cd7dfe1f7fe8b9874570e32"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/index.d.ts",
+      "sizeBytes": 970,
+      "sha256": "db9a29c42b4f922794613f8bd39f6b81c7441e16b23faa06901031c72667c0cf"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/index.mjs",
+      "sizeBytes": 2934,
+      "sha256": "43383747784c88735b96e99ff6b004dece09ae595c4b3acbd4b210adba8b6bdb"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/manifest.json",
+      "sizeBytes": 2266474,
+      "sha256": "afb182808789c4258c6dd974741519a0d3db00d5d234713ce3e2849e8ab5cbf7"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/package.json",
+      "sizeBytes": 292,
+      "sha256": "74b5600a9908c09b5240a54bd3157313c7246de812f3b623458f709e8916d7d5"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/test/modules.test.mjs",
+      "sizeBytes": 4333,
+      "sha256": "98b1e32dbe6c0c015f968d2f4129e1f55fee7c42bf1469151dbe51d7a0f70186"
+    },
+    {
+      "path": "packages/mindplus-codegen/modules/tools/generate.mjs",
+      "sizeBytes": 9850,
+      "sha256": "4c891349d6d1da4c1be13f209c41964b34d003f14c0358c49a4d996b9b7f01d8"
+    }
+  ],
+  "productFreezesVerified": [
+    "packages/mindplus-codegen/core/verification.json",
+    "packages/mindplus-codegen/program/evidence/verification.json"
+  ],
+  "sourceExecution": false,
+  "nativeCompilation": false,
+  "limitations": [
+    "Source/call component only; palette/GUI/IR adapter/native resources not enabled",
+    "Complex/free/empty groups remain diagnosed; no silent return-to-addCode conversion",
+    "CONTEXT-PROPOSAL pending approval; no existing core/program API/private state used",
+    "586 has getBoardName; getRealBoard is not certified by that label helper"
+  ]
+}

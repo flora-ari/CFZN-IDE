@@ -1,0 +1,28 @@
+{
+  "id": "xxsensor",
+  "author": "Fengyouyang",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "PCF8591 数模转换",
+    "en": "PCF8591 ADC/DAC"
+  },
+  "description": {
+    "zh-cn": "8 位 4 路模拟输入 + 1 路模拟输出，板载电位器 / 光敏 / 热敏电阻可直接读取",
+    "en": "8-bit 4-channel analog input plus 1 analog output; on-board potentiometer, light sensor and NTC thermistor"
+  },
+  "cover": "cover.png",
+  "isDevice": false,
+  "mode": "upload",
+  "main": "main.js",
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  },
+  "sku": "",
+  "libraryConfig": [],
+  "compatibilityId": ""
+}

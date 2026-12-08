@@ -1,0 +1,27 @@
+{
+  "id": "smarthome",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "人工智能-教育编程小别墅",
+    "en": "Smart Home"
+  },
+  "description": {
+    "zh-cn": "智能家居套件",
+    "en": "Smart home"
+  },
+  "author": "MH",
+  "compatibilityId": "mh-smart-home-thirdex",
+  "cover": "cover.png",
+  "isDevice": false,
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [],
+  "supportDevices": {
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1"
+  },
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  }
+}

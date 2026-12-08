@@ -1,0 +1,28 @@
+{
+  "id": "realtimeAiInference",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "模型训练推理库",
+    "en": "Model Training and Inference Library"
+  },
+  "description": {
+    "zh-cn": "使用Mind+模型训练工具训练的模型进行推理.",
+    "en": "Use the trained models from Mind+ Model Training Tool for inference."
+  },
+  "cover": "_images/AI_Inference.png",
+  "author": "DFRobot",
+  "main": "main.js",
+  "isSupportStage": true,
+  "compatibilityId": "",
+  "isDevice": false,
+  "mode": "realtime",
+  "supportMode": [
+    "online"
+  ],
+  "supportPlatforms": [
+    "win"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

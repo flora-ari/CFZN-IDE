@@ -2,8 +2,8 @@ import { resolve } from 'node:path';
 
 const MiB = 1024 * 1024;
 
-export const MAX_ARCHIVE_BYTES = 20 * MiB;
-export const MAX_EXPANDED_BYTES = 100 * MiB;
+export const MAX_ARCHIVE_BYTES = 128 * MiB;
+export const MAX_EXPANDED_BYTES = 256 * MiB;
 export const MAX_PROJECT_JSON_BYTES = 5 * MiB;
 export const OPENBLOCK_MEDIA_TYPE = 'application/x.openblock.ob';
 export const BINARY_MEDIA_TYPE = 'application/octet-stream';

@@ -1,0 +1,34 @@
+{
+  "id": "InfraredPositioning",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "红外定位探头",
+    "en": "Infrared positioning probe"
+  },
+  "description": {
+    "zh-cn": "用arduino、AVR等各种有I2C接口的控制器控制",
+    "en": " Controller control with a variety of I2C interfaces, such as arduino and AVR"
+  },
+  "cover": "cover.png",
+  "author": "DFRobot",
+  "feature": [],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1"
+  },
+  "libraryConfig": [],
+  "compatibilityId": "nick-dfrobot_infrared_positioning-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

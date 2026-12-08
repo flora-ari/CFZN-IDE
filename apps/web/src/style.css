@@ -40,6 +40,9 @@ body:has([data-ide-authenticated]) > .notice.error :is(button, a) { pointer-even
 .current-project-row > div, .project-row-details { flex: 1; min-width: 0; overflow-wrap: anywhere; }
 .current-project-row strong, .current-project-row span { display: block; }
 .current-project-row span, .projects-heading .drawer-copy { color: #4c6681; font-size: 12px; }
+.document-pages h3 { margin: 0 0 8px; font-size: 15px; }
+.document-pages [role="group"] { display: grid; gap: 8px; }
+.document-pages button { width: 100%; text-align: left; white-space: normal; }
 .drawer-header, .projects-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .drawer h2, .projects-heading h3, .project-confirm h3 { margin: 0; line-height: 1.4; }
 .drawer h2 { font-size: 20px; }

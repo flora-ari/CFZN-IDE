@@ -1,0 +1,45 @@
+{
+  "id": "SEN0497",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "DHT20温湿度传感器",
+    "en": "Test Extension"
+  },
+  "description": {
+    "zh-cn": "I2C通信的新一代温湿度传感器，是DHT11的升级产品",
+    "en": "This is a description for servo."
+  },
+  "cover": "_images/SEN0497.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "isDevice": false,
+  "compatibilityId": "sen0497",
+  "sku": "SEN0497",
+  "libraryConfig": [
+    "DFRobot_Mindplus_DHT20_I2C@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

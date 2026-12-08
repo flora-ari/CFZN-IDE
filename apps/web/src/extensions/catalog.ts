@@ -20,6 +20,8 @@ export interface ModuleEntry {
   blockModes: readonly LibraryMode[];
   menuOpcodes?: string[];
   dependencies?: string[];
+  sourceOnly?: boolean;
+  codegen?: 'mindplus-c3';
 }
 
 const entries = [
@@ -37,6 +39,16 @@ export const modules: ModuleEntry[] = entries.map(([extensionId, name, descripti
   blockModes: ['upload'],
   iconURL: `/cfzn-extensions/extensions/${extensionId}/assets/${extensionId}.png`,
 }));
+modules.push({ extensionId: 'mindplusCompat', name: 'Mind+ 兼容积木', description: '已核对的 CFZN 模拟传感器与 Mind+ 运算积木。',
+  opcodes: ['mindplusCompat_GetSensorList', 'mindplusCompat_greaterEqual', 'mindplusCompat_lessEqual'], tags: ['sensor', 'Mind+', 'CFZN'], version: '1.0.0',
+  iconURL: '/branding/ccraft-icon.svg', supportDevice: controllerIds, categoryId: 'MINDPLUSCOMPAT_CATEGORY', type: 'sensor', blockModes: ['upload'], sourceOnly: true });
+modules.push({extensionId:'mindplusCppCore',name:'C++ 核心',description:'完整工程的已审阅字符串、数值和控制积木。',
+  opcodes:['control_if_else_special','control_loop','operator_lt_equals','operator_gt_equals','operator_textsrobotseven','operator_textsrobotsevenNew','operator_stringToNum','operator_numToASCII','operator_stringToASCII','operator_numToString','operator_map','operator_constrain','data_string','data_setStringto','data_stringStartWith'],
+  tags:['function','Mind+','C++'],version:'1.0.0',iconURL:'/branding/ccraft-icon.svg',supportDevice:['arduinoUno','firebeetleEsp32E'],categoryId:'MINDPLUSCPPCORE_CATEGORY',type:'function',blockModes:['upload'],sourceOnly:true,codegen:'mindplus-c3'});
+
+// sourceOnly modules contribute their entire implementation to generated source,
+// like private modules; they are not executor-installed library/module IDs.
+export const buildModuleIds = (ids: readonly string[]) => ids.filter(id => !modules.find(module => module.extensionId === id)?.sourceOnly);
 
 export const typeNames: Record<string, string> = { all: '全部', sensor: '传感器', actuator: '执行器', function: '功能模块' };
 

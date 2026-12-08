@@ -1,0 +1,26 @@
+{
+  "result": "PASS exact artifact",
+  "sha256": "d58ae97be93004722510167ef8391a5b4ec9b2bfb7a8264c14cc612030315942",
+  "bytes": 26645,
+  "schemaVersion": 1,
+  "rawEntries": 3,
+  "files": 7,
+  "embedded": [
+    {
+      "sourceId": "dev-DFRobot-arduinoUno@0.0.7",
+      "version": "0.0.7",
+      "files": [
+        {
+          "path": "config.json",
+          "fileId": "sha256:5a987a6e2e4ffdc90e03682806b651d71fd50b2127ea537b64fa68b6aa13390a"
+        },
+        {
+          "path": "main.js",
+          "fileId": "sha256:9a4d36443ae75d929f8d9e30dcd56a38b17a48cfbd85442887753db524f283b6"
+        }
+      ]
+    }
+  ],
+  "referencePackages": 2,
+  "scope": "One embedded Uno package, not four simultaneous packages; developer-produced actual factory/VM/model artifact, not original web export or final GUI"
+}

@@ -1,0 +1,14 @@
+{
+  "result": "PASS focused receiver",
+  "frontChanged": [
+    "apps/web/src/extensions/mindplus-web/catalog-source.ts",
+    "apps/web/src/web-hardware-strategy.ts"
+  ],
+  "frontUnchanged": 27,
+  "clientFreeze": "38f6c913830292d59e306da99b96853d92a2de716947cd61b9ec45acdfaace2d",
+  "toolchainFreeze": "fe980d679fcb6c88b38c4ca6368191232e97f6e3c8884789fa762cb0c59dc7ed",
+  "oldSnapshotsByteVerified": true,
+  "testCount": 1,
+  "testIterations": "default and explicit global fetch + custom DI; actual connect and prepare/status",
+  "boundary": "Receiver-sensitive stub/actual software bridge with fake SDK CLI; root real IAB bug and upcoming fixed UI are root evidence"
+}

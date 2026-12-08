@@ -1,0 +1,36 @@
+{
+    "id": "BOS0017",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "LED模块",
+        "en": "LED Module"
+    },
+    "description": {
+        "zh-cn": "发光二极管，能发出对应灯珠颜色的灯光",
+        "en": "Light-emitting diodes can emit light corresponding to the color of the lamp beads."
+    },
+    "cover": "images/dab22addf400f5f878247a6c32387c56.jpg",
+    "author": "DFRobot",
+    "feature": [
+        "display"
+    ],
+    "supportDevices": {
+        "dev-DFRobot-calliopeMini": "^0.0.1",
+        "dev-DFRobot-calliopeMini3": "^0.0.1"
+    },
+    "isSupportStage": false,
+    "compatibilityId": "bos0017",
+    "sku": "BOS0017",
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64",
+        "macos-arm64"
+    ],
+    "isDevice": false,
+    "main": "main.js",
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

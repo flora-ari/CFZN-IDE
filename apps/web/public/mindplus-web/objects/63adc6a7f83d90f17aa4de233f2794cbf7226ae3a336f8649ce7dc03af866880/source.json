@@ -1,0 +1,31 @@
+{
+  "id": "SEN0322",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "I2C氧气浓度传感器",
+    "en": "O2 Concentration Sensor"
+  },
+  "description": {
+    "zh-cn": "可测量环境氧气浓度,有效量程为0~25%Vol",
+    "en": "O2 concentration ranges 0 to 25% Vol"
+  },
+  "cover": "_images/SEN0322.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_User_OxygenSensor@1.0.0"
+  ],
+  "compatibilityId": "sen0322",
+  "isDevice": false,
+  "sku": "SEN0322",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

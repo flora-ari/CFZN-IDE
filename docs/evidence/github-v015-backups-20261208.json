@@ -1,0 +1,31 @@
+{
+  "result": "PASS",
+  "branch": "v0.1.5",
+  "ide": {
+    "repository": "flora-ari/CFZN-IDE",
+    "url": "https://github.com/flora-ari/CFZN-IDE/tree/v0.1.5",
+    "commit": "fbbf061edb6937f4d068a36d4186a5d2092d4f0e",
+    "deployedRelease": "20261207T081610Z-653a6b31",
+    "serverFilesMatched": 837,
+    "certifiedSourceFiles": 234,
+    "archiveSha256": "711ea04e5cf26e0e1d2b1e7bb36ae23582f64b4763cf9c23b45bbf9c4596e0b2",
+    "remoteBlobsMatched": 1082,
+    "boundary": "Exact runnable deployment and archived source snapshot; the 234 source files are a bounded certified set, not a claim that all original build inputs were retained."
+  },
+  "link": {
+    "repository": "flora-ari/CCraft-Link",
+    "private": true,
+    "url": "https://github.com/flora-ari/CCraft-Link/tree/v0.1.5",
+    "commit": "ebc975c6b1fe18f72ccd4a07de81a4d258ed6f74",
+    "installerVersion": "0.1.5",
+    "installerSha256": "d95f9d4a498ad032bebaab0a614d12e4a6b6029cb03aef3adc5d38f0e1ff7d5d",
+    "payloadFiles": 4465,
+    "recoveredSourceFiles": 7,
+    "remoteBlobsMatched": 4485,
+    "boundary": "Exact official installer and extracted payload; original main.rs/full UI/build source were not retained, and no later candidate was substituted."
+  },
+  "independentVerification": ".runtime/qa/github-backup-20261208/link-notes/independent-backup-verification.json",
+  "remoteVerification": ".runtime/qa/github-backup-20261208/remote-verification.json",
+  "credentialScan": "PASS: no actual credentials, private keys or env files; original axios documentation example separately reviewed",
+  "productionSwitched": false
+}

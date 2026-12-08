@@ -1,0 +1,21 @@
+{
+  "result": "PASS",
+  "rows": [
+    {
+      "path": "scratch-15200040/project.sb3",
+      "bytes": 2248955,
+      "sha256": "7ba0dcafc8e7059feda1918721f36348300cd007dcb0109927de1db5d8ef8913",
+      "inputTargets": 19,
+      "loadedTargets": 19,
+      "stageCount": 1,
+      "mediaReferences": 150,
+      "loadedAssets": 150,
+      "deviceFieldPresent": true,
+      "cfznMetadata": [],
+      "threads": 0,
+      "sourceUnchanged": true
+    }
+  ],
+  "implementation": "unmodified bundled VM/GUIStorage factories; bootstrap exposure only",
+  "coverage": "actual archive loading and media assets; no renderer/audio decoding/green flag/browser/runtime execution/network/MinIO"
+}

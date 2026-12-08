@@ -1,0 +1,35 @@
+{
+  "id": "keypad",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "4*4矩陣鍵盤",
+    "en": "4*4 keypad"
+  },
+  "description": {
+    "zh-cn": "矩陣鍵盤輸入--by:hockel",
+    "en": "keypad input "
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "libraryConfig": [
+    "DFRobot_User_Keypad@3.1.1"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1"
+  },
+  "compatibilityId": "hockel-four_keypad--thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "dfrobotKitRob0135",
+  "version": "0.0.5",
+  "name": {
+    "zh-cn": "Romeo",
+    "en": "Romeo"
+  },
+  "description": {
+    "zh-cn": "DFRobot出品的探索者D1教育机器人",
+    "en": "Explorer D1 educational robot from DFRobot"
+  },
+  "author": "DFRobot",
+  "cover": "./_images/romeo.png",
+  "main": "main.js",
+  "boardConfig": {
+    "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json",
+    "board": "mindplus:avr:uno",
+    "fqbn": "",
+    "version": "0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_URM10@1.0.1",
+    "DFRobot_Mindplus_SimpleList@1.0.0",
+    "DFRobot_Mindplus_DFString@1.0.0",
+    "DFRobot_Mindplus_Libraries@1.0.0",
+    "DFRobot_Mindplus_DS18B20@1.0.1",
+    "DFRobot_Mindplus_IRremote@1.0.0",
+    "DFRobot_Mindplus_Servo@1.0.1"
+  ],
+  "supportPlatforms": [
+    "win",
+    "web",
+    "macos-x64",
+    "macos-arm64",
+    "linux-x64",
+    "linux-arm64"
+  ],
+  "isDevice": true,
+  "compatibilityId": "romeo",
+  "sku": "ROB0135|DFR0305|DFR0004",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

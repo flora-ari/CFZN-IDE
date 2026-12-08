@@ -1,0 +1,27 @@
+{
+    "id": "emakefunrfid",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "RFID通信模块",
+        "en": "RFID"
+    },
+    "description": {
+        "zh-cn": "基于MFRC522的RFID/NFC模块，支持近距离读取卡片UID信息",
+        "en": "RFID/NFC module based on MFRC522, supports reading card UID information at close range"
+    },
+    "author": "emakefun",
+    "cover": "cover.png",
+    "isDevice": false,
+    "compatibilityId": "emakefun-rfid-thirdex",
+    "sku": "",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-arduinoNano": "^0.0.1",
+        "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+        "dev-DFRobot-arduinoMega2560": "^0.0.1",
+        "dev-DFRobot-handpyEsp32": "^0.0.1"
+    },
+    "main": "main.js",
+    "mode": "upload"
+}

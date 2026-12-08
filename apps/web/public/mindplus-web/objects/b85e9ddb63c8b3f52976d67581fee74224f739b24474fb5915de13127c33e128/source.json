@@ -1,0 +1,45 @@
+{
+  "id": "DFR0991",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "I2C-RGB灯按钮模块",
+    "en": "Button module with RGB"
+  },
+  "description": {
+    "zh-cn": "读取按钮的状态，控制RGB灯的颜色和亮灭",
+    "en": "Read the status of the button to control the color and on/off of the RGB light"
+  },
+  "cover": "_images/DFR0991.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_RGBButton@1.0.0"
+  ],
+  "compatibilityId": "rgbbutton",
+  "isDevice": false,
+  "sku": "DFR0991",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

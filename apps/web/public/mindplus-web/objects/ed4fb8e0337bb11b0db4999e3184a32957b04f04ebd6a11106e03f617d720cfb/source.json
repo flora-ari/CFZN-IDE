@@ -1,0 +1,26 @@
+{
+    "id": "jsonparse",
+    "version": "0.0.2",
+    "name": {
+        "zh-cn": "JSON解析工具",
+        "en": "JSON Parser"
+    },
+    "description": {
+        "zh-cn": "提供JSON数据解析功能,支持行空板K10、Arduino、ESP32、Micro:bit等开发板处理JSON格式数据",
+        "en": "Provides JSON parsing functions for Arduino, ESP32, Micro:bit and other development boards to process JSON format data"
+    },
+    "author": "Nick",
+    "cover": "cover.png",
+    "isDevice": false,
+    "compatibilityId": "nick-json_parse-thirdex",
+    "sku": "",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-handpyEsp32": "^0.0.1",
+        "dev-DFRobot-unihikerK10": "^0.0.1",
+        "dev-DFRobot-microbitV2": "^0.0.1"
+    },
+    "main": "main.js",
+    "mode": "upload"
+}

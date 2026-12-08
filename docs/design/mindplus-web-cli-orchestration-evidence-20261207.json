@@ -1,0 +1,1395 @@
+{
+  "schemaVersion": 1,
+  "scope": "Read-only static proposal evidence; no original JS factory, CLI, SDK, network, listener or port executed.",
+  "inputs": [
+    {
+      "path": "docs/design/mindplus-link-bridge-v1-spec-20261207.md",
+      "sizeBytes": 45051,
+      "sha256": "0e3a061cf62190e4fe7744da4ab145766b447fc49db2fab7b6481bf42ebcf57c"
+    },
+    {
+      "path": "docs/design/mindplus-web-backend-20261207.md",
+      "sizeBytes": 29144,
+      "sha256": "28a0f468ef2d991f4a9930b8e3a74c541adc67270e215ea7e7115bda84d70fcd"
+    },
+    {
+      "path": "packages/mindplus-link-client/index.d.mts",
+      "sizeBytes": 4885,
+      "sha256": "ba0469d7f77c4ac7473e9179401c5f964f3ab1456490a418b2842b991a2ab692"
+    },
+    {
+      "path": "packages/mindplus-link-client/source-freeze.json",
+      "sizeBytes": 1802,
+      "sha256": "460bae9840e228732044182bb6094e9ff7876e496312943aa90030e28450913a"
+    },
+    {
+      "path": "packages/mindplus-web-supply/supply-map.json",
+      "sizeBytes": 342558,
+      "sha256": "d33424ba86dacc9d04a70c91e371304d662f274579515d9bacdfcfbd4ee7e5a9"
+    },
+    {
+      "path": "packages/mindplus-web-supply/provenance.json",
+      "sizeBytes": 1175,
+      "sha256": "8e81aff8ab179e4945fa305a08afe8bc9804c7a985b5044fa684707a64042c53"
+    },
+    {
+      "path": "packages/mindplus-web-supply/indexes/package_mindplus_index.json",
+      "sizeBytes": 230595,
+      "sha256": "93d6fdd2e03565f362b16f8a0fa258ba5b63a41127fbb181e45fed6ae8fe1236"
+    },
+    {
+      "path": "packages/mindplus-web-supply/indexes/library_index.json",
+      "sizeBytes": 196202,
+      "sha256": "5629ccded4fd82bda7938b0c7e2ce6fc9a47a9d0af7b35608904263531181e36"
+    },
+    {
+      "path": ".runtime/mindplus-web-backend-20261207/modules/upload-116-258883.js",
+      "sizeBytes": 3870,
+      "sha256": "08ed0a8b442ef062b19ab504f71bcbf959e275b6b6fbdf3ac7b66e64082f5f97"
+    },
+    {
+      "path": ".runtime/mindplus-web-backend-20261207/modules/upload-1322-14208539.js",
+      "sizeBytes": 612517,
+      "sha256": "309e2d2bc71304591b6d7e8fbfa4178c0ee06d3abef02dd8a3182be211c05cd5"
+    },
+    {
+      "path": ".runtime/mindplus-web-backend-20261207/modules/upload-98-205586.js",
+      "sizeBytes": 45605,
+      "sha256": "5b1475a76185e6ed3f5f32069001ad301dba048f96ca070a63d95b837c39ac05"
+    },
+    {
+      "path": "D:/CFZN/CCraft Link/docs/mind-link-cli-host-static-20261207.md",
+      "sizeBytes": 4767,
+      "sha256": "fd9f99baf8c07793e936eef89b57917e1bf093f05cf69d39b09e08b50269e91b"
+    },
+    {
+      "path": "D:/CFZN/CCraft Link/docs/evidence/mind-link-cli-host-static-20261207.json",
+      "sizeBytes": 89422,
+      "sha256": "ca26929fcf7b2600ef5eb21c51f4ab622dfbe44b826634c7a736fc7fcd4ccf03"
+    }
+  ],
+  "sourceSpans": [
+    {
+      "path": ".runtime/mindplus-web-backend-20261207/modules/upload-116-258883.js",
+      "moduleId": 116,
+      "globalModuleOffsetUtf16": 258883,
+      "name": "S",
+      "startUtf16": 418,
+      "endUtf16": 942,
+      "absoluteStartUtf16": 259301,
+      "sha256": "65d1bf354fe934394fcaa406bb3ca9e921942382652ea29c12b0a66738484f15"
+    },
+    {
+      "path": ".runtime/mindplus-web-backend-20261207/modules/upload-116-258883.js",
+      "moduleId": 116,
+      "globalModuleOffsetUtf16": 258883,
+      "name": "A",
+      "startUtf16": 942,
+      "endUtf16": 1471,
+      "absoluteStartUtf16": 259825,
+      "sha256": "8494d998cd40e8a8fbec6c68c21bcf92754dbbb0e906e238fccad8e520412028"
+    },
+    {
+      "path": ".runtime/mindplus-web-backend-20261207/modules/upload-116-258883.js",
+      "moduleId": 116,
+      "globalModuleOffsetUtf16": 258883,
+      "name": "E",
+      "startUtf16": 1471,
+      "endUtf16": 1943,
+      "absoluteStartUtf16": 260354,
+      "sha256": "c9f416552952cfb84c03b2080aa7b716e941d0b97a696ae1c4e44d07e06c33dd"
+    },
+    {
+      "path": ".runtime/mindplus-web-backend-20261207/modules/upload-116-258883.js",
+      "moduleId": 116,
+      "globalModuleOffsetUtf16": 258883,
+      "name": "O",
+      "startUtf16": 1943,
+      "endUtf16": 2578,
+      "absoluteStartUtf16": 260826,
+      "sha256": "fd777cfb7372de786fa7a82e68cd4111db35e64d2c1b8b99c3fa3b6005076bfc"
+    },
+    {
+      "path": ".runtime/mindplus-web-backend-20261207/modules/upload-116-258883.js",
+      "moduleId": 116,
+      "globalModuleOffsetUtf16": 258883,
+      "name": "T",
+      "startUtf16": 2578,
+      "endUtf16": 3121,
+      "absoluteStartUtf16": 261461,
+      "sha256": "09b0d91f1a77f436ba8f7bec06a3f8d805711a78e00956f8a9ef43f127a63194"
+    },
+    {
+      "path": ".runtime/mindplus-web-backend-20261207/modules/upload-116-258883.js",
+      "moduleId": 116,
+      "globalModuleOffsetUtf16": 258883,
+      "name": "p",
+      "startUtf16": 3121,
+      "endUtf16": 3869,
+      "absoluteStartUtf16": 262004,
+      "sha256": "3144d5e503f97f8c05d15342ea863019de59fb46d266e55c937817f7aac94bd1"
+    },
+    {
+      "path": ".runtime/mindplus-web-backend-20261207/modules/upload-1322-14208539.js",
+      "moduleId": 1322,
+      "globalModuleOffsetUtf16": 14208539,
+      "name": "getFQBN",
+      "startUtf16": 89769,
+      "endUtf16": 90069,
+      "absoluteStartUtf16": 14298308,
+      "sha256": "16cdb97ca6aced58cf63eb475c3ad026f099e0ef643044ff5af085f20db49a66"
+    },
+    {
+      "path": ".runtime/mindplus-web-backend-20261207/modules/upload-1322-14208539.js",
+      "moduleId": 1322,
+      "globalModuleOffsetUtf16": 14208539,
+      "name": "upload",
+      "startUtf16": 90069,
+      "endUtf16": 91044,
+      "absoluteStartUtf16": 14298608,
+      "sha256": "480bf7c5ecfc17d30d4cba8e1fb8cc15660e5273b8a357d6bb9b5343993ed143"
+    },
+    {
+      "path": ".runtime/mindplus-web-backend-20261207/modules/upload-1322-14208539.js",
+      "moduleId": 1322,
+      "globalModuleOffsetUtf16": 14208539,
+      "name": "compile",
+      "startUtf16": 91044,
+      "endUtf16": 92399,
+      "absoluteStartUtf16": 14299583,
+      "sha256": "ce68f1e0f688367d17eb84e54df99d64f8e6ffd1cf5fef6b8b739c2f16d6d8bb"
+    },
+    {
+      "path": ".runtime/mindplus-web-backend-20261207/modules/upload-1322-14208539.js",
+      "moduleId": 1322,
+      "globalModuleOffsetUtf16": 14208539,
+      "name": "writeProfile",
+      "startUtf16": 92765,
+      "endUtf16": 93266,
+      "absoluteStartUtf16": 14301304,
+      "sha256": "d31545ef8608c3f73e37679a6d4c0e9bb2694ca4d2941eeecf5d872e8591421b"
+    },
+    {
+      "path": ".runtime/mindplus-web-backend-20261207/modules/upload-1322-14208539.js",
+      "moduleId": 1322,
+      "globalModuleOffsetUtf16": 14208539,
+      "name": "getBuildPath",
+      "startUtf16": 93266,
+      "endUtf16": 93651,
+      "absoluteStartUtf16": 14301805,
+      "sha256": "e89840d1261287d210b4a269ad99b3baa2a9982c5c89dafc9f3efa7c68aeb4fc"
+    },
+    {
+      "path": ".runtime/mindplus-web-backend-20261207/modules/upload-1322-14208539.js",
+      "moduleId": 1322,
+      "globalModuleOffsetUtf16": 14208539,
+      "name": "generateIno",
+      "startUtf16": 94277,
+      "endUtf16": 94411,
+      "absoluteStartUtf16": 14302816,
+      "sha256": "d75fb4204a6275c7170eec63ce823c409931541da926ff929251c11f5316fb74"
+    },
+    {
+      "path": ".runtime/mindplus-web-backend-20261207/modules/upload-1322-14208539.js",
+      "moduleId": 1322,
+      "globalModuleOffsetUtf16": 14208539,
+      "name": "prepareTempAssetsLibrary",
+      "startUtf16": 94511,
+      "endUtf16": 95381,
+      "absoluteStartUtf16": 14303050,
+      "sha256": "8f13547a96ff4a73ed85f26f80e1a9bcbd20992989a81a25229c4f5d44e9271b"
+    },
+    {
+      "path": ".runtime/mindplus-web-backend-20261207/modules/upload-1322-14208539.js",
+      "moduleId": 1322,
+      "globalModuleOffsetUtf16": 14208539,
+      "name": "extractZipAssetToDir",
+      "startUtf16": 95529,
+      "endUtf16": 96063,
+      "absoluteStartUtf16": 14304068,
+      "sha256": "5f3941234408a8165a398612f1721ced2f1b7dda6f8daae9bc5ee2824e9637d0"
+    }
+  ],
+  "boards": [
+    {
+      "resourceId": "dev-DFRobot-Esp32@0.0.3",
+      "rawRowIndex": 61,
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "configSha256": "ebc73a3f8c22538e9cafb42b7916d00e40dc86a72040946517923b74421e2a16",
+      "mainSha256": "e2609de1828a31a82b98172983ccae3084fb1b58808c4aa6daf9b65ecc9e694b",
+      "configFile": "packages/mindplus-web-resources/objects/ebc73a3f8c22538e9cafb42b7916d00e40dc86a72040946517923b74421e2a16/source.json",
+      "mainFile": "packages/mindplus-web-resources/objects/e2609de1828a31a82b98172983ccae3084fb1b58808c4aa6daf9b65ecc9e694b/bundle.js",
+      "boardConfig": {
+        "showMenu": true,
+        "fqbn": "esp32:esp32:esp32:UploadSpeed=921600,CPUFreq=240,FlashFreq=80,FlashMode=qio,FlashSize=4M,PartitionScheme=default,DebugLevel=none,PSRAM=disabled,LoopCore=1,EventsCore=1,EraseFlash=none,JTAGAdapter=default,ZigbeeMode=default",
+        "board": "esp32:esp32:esp32",
+        "version": "3.3.7-df",
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+      },
+      "libraryConfig": [],
+      "configBoardSame": true,
+      "hooks": [],
+      "configLibrariesSame": true
+    },
+    {
+      "resourceId": "dev-DFRobot-Esp32C3@0.0.3",
+      "rawRowIndex": 24,
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "configSha256": "41a4764f63fb409867168deb30956f17aa1c7a9b80808ffb2514eae9ba6c301d",
+      "mainSha256": "f5c1737cd93a4e78d1ed80567106138fdcbbe4117ee1ef24fd0c027f9f464e33",
+      "configFile": "packages/mindplus-web-resources/objects/41a4764f63fb409867168deb30956f17aa1c7a9b80808ffb2514eae9ba6c301d/source.json",
+      "mainFile": "packages/mindplus-web-resources/objects/f5c1737cd93a4e78d1ed80567106138fdcbbe4117ee1ef24fd0c027f9f464e33/bundle.js",
+      "boardConfig": {
+        "showMenu": true,
+        "fqbn": "esp32:esp32c3:esp32c3:UploadSpeed=921600,CDCOnBoot=default,CPUFreq=160,FlashFreq=80,FlashMode=qio,FlashSize=4M,PartitionScheme=default,DebugLevel=none,EraseFlash=none,JTAGAdapter=default,ZigbeeMode=default",
+        "board": "esp32:esp32c3:esp32c3",
+        "version": "3.3.7-df",
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+      },
+      "libraryConfig": [],
+      "configBoardSame": true,
+      "hooks": [],
+      "configLibrariesSame": true
+    },
+    {
+      "resourceId": "dev-DFRobot-Esp32S3@0.0.3",
+      "rawRowIndex": 41,
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "configSha256": "7ae50ac8471c19d1612a95cf4b5fbffc4b7fb8f0eb5af3c5feb9f60009c42512",
+      "mainSha256": "e01f541be87167b65b37b52a017ce7e662d550ced9371565ed1bb0c6b8807555",
+      "configFile": "packages/mindplus-web-resources/objects/7ae50ac8471c19d1612a95cf4b5fbffc4b7fb8f0eb5af3c5feb9f60009c42512/source.json",
+      "mainFile": "packages/mindplus-web-resources/objects/e01f541be87167b65b37b52a017ce7e662d550ced9371565ed1bb0c6b8807555/bundle.js",
+      "boardConfig": {
+        "showMenu": true,
+        "fqbn": "esp32:esp32s3:esp32s3:UploadSpeed=921600,USBMode=hwcdc,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,CPUFreq=240,FlashMode=qio,FlashSize=8M,PartitionScheme=huge_app,DebugLevel=none,PSRAM=opi,LoopCore=1,EventsCore=1,EraseFlash=none,JTAGAdapter=default,ZigbeeMode=default",
+        "board": "esp32:esp32s3:esp32s3",
+        "version": "3.3.7-df",
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+      },
+      "libraryConfig": [],
+      "configBoardSame": true,
+      "hooks": [],
+      "configLibrariesSame": true
+    },
+    {
+      "resourceId": "dev-DFRobot-arduinoLeonardo@0.0.7",
+      "rawRowIndex": 109,
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "configSha256": "655c060a089c8b9f2a5baa981a465c9941fa9c4bafb8fb4e830e023da38dfc2f",
+      "mainSha256": "7787477f83e62b4561ac6af69158e71b47da57b8a2e22792484ad8db985cdeea",
+      "configFile": "packages/mindplus-web-resources/objects/655c060a089c8b9f2a5baa981a465c9941fa9c4bafb8fb4e830e023da38dfc2f/source.json",
+      "mainFile": "packages/mindplus-web-resources/objects/7787477f83e62b4561ac6af69158e71b47da57b8a2e22792484ad8db985cdeea/bundle.js",
+      "boardConfig": {
+        "fqbn": "",
+        "board": "mindplus:avr:leonardo",
+        "version": "0.0.1",
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+      },
+      "libraryConfig": [
+        "DFRobot_Mindplus_URM10@1.0.1",
+        "DFRobot_Mindplus_Libraries@1.0.0",
+        "DFRobot_Mindplus_SimpleList@1.0.0",
+        "DFRobot_Mindplus_DFString@1.0.0",
+        "DFRobot_Mindplus_IRremote@1.0.0"
+      ],
+      "configBoardSame": true,
+      "hooks": [],
+      "configLibrariesSame": true
+    },
+    {
+      "resourceId": "dev-DFRobot-arduinoMega2560@0.0.7",
+      "rawRowIndex": 48,
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "configSha256": "de816b2e873167e9019cfb2fb11b5de830c683f934f7762d6d48e648cb7d4520",
+      "mainSha256": "da755c311410bafc0867fc70bf5d4e46e10087032c0a2b67258b62722886e7b8",
+      "configFile": "packages/mindplus-web-resources/objects/de816b2e873167e9019cfb2fb11b5de830c683f934f7762d6d48e648cb7d4520/source.json",
+      "mainFile": "packages/mindplus-web-resources/objects/da755c311410bafc0867fc70bf5d4e46e10087032c0a2b67258b62722886e7b8/bundle.js",
+      "boardConfig": {
+        "fqbn": "",
+        "board": "mindplus:avr:mega",
+        "version": "0.0.1",
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+      },
+      "libraryConfig": [
+        "DFRobot_Mindplus_URM10@1.0.1",
+        "DFRobot_Mindplus_SimpleList@1.0.0",
+        "DFRobot_Mindplus_DFString@1.0.0",
+        "DFRobot_Mindplus_Libraries@1.0.0",
+        "DFRobot_Mindplus_Servo@1.0.1",
+        "DFRobot_Mindplus_IRremote@1.0.0"
+      ],
+      "configBoardSame": true,
+      "hooks": [],
+      "configLibrariesSame": true
+    },
+    {
+      "resourceId": "dev-DFRobot-arduinoNano@0.0.7",
+      "rawRowIndex": 102,
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "configSha256": "c6d22f95cdd21ab767f141349e6f86ef4d741ab5d7b149cdb888f3a05ca20754",
+      "mainSha256": "fc6fc8704428c86bcdeea8dcccca1edabb3cfbf4a2ce57b4e3601e5be209a64c",
+      "configFile": "packages/mindplus-web-resources/objects/c6d22f95cdd21ab767f141349e6f86ef4d741ab5d7b149cdb888f3a05ca20754/source.json",
+      "mainFile": "packages/mindplus-web-resources/objects/fc6fc8704428c86bcdeea8dcccca1edabb3cfbf4a2ce57b4e3601e5be209a64c/bundle.js",
+      "boardConfig": {
+        "fqbn": "",
+        "board": "mindplus:avr:nano",
+        "version": "0.0.1",
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+      },
+      "libraryConfig": [
+        "DFRobot_Mindplus_URM10@1.0.1",
+        "DFRobot_Mindplus_Libraries@1.0.0",
+        "DFRobot_Mindplus_SimpleList@1.0.0",
+        "DFRobot_Mindplus_DFString@1.0.0",
+        "DFRobot_Mindplus_IRremote@1.0.0"
+      ],
+      "configBoardSame": true,
+      "hooks": [],
+      "configLibrariesSame": true
+    },
+    {
+      "resourceId": "dev-DFRobot-arduinoUno@0.0.7",
+      "rawRowIndex": 65,
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "configSha256": "5a987a6e2e4ffdc90e03682806b651d71fd50b2127ea537b64fa68b6aa13390a",
+      "mainSha256": "9a4d36443ae75d929f8d9e30dcd56a38b17a48cfbd85442887753db524f283b6",
+      "configFile": "packages/mindplus-web-resources/objects/5a987a6e2e4ffdc90e03682806b651d71fd50b2127ea537b64fa68b6aa13390a/source.json",
+      "mainFile": "packages/mindplus-web-resources/objects/9a4d36443ae75d929f8d9e30dcd56a38b17a48cfbd85442887753db524f283b6/bundle.js",
+      "boardConfig": {
+        "fqbn": "",
+        "board": "mindplus:avr:uno",
+        "version": "0.0.1",
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+      },
+      "libraryConfig": [
+        "DFRobot_Mindplus_URM10@1.0.1",
+        "DFRobot_Mindplus_Libraries@1.0.0",
+        "DFRobot_Mindplus_SimpleList@1.0.0",
+        "DFRobot_Mindplus_DFString@1.0.0",
+        "DFRobot_Mindplus_IRremote@1.0.0"
+      ],
+      "configBoardSame": true,
+      "hooks": [],
+      "configLibrariesSame": true
+    },
+    {
+      "resourceId": "dev-DFRobot-dfrobotKitEdu0047@0.0.6",
+      "rawRowIndex": 90,
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "configSha256": "0e978190194ba1cc6f3057eb9a786ea76de24c711fd23a227c1219c84309418f",
+      "mainSha256": "c5bc9ffd71ad9c017ade1d8c6547a3e1613609952bbb3c9780008397d06547ab",
+      "configFile": "packages/mindplus-web-resources/objects/0e978190194ba1cc6f3057eb9a786ea76de24c711fd23a227c1219c84309418f/source.json",
+      "mainFile": "packages/mindplus-web-resources/objects/c5bc9ffd71ad9c017ade1d8c6547a3e1613609952bbb3c9780008397d06547ab/bundle.js",
+      "boardConfig": {
+        "fqbn": "",
+        "board": "mindplus:avr:uno",
+        "version": "0.0.1",
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+      },
+      "libraryConfig": [
+        "DFRobot_Mindplus_URM10@1.0.1",
+        "DFRobot_Mindplus_SimpleList@1.0.0",
+        "DFRobot_Mindplus_DFString@1.0.0",
+        "DFRobot_Mindplus_Libraries@1.0.0",
+        "DFRobot_Mindplus_DHT@1.0.0",
+        "DFRobot_Mindplus_IRremote@1.0.0",
+        "DFRobot_Mindplus_Servo@1.0.1",
+        "DFRobot_Mindplus_TM1650@1.0.0",
+        "DFRobot_Mindplus_TCS34725@1.0.0",
+        "DFRobot_Mindplus_NeoPixel@1.0.1",
+        "DFRobot_Mindplus_PlayerMini@1.0.1",
+        "DFRobot_Mindplus_LedControl@1.0.0",
+        "DFRobot_Mindplus_SSD1306@1.0.2",
+        "DFRobot_Mindplus_LiquidCrystal@1.0.0"
+      ],
+      "configBoardSame": true,
+      "hooks": [],
+      "configLibrariesSame": true
+    },
+    {
+      "resourceId": "dev-DFRobot-dfrobotKitRob0116@0.0.5",
+      "rawRowIndex": 58,
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "configSha256": "de3e3d8015d3ba0ae6f7673a5f7428c2eba7c782eb258f75a687db302c6f9494",
+      "mainSha256": "548390a116f8595b3baca6e8fe0d1b8f8de1f845ac4afa9a60299744b59dc0d2",
+      "configFile": "packages/mindplus-web-resources/objects/de3e3d8015d3ba0ae6f7673a5f7428c2eba7c782eb258f75a687db302c6f9494/source.json",
+      "mainFile": "packages/mindplus-web-resources/objects/548390a116f8595b3baca6e8fe0d1b8f8de1f845ac4afa9a60299744b59dc0d2/bundle.js",
+      "boardConfig": {
+        "fqbn": "",
+        "board": "mindplus:avr:uno",
+        "version": "0.0.1",
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+      },
+      "libraryConfig": [
+        "DFRobot_Mindplus_Libraries@1.0.0",
+        "DFRobot_Mindplus_SimpleList@1.0.0",
+        "DFRobot_Mindplus_DFString@1.0.0",
+        "DFRobot_Mindplus_VortexRGB@1.0.1",
+        "DFRobot_Mindplus_VortexRGBOld@1.0.1",
+        "DFRobot_Mindplus_VortexMp3@1.0.0",
+        "DFRobot_Mindplus_VortexMp3Old@1.0.0",
+        "DFRobot_Mindplus_VortexProximitySensor@1.0.0",
+        "DFRobot_Mindplus_VortexProximitySensorOld@1.0.0",
+        "DFRobot_Mindplus_VortexDance@1.0.1",
+        "DFRobot_Mindplus_VortexDanceOld@1.0.1"
+      ],
+      "configBoardSame": true,
+      "hooks": [],
+      "configLibrariesSame": true
+    },
+    {
+      "resourceId": "dev-DFRobot-dfrobotKitRob0135@0.0.5",
+      "rawRowIndex": 88,
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "configSha256": "f3d440cad834ef80620a0660bd18aebdb6d89635aa2d3156aac9dd5ec0046411",
+      "mainSha256": "64904a2b84d2429244014f92a10c9b8328737c93186a4a642b22268bdd2196ea",
+      "configFile": "packages/mindplus-web-resources/objects/f3d440cad834ef80620a0660bd18aebdb6d89635aa2d3156aac9dd5ec0046411/source.json",
+      "mainFile": "packages/mindplus-web-resources/objects/64904a2b84d2429244014f92a10c9b8328737c93186a4a642b22268bdd2196ea/bundle.js",
+      "boardConfig": {
+        "fqbn": "",
+        "board": "mindplus:avr:uno",
+        "version": "0.0.1",
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+      },
+      "libraryConfig": [
+        "DFRobot_Mindplus_URM10@1.0.1",
+        "DFRobot_Mindplus_SimpleList@1.0.0",
+        "DFRobot_Mindplus_DFString@1.0.0",
+        "DFRobot_Mindplus_Libraries@1.0.0",
+        "DFRobot_Mindplus_DS18B20@1.0.1",
+        "DFRobot_Mindplus_IRremote@1.0.0",
+        "DFRobot_Mindplus_Servo@1.0.1"
+      ],
+      "configBoardSame": true,
+      "hooks": [],
+      "configLibrariesSame": true
+    },
+    {
+      "resourceId": "dev-DFRobot-dfrobotKitRob0147@0.0.6",
+      "rawRowIndex": 70,
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "configSha256": "d6817be688ba120bcf3b2a331c746a53282f63c80fc677ece5ebf9d4c5525b9f",
+      "mainSha256": "2d809f4523e35d1a4c09e8491cdd0caa3862aeab7acc16952ec4d913d0643f1d",
+      "configFile": "packages/mindplus-web-resources/objects/d6817be688ba120bcf3b2a331c746a53282f63c80fc677ece5ebf9d4c5525b9f/source.json",
+      "mainFile": "packages/mindplus-web-resources/objects/2d809f4523e35d1a4c09e8491cdd0caa3862aeab7acc16952ec4d913d0643f1d/bundle.js",
+      "boardConfig": {
+        "fqbn": "",
+        "board": "mindplus:nRF52:microbitnew",
+        "version": "0.0.1",
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+      },
+      "libraryConfig": [
+        "DFRobot_Mindplus_URM10@1.0.1",
+        "DFRobot_Mindplus_SimpleList@1.0.0",
+        "DFRobot_Mindplus_DFString@1.0.0",
+        "DFRobot_Mindplus_Libraries@1.0.0",
+        "DFRobot_Microbit_Sound@1.0.0",
+        "DFRobot_Microbit_Matrix@1.0.0",
+        "DFRobot_Microbit_Radio@1.0.0",
+        "DFRobot_Microbit_Sensors@1.0.0",
+        "DFRobot_Microbit_Microphone@1.0.0"
+      ],
+      "configBoardSame": true,
+      "hooks": [
+        {
+          "name": "upload",
+          "startUtf16": 138684,
+          "endUtf16": 138741,
+          "sourceSha256": "dc58f33e4de41f3c588c72a240e3120303176180263cf066864d2dac86ade42b",
+          "source": "function(t,e){return(0,c.microbitBurn)(this.runtime,t,e)}"
+        },
+        {
+          "name": "willCompile",
+          "startUtf16": 138768,
+          "endUtf16": 138866,
+          "sourceSha256": "68c94a0db488c7fc5896fb8a0e0467c455454bbe7b6193df28f4bb50c19ab4f3",
+          "source": "function(t){-1!==t.indexOf(\"Sensors.calibrate()\")?this.isShowCalibrate=!0:this.isShowCalibrate=!1}"
+        },
+        {
+          "name": "didUpload",
+          "startUtf16": 138891,
+          "endUtf16": 139443,
+          "sourceSha256": "f12b37206b3973b9354143977df16845205ab1ab6b25196b6163c9051b14fa41",
+          "source": "function(){var t=this;this.isShowCalibrate&&this.runtime.dfrobotAlert((0,r.formatMessage)({id:\"gui.dialog.prompt\",default:\"Note\"}),(0,r.formatMessage)({id:\"gui.dialog.turnMicrobitCompass\",default:\"Need to calibrate the electronic compass, please adjust the attitude of micro:bit to move the blinking LED lights until all LED lights are on\"}),{timeout:2e4,btns:[{text:(0,r.formatMessage)({id:\"gui.dialog.operationShow\",default:\"Operational demonstration\"}),callBack:function(){t.runtime.activateDeck(\"microbit-calibration\")}}]}),this.isShowCalibrate=!1}"
+        }
+      ],
+      "configLibrariesSame": true
+    },
+    {
+      "resourceId": "dev-DFRobot-dfrobotKitRob0148@0.0.6",
+      "rawRowIndex": 8,
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "configSha256": "7b499e81a5a583d7359a02b83f1166c296c48beb34da56b642f1e6a53c67b227",
+      "mainSha256": "cfca6071018fec0df2b5d567c5c87a8da0a1286a5fc9340c1c4c6b973a6975e0",
+      "configFile": "packages/mindplus-web-resources/objects/7b499e81a5a583d7359a02b83f1166c296c48beb34da56b642f1e6a53c67b227/source.json",
+      "mainFile": "packages/mindplus-web-resources/objects/cfca6071018fec0df2b5d567c5c87a8da0a1286a5fc9340c1c4c6b973a6975e0/bundle.js",
+      "boardConfig": {
+        "fqbn": "",
+        "board": "mindplus:nRF52:microbitnew",
+        "version": "0.0.1",
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+      },
+      "libraryConfig": [
+        "DFRobot_Mindplus_URM10@1.0.1",
+        "DFRobot_Mindplus_SimpleList@1.0.0",
+        "DFRobot_Mindplus_DFString@1.0.0",
+        "DFRobot_Mindplus_Maqueen_Motor@1.0.0",
+        "DFRobot_Mindplus_NeoPixel@1.0.1",
+        "DFRobot_Mindplus_IRremote@1.0.1",
+        "DFRobot_Microbit_Sound@1.0.0",
+        "DFRobot_Microbit_Matrix@1.0.0",
+        "DFRobot_Microbit_Radio@1.0.0",
+        "DFRobot_Microbit_Sensors@1.0.0",
+        "DFRobot_Microbit_Microphone@1.0.0",
+        "DFRobot_Mindplus_MaqueenV5@1.0.0"
+      ],
+      "configBoardSame": true,
+      "hooks": [
+        {
+          "name": "upload",
+          "startUtf16": 206912,
+          "endUtf16": 206969,
+          "sourceSha256": "0a3e20d19f21dcd46753cb707eb57a42ae36441c961741e5a2adb4bf2264cffe",
+          "source": "function(e,t){return(0,u.microbitBurn)(this.runtime,e,t)}"
+        },
+        {
+          "name": "willCompile",
+          "startUtf16": 206996,
+          "endUtf16": 207094,
+          "sourceSha256": "531cf11f3ecbae5a8a12c0e8951a06cbb6a7f249b88b34905e8dd6dbcb7117ff",
+          "source": "function(e){-1!==e.indexOf(\"Sensors.calibrate()\")?this.isShowCalibrate=!0:this.isShowCalibrate=!1}"
+        },
+        {
+          "name": "didUpload",
+          "startUtf16": 207119,
+          "endUtf16": 207671,
+          "sourceSha256": "66808e2fea3fc73b9931b4a2fa14ddc5e20893d3c0c8406cebc05e132422c85e",
+          "source": "function(){var e=this;this.isShowCalibrate&&this.runtime.dfrobotAlert((0,r.formatMessage)({id:\"gui.dialog.prompt\",default:\"Note\"}),(0,r.formatMessage)({id:\"gui.dialog.turnMicrobitCompass\",default:\"Need to calibrate the electronic compass, please adjust the attitude of micro:bit to move the blinking LED lights until all LED lights are on\"}),{timeout:2e4,btns:[{text:(0,r.formatMessage)({id:\"gui.dialog.operationShow\",default:\"Operational demonstration\"}),callBack:function(){e.runtime.activateDeck(\"microbit-calibration\")}}]}),this.isShowCalibrate=!1}"
+        }
+      ],
+      "configLibrariesSame": true
+    },
+    {
+      "resourceId": "dev-DFRobot-dfrobotKitRobt0137@0.0.6",
+      "rawRowIndex": 46,
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "configSha256": "d73c1f72017d4dc53cecdd69383023db5040398e0697db61803669a7c197551e",
+      "mainSha256": "6ddef32e77b2f549784a2cc42671ffee26da15406081c04eaa30e31ac629bbb4",
+      "configFile": "packages/mindplus-web-resources/objects/d73c1f72017d4dc53cecdd69383023db5040398e0697db61803669a7c197551e/source.json",
+      "mainFile": "packages/mindplus-web-resources/objects/6ddef32e77b2f549784a2cc42671ffee26da15406081c04eaa30e31ac629bbb4/bundle.js",
+      "boardConfig": {
+        "fqbn": "",
+        "board": "mindplus:avr:uno",
+        "version": "0.0.1",
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+      },
+      "libraryConfig": [
+        "DFRobot_Mindplus_MAX@1.0.1",
+        "DFRobot_Mindplus_DFString@1.0.0",
+        "DFRobot_Mindplus_SimpleList@1.0.0"
+      ],
+      "configBoardSame": true,
+      "hooks": [],
+      "configLibrariesSame": true
+    },
+    {
+      "resourceId": "dev-DFRobot-firebeetleEsp32@0.0.7",
+      "rawRowIndex": 97,
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "configSha256": "f83d1ecae3d7e446d222d2cde96c3175aeb384e22323d2d893fce0591e9fd9ef",
+      "mainSha256": "66ee24e5365ce1ad4e4660840668d17d4667e8b1db4a7cc8b0c5c1a1a6350f91",
+      "configFile": "packages/mindplus-web-resources/objects/f83d1ecae3d7e446d222d2cde96c3175aeb384e22323d2d893fce0591e9fd9ef/source.json",
+      "mainFile": "packages/mindplus-web-resources/objects/66ee24e5365ce1ad4e4660840668d17d4667e8b1db4a7cc8b0c5c1a1a6350f91/bundle.js",
+      "boardConfig": {
+        "fqbn": "mindplus:esp32:fireBeetleEsp32:FlashMode=dio,FlashFreq=80,UploadSpeed=750000,DebugLevel=none",
+        "board": "mindplus:esp32:fireBeetleEsp32",
+        "version": "0.0.4",
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+      },
+      "libraryConfig": [
+        "DFRobot_Mindplus_URM10@1.0.1",
+        "DFRobot_Mindplus_MPython@1.0.1",
+        "DFRobot_Mindplus_SimpleList@1.0.0",
+        "DFRobot_Mindplus_DFString@1.0.0",
+        "DFRobot_Mindplus_IRremote@1.0.0"
+      ],
+      "configBoardSame": true,
+      "hooks": [],
+      "configLibrariesSame": true
+    },
+    {
+      "resourceId": "dev-DFRobot-firebeetleEsp32E@0.0.7",
+      "rawRowIndex": 23,
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "configSha256": "5d6ba55db646d689b68c9dbdf47f410c89034266b5db0bad414e98c85f9f1f93",
+      "mainSha256": "c762c960e9d9ebc81c8832c1e62adb2b538a199f85f3d7a0eaec7510f176f4ae",
+      "configFile": "packages/mindplus-web-resources/objects/5d6ba55db646d689b68c9dbdf47f410c89034266b5db0bad414e98c85f9f1f93/source.json",
+      "mainFile": "packages/mindplus-web-resources/objects/c762c960e9d9ebc81c8832c1e62adb2b538a199f85f3d7a0eaec7510f176f4ae/bundle.js",
+      "boardConfig": {
+        "fqbn": "mindplus:esp32:fireBeetleEsp32E:FlashFreq=80,UploadSpeed=921600,DebugLevel=none",
+        "board": "mindplus:esp32:fireBeetleEsp32E",
+        "version": "0.0.4",
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+      },
+      "libraryConfig": [
+        "DFRobot_Mindplus_URM10@1.0.1",
+        "DFRobot_Mindplus_MPython@1.0.1",
+        "DFRobot_Mindplus_SimpleList@1.0.0",
+        "DFRobot_Mindplus_DFString@1.0.0",
+        "DFRobot_Mindplus_IRremote@1.0.0"
+      ],
+      "configBoardSame": true,
+      "hooks": [],
+      "configLibrariesSame": true
+    },
+    {
+      "resourceId": "dev-DFRobot-firebeetleEsp8266@0.0.6",
+      "rawRowIndex": 62,
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "configSha256": "ed85f63c9096ff492dc20b212bab0b853fb52fdeb0f9b1ecacd520280b945a86",
+      "mainSha256": "138706c6c3749711ece73f9880420890e2eb6fadb3d87a25994f6667167715bf",
+      "configFile": "packages/mindplus-web-resources/objects/ed85f63c9096ff492dc20b212bab0b853fb52fdeb0f9b1ecacd520280b945a86/source.json",
+      "mainFile": "packages/mindplus-web-resources/objects/138706c6c3749711ece73f9880420890e2eb6fadb3d87a25994f6667167715bf/bundle.js",
+      "boardConfig": {
+        "fqbn": "mindplus:esp8266:generic:xtal=80,vt=flash,exception=disabled,stacksmash=disabled,ssl=all,mmu=3232,non32xfer=fast,ResetMethod=nodemcu,CrystalFreq=26,FlashFreq=40,FlashMode=dout,eesz=4M3M,led=2,sdk=nonosdk_190703,ip=lm2f,dbg=Disabled,lvl=None____,wipe=none,baud=115200",
+        "board": "mindplus:esp8266:generic",
+        "version": "3.0.2",
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+      },
+      "libraryConfig": [
+        "DFRobot_Mindplus_SimpleList@1.0.0",
+        "DFRobot_Mindplus_DFString@1.0.0"
+      ],
+      "configBoardSame": true,
+      "hooks": [],
+      "configLibrariesSame": true
+    },
+    {
+      "resourceId": "dev-DFRobot-handpyESP32S3@0.0.3",
+      "rawRowIndex": 96,
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "configSha256": "64e128622fdc46fa20075605c0553d33100991b16fa7d42b901565e27c436fdc",
+      "mainSha256": "93ad8342e2e52ebfa9ca3f0f33a2f1008eb70fa83c449c6a6488b2e9de8c6664",
+      "configFile": "packages/mindplus-web-resources/objects/64e128622fdc46fa20075605c0553d33100991b16fa7d42b901565e27c436fdc/source.json",
+      "mainFile": "packages/mindplus-web-resources/objects/93ad8342e2e52ebfa9ca3f0f33a2f1008eb70fa83c449c6a6488b2e9de8c6664/bundle.js",
+      "boardConfig": {
+        "fqbn": "mpython:esp32:labplus_mpython_v3:UploadSpeed=921600,USBMode=hwcdc,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,CPUFreq=240,FlashMode=qio,FlashSize=16M,PartitionScheme=mpython_16MiB,DebugLevel=none,PSRAM=enabled,LoopCore=1,EventsCore=1,EraseFlash=none,JTAGAdapter=default,ZigbeeMode=default",
+        "board": "mpython:esp32:labplus_mpython_v3",
+        "version": "3.0.0-df",
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+      },
+      "libraryConfig": [],
+      "configBoardSame": true,
+      "hooks": [
+        {
+          "name": "willUpload",
+          "startUtf16": 145124,
+          "endUtf16": 146600,
+          "sourceSha256": "e1afad1146d587eb614c1b5ab451e4995dd1f3116e819c4ce3dca48e79265249",
+          "source": "function(e){var t=this,l=this.runtime.getChildProcess().spawn;return new Promise((function(o,i){t.child&&t.child.kill(\"SIGINT\"),t.runtime.pushOutputMessage(\"read flash, check font file.\\n\");var u=t.getCommandArgs(\"esptool\",[\"--chip\",\"esp32s3\",\"--port\",e,\"--baud\",\"1152000\",\"read_flash\",\"0x3E0008\",\"8\",\"\".concat(t.runtime.assetPath.getCurrentDevicePath(),\"/firmware/mpython3Font.ck\")]);t.child=l(u[0],u[1]),t.child.stdout.on(\"data\",(function(e){t.runtime.pushOutputMessage(e)})),t.child.stderr.on(\"data\",(function(e){t.runtime.pushOutputMessage(e)})),t.child.on(\"exit\",(function(e){0===e?o():i(e),t.child=null}))})).then((function(){return t.runtime.fs.readFile(\"\".concat(t.runtime.assetPath.getCurrentDevicePath(),\"/firmware/mpython3Font.ck\"))})).then((function(l){if(console.log(\"mpython3Font\",l),\"littlefs\"===l)return!0;var o=t.runtime.getChildProcess().spawn;return new Promise((function(l,i){t.child&&t.child.kill(\"SIGINT\");var u=t.getCommandArgs(\"esptool\",[\"--chip\",\"esp32s3\",\"--port\",e,\"--baud\",\"1152000\",\"--before\",\"default_reset\",\"--after\",\"hard_reset\",\"write_flash\",\"-z\",\"--flash_mode\",\"keep\",\"--flash_freq\",\"keep\",\"--flash_size\",\"keep\",\"0x0\",\"\".concat(t.runtime.assetPath.getCurrentDevicePath(),\"/firmware/mPython_v3_arduino.bin\")]);t.child=o(u[0],u[1]),t.child.stdout.on(\"data\",(function(e){t.runtime.pushOutputMessage(e)})),t.child.stderr.on(\"data\",(function(e){t.runtime.pushOutputMessage(e)})),t.child.on(\"exit\",(function(e){0===e?l():i(e),t.child=null}))}))}))}"
+        }
+      ],
+      "configLibrariesSame": true
+    },
+    {
+      "resourceId": "dev-DFRobot-handpyEsp32@0.0.7",
+      "rawRowIndex": 87,
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "configSha256": "8a548ecf08eb6cd77d582656300650ca2a74407272af0ab640e571463922702c",
+      "mainSha256": "5ded53f29a433f457fc093b9b133aeb11b53a982471ce643c5769a223c7ada59",
+      "configFile": "packages/mindplus-web-resources/objects/8a548ecf08eb6cd77d582656300650ca2a74407272af0ab640e571463922702c/source.json",
+      "mainFile": "packages/mindplus-web-resources/objects/5ded53f29a433f457fc093b9b133aeb11b53a982471ce643c5769a223c7ada59/bundle.js",
+      "boardConfig": {
+        "showMenu": true,
+        "fqbn": "mindplus:esp32:mpython:FlashMode=dio,FlashFreq=80,UploadSpeed=1500000,DebugLevel=none",
+        "board": "mindplus:esp32:mpython",
+        "version": "0.0.4",
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+      },
+      "libraryConfig": [
+        "DFRobot_Mindplus_MPython@1.0.1",
+        "DFRobot_Mindplus_DFString@1.0.0",
+        "DFRobot_Mindplus_SimpleList@1.0.0"
+      ],
+      "configBoardSame": true,
+      "hooks": [
+        {
+          "name": "willUpload",
+          "startUtf16": 171503,
+          "endUtf16": 172952,
+          "sourceSha256": "2bace3a31268de6d9391a4b1c73cfe538f935bc5dca84da42e16e99436659f2b",
+          "source": "function(e){var t=this,l=this.runtime.getChildProcess().spawn;return new Promise((function(i,o){t.child&&t.child.kill(\"SIGINT\"),t.runtime.pushOutputMessage(\"read flash, check font file.\\n\");var a=t.getCommandArgs(\"esptool\",[\"--chip\",\"esp32\",\"--port\",e,\"--baud\",\"1500000\",\"read_flash\",\"0x400000\",\"4\",\"\".concat(t.runtime.assetPath.getCurrentDeviceTempPath(),\"/mpythonFont.ck\")]);t.child=l(a[0],a[1]),t.child.stdout.on(\"data\",(function(e){t.runtime.pushOutputMessage(e)})),t.child.stderr.on(\"data\",(function(e){t.runtime.pushOutputMessage(e)})),t.child.on(\"exit\",(function(e){0===e?i():o(e),t.child=null}))})).then((function(){return t.runtime.fs.readFile(\"\".concat(t.runtime.assetPath.getCurrentDeviceTempPath(),\"/mpythonFont.ck\"))})).then((function(l){if(console.log(\"mpythonFont\",l),\"GUIX\"===l)return!0;var i=t.runtime.getChildProcess().spawn;return new Promise((function(l,o){t.child&&t.child.kill(\"SIGINT\");var a=t.getCommandArgs(\"esptool\",[\"--port\",e,\"--baud\",\"1500000\",\"--before\",\"default_reset\",\"--after\",\"hard_reset\",\"write_flash\",\"-z\",\"--flash_mode\",\"dio\",\"--flash_freq\",\"80m\",\"--flash_size\",\"detect\",\"0x400000\",\"\".concat(t.runtime.assetPath.getCurrentDevicePath(),\"/firmware/Noto_Sans_CJK_SC_Light16.xbf\")]);t.child=i(a[0],a[1]),t.child.stdout.on(\"data\",(function(e){t.runtime.pushOutputMessage(e)})),t.child.stderr.on(\"data\",(function(e){t.runtime.pushOutputMessage(e)})),t.child.on(\"exit\",(function(e){0===e?l():o(e),t.child=null}))}))}))}"
+        }
+      ],
+      "configLibrariesSame": true
+    },
+    {
+      "resourceId": "dev-DFRobot-microbitV1@0.0.1",
+      "rawRowIndex": 9,
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "configSha256": "b7dbfdfeb671a510669f42a8b0cf5547a34b9be359fb200e5241e8a5d81af093",
+      "mainSha256": "9d7c60470afcd88bbdb1aa79001b75cff8ec45f355f713afe1313ed79981ae67",
+      "configFile": "packages/mindplus-web-resources/objects/b7dbfdfeb671a510669f42a8b0cf5547a34b9be359fb200e5241e8a5d81af093/source.json",
+      "mainFile": "packages/mindplus-web-resources/objects/9d7c60470afcd88bbdb1aa79001b75cff8ec45f355f713afe1313ed79981ae67/bundle.js",
+      "boardConfig": {
+        "fqbn": "",
+        "board": "mindplus:nRF5:BBCmicrobit",
+        "version": "0.0.1",
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+      },
+      "libraryConfig": [
+        "DFRobot_Microbit_Sound@1.0.0",
+        "DFRobot_Mindplus_SimpleList@1.0.0",
+        "DFRobot_Microbit_Matrix@1.0.0",
+        "DFRobot_Microbit_Radio@1.0.0",
+        "DFRobot_Microbit_Sensors@1.0.0",
+        "DFRobot_Mindplus_DFString@1.0.0",
+        "DFRobot_Microbit_Microphone@1.0.0"
+      ],
+      "configBoardSame": true,
+      "hooks": [
+        {
+          "name": "upload",
+          "startUtf16": 124709,
+          "endUtf16": 124766,
+          "sourceSha256": "3787002c00bfef110a7798504f6fc1ec0997f0761100d4e1bcaaf80f1b70bc4f",
+          "source": "function(i,t){return(0,a.microbitBurn)(this.runtime,i,t)}"
+        },
+        {
+          "name": "willCompile",
+          "startUtf16": 124793,
+          "endUtf16": 124891,
+          "sourceSha256": "8549dd901cd877a513b619f2fa4c8de9e6ddf52fe2dd93410366fcc9a5306793",
+          "source": "function(i){-1!==i.indexOf(\"Sensors.calibrate()\")?this.isShowCalibrate=!0:this.isShowCalibrate=!1}"
+        },
+        {
+          "name": "didUpload",
+          "startUtf16": 124916,
+          "endUtf16": 125468,
+          "sourceSha256": "811384c4b8dfecfb420e4064013e9b7397f84588ef483914b182ef1b8e390081",
+          "source": "function(){var i=this;this.isShowCalibrate&&this.runtime.dfrobotAlert((0,c.formatMessage)({id:\"gui.dialog.prompt\",default:\"Note\"}),(0,c.formatMessage)({id:\"gui.dialog.turnMicrobitCompass\",default:\"Need to calibrate the electronic compass, please adjust the attitude of micro:bit to move the blinking LED lights until all LED lights are on\"}),{timeout:2e4,btns:[{text:(0,c.formatMessage)({id:\"gui.dialog.operationShow\",default:\"Operational demonstration\"}),callBack:function(){i.runtime.activateDeck(\"microbit-calibration\")}}]}),this.isShowCalibrate=!1}"
+        }
+      ],
+      "configLibrariesSame": true
+    },
+    {
+      "resourceId": "dev-DFRobot-microbitV2@0.0.7",
+      "rawRowIndex": 94,
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "configSha256": "0de52578eab630e60d36ad2cb4fc5cf43a1ae061e42a5a3272069184c23ae092",
+      "mainSha256": "fd1b2b689ccf02c07051e4c4adf353ca3f5ece3b84d6a9c2c1e667b3f8196d6d",
+      "configFile": "packages/mindplus-web-resources/objects/0de52578eab630e60d36ad2cb4fc5cf43a1ae061e42a5a3272069184c23ae092/source.json",
+      "mainFile": "packages/mindplus-web-resources/objects/fd1b2b689ccf02c07051e4c4adf353ca3f5ece3b84d6a9c2c1e667b3f8196d6d/bundle.js",
+      "boardConfig": {
+        "fqbn": "",
+        "board": "mindplus:nRF52:microbitnew",
+        "version": "0.0.1",
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+      },
+      "libraryConfig": [
+        "DFRobot_Microbit_Sound@1.0.0",
+        "DFRobot_Mindplus_SimpleList@1.0.0",
+        "DFRobot_Microbit_Matrix@1.0.0",
+        "DFRobot_Microbit_Radio@1.0.0",
+        "DFRobot_Microbit_Sensors@1.0.0",
+        "DFRobot_Mindplus_DFString@1.0.0",
+        "DFRobot_Microbit_Microphone@1.0.0"
+      ],
+      "configBoardSame": true,
+      "hooks": [
+        {
+          "name": "upload",
+          "startUtf16": 125479,
+          "endUtf16": 125536,
+          "sourceSha256": "947a06195654c7d7bc5248b3f1788a9e966276a789e2b08a40dcf9a9bdec5b92",
+          "source": "function(e,i){return(0,a.microbitBurn)(this.runtime,e,i)}"
+        },
+        {
+          "name": "willCompile",
+          "startUtf16": 125563,
+          "endUtf16": 125661,
+          "sourceSha256": "531cf11f3ecbae5a8a12c0e8951a06cbb6a7f249b88b34905e8dd6dbcb7117ff",
+          "source": "function(e){-1!==e.indexOf(\"Sensors.calibrate()\")?this.isShowCalibrate=!0:this.isShowCalibrate=!1}"
+        },
+        {
+          "name": "didUpload",
+          "startUtf16": 125686,
+          "endUtf16": 126238,
+          "sourceSha256": "654a5bdae68b546f393737ea2028e0249624ed43518c87f4c2e357ae7a9bfee0",
+          "source": "function(){var e=this;this.isShowCalibrate&&this.runtime.dfrobotAlert((0,c.formatMessage)({id:\"gui.dialog.prompt\",default:\"Note\"}),(0,c.formatMessage)({id:\"gui.dialog.turnMicrobitCompass\",default:\"Need to calibrate the electronic compass, please adjust the attitude of micro:bit to move the blinking LED lights until all LED lights are on\"}),{timeout:2e4,btns:[{text:(0,c.formatMessage)({id:\"gui.dialog.operationShow\",default:\"Operational demonstration\"}),callBack:function(){e.runtime.activateDeck(\"microbit-calibration\")}}]}),this.isShowCalibrate=!1}"
+        }
+      ],
+      "configLibrariesSame": true
+    },
+    {
+      "resourceId": "dev-DFRobot-piPico@0.0.6",
+      "rawRowIndex": 45,
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "configSha256": "a9a68b3e2ef4c594587faeb7af517e6dd9e743414327704b4d61e173463cdbbf",
+      "mainSha256": "d2ca52cb8d62da34fdf9bba9051d30b9e5764b83ba5bcbb49165366365e3e751",
+      "configFile": "packages/mindplus-web-resources/objects/a9a68b3e2ef4c594587faeb7af517e6dd9e743414327704b4d61e173463cdbbf/source.json",
+      "mainFile": "packages/mindplus-web-resources/objects/d2ca52cb8d62da34fdf9bba9051d30b9e5764b83ba5bcbb49165366365e3e751/bundle.js",
+      "boardConfig": {
+        "fqbn": "mindplus:rp2040:rpipico:flash=2097152_0,freq=133,opt=Small,rtti=Disabled,stackprotect=Disabled,exceptions=Disabled,dbgport=Disabled,dbglvl=None,usbstack=picosdk",
+        "board": "mindplus:rp2040:rpipico",
+        "version": "3.9.3",
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+      },
+      "libraryConfig": [
+        "DFRobot_Mindplus_SimpleList@1.0.0",
+        "DFRobot_Mindplus_DFString@1.0.0"
+      ],
+      "configBoardSame": true,
+      "hooks": [],
+      "configLibrariesSame": true
+    },
+    {
+      "resourceId": "dev-DFRobot-telloEsp32@0.0.6",
+      "rawRowIndex": 47,
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "configSha256": "a80b0b1cb58b282b1d0d45d10fa826cf923a3c0b4fdd98841fba1199a30f0612",
+      "mainSha256": "592d88e5a33a9411847bb450860064c3a32211a4ecec24b2390537bb94faaad5",
+      "configFile": "packages/mindplus-web-resources/objects/a80b0b1cb58b282b1d0d45d10fa826cf923a3c0b4fdd98841fba1199a30f0612/source.json",
+      "mainFile": "packages/mindplus-web-resources/objects/592d88e5a33a9411847bb450860064c3a32211a4ecec24b2390537bb94faaad5/bundle.js",
+      "boardConfig": {
+        "fqbn": "mindplus:esp32:telloesp32:PSRAM=disabled,PartitionScheme=minimal,CPUFreq=240,FlashMode=dio,FlashFreq=80,FlashSize=2M,UploadSpeed=1500000,DebugLevel=none",
+        "board": "mindplus:esp32:telloesp32",
+        "version": "0.0.4",
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+      },
+      "libraryConfig": [
+        "DFRobot_Mindplus_RMTT_Libs@1.0.0",
+        "DFRobot_Mindplus_DFString@1.0.0",
+        "DFRobot_Mindplus_SimpleList@1.0.0"
+      ],
+      "configBoardSame": true,
+      "hooks": [],
+      "configLibrariesSame": true
+    },
+    {
+      "resourceId": "dev-DFRobot-unihikerK10@0.0.11",
+      "rawRowIndex": 25,
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "configSha256": "c59306266d3c9e45aea20924df3022a591ebb6b3729ae9669c36962abbb031c9",
+      "mainSha256": "324d5982d61209b2020230bf0e2885aec1ebd1700cc3c5112291a6e3a5fe43c5",
+      "configFile": "packages/mindplus-web-resources/objects/c59306266d3c9e45aea20924df3022a591ebb6b3729ae9669c36962abbb031c9/source.json",
+      "mainFile": "packages/mindplus-web-resources/objects/324d5982d61209b2020230bf0e2885aec1ebd1700cc3c5112291a6e3a5fe43c5/bundle.js",
+      "boardConfig": {
+        "fqbn": "mindplus:esp32s3:k10:CDCOnBoot=cdc",
+        "board": "mindplus:esp32s3:k10",
+        "version": "1.0.3",
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json"
+      },
+      "libraryConfig": [
+        "DFRobot_Mindplus_DFString@1.0.0",
+        "DFRobot_Mindplus_SimpleList@1.0.0",
+        "DFRobot_Mindplus_ArduinoJson@1.0.0"
+      ],
+      "configBoardSame": true,
+      "hooks": [
+        {
+          "name": "willCompile",
+          "startUtf16": 371884,
+          "endUtf16": 371897,
+          "sourceSha256": "72034181372baaf5e9f84b1d7099c2aeeab5983b81b9872e06c6179127b23197",
+          "source": "function(e){}"
+        },
+        {
+          "name": "willUpload",
+          "startUtf16": 371923,
+          "endUtf16": 373821,
+          "sourceSha256": "40f10d2d42af3377cecdeb9c5c1d0da3254babf282cf8698847e925cd32bc1b7",
+          "source": "(d=(0,a.default)(l.default.mark((function e(t,i,s){var a,o,n,r,c,b;return l.default.wrap((function(e){for(;;)switch(e.prev=e.next){case 0:return e.next=2,this.getModelAssets(s);case 2:if((a=e.sent).length){e.next=5;break}return e.abrupt(\"return\");case 5:if(o=this.runtime.assetPath.getCurrentDeviceTempPath(),n=\"\".concat(o,\"/\").concat(\"model\"),r=\"\".concat(o,\"/\").concat(\"model\",\".bin\"),c=a[a.length-1],a.length>1&&this.runtime.pushOutputMessage('only one model can be flashed, use \"'.concat(c.name,'\".\\n')),!c.sha256){e.next=19;break}return e.next=13,this.readModelInfo(t);case 13:if(!(b=e.sent)||b.sha256!==c.sha256){e.next=19;break}return this.runtime.pushOutputMessage(\"model file is unchanged, skip model flash.\\n\"),e.next=18,(0,u.delay)(3e3);case 18:return e.abrupt(\"return\");case 19:return this.runtime.pushOutputMessage(\"unzip model file: \".concat(c.name,\"\\n\")),e.next=22,this.runtime.fs.mkdir(n,{recursive:!0}).catch((function(e){return null}));case 22:return e.next=24,this.runtime.fs.writeFile(\"\".concat(n,\"/\").concat(\"model.tflite\"),c.data);case 24:return this.runtime.pushOutputMessage(\"create model image...\\n\"),e.next=27,this.runCommand([this.getMklittlefsPath(),[\"-c\",n,\"-b\",\"\".concat(4096),\"-p\",\"\".concat(256),\"-s\",\"\".concat(4672512),r]]);case 27:return this.runtime.pushOutputMessage(\"write model hash...\\n\"),e.next=30,this.patchModelImage(r,c.sha256);case 30:return this.runtime.pushOutputMessage(\"flash model image...\\n\"),e.next=33,this.runCommand(this.getCommandArgs(\"esptool\",[\"--chip\",\"esp32s3\",\"--port\",t,\"--baud\",\"921600\",\"--before\",\"default_reset\",\"--after\",\"hard_reset\",\"write_flash\",\"-z\",\"--flash_mode\",\"dio\",\"--flash_freq\",\"80m\",\"--flash_size\",\"detect\",\"0x510000\",r]));case 33:return e.next=35,(0,u.delay)(3e3);case 35:this.runtime.pushOutputMessage(\"model flash done.\\n\");case 36:case\"end\":return e.stop()}}),e,this)}))),function(e,t,i){return d.apply(this,arguments)})"
+        }
+      ],
+      "configLibrariesSame": true
+    }
+  ],
+  "plans": [
+    {
+      "resourceId": "dev-DFRobot-arduinoUno@0.0.7",
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "rawRowIndex": 65,
+      "configSha256": "5a987a6e2e4ffdc90e03682806b651d71fd50b2127ea537b64fa68b6aa13390a",
+      "mainSha256": "9a4d36443ae75d929f8d9e30dcd56a38b17a48cfbd85442887753db524f283b6",
+      "sourceBoard": "mindplus:avr:uno",
+      "coreRef": "mindplus:avr@0.0.1",
+      "originalFqbn": "",
+      "effectiveFqbn": "mindplus:avr:uno",
+      "host": {
+        "os": "windows",
+        "arch": "amd64",
+        "cliSha256": "71ae87ece65f9448a1a5fcd5db3ee321877548699124440765eaa6258716e425",
+        "source": "Native static report, not browser UA"
+      },
+      "declaredLibraries": [
+        "DFRobot_Mindplus_URM10@1.0.1",
+        "DFRobot_Mindplus_Libraries@1.0.0",
+        "DFRobot_Mindplus_SimpleList@1.0.0",
+        "DFRobot_Mindplus_DFString@1.0.0",
+        "DFRobot_Mindplus_IRremote@1.0.0"
+      ],
+      "resolvedLibraries": [
+        "DFRobot_Mindplus_URM10@1.0.1",
+        "DFRobot_Mindplus_Libraries@1.0.0",
+        "DFRobot_Mindplus_Servo@1.0.0",
+        "DFRobot_Microbit_Pwm@1.0.0",
+        "DFRobot_Mindplus_SimpleList@1.0.0",
+        "DFRobot_Mindplus_DFString@1.0.0",
+        "DFRobot_Mindplus_IRremote@1.0.0"
+      ],
+      "archives": [
+        {
+          "kind": "core",
+          "ref": "mindplus:avr@0.0.1",
+          "sha256": "f5991fb9cc59e01c1e7b30a1135dad1e3132fc4a5338b05ac81110622a885fca",
+          "sizeBytes": 2989528,
+          "fileName": "avr-0.0.1.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/f5991fb9cc59e01c1e7b30a1135dad1e3132fc4a5338b05ac81110622a885fca/avr-0.0.1.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/package/avr/avr-0.0.1.zip"
+          ]
+        },
+        {
+          "kind": "tool",
+          "ref": "mindplus:avr-gcc@5.4.0",
+          "host": "x86_64-mingw32",
+          "score": 1000,
+          "sha256": "5f00b03399b551dce93c6f38140dbac0d92e46675b89f473beec1cd2935531f0",
+          "sizeBytes": 40134936,
+          "fileName": "avr-gcc-5.4.0-windows.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/5f00b03399b551dce93c6f38140dbac0d92e46675b89f473beec1cd2935531f0/avr-gcc-5.4.0-windows.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/package/avr/avr-gcc-5.4.0-windows.zip"
+          ]
+        },
+        {
+          "kind": "tool",
+          "ref": "mindplus:arduinoOTA@0.0.1",
+          "host": "x86_64-mingw32",
+          "score": 1000,
+          "sha256": "c20146a765f4996b5142c2cc8b58f506663938c5e141cd237c4db7a427b1f979",
+          "sizeBytes": 2168211,
+          "fileName": "arduinoOTA-0.0.1-windows.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/c20146a765f4996b5142c2cc8b58f506663938c5e141cd237c4db7a427b1f979/arduinoOTA-0.0.1-windows.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/package/avr/arduinoOTA-0.0.1-windows.zip"
+          ]
+        },
+        {
+          "kind": "tool",
+          "ref": "mindplus:avrdude@0.0.1",
+          "host": "x86_64-mingw32",
+          "score": 1000,
+          "sha256": "dcb259a6f63927a910e59c66a185ca7abfe94a6ff738676ecaa3806576e1eeb2",
+          "sizeBytes": 320870,
+          "fileName": "avrdude-0.0.1-windows.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/dcb259a6f63927a910e59c66a185ca7abfe94a6ff738676ecaa3806576e1eeb2/avrdude-0.0.1-windows.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/package/avr/avrdude-0.0.1-windows.zip"
+          ]
+        },
+        {
+          "kind": "library",
+          "ref": "DFRobot_Mindplus_URM10@1.0.1",
+          "requiredBy": [
+            "dev-DFRobot-arduinoUno@0.0.7"
+          ],
+          "dependencies": [],
+          "sha256": "de2dc05cf71101562fcc478dd412ca2bb0777f4e08322935d85dfd333499395b",
+          "sizeBytes": 1596,
+          "fileName": "DFRobot_Mindplus_URM10-1.0.1.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/de2dc05cf71101562fcc478dd412ca2bb0777f4e08322935d85dfd333499395b/DFRobot_Mindplus_URM10-1.0.1.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/arduino-libraries/DFRobot_Mindplus_URM10-1.0.1.zip"
+          ]
+        },
+        {
+          "kind": "library",
+          "ref": "DFRobot_Mindplus_Libraries@1.0.0",
+          "requiredBy": [
+            "dev-DFRobot-arduinoUno@0.0.7"
+          ],
+          "dependencies": [
+            {
+              "name": "DFRobot_Mindplus_Servo",
+              "version": "=1.0.0"
+            }
+          ],
+          "sha256": "dd3cd36ba69872483cac79a219e2661a0b3586c24bde22ad04287996d85c0239",
+          "sizeBytes": 3615,
+          "fileName": "DFRobot_Mindplus_Libraries-1.0.0.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/dd3cd36ba69872483cac79a219e2661a0b3586c24bde22ad04287996d85c0239/DFRobot_Mindplus_Libraries-1.0.0.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/arduino-libraries/DFRobot_Mindplus_Libraries-1.0.0.zip"
+          ]
+        },
+        {
+          "kind": "library",
+          "ref": "DFRobot_Mindplus_Servo@1.0.0",
+          "requiredBy": [
+            "DFRobot_Mindplus_Libraries@1.0.0"
+          ],
+          "dependencies": [
+            {
+              "name": "DFRobot_Microbit_Pwm",
+              "version": "=1.0.0"
+            }
+          ],
+          "sha256": "18376c452c6356471738486942c5a1f8f7d05cae6ee443cf6d6bb340c25ffd0c",
+          "sizeBytes": 10199,
+          "fileName": "DFRobot_Mindplus_Servo-1.0.0.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/18376c452c6356471738486942c5a1f8f7d05cae6ee443cf6d6bb340c25ffd0c/DFRobot_Mindplus_Servo-1.0.0.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/arduino-libraries/DFRobot_Mindplus_Servo-1.0.0.zip"
+          ]
+        },
+        {
+          "kind": "library",
+          "ref": "DFRobot_Microbit_Pwm@1.0.0",
+          "requiredBy": [
+            "DFRobot_Mindplus_Servo@1.0.0"
+          ],
+          "dependencies": [],
+          "sha256": "6de8d362d93095146f43bcd88a8e3bf34f22724ad0771a68670a029b849676fc",
+          "sizeBytes": 3412,
+          "fileName": "DFRobot_Microbit_Pwm-1.0.0.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/6de8d362d93095146f43bcd88a8e3bf34f22724ad0771a68670a029b849676fc/DFRobot_Microbit_Pwm-1.0.0.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/arduino-libraries/DFRobot_Microbit_Pwm-1.0.0.zip"
+          ]
+        },
+        {
+          "kind": "library",
+          "ref": "DFRobot_Mindplus_SimpleList@1.0.0",
+          "requiredBy": [
+            "dev-DFRobot-arduinoUno@0.0.7"
+          ],
+          "dependencies": [],
+          "sha256": "50a9e793548676ee72398a331327d08b6955e09bab0b20b8bd08d9e1c2c7b3a7",
+          "sizeBytes": 3983,
+          "fileName": "DFRobot_Mindplus_SimpleList-1.0.0.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/50a9e793548676ee72398a331327d08b6955e09bab0b20b8bd08d9e1c2c7b3a7/DFRobot_Mindplus_SimpleList-1.0.0.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/arduino-libraries/DFRobot_Mindplus_SimpleList-1.0.0.zip"
+          ]
+        },
+        {
+          "kind": "library",
+          "ref": "DFRobot_Mindplus_DFString@1.0.0",
+          "requiredBy": [
+            "dev-DFRobot-arduinoUno@0.0.7"
+          ],
+          "dependencies": [],
+          "sha256": "52585fd29cc6268ed3c340625cb363cb70d5209ab59fde0cdf6df9af62890cbd",
+          "sizeBytes": 1303,
+          "fileName": "DFRobot_Mindplus_DFString-1.0.0.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/52585fd29cc6268ed3c340625cb363cb70d5209ab59fde0cdf6df9af62890cbd/DFRobot_Mindplus_DFString-1.0.0.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/arduino-libraries/DFRobot_Mindplus_DFString-1.0.0.zip"
+          ]
+        },
+        {
+          "kind": "library",
+          "ref": "DFRobot_Mindplus_IRremote@1.0.0",
+          "requiredBy": [
+            "dev-DFRobot-arduinoUno@0.0.7"
+          ],
+          "dependencies": [],
+          "sha256": "688632da8c366a26efc91465dfdc26df5e541de1d35a838a378696366c794ede",
+          "sizeBytes": 9148,
+          "fileName": "DFRobot_Mindplus_IRremote-1.0.0.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/688632da8c366a26efc91465dfdc26df5e541de1d35a838a378696366c794ede/DFRobot_Mindplus_IRremote-1.0.0.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/arduino-libraries/DFRobot_Mindplus_IRremote-1.0.0.zip"
+          ]
+        }
+      ],
+      "uniqueArchives": 11,
+      "declaredArchiveBytes": 45646801,
+      "runtimeStatus": "metadata-resolved-only",
+      "resourceTree": {
+        "known": false,
+        "source": "https://resource.mindplus.top/mindplus/upload/devices/dev-DFRobot-arduinoUno@0.0.7",
+        "archiveSha256": null,
+        "nativeLibraries": null
+      }
+    },
+    {
+      "resourceId": "dev-DFRobot-firebeetleEsp32E@0.0.7",
+      "rawIndexSha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+      "rawRowIndex": 23,
+      "configSha256": "5d6ba55db646d689b68c9dbdf47f410c89034266b5db0bad414e98c85f9f1f93",
+      "mainSha256": "c762c960e9d9ebc81c8832c1e62adb2b538a199f85f3d7a0eaec7510f176f4ae",
+      "sourceBoard": "mindplus:esp32:fireBeetleEsp32E",
+      "coreRef": "mindplus:esp32@0.0.4",
+      "originalFqbn": "mindplus:esp32:fireBeetleEsp32E:FlashFreq=80,UploadSpeed=921600,DebugLevel=none",
+      "effectiveFqbn": "mindplus:esp32:fireBeetleEsp32E:FlashFreq=80,UploadSpeed=921600,DebugLevel=none",
+      "host": {
+        "os": "windows",
+        "arch": "amd64",
+        "cliSha256": "71ae87ece65f9448a1a5fcd5db3ee321877548699124440765eaa6258716e425",
+        "source": "Native static report, not browser UA"
+      },
+      "declaredLibraries": [
+        "DFRobot_Mindplus_URM10@1.0.1",
+        "DFRobot_Mindplus_MPython@1.0.1",
+        "DFRobot_Mindplus_SimpleList@1.0.0",
+        "DFRobot_Mindplus_DFString@1.0.0",
+        "DFRobot_Mindplus_IRremote@1.0.0"
+      ],
+      "resolvedLibraries": [
+        "DFRobot_Mindplus_URM10@1.0.1",
+        "DFRobot_Mindplus_MPython@1.0.1",
+        "DFRobot_Mindplus_NeoPixel@1.0.1",
+        "DFRobot_Mindplus_SSD1306@1.0.2",
+        "DFRobot_MPython_Font@1.0.0",
+        "DFRobot_Mindplus_ASCIIfont@1.0.0",
+        "DFRobot_Mindplus_CHfont@1.0.0",
+        "DFRobot_Mindplus_SimpleList@1.0.0",
+        "DFRobot_Mindplus_DFString@1.0.0",
+        "DFRobot_Mindplus_IRremote@1.0.0"
+      ],
+      "archives": [
+        {
+          "kind": "core",
+          "ref": "mindplus:esp32@0.0.4",
+          "sha256": "cad5d13f96270082bcfcfbcb4411143291b50c653fd41e089991f0e48e5c78fc",
+          "sizeBytes": 35011009,
+          "fileName": "esp32-0.0.4.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/cad5d13f96270082bcfcfbcb4411143291b50c653fd41e089991f0e48e5c78fc/esp32-0.0.4.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/package/esp32/esp32-0.0.4.zip"
+          ]
+        },
+        {
+          "kind": "tool",
+          "ref": "mindplus:xtensa-esp32-elf-gcc@5.2.0",
+          "host": "x86_64-mingw32",
+          "score": 1000,
+          "sha256": "b857c524946a55116fe5c009d47f0c19d624b4c10f5b066b6a78c703afdab40b",
+          "sizeBytes": 73478484,
+          "fileName": "xtensa-esp32-elf-gcc-5.2.0-win64.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/b857c524946a55116fe5c009d47f0c19d624b4c10f5b066b6a78c703afdab40b/xtensa-esp32-elf-gcc-5.2.0-win64.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/package/esp32/xtensa-esp32-elf-gcc-5.2.0-win64.zip"
+          ]
+        },
+        {
+          "kind": "tool",
+          "ref": "mindplus:esptool_py@2.8",
+          "host": "x86_64-mingw32",
+          "score": 1000,
+          "sha256": "d32d52676d8fb010e4b6cc5dbf1a9124e783392c3d94845f430bf6394d4ae645",
+          "sizeBytes": 6037164,
+          "fileName": "esptool-2.8-windows.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/d32d52676d8fb010e4b6cc5dbf1a9124e783392c3d94845f430bf6394d4ae645/esptool-2.8-windows.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/package/esp32/esptool-2.8-windows.zip"
+          ]
+        },
+        {
+          "kind": "tool",
+          "ref": "mindplus:gen_esp32part_py@0.0.1",
+          "host": "x86_64-mingw32",
+          "score": 1000,
+          "sha256": "a1291f3eec8fb25f4016db3eb0e74ff5163a0328c962fcc437b7fcf3bc35ceef",
+          "sizeBytes": 5458028,
+          "fileName": "gen_esp32part-0.0.1-windows.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/a1291f3eec8fb25f4016db3eb0e74ff5163a0328c962fcc437b7fcf3bc35ceef/gen_esp32part-0.0.1-windows.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/package/esp32/gen_esp32part-0.0.1-windows.zip"
+          ]
+        },
+        {
+          "kind": "library",
+          "ref": "DFRobot_Mindplus_URM10@1.0.1",
+          "requiredBy": [
+            "dev-DFRobot-firebeetleEsp32E@0.0.7"
+          ],
+          "dependencies": [],
+          "sha256": "de2dc05cf71101562fcc478dd412ca2bb0777f4e08322935d85dfd333499395b",
+          "sizeBytes": 1596,
+          "fileName": "DFRobot_Mindplus_URM10-1.0.1.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/de2dc05cf71101562fcc478dd412ca2bb0777f4e08322935d85dfd333499395b/DFRobot_Mindplus_URM10-1.0.1.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/arduino-libraries/DFRobot_Mindplus_URM10-1.0.1.zip"
+          ]
+        },
+        {
+          "kind": "library",
+          "ref": "DFRobot_Mindplus_MPython@1.0.1",
+          "requiredBy": [
+            "dev-DFRobot-firebeetleEsp32E@0.0.7"
+          ],
+          "dependencies": [
+            {
+              "name": "DFRobot_Mindplus_NeoPixel",
+              "version": "=1.0.1"
+            },
+            {
+              "name": "DFRobot_Mindplus_SSD1306",
+              "version": "=1.0.2"
+            }
+          ],
+          "sha256": "8c720197312957b1bb651ff3de56dac79183a09e11984927b4241f03c1f76e7b",
+          "sizeBytes": 11644,
+          "fileName": "DFRobot_Mindplus_MPython-1.0.1.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/8c720197312957b1bb651ff3de56dac79183a09e11984927b4241f03c1f76e7b/DFRobot_Mindplus_MPython-1.0.1.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/arduino-libraries/DFRobot_Mindplus_MPython-1.0.1.zip"
+          ]
+        },
+        {
+          "kind": "library",
+          "ref": "DFRobot_Mindplus_NeoPixel@1.0.1",
+          "requiredBy": [
+            "DFRobot_Mindplus_MPython@1.0.1"
+          ],
+          "dependencies": [],
+          "sha256": "3b5dfaddba33d6463690a2257716f6e1a6d040114d190385522b37711f1dc6e4",
+          "sizeBytes": 21277,
+          "fileName": "DFRobot_Mindplus_NeoPixel-1.0.1.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/3b5dfaddba33d6463690a2257716f6e1a6d040114d190385522b37711f1dc6e4/DFRobot_Mindplus_NeoPixel-1.0.1.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/arduino-libraries/DFRobot_Mindplus_NeoPixel-1.0.1.zip"
+          ]
+        },
+        {
+          "kind": "library",
+          "ref": "DFRobot_Mindplus_SSD1306@1.0.2",
+          "requiredBy": [
+            "DFRobot_Mindplus_MPython@1.0.1"
+          ],
+          "dependencies": [
+            {
+              "name": "DFRobot_MPython_Font",
+              "version": "=1.0.0"
+            },
+            {
+              "name": "DFRobot_Mindplus_ASCIIfont",
+              "version": "=1.0.0"
+            },
+            {
+              "name": "DFRobot_Mindplus_CHfont",
+              "version": "=1.0.0"
+            }
+          ],
+          "sha256": "355c5edf4270e8cb891a6fb377464a00e3802fb5bf59104afa754a5503669227",
+          "sizeBytes": 12914,
+          "fileName": "DFRobot_Mindplus_SSD1306-1.0.2.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/355c5edf4270e8cb891a6fb377464a00e3802fb5bf59104afa754a5503669227/DFRobot_Mindplus_SSD1306-1.0.2.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/arduino-libraries/DFRobot_Mindplus_SSD1306-1.0.2.zip"
+          ]
+        },
+        {
+          "kind": "library",
+          "ref": "DFRobot_MPython_Font@1.0.0",
+          "requiredBy": [
+            "DFRobot_Mindplus_SSD1306@1.0.2"
+          ],
+          "dependencies": [],
+          "sha256": "b786b07a5de519adcd9fd5ab2e023ea5ed5a5b4bccd21abf914eb7e80f3b225e",
+          "sizeBytes": 94821,
+          "fileName": "DFRobot_MPython_Font-1.0.0.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/b786b07a5de519adcd9fd5ab2e023ea5ed5a5b4bccd21abf914eb7e80f3b225e/DFRobot_MPython_Font-1.0.0.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/arduino-libraries/DFRobot_MPython_Font-1.0.0.zip"
+          ]
+        },
+        {
+          "kind": "library",
+          "ref": "DFRobot_Mindplus_ASCIIfont@1.0.0",
+          "requiredBy": [
+            "DFRobot_Mindplus_SSD1306@1.0.2"
+          ],
+          "dependencies": [],
+          "sha256": "e3ed2df06ca624d9772cd05fafeff840f3bd716d89b4f4c6c87be33e0c347b0f",
+          "sizeBytes": 1913,
+          "fileName": "DFRobot_Mindplus_ASCIIfont-1.0.0.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/e3ed2df06ca624d9772cd05fafeff840f3bd716d89b4f4c6c87be33e0c347b0f/DFRobot_Mindplus_ASCIIfont-1.0.0.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/arduino-libraries/DFRobot_Mindplus_ASCIIfont-1.0.0.zip"
+          ]
+        },
+        {
+          "kind": "library",
+          "ref": "DFRobot_Mindplus_CHfont@1.0.0",
+          "requiredBy": [
+            "DFRobot_Mindplus_SSD1306@1.0.2"
+          ],
+          "dependencies": [],
+          "sha256": "67a2ee1b32d9f04ea99deb5eeb05895a43089fe507c9dadb55316000cdbf3fb1",
+          "sizeBytes": 1461,
+          "fileName": "DFRobot_Mindplus_CHfont-1.0.0.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/67a2ee1b32d9f04ea99deb5eeb05895a43089fe507c9dadb55316000cdbf3fb1/DFRobot_Mindplus_CHfont-1.0.0.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/arduino-libraries/DFRobot_Mindplus_CHfont-1.0.0.zip"
+          ]
+        },
+        {
+          "kind": "library",
+          "ref": "DFRobot_Mindplus_SimpleList@1.0.0",
+          "requiredBy": [
+            "dev-DFRobot-firebeetleEsp32E@0.0.7"
+          ],
+          "dependencies": [],
+          "sha256": "50a9e793548676ee72398a331327d08b6955e09bab0b20b8bd08d9e1c2c7b3a7",
+          "sizeBytes": 3983,
+          "fileName": "DFRobot_Mindplus_SimpleList-1.0.0.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/50a9e793548676ee72398a331327d08b6955e09bab0b20b8bd08d9e1c2c7b3a7/DFRobot_Mindplus_SimpleList-1.0.0.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/arduino-libraries/DFRobot_Mindplus_SimpleList-1.0.0.zip"
+          ]
+        },
+        {
+          "kind": "library",
+          "ref": "DFRobot_Mindplus_DFString@1.0.0",
+          "requiredBy": [
+            "dev-DFRobot-firebeetleEsp32E@0.0.7"
+          ],
+          "dependencies": [],
+          "sha256": "52585fd29cc6268ed3c340625cb363cb70d5209ab59fde0cdf6df9af62890cbd",
+          "sizeBytes": 1303,
+          "fileName": "DFRobot_Mindplus_DFString-1.0.0.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/52585fd29cc6268ed3c340625cb363cb70d5209ab59fde0cdf6df9af62890cbd/DFRobot_Mindplus_DFString-1.0.0.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/arduino-libraries/DFRobot_Mindplus_DFString-1.0.0.zip"
+          ]
+        },
+        {
+          "kind": "library",
+          "ref": "DFRobot_Mindplus_IRremote@1.0.0",
+          "requiredBy": [
+            "dev-DFRobot-firebeetleEsp32E@0.0.7"
+          ],
+          "dependencies": [],
+          "sha256": "688632da8c366a26efc91465dfdc26df5e541de1d35a838a378696366c794ede",
+          "sizeBytes": 9148,
+          "fileName": "DFRobot_Mindplus_IRremote-1.0.0.zip",
+          "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/688632da8c366a26efc91465dfdc26df5e541de1d35a838a378696366c794ede/DFRobot_Mindplus_IRremote-1.0.0.zip",
+          "originalUrls": [
+            "https://resource.mindplus.top/mindplus/arduino-libraries/DFRobot_Mindplus_IRremote-1.0.0.zip"
+          ]
+        }
+      ],
+      "uniqueArchives": 14,
+      "declaredArchiveBytes": 120144745,
+      "runtimeStatus": "metadata-resolved-only",
+      "resourceTree": {
+        "known": false,
+        "source": "https://resource.mindplus.top/mindplus/upload/devices/dev-DFRobot-firebeetleEsp32E@0.0.7",
+        "archiveSha256": null,
+        "nativeLibraries": null
+      }
+    }
+  ],
+  "counts": {
+    "actualUploadBoardMains": 23,
+    "rawUploadDeviceVersions": 110,
+    "rawVersionsWithoutMain": 87,
+    "hookBoards": 7,
+    "noHookBoards": 16
+  }
+}

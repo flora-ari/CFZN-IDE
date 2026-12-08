@@ -1,0 +1,43 @@
+{
+  "id": "OBLOQIFTTT",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "OBLOQ IFTTT",
+    "en": "OBLOQ IFTTT"
+  },
+  "description": {
+    "zh-cn": "IFTTT功能增强包，需配合OBLOQ使用",
+    "en": "IFTTT function enhancement package, need to be used with OBLOQ"
+  },
+  "cover": "_images/OBLOQIFTTT.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_DHT@1.0.0"
+  ],
+  "compatibilityId": "liliang-obloq_ifttt-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

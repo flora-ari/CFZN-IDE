@@ -1,0 +1,130 @@
+{
+  "error": "TimeoutError: frame.waitForFunction: Timeout 30000ms exceeded.",
+  "capturedAssets": [
+    {
+      "name": "/assets/app-DkmjiuIY.js",
+      "sha256": "a385a2437bd88437818dee643fac0f8fbbbf0175ad011a73aef291936c48e024"
+    },
+    {
+      "name": "/assets/editor-DEehiPlr.js",
+      "sha256": "e32f6258aca6258e57f07b9b751333fa461e686825b1edd6a194a29a36bd86ca"
+    },
+    {
+      "name": "/assets/project-import-BZ7IR7Ay.js",
+      "sha256": "d38a375b1515ccb1955a08a14507c5397fe147dd7c10acbd44684a44b74513e3"
+    }
+  ],
+  "errors": [],
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/ports"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/hardware/serial/clients"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/serial/devices"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    }
+  ],
+  "dialogs": [
+    "此 Mind+ 文件包含多个模式，只导入所选模式的项目。请输入编号：\n1. 实时模式\n2. 上传模式\n3. Python 模式"
+  ],
+  "trace": [
+    {
+      "method": "loadProject",
+      "args": [
+        "{\"targets\":[{\"isStage\":true,\"name\":\"Stage\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"cd21514d0531fdffb22204e0ec5ed84a\",\"name\":\"背景1\",\"md5ext\":\"cd21514d0531fdffb22204e0ec5ed84a.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":240,\"rotationCenterY\":180}],\"sounds\":[{\"assetId\":\"83a9787d4cb6f3b7632b4ddfebf74367\",\"name\":\"啵\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":11025,\"sampleCount\":258,\"md5ext\":\"83a9787d4cb6f3b7632b4ddfebf74367.wav\"}],\"volume\":100},{\"isStage\":false,\"name\":\"角色1\",\"variables\":{},\"lists\":{},\"broadcasts\":{},\"blocks\":{},\"currentCostume\":0,\"costumes\":[{\"assetId\":\"5de48e72637db4d7fc7f6bb526354114\",\"name\":\"造型1\",\"bitmapResolution\":1,\"md5ext\":\"5de48e72637db4d7fc7f6bb526354114.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80},{\"assetId\":\"48bbc82a10af3d0e0b7d5c677097df0e\",\"name\":\"造型2\",\"bitmapResolution\":1,\"md5ext\":\"48bbc82a10af3d0e0b7d5c677097df0e.svg\",\"dataFormat\":\"svg\",\"rotationCenterX\":93,\"rotationCenterY\":80}],\"sounds\":[{\"assetId\":\"4e080acae1c3dc65eef30f07c2b0d4a5\",\"name\":\"啁啾\",\"dataFormat\":\"wav\",\"format\":\"\",\"rate\":22050,\"sampleCount\":18688,\"md5ext\":\"4e080acae1c3dc65eef30f07c2b0d4a5.wav\"}],\"volume\":100,\"visible\":true,\"x\":0,\"y\":0,\"size\":100,\"direction\":90,\"draggable\":false,\"rotationStyle\":\"all around\"}],\"meta\":{\"semver\":\"3.0.0\",\"vm\":\"0.1.0\",\"agent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36\"}}"
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-DEehiPlr.js:38:19103)\n    at W.loadProject (http://127.0.0.1:51999/assets/editor-DEehiPlr.js:38:19398)\n    at VMManager.loadProject (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:92771:105604)\n    at VMManager.wrapper [as loadProject] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:417:6575)\n    at VMManager.componentDidUpdate (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:92771:105426)\n    at oj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:127:150)\n    at Aj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:160:448)\n    at unstable_runWithPriority (http://127.0.0.1:51999/openblock-vendor/react-16.min.js:25:260)\n    at Da (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:60:280)"
+    },
+    {
+      "method": "loadProject",
+      "args": [
+        "object"
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at n (http://127.0.0.1:51999/assets/editor-DEehiPlr.js:38:19103)\n    at W.loadProject (http://127.0.0.1:51999/assets/editor-DEehiPlr.js:38:19398)\n    at js (http://127.0.0.1:51999/assets/editor-DEehiPlr.js:38:22887)"
+    },
+    {
+      "method": "setRealtimeMode",
+      "args": [
+        false
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at s.setRealtimeMode (http://127.0.0.1:51999/assets/editor-DEehiPlr.js:2:9792)\n    at VirtualMachine.installDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:51946:26)\n    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.9f35751e67a99737.js:51874:29\n    at async i.deserializeProject (http://127.0.0.1:51999/assets/editor-DEehiPlr.js:2:10572)\n    at async n (http://127.0.0.1:51999/assets/editor-DEehiPlr.js:38:19097)\n    at async js (http://127.0.0.1:51999/assets/editor-DEehiPlr.js:38:22879)"
+    },
+    {
+      "method": "setRealtimeMode",
+      "args": [
+        false
+      ],
+      "stack": "Error\n    at owner.<computed> (<anonymous>:14:196)\n    at i.deserializeProject (http://127.0.0.1:51999/assets/editor-DEehiPlr.js:2:10698)\n    at async n (http://127.0.0.1:51999/assets/editor-DEehiPlr.js:38:19097)\n    at async js (http://127.0.0.1:51999/assets/editor-DEehiPlr.js:38:22879)"
+    }
+  ],
+  "text": "English\nРусский\n简体中文\n繁體中文\n编辑\nFireBeetle ESP32-E\n没有连接\n项目\n新建\n导入\n导出\n保存\n未保存的更改\n官网\n案例\n游客\n编程模式\n上传模式\n代码\n事件\n控制\n运算\n变量\n自制积木\nFireBeetle ESP32-E\nMind+ 兼容积木\n0\n5\n气体指数\n读取\n模拟气体\n模拟引脚\nA0 / IO36\n读取\n模拟气体\n模拟引脚\nA0 / IO36\n \n≥\n1\n将\nmy float variable\n增加\n如果\n那么\n串口\n0\n打印\n不换行\n串口\n0\n打印\n换行\n等待\n秒\n重复执行\n将\nmy float variable\n设为\n串口\n0\n启动波特率\n9600\n当 Arduino 启动\n当 Arduino 启动\n1\n等待\n秒\n10\n重复执行\n次\n重复执行\n如果\n那么\n如果\n那么\n否则\n等待\n重复执行直到\n0\n0\n+\n0\n0\n-\n0\n0\n*\n0\n0\n/\n1\n10\n在\n和\n之间取随机数\n \n50\n>\n \n50\n<\n \n50\n=\n与\n或\n不成立\n苹果\n香蕉\n连接\n和\n1\n苹果\n的第\n个字符\n苹果\n的字符数\n苹果\n果\n包含\n?\n0\n0\n除以\n的余数\n0\n四舍五入\n0\n绝对值\n0\n0\n≥\nmy float variable\nmy string variable\nmy variable\n0\n将\nmy float variable\n设为\n1\n将\nmy float variable\n增加\n设置引脚\nD12 / IO4\n模式\n输入\n高\n设置引脚\nD12 / IO4\n输出\n255\n设置 pwm 引脚\nD12 / IO4\n输出\n0\n设置 dac 引脚\nD2 / IO25\n输出\n读取数字引脚\nD12 / IO4\n读取模拟引脚\nA4 / IO15\n读取触摸引脚\nD12 / IO4\n90\n设置舵机引脚\nD12 / IO4\n输出\n设置中断引脚\nD12 / IO4\n模式\n上升沿\n执行\n取消中断引脚\nD12 / IO4\n串口\n0\n启动波特率\n115200\nHello OpenBlock\n串口\n0\n打印\n换行\n串口\n0\n可读取字节数\n串口\n0\n读取1个字节\n50\n1\n100\n1\n1000\n映射\n从 (\n,\n) 到 (\n,\n)\n50\n1\n100\n约束\n介于 (\n,\n)\n123\n转换\n为\n整数\n97\n转换\n为 ASCII 字符\na\n转换\n为 ASCII 编码\n读取\n模拟气体\n模拟引脚\nA0 / IO36\n事件\n控制\n运算\n变量\n建立一个变量\n建立一个列表\n自制积木\n制作新的积木\nFireBeetle ESP32-E\n引脚\n串口\n数据\nMind+ 兼容积木\n搜索\n角色\nx\ny\n显示\n大小\n方向\nMind+\n复制\n导出\n删除\n舞台\n背景\n1\n↑ 上传到设备\n设置 / 编译\n▣ 代码区\n自动生成\n手动编辑\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n// sensor compatibility roundtrip draft\n// generated by OpenBlock\n#include <Arduino.h>\n \nfloat my_float_variable;\nfloat my_string_variable;\nfloat my_variable;\n \nvoid setup() {\n  Serial.begin(9600);\n    my_float_variable = 0;\n    }\n \n    void loop() {\n      delay(5 * 1000);\n        Serial.println(\"气体指数\");\n          Serial.print(analogRead(36));\n            if (analogRead(36) >= 0) {\n                my_float_variable += 1;\n                  }\n                  }\n                  \n串口终端\n未连接\n连接串口\n暂停\n清空\n波特率 \n应用\n接收 \n文本\nHEX\n文本\nHEX\n无行尾\nLF\nCR\nCRLF\n发送"
+}

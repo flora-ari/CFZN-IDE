@@ -1,0 +1,29 @@
+✔ real server/client/native CLI facade: Uno prepare/private SHA libraries/compile/upload software chain (1028.0986ms)
+✔ FireE uses exact original board/core/menu and ten private library archives (755.0689ms)
+✔ real Uno plus DFR0027 ordered requests warm both versions but materialize only effective private archives (1538.5469ms)
+✔ late source edit after an index await stops before CLI; shared warm cancellation sends no cache cancel (50.4001ms)
+✔ changed compile snapshot and changed output refuse ticket/upload without fake legacy buildId (1097.4992ms)
+✔ port changes during own-session release prevent upload and do not restore stale selection (940.0282ms)
+✔ fixed index readback mismatch stops install; source cache cancel never destroys shared task (82.1897ms)
+✔ lost compile acknowledgement reconciles one original spawn with no new key (1075.1666ms)
+✔ unconfirmed compile cannot produce ticket or upload; ownership stays until explicit fixture confirmation (704.7899ms)
+✔ confirmed failed upload restores owned session; unconfirmed upload never reopens (1814.3358ms)
+✔ caller compile bytes are captured before await and private files preserve originals (814.0555ms)
+✔ instance change after a file await stops compile; explicit active cancellation confirms before reuse (1483.6422ms)
+✔ pure Uno/FireE exact host and transitive closure; raw FQBN stays distinct (15.4223ms)
+✔ caller bytes/objects are copied before first async SHA; deterministic plan (5.8312ms)
+✔ byte/hash/size and case/NFC/path traversal/reserved collisions reject (6.8273ms)
+✔ complete four-tree ledger and 7 hook boards preserved; unknown tree cannot become empty (0.8575ms)
+✔ real Uno/DFR0027 preserves ordered installs, warms both versions and selects explicit final private winners (3.8842ms)
+✔ project top-level C/C++/header ZIP bytes are preserved; nested code and CRC corruption reject (25.4596ms)
+✔ ordinary file >16MiB rejects without bridge/network (0.8282ms)
+✔ realtime trusted tree remains inert and never becomes a firmware/compile action (0.7808ms)
+✔ original nonstandard caret accepts Uno 0.0.7 while absent FireE support mapping rejects (0.6891ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 11677.5984

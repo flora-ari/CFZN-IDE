@@ -1,0 +1,32 @@
+{
+  "id": "mqtt",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "MQTT",
+    "en": "MQTT"
+  },
+  "description": {
+    "zh-cn": "让设备可以使用MQTT协议进行通讯。",
+    "en": "Let devices communicate using the MQTT protocol."
+  },
+  "cover": "_images/046fecd0e9e761359e302b220f72727d.jpg",
+  "author": "DFRobot",
+  "feature": [
+    "internetService"
+  ],
+  "supportDevices": {},
+  "isSupportStage": true,
+  "compatibilityId": "mqtt",
+  "main": "main.js",
+  "isDevice": false,
+  "mode": "Scratch",
+  "supportMode": [
+    "online"
+  ],
+  "supportPlatforms": [
+    "win"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

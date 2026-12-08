@@ -1,0 +1,34 @@
+{
+  "id": "MBT0012",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "物联网主题扩展板",
+    "en": "micro:IoT"
+  },
+  "description": {
+    "zh-cn": "集成显示屏和物联网功能的micro:bit扩展板",
+    "en": "Integrated display and Internet of things micro:bit extension board"
+  },
+  "cover": "_images/MBT0012.png",
+  "author": "DFRobot",
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_SSD1306@1.0.2",
+    "DFRobot_Mindplus_NeoPixel@1.0.1",
+    "DFRobot_Mindplus_MicroIot@1.0.1"
+  ],
+  "isDevice": false,
+  "isSupportStage": false,
+  "compatibilityId": "microIoT",
+  "sku": "MBT0012",
+  "feature": [
+    "shield"
+  ],
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

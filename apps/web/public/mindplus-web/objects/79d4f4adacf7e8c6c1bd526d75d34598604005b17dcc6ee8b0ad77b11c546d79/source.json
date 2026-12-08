@@ -1,0 +1,26 @@
+{
+    "id": "picorp2040keyboard",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "Pico RP2040 USB 模拟键盘",
+        "en": "Pico RP2040 USB Keyboard"
+    },
+    "description": {
+        "zh-cn": "把 Raspberry Pi Pico 变成 USB 键盘：输入文本、按下与松开按键、发送组合键和媒体键。基于 Mind+ rp2040 核心内置的 Keyboard 库实现。",
+        "en": "Turn a Raspberry Pi Pico into a USB keyboard: type text, press and release keys, send shortcuts and media keys. Built on the Keyboard library bundled with the Mind+ rp2040 core."
+    },
+    "author": "GeniusEDU",
+    "compatibilityId": "",
+    "cover": "cover.png",
+    "isDevice": false,
+    "sku": "",
+    "main": "main.js",
+    "mode": "upload",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-piPico": "^0.0.1"
+    },
+    "meta": {
+        "runtimeVersion": "0.0.1"
+    }
+}

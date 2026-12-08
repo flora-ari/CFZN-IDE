@@ -1,0 +1,138 @@
+vm error No audio engine present; cannot load sound asset:  83a9787d4cb6f3b7632b4ddfebf74367.wav
+vm error No audio engine present; cannot load sound asset:  4e080acae1c3dc65eef30f07c2b0d4a5.wav
+vm error No rendering module present; cannot load costume:  backdrop{index}
+vm error No rendering module present; cannot load costume:  costume{index}
+vm error No rendering module present; cannot load costume:  costume{index}
+Translation for "arduinoPeripheral.connection.connectFirmataTimeout" in "en" is missing
+Translation for "arduinoUno.category.pins" in "en" is missing
+Translation for "arduinoUno.pins.setPinMode" in "en" is missing
+Translation for "arduinoUno.pins.setDigitalOutput" in "en" is missing
+Translation for "arduinoUno.pins.setPwmOutput" in "en" is missing
+Translation for "arduinoUno.pins.readDigitalPin" in "en" is missing
+Translation for "arduinoUno.pins.readAnalogPin" in "en" is missing
+Translation for "arduinoUno.pins.setServoOutput" in "en" is missing
+Translation for "arduinoUno.pins.attachInterrupt" in "en" is missing
+Translation for "arduinoUno.pins.detachInterrupt" in "en" is missing
+Translation for "arduinoUno.modeMenu.input" in "en" is missing
+Translation for "arduinoUno.modeMenu.output" in "en" is missing
+Translation for "arduinoUno.modeMenu.inputPullup" in "en" is missing
+Translation for "arduinoUno.levelMenu.high" in "en" is missing
+Translation for "arduinoUno.levelMenu.low" in "en" is missing
+Translation for "arduinoUno.InterrupModeMenu.risingEdge" in "en" is missing
+Translation for "arduinoUno.InterrupModeMenu.fallingEdge" in "en" is missing
+Translation for "arduinoUno.InterrupModeMenu.changeEdge" in "en" is missing
+Translation for "arduinoUno.InterrupModeMenu.low" in "en" is missing
+Translation for "arduinoUno.category.serial" in "en" is missing
+Translation for "arduinoUno.serial.serialBegin" in "en" is missing
+Translation for "arduinoUno.serial.serialPrint" in "en" is missing
+Translation for "arduinoUno.serial.serialAvailable" in "en" is missing
+Translation for "arduinoUno.serial.serialReadAByte" in "en" is missing
+Translation for "arduinoUno.eolMenu.warp" in "en" is missing
+Translation for "arduinoUno.eolMenu.noWarp" in "en" is missing
+Translation for "arduinoUno.category.data" in "en" is missing
+Translation for "arduinoUno.data.dataMap" in "en" is missing
+Translation for "arduinoUno.data.dataConstrain" in "en" is missing
+Translation for "arduinoUno.data.dataConvert" in "en" is missing
+Translation for "arduinoUno.data.dataConvertASCIICharacter" in "en" is missing
+Translation for "arduinoUno.data.dataConvertASCIINumber" in "en" is missing
+Translation for "arduinoUno.dataTypeMenu.integer" in "en" is missing
+Translation for "arduinoUno.dataTypeMenu.decimal" in "en" is missing
+Translation for "arduinoUno.dataTypeMenu.string" in "en" is missing
+vm warn Could not find extension block function called attachInterrupt
+vm warn Could not find extension block function called detachInterrupt
+vm warn Could not find extension block function called serialBegin
+vm warn Could not find extension block function called serialPrint
+vm warn Could not find extension block function called serialAvailable
+vm warn Could not find extension block function called serialReadAByte
+vm warn Could not find extension block function called dataMap
+vm warn Could not find extension block function called dataConstrain
+vm warn Could not find extension block function called dataConvert
+vm warn Could not find extension block function called dataConvertASCIICharacter
+vm warn Could not find extension block function called dataConvertASCIINumber
+vm warn Ignoring function "block1" for event block start
+vm error No rendering module present; cannot load costume:  背景
+vm warn Could not find extension block function called attachInterrupt
+vm warn Could not find extension block function called detachInterrupt
+vm warn Could not find extension block function called serialBegin
+vm warn Could not find extension block function called serialPrint
+vm warn Could not find extension block function called serialAvailable
+vm warn Could not find extension block function called serialReadAByte
+vm warn Could not find extension block function called dataMap
+vm warn Could not find extension block function called dataConstrain
+vm warn Could not find extension block function called dataConvert
+vm warn Could not find extension block function called dataConvertASCIICharacter
+vm warn Could not find extension block function called dataConvertASCIINumber
+vm warn Ignoring function "block1" for event block start
+vm warn Ignoring function "block1" for event block start
+vm warn Could not find extension block function called attachInterrupt
+vm warn Could not find extension block function called detachInterrupt
+vm warn Could not find extension block function called serialBegin
+vm warn Could not find extension block function called serialPrint
+vm warn Could not find extension block function called serialAvailable
+vm warn Could not find extension block function called serialReadAByte
+vm warn Could not find extension block function called dataMap
+vm warn Could not find extension block function called dataConstrain
+vm warn Could not find extension block function called dataConvert
+vm warn Could not find extension block function called dataConvertASCIICharacter
+vm warn Could not find extension block function called dataConvertASCIINumber
+vm error No rendering module present; cannot load costume:  背景
+vm warn Could not find extension block function called attachInterrupt
+vm warn Could not find extension block function called detachInterrupt
+vm warn Could not find extension block function called serialBegin
+vm warn Could not find extension block function called serialPrint
+vm warn Could not find extension block function called serialAvailable
+vm warn Could not find extension block function called serialReadAByte
+vm warn Could not find extension block function called dataMap
+vm warn Could not find extension block function called dataConstrain
+vm warn Could not find extension block function called dataConvert
+vm warn Could not find extension block function called dataConvertASCIICharacter
+vm warn Could not find extension block function called dataConvertASCIINumber
+vm warn Ignoring function "block1" for event block start
+vm warn Ignoring function "block1" for event block start
+vm warn Could not find extension block function called attachInterrupt
+vm warn Could not find extension block function called detachInterrupt
+vm warn Could not find extension block function called serialBegin
+vm warn Could not find extension block function called serialPrint
+vm warn Could not find extension block function called serialAvailable
+vm warn Could not find extension block function called serialReadAByte
+vm warn Could not find extension block function called dataMap
+vm warn Could not find extension block function called dataConstrain
+vm warn Could not find extension block function called dataConvert
+vm warn Could not find extension block function called dataConvertASCIICharacter
+vm warn Could not find extension block function called dataConvertASCIINumber
+vm error No rendering module present; cannot load costume:  backdrop{index}
+vm error No audio engine present; cannot load sound asset:  83a9787d4cb6f3b7632b4ddfebf74367.wav
+vm error No rendering module present; cannot load costume:  costume{index}
+vm error No rendering module present; cannot load costume:  costume{index}2
+vm error No audio engine present; cannot load sound asset:  4e080acae1c3dc65eef30f07c2b0d4a5.wav
+vm warn Could not find extension block function called attachInterrupt
+vm warn Could not find extension block function called detachInterrupt
+vm warn Could not find extension block function called serialBegin
+vm warn Could not find extension block function called serialPrint
+vm warn Could not find extension block function called serialAvailable
+vm warn Could not find extension block function called serialReadAByte
+vm warn Could not find extension block function called dataMap
+vm warn Could not find extension block function called dataConstrain
+vm warn Could not find extension block function called dataConvert
+vm warn Could not find extension block function called dataConvertASCIICharacter
+vm warn Could not find extension block function called dataConvertASCIINumber
+vm warn Could not find extension block function called attachInterrupt
+vm warn Could not find extension block function called detachInterrupt
+vm warn Could not find extension block function called serialBegin
+vm warn Could not find extension block function called serialPrint
+vm warn Could not find extension block function called serialAvailable
+vm warn Could not find extension block function called serialReadAByte
+vm warn Could not find extension block function called dataMap
+vm warn Could not find extension block function called dataConstrain
+vm warn Could not find extension block function called dataConvert
+vm warn Could not find extension block function called dataConvertASCIICharacter
+vm warn Could not find extension block function called dataConvertASCIINumber
+✔ real adapter and original VM load the populated stage-only source graph, generate its actual values and restore legacy after failure (317.0483ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1590.9217

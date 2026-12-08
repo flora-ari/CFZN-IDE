@@ -1,0 +1,647 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "documentId": 2,
+    "editVersion": 2,
+    "pageId": "page1",
+    "pageEditRevision": 0,
+    "adapterId": "ccraft-mindplus-cpp-canonical",
+    "definitionSetSha256": "4fef413e76eabb8036c25bf3682610e228888346f6ad3cb99e08014cdfe30466"
+  },
+  "board": {
+    "sourceId": "arduino",
+    "profileId": "uno-avr",
+    "registryVersion": "mindplus-app585-c3-v1"
+  },
+  "scopes": [
+    {
+      "id": "global",
+      "parentId": null,
+      "ownerTargetId": null
+    },
+    {
+      "id": "target:0",
+      "parentId": "global",
+      "ownerTargetId": "target:0"
+    },
+    {
+      "id": "target:1",
+      "parentId": "global",
+      "ownerTargetId": "target:1"
+    },
+    {
+      "id": "procedure:p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea",
+      "parentId": "target:1",
+      "ownerTargetId": "target:1"
+    }
+  ],
+  "symbols": [
+    {
+      "key": "s:3ff19fa61f1adb530d51ba0eeb854f0ee60324ade2ddc49ee892309607cb3b59",
+      "scopeId": "global",
+      "sourceVariableId": "sensor-text",
+      "sourceTable": "strings",
+      "displayName": "消息",
+      "type": {
+        "id": "string"
+      },
+      "initialValue": {
+        "kind": "string",
+        "value": ""
+      }
+    },
+    {
+      "key": "s:4ddaf4eae91b25443d4786f7d022e1616d24743ac43ef4d88b8c316a6b8124d7",
+      "scopeId": "global",
+      "sourceVariableId": "sensor-list",
+      "sourceTable": "lists",
+      "displayName": "记录",
+      "type": {
+        "id": "list-string"
+      },
+      "initialValue": {
+        "kind": "list",
+        "items": []
+      }
+    },
+    {
+      "key": "a:05223f148c62a36bd16d8a95f6f49b689b703ab951ae917dda8160359d1dc977",
+      "scopeId": "procedure:p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea",
+      "sourceVariableId": "sensor-arg",
+      "sourceTable": "derived",
+      "displayName": "内容",
+      "type": {
+        "id": "string"
+      },
+      "initialValue": null
+    }
+  ],
+  "nodes": {
+    "n:036616b326271d2d6611e823c4ba7ddca3239043fcd2e884965e1028e7cf7572": {
+      "id": "n:036616b326271d2d6611e823c4ba7ddca3239043fcd2e884965e1028e7cf7572",
+      "sourceOpcode": "text",
+      "reviewedRuleId": "c3:text:v1",
+      "fields": {
+        "TEXT": {
+          "value": "hello",
+          "sourceType": "text"
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "target:1"
+    },
+    "n:b2e1dc37c231d4dd3e549176dd2d39c483e1c7aa41888241afd96ee5480fae09": {
+      "id": "n:b2e1dc37c231d4dd3e549176dd2d39c483e1c7aa41888241afd96ee5480fae09",
+      "sourceOpcode": "math_number",
+      "reviewedRuleId": "c3:math_number:v1",
+      "fields": {
+        "NUM": {
+          "value": "1",
+          "sourceType": "math_number"
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "target:1"
+    },
+    "n:c84202b6b0284d5193d1729f1bd57a77fe97e713aae90e51a1d4bcc037712f2b": {
+      "id": "n:c84202b6b0284d5193d1729f1bd57a77fe97e713aae90e51a1d4bcc037712f2b",
+      "sourceOpcode": "math_number",
+      "reviewedRuleId": "c3:math_number:v1",
+      "fields": {
+        "NUM": {
+          "value": "3",
+          "sourceType": "math_number"
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "target:1"
+    },
+    "n:95b6bb887c6856b00d6cddb6e66fa1354c0015c657b8fa3469d9f70c90051fb0": {
+      "id": "n:95b6bb887c6856b00d6cddb6e66fa1354c0015c657b8fa3469d9f70c90051fb0",
+      "sourceOpcode": "operator_textsrobotseven",
+      "reviewedRuleId": "c3:operator_textsrobotseven:v1",
+      "fields": {
+        "LIST1": {
+          "value": "first",
+          "sourceType": "string"
+        },
+        "LIST2": {
+          "value": "first",
+          "sourceType": "string"
+        }
+      },
+      "inputs": {
+        "STRING1": {
+          "valueId": null,
+          "shadowId": "n:036616b326271d2d6611e823c4ba7ddca3239043fcd2e884965e1028e7cf7572",
+          "kind": "value",
+          "expectedTypeIds": [
+            "string"
+          ]
+        },
+        "STRING2": {
+          "valueId": null,
+          "shadowId": "n:b2e1dc37c231d4dd3e549176dd2d39c483e1c7aa41888241afd96ee5480fae09",
+          "kind": "value",
+          "expectedTypeIds": [
+            "number",
+            "boolean"
+          ]
+        },
+        "STRING3": {
+          "valueId": null,
+          "shadowId": "n:c84202b6b0284d5193d1729f1bd57a77fe97e713aae90e51a1d4bcc037712f2b",
+          "kind": "value",
+          "expectedTypeIds": [
+            "number",
+            "boolean"
+          ]
+        }
+      },
+      "nextId": null,
+      "scopeId": "target:1"
+    },
+    "n:9983568789fdcc3bdca0a6fe874771a40f5f4179511a03ce1521f1d62b9f628d": {
+      "id": "n:9983568789fdcc3bdca0a6fe874771a40f5f4179511a03ce1521f1d62b9f628d",
+      "sourceOpcode": "text",
+      "reviewedRuleId": "c3:text:v1",
+      "fields": {
+        "TEXT": {
+          "value": "",
+          "sourceType": "text"
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "target:1"
+    },
+    "n:deb77feb0252b520f7861b5140bb4c40c4fe6e70ec80c45cf69c795b4f0a8e16": {
+      "id": "n:deb77feb0252b520f7861b5140bb4c40c4fe6e70ec80c45cf69c795b4f0a8e16",
+      "sourceOpcode": "data_string",
+      "reviewedRuleId": "c3:data_string:v1",
+      "fields": {},
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "target:1",
+      "symbolKey": "s:3ff19fa61f1adb530d51ba0eeb854f0ee60324ade2ddc49ee892309607cb3b59"
+    },
+    "n:238a8c8cd6f84a91df594d222fe9b85271a8f656ca7e6599fefadb56caab4250": {
+      "id": "n:238a8c8cd6f84a91df594d222fe9b85271a8f656ca7e6599fefadb56caab4250",
+      "sourceOpcode": "text",
+      "reviewedRuleId": "c3:text:v1",
+      "fields": {
+        "TEXT": {
+          "value": "",
+          "sourceType": "text"
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "target:1"
+    },
+    "n:5a93a7a1c82a0b28fd0b829aefc98ce8a85b73048ba4edbcc80d054fd8a3d20c": {
+      "id": "n:5a93a7a1c82a0b28fd0b829aefc98ce8a85b73048ba4edbcc80d054fd8a3d20c",
+      "sourceOpcode": "text",
+      "reviewedRuleId": "c3:text:v1",
+      "fields": {
+        "TEXT": {
+          "value": "中文",
+          "sourceType": "text"
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "target:1"
+    },
+    "n:8cf3ad4b3615744df29ddfc12170879df093246886f5be26af56d14e0e81800e": {
+      "id": "n:8cf3ad4b3615744df29ddfc12170879df093246886f5be26af56d14e0e81800e",
+      "sourceOpcode": "dfr0022_readGrayscale",
+      "reviewedRuleId": "c3:dfr0022_readGrayscale:v1",
+      "fields": {
+        "PIN": {
+          "value": "A1",
+          "sourceType": "string"
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "target:1"
+    },
+    "n:728255fde895d8211d6b8b10c6d8463a8f40a1512016c7a61a97cefe63248f3c": {
+      "id": "n:728255fde895d8211d6b8b10c6d8463a8f40a1512016c7a61a97cefe63248f3c",
+      "sourceOpcode": "sen0114_readMoisture",
+      "reviewedRuleId": "c3:sen0114_readMoisture:v1",
+      "fields": {
+        "PIN": {
+          "value": "A2",
+          "sourceType": "string"
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "target:1"
+    },
+    "n:d1ef5eda9a0d38084c424bae40a5f9ca8ea3f8a146e7a801a5a7796e8ea35d65": {
+      "id": "n:d1ef5eda9a0d38084c424bae40a5f9ca8ea3f8a146e7a801a5a7796e8ea35d65",
+      "sourceOpcode": "dfr0076_readFlameSensor",
+      "reviewedRuleId": "c3:dfr0076_readFlameSensor:v1",
+      "fields": {
+        "PIN": {
+          "value": "A3",
+          "sourceType": "string"
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "target:1"
+    },
+    "n:484b6b30935c15e5da517696fc5df633f17a6e40cc5a2509b062ad718f98922f": {
+      "id": "n:484b6b30935c15e5da517696fc5df633f17a6e40cc5a2509b062ad718f98922f",
+      "sourceOpcode": "dfr0022_readGrayscale",
+      "reviewedRuleId": "c3:dfr0022_readGrayscale:v1",
+      "fields": {
+        "PIN": {
+          "value": "A1",
+          "sourceType": "string"
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "target:1"
+    },
+    "n:037afca9dabe2b5380f498c5b5a726335456f6b3968dc99e9fc73389f901c9d6": {
+      "id": "n:037afca9dabe2b5380f498c5b5a726335456f6b3968dc99e9fc73389f901c9d6",
+      "sourceOpcode": "sen0114_readMoisture",
+      "reviewedRuleId": "c3:sen0114_readMoisture:v1",
+      "fields": {
+        "PIN": {
+          "value": "A2",
+          "sourceType": "string"
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "target:1"
+    },
+    "n:3fa2f80b3ecabf10a91317f7b89e4746870812f519960cbe42f5c5541543e9f6": {
+      "id": "n:3fa2f80b3ecabf10a91317f7b89e4746870812f519960cbe42f5c5541543e9f6",
+      "sourceOpcode": "dfr0076_readFlameSensor",
+      "reviewedRuleId": "c3:dfr0076_readFlameSensor:v1",
+      "fields": {
+        "PIN": {
+          "value": "A3",
+          "sourceType": "string"
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "target:1"
+    },
+    "n:962286414ab784ab6b54f1b5f420ae00ccde3cd3d127262d4db3764bbbe9fdb8": {
+      "id": "n:962286414ab784ab6b54f1b5f420ae00ccde3cd3d127262d4db3764bbbe9fdb8",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "reviewedRuleId": "c3:arduino_serial_serialPrint:v1",
+      "fields": {
+        "EOL": {
+          "value": "warp",
+          "sourceType": "string"
+        }
+      },
+      "inputs": {
+        "VALUE": {
+          "valueId": "n:3fa2f80b3ecabf10a91317f7b89e4746870812f519960cbe42f5c5541543e9f6",
+          "shadowId": null,
+          "kind": "value",
+          "expectedTypeIds": [
+            "number",
+            "string",
+            "boolean"
+          ]
+        }
+      },
+      "nextId": null,
+      "scopeId": "target:1"
+    },
+    "n:e6fcac93d2f78efa57b3234244f193c3bb637852fde5df8ccddf6cba789d0ac9": {
+      "id": "n:e6fcac93d2f78efa57b3234244f193c3bb637852fde5df8ccddf6cba789d0ac9",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "reviewedRuleId": "c3:arduino_serial_serialPrint:v1",
+      "fields": {
+        "EOL": {
+          "value": "warp",
+          "sourceType": "string"
+        }
+      },
+      "inputs": {
+        "VALUE": {
+          "valueId": "n:037afca9dabe2b5380f498c5b5a726335456f6b3968dc99e9fc73389f901c9d6",
+          "shadowId": null,
+          "kind": "value",
+          "expectedTypeIds": [
+            "number",
+            "string",
+            "boolean"
+          ]
+        }
+      },
+      "nextId": "n:962286414ab784ab6b54f1b5f420ae00ccde3cd3d127262d4db3764bbbe9fdb8",
+      "scopeId": "target:1"
+    },
+    "n:f8a98b92eec87efd69ae52b6d97f3c53980515491bee15b474b332aad3a8fdf7": {
+      "id": "n:f8a98b92eec87efd69ae52b6d97f3c53980515491bee15b474b332aad3a8fdf7",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "reviewedRuleId": "c3:arduino_serial_serialPrint:v1",
+      "fields": {
+        "EOL": {
+          "value": "warp",
+          "sourceType": "string"
+        }
+      },
+      "inputs": {
+        "VALUE": {
+          "valueId": "n:484b6b30935c15e5da517696fc5df633f17a6e40cc5a2509b062ad718f98922f",
+          "shadowId": null,
+          "kind": "value",
+          "expectedTypeIds": [
+            "number",
+            "string",
+            "boolean"
+          ]
+        }
+      },
+      "nextId": "n:e6fcac93d2f78efa57b3234244f193c3bb637852fde5df8ccddf6cba789d0ac9",
+      "scopeId": "target:1"
+    },
+    "n:3701a01c4860184d1ab64b44824a343e1f334421fa23b1c78bb281f18568b321": {
+      "id": "n:3701a01c4860184d1ab64b44824a343e1f334421fa23b1c78bb281f18568b321",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "reviewedRuleId": "c3:arduino_serial_serialPrint:v1",
+      "fields": {
+        "EOL": {
+          "value": "warp",
+          "sourceType": "string"
+        }
+      },
+      "inputs": {
+        "VALUE": {
+          "valueId": "n:d1ef5eda9a0d38084c424bae40a5f9ca8ea3f8a146e7a801a5a7796e8ea35d65",
+          "shadowId": null,
+          "kind": "value",
+          "expectedTypeIds": [
+            "number",
+            "string",
+            "boolean"
+          ]
+        }
+      },
+      "nextId": "n:f8a98b92eec87efd69ae52b6d97f3c53980515491bee15b474b332aad3a8fdf7",
+      "scopeId": "target:1"
+    },
+    "n:c5ee393947a59e7a900fee2d7944bc66545782783bbdbeadb474e476d16f6de5": {
+      "id": "n:c5ee393947a59e7a900fee2d7944bc66545782783bbdbeadb474e476d16f6de5",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "reviewedRuleId": "c3:arduino_serial_serialPrint:v1",
+      "fields": {
+        "EOL": {
+          "value": "warp",
+          "sourceType": "string"
+        }
+      },
+      "inputs": {
+        "VALUE": {
+          "valueId": "n:728255fde895d8211d6b8b10c6d8463a8f40a1512016c7a61a97cefe63248f3c",
+          "shadowId": null,
+          "kind": "value",
+          "expectedTypeIds": [
+            "number",
+            "string",
+            "boolean"
+          ]
+        }
+      },
+      "nextId": "n:3701a01c4860184d1ab64b44824a343e1f334421fa23b1c78bb281f18568b321",
+      "scopeId": "target:1"
+    },
+    "n:65131b160cf3bb1d21f0a9a1c5c7fd66a77024009ed5a662903c193cbdd94c1e": {
+      "id": "n:65131b160cf3bb1d21f0a9a1c5c7fd66a77024009ed5a662903c193cbdd94c1e",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "reviewedRuleId": "c3:arduino_serial_serialPrint:v1",
+      "fields": {
+        "EOL": {
+          "value": "warp",
+          "sourceType": "string"
+        }
+      },
+      "inputs": {
+        "VALUE": {
+          "valueId": "n:8cf3ad4b3615744df29ddfc12170879df093246886f5be26af56d14e0e81800e",
+          "shadowId": null,
+          "kind": "value",
+          "expectedTypeIds": [
+            "number",
+            "string",
+            "boolean"
+          ]
+        }
+      },
+      "nextId": "n:c5ee393947a59e7a900fee2d7944bc66545782783bbdbeadb474e476d16f6de5",
+      "scopeId": "target:1"
+    },
+    "n:40b7ca8e52ca697cb6236b7b96672c3ba373abc439113fa912c75c08e048b6a8": {
+      "id": "n:40b7ca8e52ca697cb6236b7b96672c3ba373abc439113fa912c75c08e048b6a8",
+      "sourceOpcode": "procedures_call",
+      "reviewedRuleId": "c3:procedures_call:v1",
+      "fields": {},
+      "inputs": {
+        "ARG0": {
+          "valueId": null,
+          "shadowId": "n:5a93a7a1c82a0b28fd0b829aefc98ce8a85b73048ba4edbcc80d054fd8a3d20c",
+          "kind": "value",
+          "expectedTypeIds": [
+            "string"
+          ]
+        }
+      },
+      "nextId": "n:65131b160cf3bb1d21f0a9a1c5c7fd66a77024009ed5a662903c193cbdd94c1e",
+      "scopeId": "target:1",
+      "procedureKey": "p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea"
+    },
+    "n:9418efee9593da64afcd69fa899898ccc1815254ca679a4cf7f5dfcb71743086": {
+      "id": "n:9418efee9593da64afcd69fa899898ccc1815254ca679a4cf7f5dfcb71743086",
+      "sourceOpcode": "data_addtolist",
+      "reviewedRuleId": "c3:data_addtolist:v1",
+      "fields": {},
+      "inputs": {
+        "ITEM": {
+          "valueId": "n:deb77feb0252b520f7861b5140bb4c40c4fe6e70ec80c45cf69c795b4f0a8e16",
+          "shadowId": "n:238a8c8cd6f84a91df594d222fe9b85271a8f656ca7e6599fefadb56caab4250",
+          "kind": "value",
+          "expectedTypeIds": [
+            "string"
+          ]
+        }
+      },
+      "nextId": "n:40b7ca8e52ca697cb6236b7b96672c3ba373abc439113fa912c75c08e048b6a8",
+      "scopeId": "target:1",
+      "symbolKey": "s:4ddaf4eae91b25443d4786f7d022e1616d24743ac43ef4d88b8c316a6b8124d7"
+    },
+    "n:4b69ff7de8bebf51bf385b2346746a65bce76aa82e238903d506fe200c89ada8": {
+      "id": "n:4b69ff7de8bebf51bf385b2346746a65bce76aa82e238903d506fe200c89ada8",
+      "sourceOpcode": "data_setStringto",
+      "reviewedRuleId": "c3:data_setStringto:v1",
+      "fields": {},
+      "inputs": {
+        "VALUE": {
+          "valueId": "n:95b6bb887c6856b00d6cddb6e66fa1354c0015c657b8fa3469d9f70c90051fb0",
+          "shadowId": "n:9983568789fdcc3bdca0a6fe874771a40f5f4179511a03ce1521f1d62b9f628d",
+          "kind": "value",
+          "expectedTypeIds": [
+            "number",
+            "string"
+          ]
+        }
+      },
+      "nextId": "n:9418efee9593da64afcd69fa899898ccc1815254ca679a4cf7f5dfcb71743086",
+      "scopeId": "target:1",
+      "symbolKey": "s:3ff19fa61f1adb530d51ba0eeb854f0ee60324ade2ddc49ee892309607cb3b59"
+    },
+    "n:7b1fd177081a20d34158b084a89ca35759f6dc5ce7c7899d1af85e885198d460": {
+      "id": "n:7b1fd177081a20d34158b084a89ca35759f6dc5ce7c7899d1af85e885198d460",
+      "sourceOpcode": "arduino_serial_serialBegin",
+      "reviewedRuleId": "c3:arduino_serial_serialBegin:v1",
+      "fields": {
+        "VALUE": {
+          "value": "9600",
+          "sourceType": "string"
+        }
+      },
+      "inputs": {},
+      "nextId": "n:4b69ff7de8bebf51bf385b2346746a65bce76aa82e238903d506fe200c89ada8",
+      "scopeId": "target:1"
+    },
+    "n:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea": {
+      "id": "n:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea",
+      "sourceOpcode": "procedures_definition",
+      "reviewedRuleId": "c3:procedures_definition:v1",
+      "fields": {},
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "procedure:p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea",
+      "procedureKey": "p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea"
+    },
+    "n:58c027c7c4d4c3c3a85eecdbb6ef474fdcec730c73122e47e67158e77a4ad038": {
+      "id": "n:58c027c7c4d4c3c3a85eecdbb6ef474fdcec730c73122e47e67158e77a4ad038",
+      "sourceOpcode": "argument_reporter_string_number",
+      "reviewedRuleId": "c3:argument_reporter_string_number:v1",
+      "fields": {},
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "procedure:p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea",
+      "symbolKey": "a:05223f148c62a36bd16d8a95f6f49b689b703ab951ae917dda8160359d1dc977"
+    },
+    "n:553c730c7f18397fdfc245c0fb81cb03e3606047e6f79d02787262a5aa564507": {
+      "id": "n:553c730c7f18397fdfc245c0fb81cb03e3606047e6f79d02787262a5aa564507",
+      "sourceOpcode": "text",
+      "reviewedRuleId": "c3:text:v1",
+      "fields": {
+        "TEXT": {
+          "value": "",
+          "sourceType": "text"
+        }
+      },
+      "inputs": {},
+      "nextId": null,
+      "scopeId": "procedure:p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea"
+    },
+    "n:ad73649270b6a8bf87e7f13f69a6ea5593e9dd8f50e587dc26d6d9323367985f": {
+      "id": "n:ad73649270b6a8bf87e7f13f69a6ea5593e9dd8f50e587dc26d6d9323367985f",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "reviewedRuleId": "c3:arduino_serial_serialPrint:v1",
+      "fields": {
+        "EOL": {
+          "value": "warp",
+          "sourceType": "string"
+        }
+      },
+      "inputs": {
+        "VALUE": {
+          "valueId": "n:58c027c7c4d4c3c3a85eecdbb6ef474fdcec730c73122e47e67158e77a4ad038",
+          "shadowId": "n:553c730c7f18397fdfc245c0fb81cb03e3606047e6f79d02787262a5aa564507",
+          "kind": "value",
+          "expectedTypeIds": [
+            "number",
+            "string",
+            "boolean"
+          ]
+        }
+      },
+      "nextId": null,
+      "scopeId": "procedure:p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea"
+    }
+  },
+  "procedures": [
+    {
+      "key": "p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea",
+      "scopeId": "procedure:p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea",
+      "displayName": "输出 %s",
+      "sourceProcCode": "输出 %s",
+      "arguments": [
+        {
+          "symbolKey": "a:05223f148c62a36bd16d8a95f6f49b689b703ab951ae917dda8160359d1dc977",
+          "type": {
+            "id": "string"
+          }
+        }
+      ],
+      "returnType": null,
+      "bodyId": "n:ad73649270b6a8bf87e7f13f69a6ea5593e9dd8f50e587dc26d6d9323367985f"
+    }
+  ],
+  "roots": [
+    {
+      "nodeId": "n:7b1fd177081a20d34158b084a89ca35759f6dc5ce7c7899d1af85e885198d460",
+      "phase": "setup",
+      "order": 0
+    },
+    {
+      "nodeId": "n:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea",
+      "phase": "procedure",
+      "order": 2
+    }
+  ],
+  "packages": [
+    {
+      "sourceId": "arduino",
+      "version": null,
+      "sourceSha256": null,
+      "reviewedRegistryId": "4fef413e76eabb8036c25bf3682610e228888346f6ad3cb99e08014cdfe30466"
+    },
+    {
+      "sourceId": "dfr0022",
+      "version": null,
+      "sourceSha256": null,
+      "reviewedRegistryId": "4fef413e76eabb8036c25bf3682610e228888346f6ad3cb99e08014cdfe30466"
+    },
+    {
+      "sourceId": "sen0114",
+      "version": null,
+      "sourceSha256": null,
+      "reviewedRegistryId": "4fef413e76eabb8036c25bf3682610e228888346f6ad3cb99e08014cdfe30466"
+    },
+    {
+      "sourceId": "dfr0076",
+      "version": null,
+      "sourceSha256": null,
+      "reviewedRegistryId": "4fef413e76eabb8036c25bf3682610e228888346f6ad3cb99e08014cdfe30466"
+    },
+    {
+      "sourceId": "mindplusCppCore",
+      "version": null,
+      "sourceSha256": null,
+      "reviewedRegistryId": "4fef413e76eabb8036c25bf3682610e228888346f6ad3cb99e08014cdfe30466"
+    }
+  ]
+}

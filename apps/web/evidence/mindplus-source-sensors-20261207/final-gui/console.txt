@@ -1,0 +1,668 @@
+warning: The resource http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.
+error: Failed to load resource: the server responded with a status of 404 (Not Found)
+error: Failed to load resource: the server responded with a status of 404 (Not Found)
+warning: %cgui  color: #fff; background: #bbbb00; TypeError: Cannot read properties of undefined (reading 'getCostumes')
+    at Blocks.getToolboxXML (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:302579)
+    at Blocks.wrapper [as getToolboxXML] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)
+    at Blocks.onProgramModeUpdate (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:295947)
+    at Blocks.wrapper [as onProgramModeUpdate] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)
+    at Blocks.componentDidUpdate (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:293776)
+    at oj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:127:150)
+    at Aj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:160:448)
+    at unstable_runWithPriority (http://127.0.0.1:51999/openblock-vendor/react-16.min.js:25:260)
+    at Da (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:60:280)
+    at ab (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:154:190)
+warning: %cvm Could not find extension block function called attachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called detachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialBegin color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialPrint color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialAvailable color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialReadAByte color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataMap color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConstrain color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvert color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIICharacter color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIINumber color: #fff; background: #bbbb00;
+warning: %cgui  color: #fff; background: #bbbb00; TypeError: Cannot read properties of undefined (reading 'getCostumes')
+    at Blocks.getToolboxXML (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:302579)
+    at Blocks.wrapper [as getToolboxXML] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)
+    at Blocks.handleScratchExtensionRemoved (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:307595)
+    at VirtualMachine.wrapper (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)
+    at VirtualMachine.emit (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:8044:1)
+    at Runtime.<anonymous> (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51392:18)
+    at Runtime.emit (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:8044:1)
+    at Runtime.clearScratchExtension (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:42784:14)
+    at ExtensionManager.clearExtensions (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:53821:22)
+    at ExtensionManager.loadDeviceURL (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:53920:18)
+warning: %cvm Could not find extension block function called attachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called detachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialBegin color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialPrint color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialAvailable color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialReadAByte color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataMap color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConstrain color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvert color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIICharacter color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIINumber color: #fff; background: #bbbb00;
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_menu_pins".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_menu_mode".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_menu_analogPins".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_menu_level".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_menu_pwmPins".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_menu_interruptPins".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_menu_interruptMode".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_setPinMode".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_setDigitalOutput".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_setPwmOutput".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_readDigitalPin".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_readAnalogPin".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_setServoOutput".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_attachInterrupt".
+warning: Block definition #7 in JSON array overwrites prior definition of "arduino_pin_detachInterrupt".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_menu_baudrate".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_menu_eol".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_serialBegin".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_serialPrint".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_serial_serialAvailable".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_serial_serialReadAByte".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_menu_dataType".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_dataMap".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_data_dataConstrain".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_data_dataConvert".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIICharacter".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIINumber".
+warning: %cvm Could not find extension block function called attachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called detachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialBegin color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialPrint color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialAvailable color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialReadAByte color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataMap color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConstrain color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvert color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIICharacter color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIINumber color: #fff; background: #bbbb00;
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_menu_pins".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_menu_mode".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_menu_analogPins".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_menu_level".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_menu_pwmPins".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_menu_interruptPins".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_menu_interruptMode".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_setPinMode".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_setDigitalOutput".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_setPwmOutput".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_readDigitalPin".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_readAnalogPin".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_setServoOutput".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_attachInterrupt".
+warning: Block definition #7 in JSON array overwrites prior definition of "arduino_pin_detachInterrupt".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_menu_baudrate".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_menu_eol".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_serialBegin".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_serialPrint".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_serial_serialAvailable".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_serial_serialReadAByte".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_menu_dataType".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_dataMap".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_data_dataConstrain".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_data_dataConvert".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIICharacter".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIINumber".
+warning: %cvm Could not find extension block function called attachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called detachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialBegin color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialPrint color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialAvailable color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialReadAByte color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataMap color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConstrain color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvert color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIICharacter color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIINumber color: #fff; background: #bbbb00;
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_menu_pins".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_menu_mode".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_menu_analogPins".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_menu_level".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_menu_pwmPins".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_menu_interruptPins".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_menu_interruptMode".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_setPinMode".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_setDigitalOutput".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_setPwmOutput".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_readDigitalPin".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_readAnalogPin".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_setServoOutput".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_attachInterrupt".
+warning: Block definition #7 in JSON array overwrites prior definition of "arduino_pin_detachInterrupt".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_menu_baudrate".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_menu_eol".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_serialBegin".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_serialPrint".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_serial_serialAvailable".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_serial_serialReadAByte".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_menu_dataType".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_dataMap".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_data_dataConstrain".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_data_dataConvert".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIICharacter".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIINumber".
+warning: %cvm Could not find extension block function called attachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called detachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialBegin color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialPrint color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialAvailable color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialReadAByte color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataMap color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConstrain color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvert color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIICharacter color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIINumber color: #fff; background: #bbbb00;
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_menu_pins".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_menu_mode".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_menu_analogPins".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_menu_level".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_menu_pwmPins".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_menu_interruptPins".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_menu_interruptMode".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_setPinMode".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_setDigitalOutput".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_setPwmOutput".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_readDigitalPin".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_readAnalogPin".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_setServoOutput".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_attachInterrupt".
+warning: Block definition #7 in JSON array overwrites prior definition of "arduino_pin_detachInterrupt".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_menu_baudrate".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_menu_eol".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_serialBegin".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_serialPrint".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_serial_serialAvailable".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_serial_serialReadAByte".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_menu_dataType".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_dataMap".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_data_dataConstrain".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_data_dataConvert".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIICharacter".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIINumber".
+warning: %cvm Could not find extension block function called attachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called detachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialBegin color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialPrint color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialAvailable color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialReadAByte color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataMap color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConstrain color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvert color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIICharacter color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIINumber color: #fff; background: #bbbb00;
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_menu_pins".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_menu_mode".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_menu_analogPins".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_menu_level".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_menu_pwmPins".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_menu_interruptPins".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_menu_interruptMode".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_setPinMode".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_setDigitalOutput".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_setPwmOutput".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_readDigitalPin".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_readAnalogPin".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_setServoOutput".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_attachInterrupt".
+warning: Block definition #7 in JSON array overwrites prior definition of "arduino_pin_detachInterrupt".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_menu_baudrate".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_menu_eol".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_serialBegin".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_serialPrint".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_serial_serialAvailable".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_serial_serialReadAByte".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_menu_dataType".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_dataMap".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_data_dataConstrain".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_data_dataConvert".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIICharacter".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIINumber".
+warning: %cvm Could not find extension block function called attachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called detachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialBegin color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialPrint color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialAvailable color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialReadAByte color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataMap color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConstrain color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvert color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIICharacter color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIINumber color: #fff; background: #bbbb00;
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_menu_pins".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_menu_mode".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_menu_analogPins".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_menu_level".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_menu_pwmPins".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_menu_interruptPins".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_menu_interruptMode".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_setPinMode".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_setDigitalOutput".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_setPwmOutput".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_readDigitalPin".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_readAnalogPin".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_setServoOutput".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_attachInterrupt".
+warning: Block definition #7 in JSON array overwrites prior definition of "arduino_pin_detachInterrupt".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_menu_baudrate".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_menu_eol".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_serialBegin".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_serialPrint".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_serial_serialAvailable".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_serial_serialReadAByte".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_menu_dataType".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_dataMap".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_data_dataConstrain".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_data_dataConvert".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIICharacter".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIINumber".
+warning: %cvm Could not find extension block function called attachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called detachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialBegin color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialPrint color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialAvailable color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialReadAByte color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataMap color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConstrain color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvert color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIICharacter color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIINumber color: #fff; background: #bbbb00;
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_menu_pins".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_menu_mode".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_menu_analogPins".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_menu_level".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_menu_pwmPins".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_menu_interruptPins".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_menu_interruptMode".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_setPinMode".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_setDigitalOutput".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_setPwmOutput".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_readDigitalPin".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_readAnalogPin".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_setServoOutput".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_attachInterrupt".
+warning: Block definition #7 in JSON array overwrites prior definition of "arduino_pin_detachInterrupt".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_menu_baudrate".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_menu_eol".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_serialBegin".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_serialPrint".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_serial_serialAvailable".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_serial_serialReadAByte".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_menu_dataType".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_dataMap".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_data_dataConstrain".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_data_dataConvert".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIICharacter".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIINumber".
+error: Failed to load resource: the server responded with a status of 404 (Not Found)
+warning: %cgui  color: #fff; background: #bbbb00; TypeError: Cannot read properties of undefined (reading 'getCostumes')
+    at Blocks.getToolboxXML (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:302579)
+    at Blocks.wrapper [as getToolboxXML] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)
+    at Blocks.handleScratchExtensionRemoved (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:307595)
+    at VirtualMachine.wrapper (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)
+    at VirtualMachine.emit (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:8044:1)
+    at Runtime.<anonymous> (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51392:18)
+    at Runtime.emit (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:8044:1)
+    at Runtime.clearScratchExtension (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:42784:14)
+    at ExtensionManager.clearExtensions (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:53821:22)
+    at ExtensionManager.clearDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:53943:18)
+warning: %cgui  color: #fff; background: #bbbb00; TypeError: Cannot read properties of undefined (reading 'getCostumes')
+    at Blocks.getToolboxXML (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:302579)
+    at Blocks.wrapper [as getToolboxXML] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)
+    at Blocks.handleDeviceExtensionRemoved (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:308394)
+    at VirtualMachine.wrapper (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)
+    at VirtualMachine.emit (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:8044:1)
+    at Runtime.<anonymous> (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51398:18)
+    at Runtime.emit (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:8044:1)
+    at ExtensionManager.unloadDeviceExtension (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:54057:22)
+    at Gr.i.unloadDeviceExtension (http://127.0.0.1:51999/assets/editor-Cn2LJVc2.js:2:10187)
+    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:54066:18
+warning: %cgui  color: #fff; background: #bbbb00; TypeError: Cannot read properties of undefined (reading 'getCostumes')
+    at Blocks.getToolboxXML (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:302579)
+    at Blocks.wrapper [as getToolboxXML] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)
+    at Blocks.handleDeviceExtensionRemoved (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:308394)
+    at VirtualMachine.wrapper (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)
+    at VirtualMachine.emit (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:8044:1)
+    at Runtime.<anonymous> (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51398:18)
+    at Runtime.emit (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:8044:1)
+    at ExtensionManager.unloadDeviceExtension (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:54057:22)
+    at Gr.i.unloadDeviceExtension (http://127.0.0.1:51999/assets/editor-Cn2LJVc2.js:2:10187)
+    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:54066:18
+warning: %cgui  color: #fff; background: #bbbb00; TypeError: Cannot read properties of undefined (reading 'getCostumes')
+    at Blocks.getToolboxXML (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:302579)
+    at Blocks.wrapper [as getToolboxXML] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)
+    at Blocks.handleDeviceExtensionRemoved (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:308394)
+    at VirtualMachine.wrapper (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)
+    at VirtualMachine.emit (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:8044:1)
+    at Runtime.<anonymous> (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51398:18)
+    at Runtime.emit (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:8044:1)
+    at ExtensionManager.unloadDeviceExtension (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:54057:22)
+    at Gr.i.unloadDeviceExtension (http://127.0.0.1:51999/assets/editor-Cn2LJVc2.js:2:10187)
+    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:54066:18
+warning: %cgui  color: #fff; background: #bbbb00; TypeError: Cannot read properties of undefined (reading 'getCostumes')
+    at Blocks.getToolboxXML (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:302579)
+    at Blocks.wrapper [as getToolboxXML] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)
+    at Blocks.handleDeviceExtensionRemoved (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:308394)
+    at VirtualMachine.wrapper (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)
+    at VirtualMachine.emit (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:8044:1)
+    at Runtime.<anonymous> (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51398:18)
+    at Runtime.emit (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:8044:1)
+    at ExtensionManager.unloadDeviceExtension (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:54057:22)
+    at Gr.i.unloadDeviceExtension (http://127.0.0.1:51999/assets/editor-Cn2LJVc2.js:2:10187)
+    at http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:54066:18
+warning: %cgui  color: #fff; background: #bbbb00; TypeError: Cannot read properties of undefined (reading 'getCostumes')
+    at Blocks.getToolboxXML (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:302579)
+    at Blocks.wrapper [as getToolboxXML] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)
+    at Blocks.onProgramModeUpdate (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:295947)
+    at Blocks.wrapper [as onProgramModeUpdate] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)
+    at Blocks.componentDidUpdate (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:293776)
+    at oj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:127:150)
+    at Aj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:160:448)
+    at unstable_runWithPriority (http://127.0.0.1:51999/openblock-vendor/react-16.min.js:25:260)
+    at Da (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:60:280)
+    at ab (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:154:190)
+warning: %cgui  color: #fff; background: #bbbb00; TypeError: Cannot read properties of undefined (reading 'getCostumes')
+    at Blocks.getToolboxXML (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:302579)
+    at Blocks.wrapper [as getToolboxXML] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)
+    at Blocks.handleScratchExtensionRemoved (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:307595)
+    at VirtualMachine.wrapper (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)
+    at VirtualMachine.emit (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:8044:1)
+    at Runtime.<anonymous> (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51392:18)
+    at Runtime.emit (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:8044:1)
+    at ExtensionManager.clearDevice (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:53946:26)
+    at VirtualMachine.clear (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51528:31)
+    at VirtualMachine.deserializeProject (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51834:14)
+warning: %cgui  color: #fff; background: #bbbb00; TypeError: Cannot read properties of undefined (reading 'getCostumes')
+    at Blocks.getToolboxXML (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:302579)
+    at Blocks.wrapper [as getToolboxXML] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)
+    at Blocks.onProgramModeUpdate (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:295947)
+    at Blocks.wrapper [as onProgramModeUpdate] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)
+    at Blocks.componentDidUpdate (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:293776)
+    at oj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:127:150)
+    at Aj (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:160:448)
+    at unstable_runWithPriority (http://127.0.0.1:51999/openblock-vendor/react-16.min.js:25:260)
+    at Da (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:60:280)
+    at ab (http://127.0.0.1:51999/openblock-vendor/react-dom-16.min.js:154:190)
+warning: %cvm Could not find extension block function called attachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called detachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialBegin color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialPrint color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialAvailable color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialReadAByte color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataMap color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConstrain color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvert color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIICharacter color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIINumber color: #fff; background: #bbbb00;
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_menu_pins".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_menu_mode".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_menu_analogPins".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_menu_level".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_menu_pwmPins".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_menu_interruptPins".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_menu_interruptMode".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_setPinMode".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_setDigitalOutput".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_setPwmOutput".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_readDigitalPin".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_readAnalogPin".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_setServoOutput".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_attachInterrupt".
+warning: Block definition #7 in JSON array overwrites prior definition of "arduino_pin_detachInterrupt".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_menu_baudrate".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_menu_eol".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_serialBegin".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_serialPrint".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_serial_serialAvailable".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_serial_serialReadAByte".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_menu_dataType".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_dataMap".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_data_dataConstrain".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_data_dataConvert".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIICharacter".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIINumber".
+warning: %cgui  color: #fff; background: #bbbb00; TypeError: Cannot read properties of undefined (reading 'getCostumes')
+    at Blocks.getToolboxXML (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:302579)
+    at Blocks.wrapper [as getToolboxXML] (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)
+    at Blocks.handleScratchExtensionRemoved (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:92771:307595)
+    at VirtualMachine.wrapper (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:417:6575)
+    at VirtualMachine.emit (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:8044:1)
+    at Runtime.<anonymous> (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:51392:18)
+    at Runtime.emit (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:8044:1)
+    at Runtime.clearScratchExtension (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:42784:14)
+    at ExtensionManager.clearExtensions (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:53821:22)
+    at ExtensionManager.loadDeviceURL (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:53920:18)
+warning: %cvm Could not find extension block function called attachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called detachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialBegin color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialPrint color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialAvailable color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialReadAByte color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataMap color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConstrain color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvert color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIICharacter color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIINumber color: #fff; background: #bbbb00;
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_menu_pins".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_menu_mode".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_menu_analogPins".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_menu_level".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_menu_pwmPins".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_menu_interruptPins".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_menu_interruptMode".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_setPinMode".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_setDigitalOutput".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_setPwmOutput".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_readDigitalPin".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_readAnalogPin".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_setServoOutput".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_attachInterrupt".
+warning: Block definition #7 in JSON array overwrites prior definition of "arduino_pin_detachInterrupt".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_menu_baudrate".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_menu_eol".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_serialBegin".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_serialPrint".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_serial_serialAvailable".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_serial_serialReadAByte".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_menu_dataType".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_dataMap".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_data_dataConstrain".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_data_dataConvert".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIICharacter".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIINumber".
+warning: %cvm Could not find extension block function called attachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called detachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialBegin color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialPrint color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialAvailable color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialReadAByte color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataMap color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConstrain color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvert color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIICharacter color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIINumber color: #fff; background: #bbbb00;
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_menu_pins".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_menu_mode".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_menu_analogPins".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_menu_level".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_menu_pwmPins".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_menu_interruptPins".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_menu_interruptMode".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_setPinMode".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_setDigitalOutput".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_setPwmOutput".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_readDigitalPin".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_readAnalogPin".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_setServoOutput".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_attachInterrupt".
+warning: Block definition #7 in JSON array overwrites prior definition of "arduino_pin_detachInterrupt".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_menu_baudrate".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_menu_eol".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_serialBegin".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_serialPrint".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_serial_serialAvailable".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_serial_serialReadAByte".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_menu_dataType".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_dataMap".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_data_dataConstrain".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_data_dataConvert".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIICharacter".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIINumber".
+warning: %cvm Could not find extension block function called attachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called detachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialBegin color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialPrint color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialAvailable color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialReadAByte color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataMap color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConstrain color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvert color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIICharacter color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIINumber color: #fff; background: #bbbb00;
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_menu_pins".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_menu_mode".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_menu_analogPins".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_menu_level".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_menu_pwmPins".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_menu_interruptPins".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_menu_interruptMode".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_setPinMode".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_setDigitalOutput".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_setPwmOutput".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_readDigitalPin".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_readAnalogPin".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_setServoOutput".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_attachInterrupt".
+warning: Block definition #7 in JSON array overwrites prior definition of "arduino_pin_detachInterrupt".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_menu_baudrate".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_menu_eol".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_serialBegin".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_serialPrint".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_serial_serialAvailable".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_serial_serialReadAByte".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_menu_dataType".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_dataMap".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_data_dataConstrain".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_data_dataConvert".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIICharacter".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIINumber".
+warning: %cvm Could not find extension block function called attachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called detachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialBegin color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialPrint color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialAvailable color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialReadAByte color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataMap color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConstrain color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvert color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIICharacter color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIINumber color: #fff; background: #bbbb00;
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_menu_pins".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_menu_mode".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_menu_analogPins".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_menu_level".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_menu_pwmPins".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_menu_interruptPins".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_menu_interruptMode".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_setPinMode".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_setDigitalOutput".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_setPwmOutput".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_readDigitalPin".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_readAnalogPin".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_setServoOutput".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_attachInterrupt".
+warning: Block definition #7 in JSON array overwrites prior definition of "arduino_pin_detachInterrupt".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_menu_baudrate".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_menu_eol".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_serialBegin".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_serialPrint".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_serial_serialAvailable".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_serial_serialReadAByte".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_menu_dataType".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_dataMap".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_data_dataConstrain".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_data_dataConvert".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIICharacter".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIINumber".
+warning: %cvm Could not find extension block function called attachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called detachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialBegin color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialPrint color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialAvailable color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialReadAByte color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataMap color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConstrain color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvert color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIICharacter color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIINumber color: #fff; background: #bbbb00;
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_menu_pins".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_menu_mode".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_menu_analogPins".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_menu_level".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_menu_pwmPins".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_menu_interruptPins".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_menu_interruptMode".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_setPinMode".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_setDigitalOutput".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_setPwmOutput".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_readDigitalPin".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_readAnalogPin".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_setServoOutput".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_attachInterrupt".
+warning: Block definition #7 in JSON array overwrites prior definition of "arduino_pin_detachInterrupt".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_menu_baudrate".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_menu_eol".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_serialBegin".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_serialPrint".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_serial_serialAvailable".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_serial_serialReadAByte".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_menu_dataType".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_dataMap".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_data_dataConstrain".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_data_dataConvert".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIICharacter".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIINumber".
+warning: %cvm Could not find extension block function called attachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called detachInterrupt color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialBegin color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialPrint color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialAvailable color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called serialReadAByte color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataMap color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConstrain color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvert color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIICharacter color: #fff; background: #bbbb00;
+warning: %cvm Could not find extension block function called dataConvertASCIINumber color: #fff; background: #bbbb00;
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_menu_pins".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_menu_mode".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_menu_analogPins".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_menu_level".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_menu_pwmPins".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_menu_interruptPins".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_menu_interruptMode".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_pin_setPinMode".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_pin_setDigitalOutput".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_pin_setPwmOutput".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_pin_readDigitalPin".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_pin_readAnalogPin".
+warning: Block definition #5 in JSON array overwrites prior definition of "arduino_pin_setServoOutput".
+warning: Block definition #6 in JSON array overwrites prior definition of "arduino_pin_attachInterrupt".
+warning: Block definition #7 in JSON array overwrites prior definition of "arduino_pin_detachInterrupt".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_menu_baudrate".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_menu_eol".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_serial_serialBegin".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_serial_serialPrint".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_serial_serialAvailable".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_serial_serialReadAByte".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_menu_dataType".
+warning: Block definition #0 in JSON array overwrites prior definition of "arduino_data_dataMap".
+warning: Block definition #1 in JSON array overwrites prior definition of "arduino_data_dataConstrain".
+warning: Block definition #2 in JSON array overwrites prior definition of "arduino_data_dataConvert".
+warning: Block definition #3 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIICharacter".
+warning: Block definition #4 in JSON array overwrites prior definition of "arduino_data_dataConvertASCIINumber".

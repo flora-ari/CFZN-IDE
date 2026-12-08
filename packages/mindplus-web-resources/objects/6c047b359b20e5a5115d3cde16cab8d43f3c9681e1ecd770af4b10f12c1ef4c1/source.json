@@ -1,0 +1,144 @@
+{
+  "boost": {
+    "category": [
+      "hardware"
+    ],
+    "weights": 60
+  },
+  "ev3": {
+    "category": [
+      "hardware"
+    ],
+    "weights": 60
+  },
+  "ext-DFRobot-AIImageIdentification": {
+    "category": [
+      "ai"
+    ],
+    "weights": 90
+  },
+  "ext-DFRobot-BaiduTranslation": {
+    "category": [
+      "interaction"
+    ],
+    "weights": 75
+  },
+  "ext-DFRobot-HuskyLensPro": {
+    "category": [
+      "hardware"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-Tello": {
+    "category": [
+      "hardware"
+    ],
+    "weights": 59
+  },
+  "ext-DFRobot-TelloGroup": {
+    "category": [
+      "hardware"
+    ],
+    "weights": 59
+  },
+  "ext-DFRobot-Text2speech": {
+    "category": [
+      "interaction"
+    ],
+    "weights": 75
+  },
+  "ext-DFRobot-machinelearning": {
+    "category": [
+      "ai"
+    ],
+    "weights": 85
+  },
+  "ext-DFRobot-mqtt": {
+    "category": [
+      "Communication"
+    ]
+  },
+  "ext-DFRobot-realtimeAiInference": {
+    "category": [
+      "ai"
+    ],
+    "weights": 88
+  },
+  "ext-DFRobot-serialPort": {
+    "category": [
+      "Communication"
+    ]
+  },
+  "ext-DFRobot-speechRecognition": {
+    "category": [
+      "interaction"
+    ],
+    "weights": 75
+  },
+  "ext-DFRobot-tinywebdb": {
+    "category": [
+      "iot"
+    ]
+  },
+  "ext-DFRobot-udp": {
+    "category": [
+      "Communication"
+    ]
+  },
+  "ext-DFRobot-weather": {
+    "category": [
+      "iot"
+    ]
+  },
+  "music": {
+    "category": [
+      "interaction"
+    ],
+    "weights": 99
+  },
+  "pen": {
+    "category": [
+      "interaction"
+    ],
+    "weights": 100
+  },
+  "translate": {
+    "category": [
+      "interaction"
+    ],
+    "weights": 75
+  },
+  "videoSensing": {
+    "category": [
+      "interaction"
+    ],
+    "weights": 98
+  },
+  "wedo2": {
+    "category": [
+      "hardware"
+    ],
+    "weights": 60
+  },
+  "ext-wyh-TTSLive": {
+    "category": [
+      "interaction"
+    ]
+  },
+  "ext-wyh-UmiOCRLive": {
+    "category": [
+      "tool"
+    ]
+  },
+  "ext-wyh-VoiceSnapLive": {
+    "category": [
+      "interaction"
+    ]
+  },
+  "ext-liliang-makeymakey": {
+    "category": [
+      "interaction"
+    ],
+    "weights": 70
+  }
+}

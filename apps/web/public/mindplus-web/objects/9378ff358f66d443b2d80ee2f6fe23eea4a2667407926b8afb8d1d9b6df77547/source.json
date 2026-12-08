@@ -1,0 +1,29 @@
+{
+    "id": "memsmics",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "MEMS气体传感器",
+        "en": "MEMS Gas Sensor"
+    },
+    "description": {
+        "zh-cn": "MEMS气体浓度传感器，支持CO、乙醇、H2、NO2、NH3、CH4等气体检测",
+        "en": "MEMS gas sensor for CO, ethanol, H2, NO2, NH3, CH4 and more"
+    },
+    "author": "Nick",
+    "cover": "cover.png",
+    "sku": "SEN0377",
+    "main": "main.js",
+    "mode": "upload",
+    "isDevice": false,
+    "compatibilityId": "dfrobot-memsmics-thirdex",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-arduinoNano": "^0.0.1",
+        "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+        "dev-DFRobot-arduinoMega2560": "^0.0.1",
+        "dev-DFRobot-handpyEsp32": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+        "dev-DFRobot-unihikerK10": "^0.0.1"
+    }
+}

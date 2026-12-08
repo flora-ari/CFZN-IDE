@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-07",
+  "status": "source-frozen-final-bundle-gui-pass",
+  "freeze": ".runtime/mindplus-document-c1-20261207/source-freeze.json",
+  "checks": [
+    {
+      "command": "npm run typecheck",
+      "result": "PASS"
+    },
+    {
+      "command": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test test/mindplus-document.test.ts",
+      "result": "11 PASS",
+      "coverage": [
+        "Real three-page Uno source byte preservation",
+        "Lazy unedited serialization count zero",
+        "Edited page draft isolation and roundtrip",
+        "Legacy opaque config and content-based 2.x identity",
+        "ZIP/JSON/path/CRC/SHA/type/media/package invariants",
+        "ZIP64 full-document no-downgrade detection",
+        "Source mode preservation with current canonical mode",
+        "Asynchronous newer-edit dirty retention",
+        "Actual iframe switch entry stale rejection and failure rollback"
+      ]
+    },
+    {
+      "command": "npm test",
+      "result": "255 PASS, 2 FAIL, 2 SKIP out of 259",
+      "note": "Failures were pre-existing hardware fixture prerequisites, corrected in tests only. Skips are two real sensor tests gated by MINDPLUS_SENSOR_SAMPLE."
+    },
+    {
+      "command": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test test/ccraft-link.test.ts test/serial-settings.test.ts",
+      "result": "22 PASS after supplying explicit selected OS port to reach their intended Link/held-handle branches"
+    }
+  ],
+  "gui": {
+    "status": "PASS",
+    "bundle": "D:\\CFZN\\CFZN-IDE\\build\\deploy\\20261207T051911Z-653a6b31\\bundle\\web",
+    "runner": "apps/web/scripts/verify-mode-preservation-runtime.mjs",
+    "args": "--bundle=D:\\CFZN\\CFZN-IDE\\build\\deploy\\20261207T051911Z-653a6b31\\bundle\\web --import-mindplus-document",
+    "report": "apps\\web\\evidence\\mindplus-document-c1-20261207\\gui-document.json",
+    "originalGUI": [
+      {
+        "path": "/openblock-vendor/openblock-gui.9f35751e67a99737.js",
+        "sha256": "9f35751e67a99737daf5b70611801744cd52e9cbf2de4fe1844de77a1d618f50"
+      },
+      {
+        "path": "/openblock-vendor/openblock-gui.js",
+        "sha256": "ecfcc1d9ac832fd94749bb85cc6e709358dd6933af9e6bd07f0fd2516067d8d5"
+      }
+    ],
+    "physicalOpens": 0,
+    "jobs": 0,
+    "pageErrors": 0
+  },
+  "boundary": "Actual final certification-build App in guest mode + original captured GUI/React/VM, in-memory routed resources and mock local Link only. No logged-in account UI, real API persistence, physical device, camera/mic, compile/upload or production claim from frontend."
+}

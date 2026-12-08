@@ -12,7 +12,8 @@ const { ZipFile } = require('yazl');
 const { createApp } = require('../dist/app.js');
 
 const OB_TYPE = 'application/x.openblock.ob';
-const ARCHIVE_LIMIT = 20 * 1024 ** 2;
+const ARCHIVE_LIMIT = 128 * 1024 ** 2;
+const EXPANDED_LIMIT = 256 * 1024 ** 2;
 const COSTUME = Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"><rect width="16" height="16" fill="#0071eb"/></svg>');
 const SOUND = Buffer.from('524946462600000057415645666d74201000000001000100401f0000401f00000100080064617461020000008080', 'hex');
 const PROJECT = {
@@ -288,7 +289,7 @@ test('returns JSON validation errors and preserves the current archive', async (
   await expectArchive(request, path, original, 1, '"1"');
 });
 
-test('enforces compressed and expanded limits for upload and project.json', async (t) => {
+test('enforces inclusive 128 MiB compressed/256 MiB expanded limits and keeps project.json at 5 MiB', async (t) => {
   const { request } = await fixture(t);
   const original = await exampleArchive();
   const saved = await expectProject(await create(request, original), 201, 1);
@@ -309,17 +310,30 @@ test('enforces compressed and expanded limits for upload and project.json', asyn
   const oversizedJson = await zip([['project.json', Buffer.alloc(5 * 1024 ** 2 + 1, 32)]]);
   await expectError(await create(request, oversizedJson), 413, 'PAYLOAD_TOO_LARGE');
 
-  function* repeatedBytes() {
+  function* repeatedBytes(remaining) {
     const block = Buffer.alloc(1024 ** 2);
-    for (let i = 0; i < 100; i++) yield block;
+    while (remaining > 0) {
+      const length = Math.min(block.length, remaining);
+      yield block.subarray(0, length);
+      remaining -= length;
+    }
   }
+  const projectJson = JSON.stringify({ targets: [] });
+  const maxExpanded = await zip([
+    ['project.json', projectJson],
+    ['large.bin', Readable.from(repeatedBytes(EXPANDED_LIMIT - Buffer.byteLength(projectJson)))],
+  ]);
+  await expectProject(await create(request, maxExpanded), 201, 1);
   const oversizedExpanded = await zip([
-    ['project.json', JSON.stringify({ targets: [] })],
-    ['large.bin', Readable.from(repeatedBytes())],
+    ['project.json', projectJson],
+    ['large.bin', Readable.from(repeatedBytes(EXPANDED_LIMIT - Buffer.byteLength(projectJson) + 1))],
   ]);
   assert.ok(oversizedExpanded.length < ARCHIVE_LIMIT);
   await expectError(await replace(request, path, oversizedExpanded, '"1"'), 413, 'PAYLOAD_TOO_LARGE');
   await expectArchive(request, path, original, 1);
+  // The anonymous raw PUT parser has the same inclusive limit as multipart POST.
+  const replaced = await expectProject(await replace(request, path, maxArchive, '"1"'), 200, 2);
+  assert.equal(replaced.sizeBytes, ARCHIVE_LIMIT);
 });
 
 test('retains the original archive and revision when the metadata commit fails', async (t) => {

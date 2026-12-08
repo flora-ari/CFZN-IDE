@@ -1,0 +1,37 @@
+{
+  "id": "weather",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "获取天气",
+    "en": "Get the Weather"
+  },
+  "description": {
+    "zh-cn": "获取天气信息，需与Wi-Fi模块一起使用",
+    "en": "Here a Wi-Fi module is needed to get the weather information."
+  },
+  "cover": "_images/featured.jpg",
+  "author": "DFRobot",
+  "feature": [
+    "internet"
+  ],
+  "compatibilityId": "weather",
+  "sku": "",
+  "isDevice": false,
+  "libraryConfig": [
+    "DFRobot_Mindplus_ArduinoJson@1.0.0",
+    "DFRobot_Mindplus_CHfont@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

@@ -1,0 +1,2722 @@
+{
+  "schemaVersion": 1,
+  "scope": "Static source/data audit only. No source factories, GUI/VM runtime, network, device or service execution. This file is a proposal evidence snapshot, not public API freeze or widget implementation.",
+  "sources": {
+    ".runtime/mindplus-web-definition-ledger-20261207/definition-provider-ledger.json": {
+      "bytes": 31144155,
+      "sha256": "a93ec404a66b8cbde09de530763c72e05b38520de62e6c6db3545ad23de3665f"
+    },
+    ".runtime/mindplus-web-definition-ledger-20261207/provider-provenance.json": {
+      "bytes": 3932057,
+      "sha256": "501cedb8e1dad17720d40da2ce495a84495e45cbb41051232064fd20d8b715aa"
+    },
+    ".runtime/mindplus-web-definition-ledger-20261207/remaining-hook-evidence.json": {
+      "bytes": 70744,
+      "sha256": "46222289464b0f4444a1f61f26b121acf7b7a6495808e34c47ae536780ff2c51"
+    },
+    ".runtime/web-openblock/openblock-vendor/openblock-gui.js": {
+      "bytes": 22595429,
+      "sha256": "6be72b7a8ed247fcc33eb144a3ee265249a17c08be3fa0e93cea127ea3e875b1"
+    },
+    ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js": {
+      "bytes": 14821121,
+      "sha256": "5f3b17a297bd06470de266161264a5f7443806512451519e1bb37304dddc8c46"
+    },
+    ".runtime/mindplus-web-backend-20261207/realtime-main.d8c89955.chunk.js": {
+      "bytes": 15096826,
+      "sha256": "cf38db76a2536009779256943bfd3c4c59c68256bc12a9b74dcf4926f0907f9d"
+    },
+    "apps/web/src/openblock.ts": {
+      "bytes": 43153,
+      "sha256": "a44524bb401d72f847e9bdcbfaf382d7a040a67f1f692853742a9b0f7dca4739"
+    }
+  },
+  "ledgerStats": {
+    "packages": 464,
+    "transformed": 461,
+    "constructed": 450,
+    "definitions": 450,
+    "definitionWithSelectedUnoOnly": 17,
+    "selectedUnoContextObserved": 42,
+    "remaining": 14,
+    "providers": {
+      "getCodePrimitives": {
+        "availablePackages": 398,
+        "presentSlots": 3752,
+        "missingSlots": 0,
+        "bodyLocatedSlots": 3752
+      },
+      "getPrimitives": {
+        "availablePackages": 52,
+        "presentSlots": 632,
+        "missingSlots": 0,
+        "bodyLocatedSlots": 632
+      }
+    },
+    "blockTypes": {
+      "Boolean": 445,
+      "reporter": 1358,
+      "command": 2411,
+      "submenu": 236,
+      "hat": 136,
+      "null": 34
+    },
+    "argumentTypes": {
+      "string": 3687,
+      "slider": 940,
+      "piano": 40,
+      "undefined": 9,
+      "number": 1003,
+      "matrix_icons": 32,
+      "colour_palette": 95,
+      "specialBlock_eventHead_origin": 32,
+      "angle": 27,
+      "infraredBtn": 4,
+      "text_preview": 2,
+      "img_preview": 6,
+      "mqtt_setting_parameter": 3,
+      "cameralist_menu": 1,
+      "dir_setting": 1,
+      "block_asset": 14,
+      "form_settings": 15,
+      "textarea": 3,
+      "obloq_initial_parameter": 3,
+      "settings": 2,
+      "Boolean": 1,
+      "note": 2,
+      "color": 13
+    },
+    "descriptorKeys": {
+      "opcode": 4384,
+      "blockType": 4586,
+      "text": 4620,
+      "group": 606,
+      "arguments": 3418,
+      "id": 236,
+      "shouldRestartExistingThreads": 87,
+      "isEdgeActivated": 65,
+      "submenuId": 1356,
+      "noIcon": 27,
+      "checkboxInFlyout": 32,
+      "isSpecialData": 16,
+      "specialDataName": 16,
+      "disableMonitor": 17,
+      "outputTypes": 675,
+      "isSep": 1,
+      "disabled": 1,
+      "BlockType": 3,
+      "boards": 184,
+      "hideFromPalette": 3
+    },
+    "menus": {
+      "literal-array": 2081,
+      "callback-array": 24,
+      "function-items-uninvoked": 44,
+      "unrecognized-shape": 1
+    },
+    "metadataFunctionValues": 112
+  },
+  "recount": {
+    "definitions": 450,
+    "providerSlots": 4384,
+    "menuCounts": {
+      "literal-array": 2081,
+      "callback-array": 24,
+      "function-items-uninvoked": 44,
+      "unrecognized-shape": 1
+    },
+    "argumentTypeCount": 23
+  },
+  "argumentTypes": {
+    "string": {
+      "count": 3687,
+      "byMode": {
+        "realtime": 438,
+        "upload": 3249
+      },
+      "samples": [
+        {
+          "identity": {
+            "mode": "realtime",
+            "resourceId": "dev-DFRobot-arduinoLeonardo@0.0.3",
+            "mainSha256": "d34cc8442a455fbfe855d786989f21e2ff8322b630ae946bdb9c110280b2dd45",
+            "configSha256": "edbda17f146e3ebf1698d703c008eda285e82cfa848f68bafee346080eb277fe"
+          },
+          "ledgerPointer": "/rows/0/blocks/0/arguments/PIN",
+          "categoryIndex": 0,
+          "opcode": "leonardo_read_dig",
+          "name": "PIN",
+          "argument": {
+            "type": "string",
+            "menu": "pinMenu",
+            "onlyField": true,
+            "defaultValue": "0"
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/d34cc8442a455fbfe855d786989f21e2ff8322b630ae946bdb9c110280b2dd45/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/d34cc8442a455fbfe855d786989f21e2ff8322b630ae946bdb9c110280b2dd45/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 34962,
+            "end": 35142,
+            "sha256": "0432a34e393e9a0931ba91c42870398c74024da03f6b82aa2c238bca9da6af85",
+            "needle": "\"leonardo_read_dig\"",
+            "excerpt": "\"leonardo_read_dig\",blockType:s.default.BOOLEAN,text:(0,l.formatMessage)({id:\"gui.blocklyText.arduino.readDigital\",description:\"Label for the blocklyText of read digital pin %1\",de"
+          },
+          "provider": {
+            "role": "getPrimitives",
+            "method": "leonardo_read_dig",
+            "bodySha256": "66bb60b2c996c6c53b4c4fb592a1a15eec662c8d8f1a19b66c7f7207a292fa54",
+            "generatedFile": "generated/packages/d34cc8442a455fbfe855d786989f21e2ff8322b630ae946bdb9c110280b2dd45.mjs",
+            "spans": [
+              {
+                "start": 46226,
+                "end": 46279
+              }
+            ]
+          }
+        }
+      ],
+      "packageCount": 427
+    },
+    "slider": {
+      "count": 940,
+      "byMode": {
+        "realtime": 184,
+        "upload": 756
+      },
+      "samples": [
+        {
+          "identity": {
+            "mode": "realtime",
+            "resourceId": "dev-DFRobot-arduinoLeonardo@0.0.3",
+            "mainSha256": "d34cc8442a455fbfe855d786989f21e2ff8322b630ae946bdb9c110280b2dd45",
+            "configSha256": "edbda17f146e3ebf1698d703c008eda285e82cfa848f68bafee346080eb277fe"
+          },
+          "ledgerPointer": "/rows/0/blocks/2/arguments/VALUE",
+          "categoryIndex": 0,
+          "opcode": "leonardo_set_pwm",
+          "name": "VALUE",
+          "argument": {
+            "type": "slider",
+            "inputParams": {
+              "rangeMax": 255,
+              "rangeMin": 0
+            },
+            "defaultValue": 200
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/d34cc8442a455fbfe855d786989f21e2ff8322b630ae946bdb9c110280b2dd45/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/d34cc8442a455fbfe855d786989f21e2ff8322b630ae946bdb9c110280b2dd45/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 35839,
+            "end": 36019,
+            "sha256": "4e1fef0a3bcd8e022ff499e90654880d40a5434429260e51d8e36b3efaa45d82",
+            "needle": "\"leonardo_set_pwm\"",
+            "excerpt": "\"leonardo_set_pwm\",text:(0,l.formatMessage)({id:\"gui.blocklyText.arduino.setPwm\",description:\"Label for the blocklyText of set pwm pin %1 to %2\",default:\"set pwm pin [PIN] to [VALU"
+          },
+          "provider": {
+            "role": "getPrimitives",
+            "method": "leonardo_set_pwm",
+            "bodySha256": "854fe9433dafb1925cdbcd23390403ef94d0ce4bd00daca587c23d08d5a5351e",
+            "generatedFile": "generated/packages/d34cc8442a455fbfe855d786989f21e2ff8322b630ae946bdb9c110280b2dd45.mjs",
+            "spans": [
+              {
+                "start": 46399,
+                "end": 46457
+              }
+            ]
+          }
+        }
+      ],
+      "packageCount": 159
+    },
+    "piano": {
+      "count": 40,
+      "byMode": {
+        "realtime": 14,
+        "upload": 26
+      },
+      "samples": [
+        {
+          "identity": {
+            "mode": "realtime",
+            "resourceId": "dev-DFRobot-arduinoLeonardo@0.0.3",
+            "mainSha256": "d34cc8442a455fbfe855d786989f21e2ff8322b630ae946bdb9c110280b2dd45",
+            "configSha256": "edbda17f146e3ebf1698d703c008eda285e82cfa848f68bafee346080eb277fe"
+          },
+          "ledgerPointer": "/rows/0/blocks/5/arguments/TONE",
+          "categoryIndex": 0,
+          "opcode": "leonardo_set_turmpet",
+          "name": "TONE",
+          "argument": {
+            "type": "piano",
+            "defaultValue": 131
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/d34cc8442a455fbfe855d786989f21e2ff8322b630ae946bdb9c110280b2dd45/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/d34cc8442a455fbfe855d786989f21e2ff8322b630ae946bdb9c110280b2dd45/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 37416,
+            "end": 37596,
+            "sha256": "798ec0d98ac0e6390022c5dbd4c4e93d8d5b23029dd54a0665ded70c136e355c",
+            "needle": "\"leonardo_set_turmpet\"",
+            "excerpt": "\"leonardo_set_turmpet\",text:(0,l.formatMessage)({id:\"gui.blocklyText.arduino.trumpet\",description:\"Label for the blocklyText of set %1 pin trumpet tone %2 beat %3\",default:\"set [PI"
+          },
+          "provider": {
+            "role": "getPrimitives",
+            "method": "leonardo_set_turmpet",
+            "bodySha256": "cd2880c418673a6eb1e5e8ce938e3db18d882a2eaa90d32301bb745e593a9976",
+            "generatedFile": "generated/packages/d34cc8442a455fbfe855d786989f21e2ff8322b630ae946bdb9c110280b2dd45.mjs",
+            "spans": [
+              {
+                "start": 46690,
+                "end": 46756
+              }
+            ]
+          }
+        }
+      ],
+      "packageCount": 35
+    },
+    "undefined": {
+      "count": 9,
+      "byMode": {
+        "realtime": 4,
+        "upload": 5
+      },
+      "samples": [
+        {
+          "identity": {
+            "mode": "realtime",
+            "resourceId": "dev-DFRobot-arduinoLeonardo@0.0.3",
+            "mainSha256": "d34cc8442a455fbfe855d786989f21e2ff8322b630ae946bdb9c110280b2dd45",
+            "configSha256": "edbda17f146e3ebf1698d703c008eda285e82cfa848f68bafee346080eb277fe"
+          },
+          "ledgerPointer": "/rows/0/blocks/6/arguments/PIN",
+          "categoryIndex": 0,
+          "opcode": "leonardo_read_infrared",
+          "name": "PIN",
+          "argument": {
+            "type": {
+              "$undefined": true
+            },
+            "menu": "infraredPinMenu",
+            "defaultValue": "0"
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/d34cc8442a455fbfe855d786989f21e2ff8322b630ae946bdb9c110280b2dd45/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/d34cc8442a455fbfe855d786989f21e2ff8322b630ae946bdb9c110280b2dd45/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 37993,
+            "end": 38173,
+            "sha256": "d46a3b8eb6e5e9bc00d84846a6d33765a6a65068cb1e7309e7799986d64fc223",
+            "needle": "\"leonardo_read_infrared\"",
+            "excerpt": "\"leonardo_read_infrared\",text:(0,l.formatMessage)({id:\"gui.blocklyText.arduino.readInfrared\",description:\"Label for the blocklyText of read Infrared Receiver Modules digital pin\",d"
+          },
+          "provider": {
+            "role": "getPrimitives",
+            "method": "leonardo_read_infrared",
+            "bodySha256": "0041d5fd708ea7fe5aa83532824e64381daaf165a31d060c8daf473336f049af",
+            "generatedFile": "generated/packages/d34cc8442a455fbfe855d786989f21e2ff8322b630ae946bdb9c110280b2dd45.mjs",
+            "spans": [
+              {
+                "start": 46794,
+                "end": 46853
+              }
+            ]
+          }
+        }
+      ],
+      "packageCount": 9
+    },
+    "number": {
+      "count": 1003,
+      "byMode": {
+        "realtime": 112,
+        "upload": 891
+      },
+      "samples": [
+        {
+          "identity": {
+            "mode": "realtime",
+            "resourceId": "dev-DFRobot-arduinoLeonardo@0.0.3",
+            "mainSha256": "d34cc8442a455fbfe855d786989f21e2ff8322b630ae946bdb9c110280b2dd45",
+            "configSha256": "edbda17f146e3ebf1698d703c008eda285e82cfa848f68bafee346080eb277fe"
+          },
+          "ledgerPointer": "/rows/0/blocks/7/arguments/TIMEOUT",
+          "categoryIndex": 0,
+          "opcode": "leonardo_read_pin_level",
+          "name": "TIMEOUT",
+          "argument": {
+            "type": "number",
+            "defaultValue": 20000
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/d34cc8442a455fbfe855d786989f21e2ff8322b630ae946bdb9c110280b2dd45/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/d34cc8442a455fbfe855d786989f21e2ff8322b630ae946bdb9c110280b2dd45/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 38491,
+            "end": 38671,
+            "sha256": "9cef406ea3a811a44f101623e5096ea9bbd31855d1098113b9fbb1c55ac27c00",
+            "needle": "\"leonardo_read_pin_level\"",
+            "excerpt": "\"leonardo_read_pin_level\",text:(0,l.formatMessage)({id:\"gui.blocklyText.arduino.readPinLevel\",description:\"Label for the blocklyText of read pin %1 pulse width pattern %2 timeout %"
+          },
+          "provider": {
+            "role": "getPrimitives",
+            "method": "leonardo_read_pin_level",
+            "bodySha256": "170256389db6f54d35638110188bbcd40a2e9f26cbef6b3dca15322e0f589342",
+            "generatedFile": "generated/packages/d34cc8442a455fbfe855d786989f21e2ff8322b630ae946bdb9c110280b2dd45.mjs",
+            "spans": [
+              {
+                "start": 46892,
+                "end": 46959
+              }
+            ]
+          }
+        }
+      ],
+      "packageCount": 200
+    },
+    "matrix_icons": {
+      "count": 32,
+      "byMode": {
+        "realtime": 13,
+        "upload": 19
+      },
+      "samples": [
+        {
+          "identity": {
+            "mode": "realtime",
+            "resourceId": "dev-DFRobot-calliopeMini3@0.0.4",
+            "mainSha256": "5a180acecff3709bfcc04ae62c0f9becc7112c28219b3537e41c71374caf61ae",
+            "configSha256": "442b09564ae40ddde9fd0a90fab888f2c82a7fa8b1975a450eb3a53c78a6418d"
+          },
+          "ledgerPointer": "/rows/3/blocks/9/arguments/PIC",
+          "categoryIndex": 0,
+          "opcode": "calliopeShowFont",
+          "name": "PIC",
+          "argument": {
+            "type": "matrix_icons",
+            "defaultValue": "0101010101100010101000100",
+            "inputParams": {
+              "colour": "#0A97ED",
+              "row": 5,
+              "column": 5,
+              "isSplit": false,
+              "builtinMatrixs": [
+                {
+                  "matrix": "0101011111111110111000100",
+                  "value": "HEART",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000001010011100010000000",
+                  "value": "HEART_SMALL",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0010001110101010010000100",
+                  "value": "ARROW_N",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0010000100101010111000100",
+                  "value": "ARROW_S",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0010001000111110100000100",
+                  "value": "ARROW_W",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0010000010111110001000100",
+                  "value": "ARROW_E",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0011100011001010100010000",
+                  "value": "ARROW_NE",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "1110011000101000001000001",
+                  "value": "ARROW_NW",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "1000001000001010001100111",
+                  "value": "ARROW_SE",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000100010101001100011100",
+                  "value": "ARROW_SW",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000000001000101010001000",
+                  "value": "YES",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "1000101010001000101010001",
+                  "value": "NO",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000001010000001000101110",
+                  "value": "HAPPY",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000001010000000111010001",
+                  "value": "SAD",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "1000101010000001111110101",
+                  "value": "ANGRY",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "1000100000111110010100111",
+                  "value": "SILLY",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000000000000001000101110",
+                  "value": "SMILE",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000011111000000111000000",
+                  "value": "ASLEEP",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "1111110001100011000111111",
+                  "value": "SQUARE",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000001110010100111000000",
+                  "value": "SQUARE_SMALL",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000000100010101111100000",
+                  "value": "TRIANGLE",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "1000011000101001001011111",
+                  "value": "TRIANGLE_LEFT",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000000100010100010000000",
+                  "value": "DIAMOND_SMALL",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0010000100001001110011100",
+                  "value": "MUSIC_CROTCHET",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0010000111001011110011100",
+                  "value": "MUSIC_QUAVER",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0111101001010011101111011",
+                  "value": "MUSIC_QUAVERS",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0001000010001000000000000",
+                  "value": "CLOCK1",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000000011001000000000000",
+                  "value": "CLOCK2",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000000000001110000000000",
+                  "value": "CLOCK3",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000000000001000001100000",
+                  "value": "CLOCK4",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000000000001000001000010",
+                  "value": "CLOCK5",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000000000001000010000100",
+                  "value": "CLOCK6",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000000000001000100001000",
+                  "value": "CLOCK7",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000000000001001100000000",
+                  "value": "CLOCK8",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000000000111000000000000",
+                  "value": "CLOCK9",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000011000001000000000000",
+                  "value": "CLOCK10",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0100001000001000000000000",
+                  "value": "CLOCK11",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0010000100001000000000000",
+                  "value": "CLOCK12",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0111010101111110111001110",
+                  "value": "SKULL",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "1101111111001001111111011",
+                  "value": "BUTTERFLY",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0101010101010101010101010",
+                  "value": "CHESSBOARD",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000001010000000101010101",
+                  "value": "CONFUSED",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "1000110001111110111000100",
+                  "value": "COW",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0010001010100010101000100",
+                  "value": "DIAMOND",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0110011100011110111000000",
+                  "value": "DUCK",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "1111111011000000101001110",
+                  "value": "FABULOUS",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "1111110101111111111110101",
+                  "value": "GHOST",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "1100001000010000111001010",
+                  "value": "GIRAFFE",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0010001110111110111001010",
+                  "value": "HOUSE",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0101000000000100010001000",
+                  "value": "MEH",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0111111010111001111001111",
+                  "value": "PACMAN",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "1010110101111110010000100",
+                  "value": "PITCHFORK",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "1010010100111101101011110",
+                  "value": "RABBIT",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0001100011111111111101010",
+                  "value": "ROLLERSKATE",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "1100011011010100111000000",
+                  "value": "SNAKE",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0010011111001000101010001",
+                  "value": "STICKFIGURE",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0101000000001000101000100",
+                  "value": "SURPRISED",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0010000100001000111000100",
+                  "value": "SWORD",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0010001110110110111000100",
+                  "value": "TARGET",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000001110111110101000000",
+                  "value": "TORTOISE",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "1101111111011100111001110",
+                  "value": "TSHIRT",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0111011111001001010001100",
+                  "value": "UMBRELLA",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0010001110001000111011111",
+                  "value": "XMAS",
+                  "isBuiltIn": true
+                }
+              ]
+            }
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/5a180acecff3709bfcc04ae62c0f9becc7112c28219b3537e41c71374caf61ae/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/5a180acecff3709bfcc04ae62c0f9becc7112c28219b3537e41c71374caf61ae/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 38033,
+            "end": 38213,
+            "sha256": "33e2633bbcb1e88138046112f8043737a12a4d7aa84cf59dc77d669fb9ae04e4",
+            "needle": "\"calliopeShowFont\"",
+            "excerpt": "\"calliopeShowFont\",blockType:c.default.COMMAND,text:(0,b.formatMessage)({id:\"gui.blocklyText.microbit.showFont\",description:\"Label for the microbit blocklyText of showFont\",default"
+          },
+          "provider": {
+            "role": "getPrimitives",
+            "method": "calliopeShowFont",
+            "bodySha256": "15847b78815929c79858bb59fa1ab08942220a3cb510a68d1a6f5a4163dcb3de",
+            "generatedFile": "generated/packages/5a180acecff3709bfcc04ae62c0f9becc7112c28219b3537e41c71374caf61ae.mjs",
+            "spans": [
+              {
+                "start": 91255,
+                "end": 91307
+              }
+            ]
+          }
+        },
+        {
+          "identity": {
+            "mode": "realtime",
+            "resourceId": "ext-DFRobot-Tello@0.0.4",
+            "mainSha256": "4b81bbf107a07f88e9e1368a5ba1ce37f318f44b6cd23ece8b3253a8f887d58d",
+            "configSha256": "35802676838a741f0b2dd5105bb9a1c7f828c9a10643acee073bbba08fe44443"
+          },
+          "ledgerPointer": "/rows/45/blocks/66/arguments/MARK",
+          "categoryIndex": 0,
+          "opcode": "telloShowPattern",
+          "name": "MARK",
+          "argument": {
+            "type": "matrix_icons",
+            "defaultValue": "0000000000111100001001000010010000100100011011000110110000000000",
+            "inputParams": {
+              "colour": "#FF6680",
+              "row": 8,
+              "column": 8,
+              "isRGB": true,
+              "disabledChannel": [
+                "green"
+              ],
+              "isSplit": false,
+              "builtinMatrixs": [
+                {
+                  "matrix": "0000000001100110011001100000000000000000001001000001100000000000",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0001100000111100011111101111111100111100001111000011110000111100",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000000001000010111001111110011101000010000000000001100000100100",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0001100000101100010101101010101111010101011010100011010000011000",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000000000111100001001000010010000100100011011000110110000000000",
+                  "isBuiltIn": true
+                },
+                {
+                  "matrix": "0000000000001000000011100000101000001000001110000011100000000000",
+                  "isBuiltIn": true
+                }
+              ],
+              "isSwitch": true
+            }
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/4b81bbf107a07f88e9e1368a5ba1ce37f318f44b6cd23ece8b3253a8f887d58d/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/4b81bbf107a07f88e9e1368a5ba1ce37f318f44b6cd23ece8b3253a8f887d58d/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 91314,
+            "end": 91494,
+            "sha256": "bfb9c7d20261b25dc0e2a3949d3bf97ee29adff089a6947c9e0d4537c8b9bdf7",
+            "needle": "\"telloShowPattern\"",
+            "excerpt": "\"telloShowPattern\",\\n    value: function telloShowPattern(args) {}\\n  }, {\\n    key: \"telloShowRollPattern\",\\n    value: function telloShowRollPattern(args) {}\\n  }, {\\n    key: \"t"
+          },
+          "provider": {
+            "role": "getPrimitives",
+            "method": "telloShowPattern",
+            "bodySha256": "2f4109c909b14c7084c5aafae8c6a487e341ad4df422631ba89541181f3db512",
+            "generatedFile": "generated/packages/4b81bbf107a07f88e9e1368a5ba1ce37f318f44b6cd23ece8b3253a8f887d58d.mjs",
+            "spans": [
+              {
+                "start": 88590,
+                "end": 88624
+              }
+            ]
+          }
+        }
+      ],
+      "packageCount": 26
+    },
+    "colour_palette": {
+      "count": 95,
+      "byMode": {
+        "realtime": 26,
+        "upload": 69
+      },
+      "samples": [
+        {
+          "identity": {
+            "mode": "realtime",
+            "resourceId": "dev-DFRobot-calliopeMini3@0.0.4",
+            "mainSha256": "5a180acecff3709bfcc04ae62c0f9becc7112c28219b3537e41c71374caf61ae",
+            "configSha256": "442b09564ae40ddde9fd0a90fab888f2c82a7fa8b1975a450eb3a53c78a6418d"
+          },
+          "ledgerPointer": "/rows/3/blocks/33/arguments/COLOR1",
+          "categoryIndex": 0,
+          "opcode": "calliopeLightMini3",
+          "name": "COLOR1",
+          "argument": {
+            "type": "colour_palette",
+            "inputParams": {
+              "color": "#FF0000"
+            }
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/5a180acecff3709bfcc04ae62c0f9becc7112c28219b3537e41c71374caf61ae/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/5a180acecff3709bfcc04ae62c0f9becc7112c28219b3537e41c71374caf61ae/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 45878,
+            "end": 46058,
+            "sha256": "c6d642079096c11ddc89e031e7862139590219aceb7c54d231c49bd44e7eb429",
+            "needle": "\"calliopeLightMini3\"",
+            "excerpt": "\"calliopeLightMini3\",blockType:c.default.COMMAND,text:(0,b.formatMessage)({id:\"gui.blocklyText.calliope.calliopeLightMini3\",description:\"block msg for calliopeLightMini3\",default:\""
+          },
+          "provider": {
+            "role": "getPrimitives",
+            "method": "calliopeLightMini3",
+            "bodySha256": "b6afea6e8760c0834c7756a612fce85a57497cbd477949dfc525bf0770a889fc",
+            "generatedFile": "generated/packages/5a180acecff3709bfcc04ae62c0f9becc7112c28219b3537e41c71374caf61ae.mjs",
+            "spans": [
+              {
+                "start": 93876,
+                "end": 93962
+              }
+            ]
+          }
+        }
+      ],
+      "packageCount": 41
+    },
+    "specialBlock_eventHead_origin": {
+      "count": 32,
+      "byMode": {
+        "realtime": 10,
+        "upload": 22
+      },
+      "samples": [
+        {
+          "identity": {
+            "mode": "realtime",
+            "resourceId": "dev-DFRobot-calliopeMini3@0.0.4",
+            "mainSha256": "5a180acecff3709bfcc04ae62c0f9becc7112c28219b3537e41c71374caf61ae",
+            "configSha256": "442b09564ae40ddde9fd0a90fab888f2c82a7fa8b1975a450eb3a53c78a6418d"
+          },
+          "ledgerPointer": "/rows/3/blocks/43/arguments/WirelessData",
+          "categoryIndex": 0,
+          "opcode": "calliopemini3_wirelessReceiveData",
+          "name": "WirelessData",
+          "argument": {
+            "type": "specialBlock_eventHead_origin",
+            "name": "VALUE",
+            "inputParams": {
+              "parent": "calliopemini3_wirelessReceiveData",
+              "block": "calliope_specialWirelessReceiveData_string_eventHeadInner_"
+            }
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/5a180acecff3709bfcc04ae62c0f9becc7112c28219b3537e41c71374caf61ae/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/5a180acecff3709bfcc04ae62c0f9becc7112c28219b3537e41c71374caf61ae/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 50048,
+            "end": 50228,
+            "sha256": "2c5729308a01d8530e732492ef1b2836104d01c9aa6569d4eb43af26612f050b",
+            "needle": "\"calliopemini3_wirelessReceiveData\"",
+            "excerpt": "\"calliopemini3_wirelessReceiveData\",blockType:c.default.HAT,isEdgeActivated:!0,shouldRestartExistingThreads:!1,text:(0,b.formatMessage)({id:\"gui.blocklyText.microbit.specialWireles"
+          },
+          "provider": {
+            "role": "getPrimitives",
+            "method": "calliopemini3_wirelessReceiveData",
+            "bodySha256": "698217ed08bdc248c8e4418c1fc0e1f47dd4276e23199e650cb4a519ef233d4d",
+            "generatedFile": "generated/packages/5a180acecff3709bfcc04ae62c0f9becc7112c28219b3537e41c71374caf61ae.mjs",
+            "spans": [
+              {
+                "start": 94996,
+                "end": 95145
+              }
+            ]
+          }
+        }
+      ],
+      "packageCount": 23
+    },
+    "angle": {
+      "count": 27,
+      "byMode": {
+        "realtime": 5,
+        "upload": 22
+      },
+      "samples": [
+        {
+          "identity": {
+            "mode": "realtime",
+            "resourceId": "dev-DFRobot-dfrobotKitEdu0047@0.0.3",
+            "mainSha256": "bd3287d373bdcb430d4e980f2a3164cb06ce57cadb9c38b92fbe98b11683a37e",
+            "configSha256": "a916447d11bdd32d076f6c97e693ec36a93274f1ee0469622ef05e53c09a0492"
+          },
+          "ledgerPointer": "/rows/5/blocks/9/arguments/DEGREE",
+          "categoryIndex": 0,
+          "opcode": "arduinounoR3_setservo",
+          "name": "DEGREE",
+          "argument": {
+            "type": "angle",
+            "inputParams": {
+              "edge": 180
+            },
+            "defaultValue": 90
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/bd3287d373bdcb430d4e980f2a3164cb06ce57cadb9c38b92fbe98b11683a37e/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/bd3287d373bdcb430d4e980f2a3164cb06ce57cadb9c38b92fbe98b11683a37e/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 43964,
+            "end": 44144,
+            "sha256": "6a042a033e3980e07716ca4545ffca42f900a31096e46d37875cd6e28421070e",
+            "needle": "\"arduinounoR3_setservo\"",
+            "excerpt": "\"arduinounoR3_setservo\",text:(0,s.formatMessage)({id:\"gui.blocklyText.arduinounoR3.setServo\",description:\"Label for the blocklyText of set pin %1 servo %2 degree\",default:\"set pin "
+          },
+          "provider": {
+            "role": "getPrimitives",
+            "method": "arduinounoR3_setservo",
+            "bodySha256": "7d524a5948f1073ae3b77ff1d8117e84b910f996745daaf02a542b9395416ff3",
+            "generatedFile": "generated/packages/bd3287d373bdcb430d4e980f2a3164cb06ce57cadb9c38b92fbe98b11683a37e.mjs",
+            "spans": [
+              {
+                "start": 81698,
+                "end": 81762
+              }
+            ]
+          }
+        }
+      ],
+      "packageCount": 27
+    },
+    "infraredBtn": {
+      "count": 4,
+      "byMode": {
+        "realtime": 2,
+        "upload": 2
+      },
+      "samples": [
+        {
+          "identity": {
+            "mode": "realtime",
+            "resourceId": "dev-DFRobot-dfrobotKitEdu0047@0.0.3",
+            "mainSha256": "bd3287d373bdcb430d4e980f2a3164cb06ce57cadb9c38b92fbe98b11683a37e",
+            "configSha256": "a916447d11bdd32d076f6c97e693ec36a93274f1ee0469622ef05e53c09a0492"
+          },
+          "ledgerPointer": "/rows/5/blocks/19/arguments/BUTTON",
+          "categoryIndex": 0,
+          "opcode": "arduinounoR3_pressinfrared",
+          "name": "BUTTON",
+          "argument": {
+            "type": "infraredBtn",
+            "defaultValue": "Power"
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/bd3287d373bdcb430d4e980f2a3164cb06ce57cadb9c38b92fbe98b11683a37e/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/bd3287d373bdcb430d4e980f2a3164cb06ce57cadb9c38b92fbe98b11683a37e/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 49139,
+            "end": 49319,
+            "sha256": "c3fae3b2f783a0c42999489b4dc8188aa59360163dc01f4c60a6d1c82c6b0ba0",
+            "needle": "\"arduinounoR3_pressinfrared\"",
+            "excerpt": "\"arduinounoR3_pressinfrared\",text:(0,s.formatMessage)({id:\"gui.blocklyText.arduinounoR3.pressInfrared\",description:\"Label for the blocklyText of the Is infrared pin received %1 pre"
+          },
+          "provider": {
+            "role": "getPrimitives",
+            "method": "arduinounoR3_pressinfrared",
+            "bodySha256": "09ed79d3c436c06633e56d4e9807871c5bd99897811ad1a9d2bb5d036082e815",
+            "generatedFile": "generated/packages/bd3287d373bdcb430d4e980f2a3164cb06ce57cadb9c38b92fbe98b11683a37e.mjs",
+            "spans": [
+              {
+                "start": 82698,
+                "end": 82766
+              }
+            ]
+          }
+        }
+      ],
+      "packageCount": 4
+    },
+    "text_preview": {
+      "count": 2,
+      "byMode": {
+        "realtime": 1,
+        "upload": 1
+      },
+      "samples": [
+        {
+          "identity": {
+            "mode": "realtime",
+            "resourceId": "dev-DFRobot-handpyEsp32@0.0.6",
+            "mainSha256": "589f9a785045e4a22bb7dc7935b76b17d256eae245fcae03d934798972c095cf",
+            "configSha256": "f65e07c27aa4968c58f8e33e450f0024d5b8897baab257bda21d6ff840bb6a75"
+          },
+          "ledgerPointer": "/rows/12/blocks/16/arguments/PREVIEW",
+          "categoryIndex": 0,
+          "opcode": "esp32_displayInXY",
+          "name": "PREVIEW",
+          "argument": {
+            "type": "text_preview"
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/589f9a785045e4a22bb7dc7935b76b17d256eae245fcae03d934798972c095cf/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/589f9a785045e4a22bb7dc7935b76b17d256eae245fcae03d934798972c095cf/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 40217,
+            "end": 40397,
+            "sha256": "ce967a108b7b55b098107cc907c8f009e310d51440ae855014e8db9b6edcff9b",
+            "needle": "\"esp32_displayInXY\"",
+            "excerpt": "\"esp32_displayInXY\",blockType:a.default.COMMAND,text:(0,u.formatMessage)({id:\"gui.blocklyText.esp32.displayInXY\",description:\"block msg for displayInXY\",default:\"display [TEXT] in "
+          },
+          "provider": {
+            "role": "getPrimitives",
+            "method": "esp32_displayInXY",
+            "bodySha256": "5fbd7415c9e29f8a5660e9656a9e28c9be0198719833e989bf25da6f630ecab1",
+            "generatedFile": "generated/packages/589f9a785045e4a22bb7dc7935b76b17d256eae245fcae03d934798972c095cf.mjs",
+            "spans": [
+              {
+                "start": 72000,
+                "end": 72062
+              }
+            ]
+          }
+        }
+      ],
+      "packageCount": 2
+    },
+    "img_preview": {
+      "count": 6,
+      "byMode": {
+        "realtime": 1,
+        "upload": 5
+      },
+      "samples": [
+        {
+          "identity": {
+            "mode": "realtime",
+            "resourceId": "dev-DFRobot-handpyEsp32@0.0.6",
+            "mainSha256": "589f9a785045e4a22bb7dc7935b76b17d256eae245fcae03d934798972c095cf",
+            "configSha256": "f65e07c27aa4968c58f8e33e450f0024d5b8897baab257bda21d6ff840bb6a75"
+          },
+          "ledgerPointer": "/rows/12/blocks/17/arguments/IMAGE",
+          "categoryIndex": 0,
+          "opcode": "esp32_imageDrawing",
+          "name": "IMAGE",
+          "argument": {
+            "type": "img_preview"
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/589f9a785045e4a22bb7dc7935b76b17d256eae245fcae03d934798972c095cf/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/589f9a785045e4a22bb7dc7935b76b17d256eae245fcae03d934798972c095cf/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 40728,
+            "end": 40908,
+            "sha256": "b76f4da080abc928818bfd2fc7265256bfad912212fd882bb85840bae1bfd4c3",
+            "needle": "\"esp32_imageDrawing\"",
+            "excerpt": "\"esp32_imageDrawing\",blockType:a.default.COMMAND,text:(0,u.formatMessage)({id:\"gui.blocklyText.esp32.imageDrawing\",description:\"block msg for imageDrawing\",default:\"image drawing[I"
+          },
+          "provider": {
+            "role": "getPrimitives",
+            "method": "esp32_imageDrawing",
+            "bodySha256": "610c4d3dc22aea434a27185ab2a5687e65296d059f7b5c650e4283d80a0a4371",
+            "generatedFile": "generated/packages/589f9a785045e4a22bb7dc7935b76b17d256eae245fcae03d934798972c095cf.mjs",
+            "spans": [
+              {
+                "start": 72096,
+                "end": 72160
+              }
+            ]
+          }
+        }
+      ],
+      "packageCount": 6
+    },
+    "mqtt_setting_parameter": {
+      "count": 3,
+      "byMode": {
+        "realtime": 1,
+        "upload": 2
+      },
+      "samples": [
+        {
+          "identity": {
+            "mode": "realtime",
+            "resourceId": "ext-DFRobot-mqtt@0.0.2",
+            "mainSha256": "2341b2c4cc8f8406339d38b83574cb150d52a07e21deff7899f274b4cca75cb4",
+            "configSha256": "7952daec56f971faee6b0db843d80c0200094a95da73177e70fbe6e0237625ae"
+          },
+          "ledgerPointer": "/rows/54/blocks/0/arguments/SETTING",
+          "categoryIndex": 0,
+          "opcode": "mqtt_initial",
+          "name": "SETTING",
+          "argument": {
+            "type": "mqtt_setting_parameter"
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/2341b2c4cc8f8406339d38b83574cb150d52a07e21deff7899f274b4cca75cb4/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/2341b2c4cc8f8406339d38b83574cb150d52a07e21deff7899f274b4cca75cb4/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 381755,
+            "end": 381935,
+            "sha256": "a6aba1310d03935a2d540fb5e69ba653b1e8c359f4fa402f12c7e1df999b511f",
+            "needle": "\"mqtt_initial\"",
+            "excerpt": "\"mqtt_initial\",\\n    value: function mqtt_initial(args, util) {\\n      var config = JSON.parse(args.SETTING);\\n      return this.mqtt.init(config);\\n    }\\n  }, {\\n    key: \"mqtt_m"
+          },
+          "provider": {
+            "role": "getPrimitives",
+            "method": "mqtt_initial",
+            "bodySha256": "15a520516cf8bff4366a434c75b4d9819658551f67b6a689ecf29c877b462d7a",
+            "generatedFile": "generated/packages/2341b2c4cc8f8406339d38b83574cb150d52a07e21deff7899f274b4cca75cb4.mjs",
+            "spans": [
+              {
+                "start": 364739,
+                "end": 364862
+              }
+            ]
+          }
+        }
+      ],
+      "packageCount": 3
+    },
+    "cameralist_menu": {
+      "count": 1,
+      "byMode": {
+        "realtime": 1
+      },
+      "samples": [
+        {
+          "identity": {
+            "mode": "realtime",
+            "resourceId": "ext-DFRobot-realtimeAiInference@0.0.4",
+            "mainSha256": "2fbfb5d50232dfcef91723c980401451f89e2e70c292cd50b922f6441250cd69",
+            "configSha256": "a3bb7559535dbb94ec892e0289bca9f56698bd8aced89957f9046f6a1cc1ef5f"
+          },
+          "ledgerPointer": "/rows/55/blocks/8/arguments/CAMERA_LIST",
+          "categoryIndex": 0,
+          "opcode": "cameraToggle",
+          "name": "CAMERA_LIST",
+          "argument": {
+            "type": "cameralist_menu",
+            "inputParams": {
+              "color1": "#3f7ee1",
+              "color2": "#1d5fcb",
+              "color3": "#cfe2fa"
+            }
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/2fbfb5d50232dfcef91723c980401451f89e2e70c292cd50b922f6441250cd69/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/2fbfb5d50232dfcef91723c980401451f89e2e70c292cd50b922f6441250cd69/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 86414,
+            "end": 86594,
+            "sha256": "31cf843ce1edd194220df9c0523f9d05d5361f4b0cf30fb4c907dd2a5ed88568",
+            "needle": "\"cameraToggle\"",
+            "excerpt": "\"cameraToggle\",\\n    value: function cameraToggle(args, util) {\\n      var _this2 = this;\\n\\n      return new Promise( /*#__PURE__*/function () {\\n        var _ref2 = (0, _asyncToG"
+          },
+          "provider": {
+            "role": "getPrimitives",
+            "method": "cameraToggle",
+            "bodySha256": "e50d613570dafed3d9aaac9c7baae9f1a329749dee4335b41a037e9bdfa852f3",
+            "generatedFile": "generated/packages/2fbfb5d50232dfcef91723c980401451f89e2e70c292cd50b922f6441250cd69.mjs",
+            "spans": [
+              {
+                "start": 83948,
+                "end": 85186
+              }
+            ]
+          }
+        }
+      ],
+      "packageCount": 1
+    },
+    "dir_setting": {
+      "count": 1,
+      "byMode": {
+        "realtime": 1
+      },
+      "samples": [
+        {
+          "identity": {
+            "mode": "realtime",
+            "resourceId": "ext-DFRobot-realtimeAiInference@0.0.4",
+            "mainSha256": "2fbfb5d50232dfcef91723c980401451f89e2e70c292cd50b922f6441250cd69",
+            "configSha256": "a3bb7559535dbb94ec892e0289bca9f56698bd8aced89957f9046f6a1cc1ef5f"
+          },
+          "ledgerPointer": "/rows/55/blocks/13/arguments/LOCAL_FOLDER",
+          "categoryIndex": 0,
+          "opcode": "saveCameraImgToLocal",
+          "name": "LOCAL_FOLDER",
+          "argument": {
+            "type": "dir_setting",
+            "inputParams": {
+              "color1": "#3f7ee1",
+              "color2": "#1d5fcb",
+              "color3": "#cfe2fa"
+            }
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/2fbfb5d50232dfcef91723c980401451f89e2e70c292cd50b922f6441250cd69/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/2fbfb5d50232dfcef91723c980401451f89e2e70c292cd50b922f6441250cd69/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 166575,
+            "end": 166755,
+            "sha256": "7f965644f0ea2ce865b96fbee87faebdf1b50ec8e5d2c78f28a901a75452499d",
+            "needle": "\"saveCameraImgToLocal\"",
+            "excerpt": "\"saveCameraImgToLocal\",\\n    value: function saveCameraImgToLocal(args, util) {\\n      var _this58 = this;\\n\\n      return new Promise( /*#__PURE__*/function () {\\n        var _ref"
+          },
+          "provider": {
+            "role": "getPrimitives",
+            "method": "saveCameraImgToLocal",
+            "bodySha256": "c1e65c5783547da1c185d2aac900fa3485facac5b69d8bfb06065472285580a0",
+            "generatedFile": "generated/packages/2fbfb5d50232dfcef91723c980401451f89e2e70c292cd50b922f6441250cd69.mjs",
+            "spans": [
+              {
+                "start": 161436,
+                "end": 162938
+              }
+            ]
+          }
+        }
+      ],
+      "packageCount": 1
+    },
+    "block_asset": {
+      "count": 14,
+      "byMode": {
+        "realtime": 12,
+        "upload": 2
+      },
+      "samples": [
+        {
+          "identity": {
+            "mode": "realtime",
+            "resourceId": "ext-DFRobot-realtimeAiInference@0.0.4",
+            "mainSha256": "2fbfb5d50232dfcef91723c980401451f89e2e70c292cd50b922f6441250cd69",
+            "configSha256": "a3bb7559535dbb94ec892e0289bca9f56698bd8aced89957f9046f6a1cc1ef5f"
+          },
+          "ledgerPointer": "/rows/55/blocks/15/arguments/MODEL_FILE",
+          "categoryIndex": 0,
+          "opcode": "classifyLoadModel",
+          "name": "MODEL_FILE",
+          "argument": {
+            "type": "block_asset",
+            "defaultValue": "",
+            "inputParams": {
+              "color1": "#3f7ee1",
+              "color2": "#1d5fcb",
+              "color3": "#cfe2fa"
+            }
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/2fbfb5d50232dfcef91723c980401451f89e2e70c292cd50b922f6441250cd69/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/2fbfb5d50232dfcef91723c980401451f89e2e70c292cd50b922f6441250cd69/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 91810,
+            "end": 91990,
+            "sha256": "d892e657ff426807815eafcbe4a9c000b64884adc2625b81ff366095e6cc0cde",
+            "needle": "\"classifyLoadModel\"",
+            "excerpt": "\"classifyLoadModel\",\\n    value: function classifyLoadModel(args, util) {\\n      var _this6 = this;\\n\\n      return new Promise( /*#__PURE__*/function () {\\n        var _ref6 = (0,"
+          },
+          "provider": {
+            "role": "getPrimitives",
+            "method": "classifyLoadModel",
+            "bodySha256": "cfb1f96dc8ea1e7fe2223413d2c0abf280942157ccdc3dbb2a222ec3fcbdad26",
+            "generatedFile": "generated/packages/2fbfb5d50232dfcef91723c980401451f89e2e70c292cd50b922f6441250cd69.mjs",
+            "spans": [
+              {
+                "start": 89179,
+                "end": 90979
+              }
+            ]
+          }
+        }
+      ],
+      "packageCount": 3
+    },
+    "form_settings": {
+      "count": 15,
+      "byMode": {
+        "realtime": 2,
+        "upload": 13
+      },
+      "samples": [
+        {
+          "identity": {
+            "mode": "realtime",
+            "resourceId": "ext-DFRobot-tinywebdb@0.0.3",
+            "mainSha256": "e96e95a257a233f32d1ec02adadd1fcc9739249e389ecf4e5f8101301662c6b9",
+            "configSha256": "e0fee6e669ba6de689a2865a02cc97b701a4ca844eb51475c36951d12af94d79"
+          },
+          "ledgerPointer": "/rows/58/blocks/0/arguments/TINYWEBDBINIT",
+          "categoryIndex": 0,
+          "opcode": "tinywebdbSetServerParameter",
+          "name": "TINYWEBDBINIT",
+          "argument": {
+            "type": "form_settings",
+            "inputParams": {
+              "color": "#8b92e8",
+              "formItems": [
+                {
+                  "label": "API Addr",
+                  "name": "api",
+                  "type": "inputText",
+                  "defaultValue": ""
+                },
+                {
+                  "label": "user",
+                  "name": "username",
+                  "type": "inputText",
+                  "defaultValue": ""
+                },
+                {
+                  "label": "secret",
+                  "name": "pwd",
+                  "type": "inputPassword",
+                  "defaultValue": ""
+                }
+              ]
+            }
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/e96e95a257a233f32d1ec02adadd1fcc9739249e389ecf4e5f8101301662c6b9/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/e96e95a257a233f32d1ec02adadd1fcc9739249e389ecf4e5f8101301662c6b9/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 28456,
+            "end": 28636,
+            "sha256": "1173062ff337f51452da512ff8cae5feb627c11c0e8782caf7c893604dee8742",
+            "needle": "\"tinywebdbSetServerParameter\"",
+            "excerpt": "\"tinywebdbSetServerParameter\",\\n    value: function tinywebdbSetServerParameter(args, util) {\\n      var userJson = args.TINYWEBDBINIT;\\n      var json = JSON.parse(userJson);\\n\\n "
+          },
+          "provider": {
+            "role": "getPrimitives",
+            "method": "tinywebdbSetServerParameter",
+            "bodySha256": "c44baae173b17ce403e85fe3ef44dc6286a24584be51a4096290d5127564c2b7",
+            "generatedFile": "generated/packages/e96e95a257a233f32d1ec02adadd1fcc9739249e389ecf4e5f8101301662c6b9.mjs",
+            "spans": [
+              {
+                "start": 28209,
+                "end": 28626
+              }
+            ]
+          }
+        }
+      ],
+      "packageCount": 11
+    },
+    "textarea": {
+      "count": 3,
+      "byMode": {
+        "upload": 3
+      },
+      "samples": [
+        {
+          "identity": {
+            "mode": "upload",
+            "resourceId": "ext-DFRobot-DFR0229@0.0.3",
+            "mainSha256": "97a983214f081a0b29b3c8990887166f1138293437f69b9ff3b79de4bc778dc4",
+            "configSha256": "c54d172be1ad38a1a7f2e7923c98d8b6663f8e63c479ccf4a262db4d2513126c"
+          },
+          "ledgerPointer": "/rows/134/blocks/3/arguments/MSG",
+          "categoryIndex": 0,
+          "opcode": "writeFile",
+          "name": "MSG",
+          "argument": {
+            "type": "textarea",
+            "inputParams": {
+              "inputValue": "",
+              "color": "#EB2F96"
+            },
+            "inputTypes": [
+              "string"
+            ]
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/97a983214f081a0b29b3c8990887166f1138293437f69b9ff3b79de4bc778dc4/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/97a983214f081a0b29b3c8990887166f1138293437f69b9ff3b79de4bc778dc4/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 4878,
+            "end": 5058,
+            "sha256": "e5dee523eda6d533c0bc4b03d571d65605d1bffb26d1db924d226502f22ddf7e",
+            "needle": "\"writeFile\"",
+            "excerpt": "\"writeFile\",blockType:u.default.COMMAND,text:(0,n.formatMessage)({id:\"gui.blocklyText.sdcard.writeFile\",description:\"Label for the blocklyText of writeFile\",default:\"SD write file "
+          },
+          "provider": {
+            "role": "getCodePrimitives",
+            "method": "writeFile",
+            "bodySha256": "721fb7eea5860c060bf7228f1567389c0979a725cfc21bfadde00d844dc3686f",
+            "generatedFile": "generated/packages/97a983214f081a0b29b3c8990887166f1138293437f69b9ff3b79de4bc778dc4.mjs",
+            "spans": [
+              {
+                "start": 19094,
+                "end": 19476
+              }
+            ]
+          }
+        }
+      ],
+      "packageCount": 2
+    },
+    "obloq_initial_parameter": {
+      "count": 3,
+      "byMode": {
+        "upload": 3
+      },
+      "samples": [
+        {
+          "identity": {
+            "mode": "upload",
+            "resourceId": "ext-DFRobot-MBT0012@0.0.4",
+            "mainSha256": "90896c09f94094a409c35a9963ae3ff139894864e053f0f07b3a74413aabef03",
+            "configSha256": "11ee77e38b620d8919599b2b1cab476760739e3b34ff3d9676027df6b52040e9"
+          },
+          "ledgerPointer": "/rows/191/blocks/20/arguments/PARAMETER",
+          "categoryIndex": 0,
+          "opcode": "mqttInit",
+          "name": "PARAMETER",
+          "argument": {
+            "type": "obloq_initial_parameter",
+            "inputParams": {
+              "color": "#62D9AB",
+              "validate": {
+                "$function": "value",
+                "sha256": "cec0db0cd6884c061b0141f137dfd61228c101d26bb0ec416a8310a2a1f33218"
+              }
+            },
+            "inputTypes": [
+              "setting"
+            ]
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/90896c09f94094a409c35a9963ae3ff139894864e053f0f07b3a74413aabef03/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/90896c09f94094a409c35a9963ae3ff139894864e053f0f07b3a74413aabef03/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 12081,
+            "end": 12261,
+            "sha256": "6726425c654dc2b8f4d4777c3b145a5718da531a4774bbb8b12eea64a4eab803",
+            "needle": "\"mqttInit\"",
+            "excerpt": "\"mqttInit\",blockType:I.default.COMMAND,text:(0,l.formatMessage)({id:\"gui.blocklyText.microIot.mqttInit\",description:\"block msg for mqttInit\",default:\"MQTT initial parameter [PARAME"
+          },
+          "provider": {
+            "role": "getCodePrimitives",
+            "method": "mqttInit",
+            "bodySha256": "ab8737aaf232e12637dcbde9e2ae6be8848bf02f0e0458e0765fc87e4028c183",
+            "generatedFile": "generated/packages/90896c09f94094a409c35a9963ae3ff139894864e053f0f07b3a74413aabef03.mjs",
+            "spans": [
+              {
+                "start": 24717,
+                "end": 25448
+              }
+            ]
+          }
+        }
+      ],
+      "packageCount": 2
+    },
+    "settings": {
+      "count": 2,
+      "byMode": {
+        "upload": 2
+      },
+      "samples": [
+        {
+          "identity": {
+            "mode": "upload",
+            "resourceId": "ext-DFRobot-SEN0638@0.2.7",
+            "mainSha256": "3f7e4215d3006ea2e6de7f406650f2c3d1e4f3d98bcbbb176fd0c4d091463c17",
+            "configSha256": "6312c817687fabe18e5624138258fe83158b253eba9c95f417a7483c19453595"
+          },
+          "ledgerPointer": "/rows/259/blocks/36/arguments/ALGORITHMNAME",
+          "categoryIndex": 0,
+          "opcode": "setNameOfID",
+          "name": "ALGORITHMNAME",
+          "argument": {
+            "type": "settings",
+            "menu": "ALGORITHMSETNAME",
+            "defaultValue": "ALGORITHM_FACE_RECOGNITION"
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/3f7e4215d3006ea2e6de7f406650f2c3d1e4f3d98bcbbb176fd0c4d091463c17/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/3f7e4215d3006ea2e6de7f406650f2c3d1e4f3d98bcbbb176fd0c4d091463c17/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 45477,
+            "end": 45657,
+            "sha256": "7462a2852a0787bf93d1f0f858160f68d9c7d9013908bcf83c37e63bdf4ad01d",
+            "needle": "\"setNameOfID\"",
+            "excerpt": "\"setNameOfID\",text:(0,d.formatMessage)({id:\"gui.blocklyText.huskylens.setNameOfID\",default:\"Set name of built-in model[ALGORITHMNAME] ID [ID] to [NAME]\"}),blockType:i.default.COMMA"
+          },
+          "provider": {
+            "role": "getCodePrimitives",
+            "method": "setNameOfID",
+            "bodySha256": "a0d7fdc359bc21fdcf5a5167c57d32d688f572d0670a2c91185f977fe39bf58e",
+            "generatedFile": "generated/packages/3f7e4215d3006ea2e6de7f406650f2c3d1e4f3d98bcbbb176fd0c4d091463c17.mjs",
+            "spans": [
+              {
+                "start": 135640,
+                "end": 135785
+              }
+            ]
+          }
+        }
+      ],
+      "packageCount": 1
+    },
+    "Boolean": {
+      "count": 1,
+      "byMode": {
+        "upload": 1
+      },
+      "samples": [
+        {
+          "identity": {
+            "mode": "upload",
+            "resourceId": "ext-DFRobot-oled12864@0.0.2",
+            "mainSha256": "f879281b9018393461457337286d642f40e8887a207e64694fd91218f655366d",
+            "configSha256": "9bc534ec1e5409260ee86b599e9fd1dc09253e3470f93f882a6288d4a73ad802"
+          },
+          "ledgerPointer": "/rows/338/blocks/7/arguments/Flag",
+          "categoryIndex": 0,
+          "opcode": "notTrue",
+          "name": "Flag",
+          "argument": {
+            "type": "Boolean"
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/f879281b9018393461457337286d642f40e8887a207e64694fd91218f655366d/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/f879281b9018393461457337286d642f40e8887a207e64694fd91218f655366d/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 4164,
+            "end": 4344,
+            "sha256": "2ac1727d576c6c02f77347a41c9db71083ead0706098b44b0428c17e364d1bda",
+            "needle": "\"notTrue\"",
+            "excerpt": "\"notTrue\",blockType:o.default.BOOLEAN,text:(0,N.formatMessage)({id:\"oled12864.notTrue|block\",default:\"not [Flag]\"}),arguments:{Flag:{type:i.default.BOOLEAN}}}],menus:{buttonMenu:th"
+          },
+          "provider": {
+            "role": "getCodePrimitives",
+            "method": "notTrue",
+            "bodySha256": "258ed6ff56199c536c17e217465c2a6d142aa224cec17915abea13c06f94978e",
+            "generatedFile": "generated/packages/f879281b9018393461457337286d642f40e8887a207e64694fd91218f655366d.mjs",
+            "spans": [
+              {
+                "start": 21129,
+                "end": 21202
+              }
+            ]
+          }
+        }
+      ],
+      "packageCount": 1
+    },
+    "note": {
+      "count": 2,
+      "byMode": {
+        "upload": 2
+      },
+      "samples": [
+        {
+          "identity": {
+            "mode": "upload",
+            "resourceId": "ext-DJKJ-arduinoCar@0.0.1",
+            "mainSha256": "aaf507135f1d6f5c14324b189bd4566791128815d125d8a0e25f82abfaedd5d3",
+            "configSha256": "b52977f644f5f1b5bcd8ef093c8836d6657695125ad13e6244ccd45bccfd7e65"
+          },
+          "ledgerPointer": "/rows/374/blocks/12/arguments/TONE",
+          "categoryIndex": 0,
+          "opcode": "setTone",
+          "name": "TONE",
+          "argument": {
+            "type": "note",
+            "defaultValue": 247
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/aaf507135f1d6f5c14324b189bd4566791128815d125d8a0e25f82abfaedd5d3/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/aaf507135f1d6f5c14324b189bd4566791128815d125d8a0e25f82abfaedd5d3/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 7294,
+            "end": 7474,
+            "sha256": "b6f6a8b12928b71dbe8c40a8dddcc5e2e9c897dd8008ffcfdede034583befe56",
+            "needle": "\"setTone\"",
+            "excerpt": "\"setTone\",text:(0,c.formatMessage)({id:\"gui.blocklyText.arduinoCar.setTone\",default:\"车载蜂鸣器，播放音符 [TONE] 持续 [BEAT] 节拍\"}),group:(0,c.formatMessage)({id:\"gui.blocklyText.arduinoCar.gro"
+          },
+          "provider": {
+            "role": "getCodePrimitives",
+            "method": "setTone",
+            "bodySha256": "68e5c95071b4daa9ce9a3e6ca2a9a65685eb559fd9e685c62ee8f421c7a097f6",
+            "generatedFile": "generated/packages/aaf507135f1d6f5c14324b189bd4566791128815d125d8a0e25f82abfaedd5d3.mjs",
+            "spans": [
+              {
+                "start": 17258,
+                "end": 17395
+              }
+            ]
+          }
+        }
+      ],
+      "packageCount": 2
+    },
+    "color": {
+      "count": 13,
+      "byMode": {
+        "upload": 13
+      },
+      "samples": [
+        {
+          "identity": {
+            "mode": "upload",
+            "resourceId": "ext-Fengyouyang-xxsensords@0.0.1",
+            "mainSha256": "f6a92513d79cf7004e62fdec4930b29be6ea06cd689c7df6b7cbe58802d921c0",
+            "configSha256": "3c45171342d8019e822ef5980431ccf899e15bb9062f804a21912ee18bf56f8a"
+          },
+          "ledgerPointer": "/rows/389/blocks/5/arguments/COLOR",
+          "categoryIndex": 0,
+          "opcode": "setPixel",
+          "name": "COLOR",
+          "argument": {
+            "type": "color",
+            "inputParams": {
+              "color": "#FF0000"
+            }
+          },
+          "mainFile": "packages/mindplus-web-resources/objects/f6a92513d79cf7004e62fdec4930b29be6ea06cd689c7df6b7cbe58802d921c0/bundle.js",
+          "opcodeOccurrence": {
+            "file": "packages/mindplus-web-resources/objects/f6a92513d79cf7004e62fdec4930b29be6ea06cd689c7df6b7cbe58802d921c0/bundle.js",
+            "coordinateSpace": "UTF16-half-open",
+            "start": 4309,
+            "end": 4489,
+            "sha256": "0e0446c955a659c950849c445f41ac524d5a2c68672f913053adc0dd9f8df647",
+            "needle": "\"setPixel\"",
+            "excerpt": "\"setPixel\",blockType:u.default.COMMAND,text:(0,d.formatMessage)({id:\"ws2812rgb.setPixel\",default:\"led [INDEX] set color [COLOR]\"}),arguments:{INDEX:{type:s.default.NUMBER,defaultVa"
+          },
+          "provider": {
+            "role": "getCodePrimitives",
+            "method": "setPixel",
+            "bodySha256": "35074eaa0735deef450b266594cbec77503b629bf45d87c21596cb04f83c0f59",
+            "generatedFile": "generated/packages/f6a92513d79cf7004e62fdec4930b29be6ea06cd689c7df6b7cbe58802d921c0.mjs",
+            "spans": [
+              {
+                "start": 15468,
+                "end": 15598
+              }
+            ]
+          }
+        }
+      ],
+      "packageCount": 4
+    }
+  },
+  "vmEvidence": {
+    "argumentTypeMap": {
+      "file": ".runtime/web-openblock/openblock-vendor/openblock-gui.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 8909059,
+      "end": 8913059,
+      "sha256": "a51cb2fd8f591502554ad5220c35f6d40e699cae6eaf1293ba1f78b86fc57b01",
+      "needle": "const ArgumentTypeMap =",
+      "excerpt": "const ArgumentTypeMap = (() => {\n    const map = {};\n    map[ArgumentType.ANGLE] = {\n        shadow: {\n            type: 'math_angle',\n            // We specify fieldNames here so that we can pick\n            // create and populate a field "
+    },
+    "customFieldInfo": {
+      "file": ".runtime/web-openblock/openblock-vendor/openblock-gui.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 8946590,
+      "end": 8948490,
+      "sha256": "81d5f704ffeb87f9f65915b7ad15e55d877d77400c1ea53cacd1531379bc4e3a",
+      "needle": "_buildCustomFieldInfo (",
+      "excerpt": "_buildCustomFieldInfo (fieldName, fieldInfo, extensionId) {\n        const extendedName = `${extensionId}_${fieldName}`;\n        return {\n            fieldName: fieldName,\n            extendedName: extendedName,\n            argumentTypeInfo:"
+    },
+    "convertPlaceholders": {
+      "file": ".runtime/web-openblock/openblock-vendor/openblock-gui.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 8958930,
+      "end": 8964330,
+      "sha256": "a6b0941549a4daaf10b891010be93a3de8a72e63a452d2050008ead492ffd116",
+      "needle": "_convertPlaceholders (",
+      "excerpt": "_convertPlaceholders (context, match, placeholder) {\n        // Sanitize the placeholder to ensure valid XML\n        placeholder = placeholder.replace(/[<\"&]/, '_');\n\n        // Determine whether the argument type is one of the known standa"
+    },
+    "convertBlock": {
+      "file": ".runtime/web-openblock/openblock-vendor/openblock-gui.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 8949195,
+      "end": 8958195,
+      "sha256": "30ddad4299af5ad20ffd46c281d5df97f9346dea332a6306d62726a02c0eb16d",
+      "needle": "_convertBlockForScratchBlocks (",
+      "excerpt": "_convertBlockForScratchBlocks (blockInfo, categoryInfo) {\n        const extendedOpcode = `${categoryInfo.id}_${blockInfo.opcode}`;\n        const blockJSON = {\n            type: extendedOpcode,\n            inputsInline: true,\n            cat"
+    },
+    "menuReceiver": {
+      "file": ".runtime/web-openblock/openblock-vendor/openblock-gui.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 11527926,
+      "end": 11530226,
+      "sha256": "653a8bf31fa4e6b33e9848f8c62046b72287446a88d234c7d16d7de08f148b69",
+      "needle": "_getExtensionMenuItems (",
+      "excerpt": "_getExtensionMenuItems (extensionObject, menuItemFunctionName) {\n        // Fetch the items appropriate for the target currently being edited. This assumes that menus only\n        // collect items when opened by the user while editing a par"
+    },
+    "menuPreparation": {
+      "file": ".runtime/web-openblock/openblock-vendor/openblock-gui.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 11526303,
+      "end": 11528103,
+      "sha256": "1abe501e36c4ae54833cfabba492dfe1ba529778303c70c3a9ef34a9290bbbad",
+      "needle": "_prepareMenuInfo (",
+      "excerpt": "_prepareMenuInfo (serviceName, menus) {\n        const menuNames = Object.getOwnPropertyNames(menus);\n        for (let i = 0; i < menuNames.length; i++) {\n            const menuName = menuNames[i];\n            let menuInfo = menus[menuName];"
+    },
+    "dropdownReceiver": {
+      "file": ".runtime/web-openblock/openblock-vendor/openblock-gui.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 16792619,
+      "end": 16793019,
+      "sha256": "8e9e1eefed1ca24d7675188a20d7ddcc3b37cb8fe944c4de3b93aceffbd53e27",
+      "needle": "Blockly.FieldDropdown.prototype.getOptions=",
+      "excerpt": "Blockly.FieldDropdown.prototype.getOptions=function(){return goog.isFunction(this.menuGenerator_)?this.menuGenerator_.call(this):this.menuGenerator_};\nBlockly.FieldDropdown.prototype.getValue=function(){return this.value_};\nBlockly.FieldDro"
+    },
+    "fieldRegistration": {
+      "file": ".runtime/web-openblock/openblock-vendor/openblock-gui.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 16451879,
+      "end": 16452379,
+      "sha256": "f640940ba4d82f03d49452254214b6adc85b6186acc1aabf254d895e0f4aac00",
+      "needle": "Blockly.Field.register=",
+      "excerpt": "Blockly.Field.register=function(a,b){if(!goog.isString(a)||goog.string.isEmptyOrWhitespace(a))throw Error('Invalid field type \"'+a+'\"');if(!goog.isObject(b)||!goog.isFunction(b.fromJson))throw Error('Field \"'+b+'\" must have a fromJson funct"
+    },
+    "fieldSerializationDefault": {
+      "file": ".runtime/web-openblock/openblock-vendor/openblock-gui.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 16452745,
+      "end": 16452865,
+      "sha256": "22cc6e908509900b4dfc43f95b66c4de54df828e3b7a6da3526e4c002e4e2c08",
+      "needle": "Blockly.Field.prototype.SERIALIZABLE=",
+      "excerpt": "Blockly.Field.prototype.SERIALIZABLE=!0;\nBlockly.Field.prototype.setSourceBlock=function(a){goog.asserts.assert(!this.so"
+    },
+    "noteValidator": {
+      "file": ".runtime/web-openblock/openblock-vendor/openblock-gui.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 16812608,
+      "end": 16812958,
+      "sha256": "19f7b67b9b6e4c8c6814ee079205d8d3729bd4897f53607eb9142aa8245f6735",
+      "needle": "Blockly.FieldNote.prototype.classValidator=",
+      "excerpt": "Blockly.FieldNote.prototype.classValidator=function(a){if(null===a)return null;a=parseFloat(a||0);if(isNaN(a))return null;0>a&&(a=0);a>Blockly.FieldNote.MAX_NOTE&&(a=Blockly.FieldNote.MAX_NOTE);return String(a)};Blockly.Field.register(\"fiel"
+    },
+    "matrixValue": {
+      "file": ".runtime/web-openblock/openblock-vendor/openblock-gui.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 16826996,
+      "end": 16827496,
+      "sha256": "7d37e535194e8e65e61b1a6042a91628f39dc8fb4252b39d895726e652d09a2a",
+      "needle": "Blockly.FieldMatrix.prototype.setValue=",
+      "excerpt": "Blockly.FieldMatrix.prototype.setValue=function(a){a&&a!==this.matrix_&&(this.sourceBlock_&&Blockly.Events.isEnabled()&&Blockly.Events.fire(new Blockly.Events.Change(this.sourceBlock_,\"field\",this.name,this.matrix_,a)),this.matrix_=a+=this."
+    },
+    "guiAttach": {
+      "file": ".runtime/web-openblock/openblock-vendor/openblock-gui.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 18719387,
+      "end": 18719567,
+      "sha256": "df92bf80339b9f04f222783f1d661ffbb0a230cd929ffcdfe19f51b371cf49df",
+      "needle": "window.CFZNOpenBlock.attachPaletteSearch(",
+      "excerpt": "window.CFZNOpenBlock.attachPaletteSearch(this.ScratchBlocks, this.workspace, this.props.toolboxXML, this.requestToolboxUpdate.bind(this)); // Register buttons under new callback ke"
+    },
+    "guiDefineCustomShadows": {
+      "file": ".runtime/web-openblock/openblock-vendor/openblock-gui.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 18742776,
+      "end": 18743226,
+      "sha256": "f6f0e19d646ddff3b5ca84c963730f74ce971f61bbf465824ac9180c4742ca16",
+      "needle": "defineBlocks(Object.getOwnPropertyNames(categoryInfo.customFieldTypes)",
+      "excerpt": "defineBlocks(Object.getOwnPropertyNames(categoryInfo.customFieldTypes).map(function (fieldTypeName) {\n          return categoryInfo.customFieldTypes[fieldTypeName].scratchBlocksDefinition;\n        }));\n        defineBlocks(categoryInfo.menu"
+    },
+    "fieldEventOccurrences": [
+      8927242,
+      8927293,
+      8939973,
+      10476547,
+      10476646
+    ],
+    "registeredFieldTypes": [
+      {
+        "name": "field_label",
+        "offset": 16461486
+      },
+      {
+        "name": "field_label_serializable",
+        "offset": 16462560
+      },
+      {
+        "name": "field_variable_getter",
+        "offset": 16464514
+      },
+      {
+        "name": "field_input",
+        "offset": 16666083
+      },
+      {
+        "name": "field_angle",
+        "offset": 16672958
+      },
+      {
+        "name": "field_checkbox",
+        "offset": 16674433
+      },
+      {
+        "name": "field_colour",
+        "offset": 16718626
+      },
+      {
+        "name": "field_colour_slider",
+        "offset": 16787916
+      },
+      {
+        "name": "field_dropdown",
+        "offset": 16794297
+      },
+      {
+        "name": "field_iconmenu",
+        "offset": 16799171
+      },
+      {
+        "name": "field_image",
+        "offset": 16801054
+      },
+      {
+        "name": "field_note",
+        "offset": 16812820
+      },
+      {
+        "name": "field_input_removable",
+        "offset": 16813979
+      },
+      {
+        "name": "field_textdropdown",
+        "offset": 16816012
+      },
+      {
+        "name": "field_number",
+        "offset": 16821181
+      },
+      {
+        "name": "field_slider",
+        "offset": 16823305
+      },
+      {
+        "name": "field_numberdropdown",
+        "offset": 16823855
+      },
+      {
+        "name": "field_matrix",
+        "offset": 16832977
+      },
+      {
+        "name": "field_variable",
+        "offset": 16837533
+      },
+      {
+        "name": "field_vertical_separator",
+        "offset": 16839659
+      }
+    ],
+    "noImplicitFieldConsumer": "All five event token occurrences are Runtime getter/string, Runtime emit and VM forwarding; no GUI listener/Field.register consumer found in complete fixed GUI source. External real Blockly registration still required.",
+    "fieldToDom": {
+      "file": ".runtime/web-openblock/openblock-vendor/openblock-gui.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 16398630,
+      "end": 16399080,
+      "sha256": "8611a770dc817314e16379b321d66073fe36ac9fe8c905532cb59179ed0372a5",
+      "needle": "Blockly.Xml.fieldToDom_=",
+      "excerpt": "Blockly.Xml.fieldToDom_=function(a){if(a.name&&a.SERIALIZABLE){if(a.referencesVariables())return Blockly.Xml.fieldToDomVariable_(a);var b=goog.dom.createDom(\"field\",null,a.getValue());b.setAttribute(\"name\",a.name);return b}return null};Bloc"
+    },
+    "argumentEnum": {
+      "file": ".runtime/web-openblock/openblock-vendor/openblock-gui.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 2003921,
+      "end": 2006221,
+      "sha256": "ca7604ac9623754b1d348675feabeeac318546dd80f57d2ed3cbe6d012457cfb",
+      "needle": "COLOR: 'color'",
+      "excerpt": "COLOR: 'color',\n\n    /**\n     * Numeric value with angle picker, value from 0 ~ 180\n     */\n    HALF_ANGLE: 'half_angle',\n\n    /**\n     * Inline image on block (as part of the label)\n     */\n    IMAGE: 'image',\n\n    /**\n     * Numeric value"
+    },
+    "prepareBlock": {
+      "file": ".runtime/web-openblock/openblock-vendor/openblock-gui.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 11529741,
+      "end": 11530941,
+      "sha256": "57c6ef087af7afc5140be297ac64db2c60c819790662c1a7c27b44c4f14ac159",
+      "needle": "_prepareBlockInfo (",
+      "excerpt": "_prepareBlockInfo (serviceName, blockInfo) {\n        blockInfo = Object.assign({}, {\n            blockType: BlockType.COMMAND,\n            terminal: false,\n            blockAllThreads: false,\n            arguments: {}\n        }, blockInfo);"
+    }
+  },
+  "webEvidence": {
+    "typeMap": {
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 4206113,
+      "end": 4207413,
+      "sha256": "a820d069425a2e9ce528059c017852452ddb251f38ac2ebd6c14aebba0e7c4c4",
+      "needle": "e[s.SLIDER]",
+      "excerpt": "e[s.SLIDER]={shadow:{type:\"math_slider\",fieldName:\"NUM\"}},e[s.TEXTPREVIEW]={shadow:{type:\"text_preview\"}},e[s.DIRSETTINGS]={shadow:{type:\"dir_setting\"}},e[s.IMGSETTINGS]={shadow:{type:\"img_setting\"}},e[s.ONLINEIMGSETTING]={shadow:{type:\"onl"
+    },
+    "specialMutation": {
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 4219130,
+      "end": 4223930,
+      "sha256": "f78ef5e466582fffdac85ae406f765003b978c7a40bdd724572abae1f4dfdb40",
+      "needle": "_convertPlaceholders(e,t,n){",
+      "excerpt": "_convertPlaceholders(e,t,n){n=n.replace(/[<\"&]/,\"_\");const o=e.blockInfo.arguments[n]||{};let a=m[o.type]||{};e.categoryInfo.customFieldTypes[o.type]&&(a=e.categoryInfo.customFieldTypes[o.type].argumentTypeInfo);const i=e.blockInfo.opcode,c"
+    },
+    "submenu": {
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 4216215,
+      "end": 4216465,
+      "sha256": "61b42105a2182e966e5c9260ac87408a65d0fc00f3a3ef5c2b6aaccb5ea83782",
+      "needle": "convertSubMenuForScratchBlocks(e){",
+      "excerpt": "convertSubMenuForScratchBlocks(e){return{info:e,xml:'<submenu id=\"'.concat(e.id,'\" text=\"').concat(e.text,'\"></submenu>')}}disposeTarget(e){this.targets=this.targets.filter((t=>e!==t||(t.dispose(),!1)))}getLabelForOpcode(e){const t=c(e),n=u"
+    },
+    "sliderShadow": {
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 14127721,
+      "end": 14128171,
+      "sha256": "1302d90443fb595f6b32f469d1fff9b7506698d56c15122ca9501e80867191ef",
+      "needle": "o.Blocks.math_slider=",
+      "excerpt": "o.Blocks.math_slider={init:function(e){this.jsonInit({message0:\"%1\",args0:[{type:\"field_slider\",name:\"NUM\",max:e&&e.rangeMax||255,min:e&&e.rangeMin||0,step:e&&e.step||1,defaultValue:90}],output:\"Number\",outputShape:o.OUTPUT_SHAPE_ROUND,colo"
+    },
+    "pianoShadow": {
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 14128971,
+      "end": 14129371,
+      "sha256": "250f49063064aa3a50c1edd0a8474a3f133e14f4496a8e6806ebe29a67ed2bb8",
+      "needle": "o.Blocks.piano=",
+      "excerpt": "o.Blocks.piano={init:function(){this.jsonInit({message0:\"%1\",args0:[{type:\"field_piano\",name:\"PIANO\",value:131,theme:\"blocklyCommonPiano\",width:40,height:24}],output:\"String\",outputShape:o.OUTPUT_SHAPE_ROUND,colour:o.Colours.textField,colou"
+    },
+    "matrixShadow": {
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 14128264,
+      "end": 14128714,
+      "sha256": "1023ad3c1cbb6e9f935f4c75810cada130420b1e9186c1da09e02a46bde075d1",
+      "needle": "o.Blocks.matrix_icons=",
+      "excerpt": "o.Blocks.matrix_icons={init:function(e){this.jsonInit({message0:\"%1\",args0:[{type:\"field_matrix_icons\",name:\"MATRIX\",row:e&&e.row||5,column:e&&e.column||5,isSplit:e&&e.isSplit||!1,isRGB:e&&e.isRGB||!1,disabledChannel:e&&e.disabledChannel||["
+    },
+    "colourShadow": {
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 14123794,
+      "end": 14124114,
+      "sha256": "8ca6155a4a7f3d17b45567735405246879c6784d333892e482eb08fb44f1ea26",
+      "needle": "o.Blocks.colour_palette=",
+      "excerpt": "o.Blocks.colour_palette={init:function(e){this.jsonInit({message0:\"%1\",args0:[{type:\"field_colour_palette\",name:\"COLOUR\",colour:e&&(e.colour||e.color)||\"#0000ff\",colours:e&&e.colours,columns:e&&e.columns}],outputShape:o.OUTPUT_SHAPE_ROUND,o"
+    },
+    "formShadow": {
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 14129583,
+      "end": 14129983,
+      "sha256": "249a5d26531a66b23c654c32dce6583808edb77eb3fdf20ca73c246c298a615b",
+      "needle": "o.Blocks.form_settings=",
+      "excerpt": "o.Blocks.form_settings={init:function(e){this.jsonInit({message0:\"%1\",args0:[{type:\"field_form_settings\",name:\"FORM_SETTINGS\",width:32,height:32,formItems:e.formItems||[],formOption:e.formOption||{}}],colour:\"#87C482\",colourSecondary:e&&e.c"
+    },
+    "mqttShadow": {
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 14133891,
+      "end": 14134341,
+      "sha256": "3c4ba5f7794d4edf4a70ee6b4b5dc8b4f336e35fba9b50b7164ee85ee20683bd",
+      "needle": "o.Blocks.mqtt_settings=",
+      "excerpt": "o.Blocks.mqtt_settings={init:function(){this.jsonInit({message0:\"%1\",args0:[{type:\"field_mqtt_settings\",name:\"MQTT\",initialInfo:'{\"platform\": \"easyiot\", \"params\": {\"server1\": \"cn-shanghai\", \"server2\": \"mqtt.heclouds.com\", \"server5\": \"183.23"
+    },
+    "obloqShadow": {
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 14133422,
+      "end": 14133922,
+      "sha256": "419f453e98180f7fc0617cbd754d3c3b324ba3ea622c081d69ca5a300916227d",
+      "needle": "o.Blocks.obloq_settings=",
+      "excerpt": "o.Blocks.obloq_settings={init:function(e){this.jsonInit({message0:\"%1\",args0:[{type:\"field_obloq_settings\",name:\"OBLOQ\",initialInfo:'{\"wifi\": {\"username\": \"dfrobotYanfa\", \"pwd\": \"hidfrobot\"}, \"iot\": {\"id\": \"SJISVLvoz\", \"pwd\": \"r1xUSVUwsz\", "
+    },
+    "infraredShadow": {
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 14134932,
+      "end": 14135432,
+      "sha256": "c86e1260e582e92c998aa1f602554232328cd05afb2f126a7f9fefc34b7daa21",
+      "needle": "o.Blocks.text_infrared_btns=",
+      "excerpt": "o.Blocks.text_infrared_btns={init:function(){this.jsonInit({message0:\"%1\",args0:[{type:\"field_infrared_btns\",name:\"TEXT\",arrbtns:[[\"Power\",\"VOL+\",\"FUNC/STOP\"],[\"Back\",\"Start/Pause\",\"Next\"],[\"Down\",\"VOL-\",\"Up\"],[\"0\",\"EQ\",\"ST/REPT\"],[\"1\",\"2\","
+    },
+    "cameraRuntimeBinding": {
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 110450,
+      "end": 111150,
+      "sha256": "8564f151a1b96e2dfcc1dbbed73a345339711f488e3abc737612427cfa67fec1",
+      "needle": "cameralist_menu.init=function(o)",
+      "excerpt": "cameralist_menu.init=function(o){const a=e.runtime.ioDevices&&e.runtime.ioDevices.video&&e.runtime.ioDevices.video.getCameraList.bind(e.runtime.ioDevices.video)||function(){return[[\"origin\",\"origin\"]]},i=(l.k?n:t)(\"CAMERAMENU\",a,{secondary:"
+    },
+    "assetShadow": {
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 14134311,
+      "end": 14134651,
+      "sha256": "6aac62ad84a71f3bbdcaeb377edce528ec7deeb3da8c9b244dc2f36875d331d8",
+      "needle": "o.Blocks.block_asset=",
+      "excerpt": "o.Blocks.block_asset={init:function(e){this.jsonInit({message0:\"%1\",args0:[{type:\"field_block_asset\",width:32,height:32,name:\"BLOCK_ASSET\"}],colour:e&&e.color1||\"#8b92e8\",colourSecondary:e&&e.color2||\"#8b92e8\",colourTertiary:e&&e.color3||\"#"
+    },
+    "textareaShadow": {
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 14132309,
+      "end": 14132659,
+      "sha256": "bfb2499b14c820065d9fdccaf8a37b2f9bf74a6191c1525f6ff9192dc8c39778",
+      "needle": "o.Blocks.textarea=",
+      "excerpt": "o.Blocks.textarea={init:function(e){var t=e?e.color:\"\";this.jsonInit({message0:\"%1\",args0:[{type:\"field_textarea\",name:\"CODE\",inputValue:(e?e.inputValue:\"\")||\"\",width:32,height:32}],extensions:[\"output_string\"],colour:t||\"\",colourSecondary:"
+    },
+    "dirShadow": {
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 14132026,
+      "end": 14132366,
+      "sha256": "d219787ed9561fd9735ea6b6b7af7594fa61efcd90151382dc979ad658bf74de",
+      "needle": "o.Blocks.dir_setting=",
+      "excerpt": "o.Blocks.dir_setting={init:function(e){this.jsonInit({message0:\"%1\",args0:[{type:\"field_dir_setting\",width:32,height:32,name:\"pictureai_dir\"}],colour:e&&e.color1||\"#8b92e8\",colourSecondary:e&&e.color2||\"#8b92e8\",colourTertiary:e&&e.color3||"
+    },
+    "fieldItemsReceiver": {
+      "identity": {
+        "mode": "upload",
+        "resourceId": "dev-DFRobot-piPico@0.0.6",
+        "mainSha256": "d2ca52cb8d62da34fdf9bba9051d30b9e5764b83ba5bcbb49165366365e3e751",
+        "configSha256": "a9a68b3e2ef4c594587faeb7af517e6dd9e743414327704b4d61e173463cdbbf"
+      },
+      "fileSha256": "3744a7a8e836348febdcf573d1b1035b46ec622958483beee604bc7df728aa70",
+      "file": "packages/mindplus-web-abi/generated/packages/d2ca52cb8d62da34fdf9bba9051d30b9e5764b83ba5bcbb49165366365e3e751.mjs",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 12504,
+      "end": 14104,
+      "sha256": "cb5098213db5d7483ca9f5c918d66b2708550484fe5009938a4d637f8d3f87fa",
+      "needle": "_getSerialTypeMenu\",value:function()",
+      "excerpt": "_getSerialTypeMenu\",value:function(){var t=this;return{items:function(){if(this.sourceBlock_){if(!t.serialType.hasOwnProperty(this.sourceBlock_.id)){var e=t.getCurrentSerialDefault(!1);t.serialType[this.sourceBlock_.id]=e}this.value_!==t.se"
+    },
+    "colourPicker": {
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 14123481,
+      "end": 14123881,
+      "sha256": "879d28c238114d0a38630b244b2be30df11648d65ead63bff3bb38e2ebed1677",
+      "needle": "Blocks.colour_picker=",
+      "excerpt": "Blocks.colour_picker={init:function(e){this.jsonInit({message0:\"%1\",args0:[{type:\"field_colour_slider\",name:\"COLOUR\",colour:e&&(e.colour||e.color)||\"#\"+(\"00000\"+Math.floor(Math.random()*Math.pow(2,24)).toString(16)).substr(-6),showPicker:e&"
+    },
+    "inputParamsCache": {
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 4212848,
+      "end": 4213298,
+      "sha256": "28ce9b32f4305999ff7d10bab7a6b11da11cf0170fd61e8878d2e73a773251e8",
+      "needle": "_cacheInputParamsInfo(e,t,n){",
+      "excerpt": "_cacheInputParamsInfo(e,t,n){const o=n.inputParams;o&&(this.inputParamsInfo||(this.inputParamsInfo={}),this.inputParamsInfo[e]||(this.inputParamsInfo[e]={}),this.inputParamsInfo[e][t]||(this.inputParamsInfo[e][t]={}),this.inputParamsInfo[e]"
+    }
+  },
+  "webFieldMethods": [
+    {
+      "path": "Blockly.FieldFormSettings",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13557624,
+      "end": 13558357,
+      "sha256": "7c27018834ffb72802f6fe59c7a2e832c0f2d705b7f25c38839691c88aa2e323",
+      "excerpt": "Blockly.FieldFormSettings=function(e,t,n,o){for(this.formOption_=t,this.height_=Number(n),this.width_=Number(o),this.size_=new goog.math.Size(this.width_,this.height_),this.sourceBlock_=null,this.formItems=e,t={},this.va"
+    },
+    {
+      "path": "Blockly.FieldFormSettings.fromJson",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13559247,
+      "end": 13559554,
+      "sha256": "01f9646c6aede87700b1ac57bb28c14cf61ad3ee1ec60f98ebad9e4afa641aa6",
+      "excerpt": "Blockly.FieldFormSettings.fromJson=function(e){var t=Blockly.utils.replaceMessageReferences(e.formItems),n=Blockly.utils.replaceMessageReferences(e.height),o=Blockly.utils.replaceMessageReferences(e.width);return e=Block"
+    },
+    {
+      "path": "Blockly.FieldFormSettings.prototype.getValue",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13560057,
+      "end": 13560132,
+      "sha256": "d676e3638a95ee7caef2f5daf3e07250df48e49b68f743fb1832523777b9ae45",
+      "excerpt": "Blockly.FieldFormSettings.prototype.getValue=function(){return this.value_}"
+    },
+    {
+      "path": "Blockly.FieldFormSettings.prototype.setValue",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13560283,
+      "end": 13560532,
+      "sha256": "8811094107a8c2da580c1e75a2486fbf20707aa295dfb0b72327697922df462d",
+      "excerpt": "Blockly.FieldFormSettings.prototype.setValue=function(e){null!==e&&(this.sourceBlock_&&Blockly.Events.isEnabled()&&this.value_!=e&&Blockly.Events.fire(new Blockly.Events.BlockChange(this.sourceBlock_,\"field\",this.name,th"
+    },
+    {
+      "path": "Blockly.FieldTextAreaInput",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13572602,
+      "end": 13572821,
+      "sha256": "1e2ba275d60ce89ba107cc988768265bf67bb80e4f152271852e62c5ef10ce06",
+      "excerpt": "Blockly.FieldTextAreaInput=function(e,t,n,o,a){this.height_=Number(n),this.width_=Number(t),this.size_=new goog.math.Size(this.width_,this.height_),this.text_=o||\"\",this.flipRTL_=a,this.showDropDown=!1,this.setValue(e)}"
+    },
+    {
+      "path": "Blockly.FieldTextAreaInput.prototype.getValue",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13573997,
+      "end": 13574073,
+      "sha256": "9040f7a209dc8fde92439e16e686158ebddec2883d5cbec81c0cf632287060f0",
+      "excerpt": "Blockly.FieldTextAreaInput.prototype.getValue=function(){return this.value_}"
+    },
+    {
+      "path": "Blockly.FieldTextAreaInput.prototype.setValue",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13574074,
+      "end": 13574324,
+      "sha256": "834b58816d4d29863879bd39ca4f72db496523b99831ab455c74bdd9145728e0",
+      "excerpt": "Blockly.FieldTextAreaInput.prototype.setValue=function(e){null!==e&&(this.sourceBlock_&&Blockly.Events.isEnabled()&&this.value_!=e&&Blockly.Events.fire(new Blockly.Events.BlockChange(this.sourceBlock_,\"field\",this.name,t"
+    },
+    {
+      "path": "Blockly.FieldTextAreaInput.fromJson",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13575758,
+      "end": 13576103,
+      "sha256": "7fb1ce8f5d5df9e1e99127d0f7520bd958f5e607fc97f2769fc90342f0be8018",
+      "excerpt": "Blockly.FieldTextAreaInput.fromJson=function(e){var t=Blockly.utils.replaceMessageReferences(e.inputValue),n=Number(Blockly.utils.replaceMessageReferences(e.width)),o=Number(Blockly.utils.replaceMessageReferences(e.heigh"
+    },
+    {
+      "path": "Blockly.FieldSlider",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13637364,
+      "end": 13637572,
+      "sha256": "5d9c58a8ee68377c7e60bed28b75fea3793ec5cfb2094d3938f51859c78c5075",
+      "excerpt": "Blockly.FieldSlider=function(e,t,n,o,a){e=e&&!isNaN(e)?Number(e):0,Blockly.FieldSlider.superClass_.constructor.call(this,e,a),this.setText(e),this.min_=t,this.max_=n,this.step_=o||1,this.addArgType(\"slider\")}"
+    },
+    {
+      "path": "Blockly.FieldSlider.fromJson",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13637631,
+      "end": 13637942,
+      "sha256": "bc31fa8f7f928b6ac5910611cfcdf3a7ea8daa0b5518c8199cb4453d9f54138d",
+      "excerpt": "Blockly.FieldSlider.fromJson=function(e){var t=Blockly.utils.replaceMessageReferences(e.defaultValue),n=Number(Blockly.utils.replaceMessageReferences(e.min)),o=Number(Blockly.utils.replaceMessageReferences(e.max));return"
+    },
+    {
+      "path": "Blockly.FieldSlider.prototype.classValidator",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13639756,
+      "end": 13640138,
+      "sha256": "873f5584e5b1c1d38de6d3d91b4c46721a2184c4138889c316f31030ade129b3",
+      "excerpt": "Blockly.FieldSlider.prototype.classValidator=function(e){if(null===e)return null;var t=Number(e);if(isNaN(t)||t>this.max_||t<this.min_)return null;var n=String(this.step_)||\"\";return-1!==n.indexOf(\".\")?(t=(t=n.split(\".\")"
+    },
+    {
+      "path": "Blockly.FieldTextPreview",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13641125,
+      "end": 13641325,
+      "sha256": "06bfba1abf1f3c7ada130ba0e3fedefe7cbdaffd78cfe6dce4069ad57b41c75f",
+      "excerpt": "Blockly.FieldTextPreview=function(e,t,n,o){this.sourceBlock_=null,this.height_=Number(t),this.width_=Number(e),this.size_=new goog.math.Size(this.width_,this.height_),this.text_=n||\"\",this.flipRTL_=o}"
+    },
+    {
+      "path": "Blockly.FieldTextPreview.fromJson",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13641436,
+      "end": 13641720,
+      "sha256": "9ee5d4825ef680cb162be6b9ebdb46e8102dfcd84ee9e366b2febf5b8679c15c",
+      "excerpt": "Blockly.FieldTextPreview.fromJson=function(e){var t=Number(Blockly.utils.replaceMessageReferences(e.width)),n=Number(Blockly.utils.replaceMessageReferences(e.height)),o=Blockly.utils.replaceMessageReferences(e.alt);retur"
+    },
+    {
+      "path": "Blockly.FieldImgPreview",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13660754,
+      "end": 13661335,
+      "sha256": "18ad672f5f392903fbee42eb98cc6790e2b019f0a4faa43cad1fbf961430e747",
+      "excerpt": "Blockly.FieldImgPreview=function(e,t,n,o,a,i,r,s,l){Blockly.FieldImgPreview.prototype.DEFAULT_IMG_ADDR=\"\",Blockly.FieldImgPreview.prototype.DEFAULT_INFO={imgSrc:this.DEFAULT_IMG_SRC,imgAddr:\"\",imgHeight:\"50\",imgWidth:\"50"
+    },
+    {
+      "path": "Blockly.FieldImgPreview.fromJson",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13687212,
+      "end": 13687610,
+      "sha256": "39d8685c36dc08e069e41b0d78e75f44be6b5a82b04d1e9d0db6b56f1eae7365",
+      "excerpt": "Blockly.FieldImgPreview.fromJson=function(e){var t=Blockly.utils.replaceMessageReferences(e.initialInfo),n=Number(Blockly.utils.replaceMessageReferences(e.width)),o=Number(Blockly.utils.replaceMessageReferences(e.height)"
+    },
+    {
+      "path": "Blockly.FieldImgPreview.prototype.getValue",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13693034,
+      "end": 13693107,
+      "sha256": "fb0d2933b544bc8ed02c25b445a2d43acee5fcf04ed14a1f3ff40b592149fd09",
+      "excerpt": "Blockly.FieldImgPreview.prototype.getValue=function(){return this.value_}"
+    },
+    {
+      "path": "Blockly.FieldImgPreview.prototype.setValue",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13693217,
+      "end": 13693562,
+      "sha256": "a078a88ec9f1501031af8e4717a42a8a8ce2281323766f1d62f5a51cf9943f3e",
+      "excerpt": "Blockly.FieldImgPreview.prototype.setValue=function(e){if(null!==e){this.isAttachedToWorkspace_()&&Blockly.Events.isEnabled()&&this.value_!=e&&Blockly.Events.fire(new Blockly.Events.BlockChange(this.sourceBlock_,\"field\","
+    },
+    {
+      "path": "Blockly.FieldDirSetting",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13698317,
+      "end": 13698510,
+      "sha256": "2ea2358235baf9cb45f4a76b85cb37059c19280ee5d02fa27df37d4fd3a63f08",
+      "excerpt": "Blockly.FieldDirSetting=function(e,t,n,o){this.sourceBlock_=null,this.height_=Number(t),this.width_=Number(e),this.size_=new goog.math.Size(this.width_,this.height_),this.alt=n,this.flip_rtl=o}"
+    },
+    {
+      "path": "Blockly.FieldDirSetting.prototype.getValue",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13699931,
+      "end": 13700029,
+      "sha256": "a78a85ecd433ccae1a4768f3d50141a49aee1dcc6c1252962eea4a59a6bc2949",
+      "excerpt": "Blockly.FieldDirSetting.prototype.getValue=function(){return this.value_||this.getDefaultValue_()}"
+    },
+    {
+      "path": "Blockly.FieldDirSetting.prototype.setValue",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13700030,
+      "end": 13700298,
+      "sha256": "7aeae19f1f86caf09fad70b172d7f164e04cf52cd91209529817e640dd00f9c2",
+      "excerpt": "Blockly.FieldDirSetting.prototype.setValue=function(e){null!==e&&(this.sourceBlock_&&Blockly.Events.isEnabled()&&this.value_!=e&&Blockly.Events.fire(new Blockly.Events.BlockChange(this.sourceBlock_,\"field\",this.name,this"
+    },
+    {
+      "path": "Blockly.FieldDirSetting.fromJson",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13701941,
+      "end": 13702223,
+      "sha256": "e71042a53ef883ffbeed8a7298d363b63f6386a2531f072551f8ae8227f2c490",
+      "excerpt": "Blockly.FieldDirSetting.fromJson=function(e){var t=Number(Blockly.utils.replaceMessageReferences(e.width)),n=Number(Blockly.utils.replaceMessageReferences(e.height)),o=Blockly.utils.replaceMessageReferences(e.alt);return"
+    },
+    {
+      "path": "Blockly.FieldColourPalette",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13771996,
+      "end": 13772171,
+      "sha256": "a5101d2c0048baf4650fa37bb5953048a27a220539a7b0df5f8c3870d9e9b089",
+      "excerpt": "Blockly.FieldColourPalette=function(e,t,n,o){Blockly.FieldColourPalette.superClass_.constructor.call(this,t,o),this.setColours(e),this.setColumns(n),this.addArgType(\"colour\")}"
+    },
+    {
+      "path": "Blockly.FieldColourPalette.fromJson",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13772228,
+      "end": 13772545,
+      "sha256": "43dfacbeea35e9afb7407c1364a7b6979ae1cd6e0e66ae177be8ff635b942b00",
+      "excerpt": "Blockly.FieldColourPalette.fromJson=function(e){var t=Blockly.utils.replaceMessageReferences(e.colour),n=Number(Blockly.utils.replaceMessageReferences(e.columns)),o=Blockly.utils.replaceMessageReferences(e.colours);retur"
+    },
+    {
+      "path": "Blockly.FieldColourPalette.prototype.getValue",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13773013,
+      "end": 13773090,
+      "sha256": "bce8bbe54ded0cd1327318ea91dce7568655183481ca3cb1b1413c39c194cf6e",
+      "excerpt": "Blockly.FieldColourPalette.prototype.getValue=function(){return this.colour_}"
+    },
+    {
+      "path": "Blockly.FieldColourPalette.prototype.setValue",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13773091,
+      "end": 13773386,
+      "sha256": "8147cfb400330511032a120ebeaa109327fcd3fee68eb25c6e002f2650c62b6f",
+      "excerpt": "Blockly.FieldColourPalette.prototype.setValue=function(e){this.sourceBlock_&&Blockly.Events.isEnabled()&&this.colour_!=e&&Blockly.Events.fire(new Blockly.Events.BlockChange(this.sourceBlock_,\"field\",this.name,this.colour"
+    },
+    {
+      "path": "Blockly.FieldPiano",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13775563,
+      "end": 13775763,
+      "sha256": "41ea6284a0ce9889459eba64041d623cef18101168d58aa6a9fe523c7563cd43",
+      "excerpt": "Blockly.FieldPiano=function(e,t,n){e=e&&!isNaN(e)?Number(e):131,Blockly.FieldPiano.superClass_.constructor.call(this,e,n),this.setValue(e),this.theme_=t||\"blocklyCommonPiano\",this.addArgType(\"piano\")}"
+    },
+    {
+      "path": "Blockly.FieldPiano.prototype.getValue",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13779498,
+      "end": 13779566,
+      "sha256": "ca9c902bb9e14a16082dfd70cebc3c2639891ac2890c3a091ad94f5848f4d6d5",
+      "excerpt": "Blockly.FieldPiano.prototype.getValue=function(){return this.value_}"
+    },
+    {
+      "path": "Blockly.FieldPiano.prototype.setValue",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13779567,
+      "end": 13779943,
+      "sha256": "8854fcc523af9ef00fe8bea15227eded3dac0e5e6037c69df1c05cf0ce610273",
+      "excerpt": "Blockly.FieldPiano.prototype.setValue=function(e){null!==e&&(isNaN(Number(e))&&(e=this.getPianoNoteByText(e)),null!==this.callValidator(e)&&(e=this.callValidator(e)),this.sourceBlock_&&Blockly.Events.isEnabled()&&this.va"
+    },
+    {
+      "path": "Blockly.FieldPiano.prototype.classValidator",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13782284,
+      "end": 13782444,
+      "sha256": "119f74a473e4fdb8e9e6c31d073fae307a3c343d2eb18f5f6872efd21b6703d4",
+      "excerpt": "Blockly.FieldPiano.prototype.classValidator=function(e){return null===e?null:(e=Number(String(e).replace(/[a-zA-Z_]/g,\"\")),isNaN(e)||0>e||5e3<e?null:String(e))}"
+    },
+    {
+      "path": "Blockly.FieldPiano.fromJson",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13782445,
+      "end": 13782687,
+      "sha256": "c3f8a009a70ed40d1aaa4e145db8dbfc50fa1680c8602f7f798082aadf6a5db0",
+      "excerpt": "Blockly.FieldPiano.fromJson=function(e){var t=Blockly.utils.replaceMessageReferences(e.value),n=Blockly.utils.replaceMessageReferences(e.theme),o=Blockly.utils.replaceMessageReferences(e.alt);return new Blockly.FieldPian"
+    },
+    {
+      "path": "Blockly.FieldMatrixIcons",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13784199,
+      "end": 13785588,
+      "sha256": "ab8dbb4a8e43795833fc889d49eda7b4c518051473453807e0dc8657bbd4b2e3",
+      "excerpt": "Blockly.FieldMatrixIcons=function(e,t){Blockly.FieldMatrixIcons.superClass_.constructor.call(this,e),this.addArgType(\"matrix-icons\"),this.row_=t.row||5,this.row_>Blockly.FieldMatrixIcons.NODE_MAX_ROW&&(this.row_=Blockly."
+    },
+    {
+      "path": "Blockly.FieldMatrixIcons.fromJson",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13785643,
+      "end": 13785737,
+      "sha256": "76f25ed2b18b964562d26a17d06da66ca15112c0ff4e4cbc93deb2bd8fd29a8b",
+      "excerpt": "Blockly.FieldMatrixIcons.fromJson=function(e){return new Blockly.FieldMatrixIcons(e.matrix,e)}"
+    },
+    {
+      "path": "Blockly.FieldMatrixIcons.prototype.setValue",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13790927,
+      "end": 13791655,
+      "sha256": "a03bad07577473819199ad0d0a1370123ef6b7bb275fd5ec836c2c0474f02f3e",
+      "excerpt": "Blockly.FieldMatrixIcons.prototype.setValue=function(e){if(e&&e!==this.matrix_){if(!this.isMatrixLegal(e))if(-1!==e.indexOf(\"[[\"))(e=this.transMatrix(e))||(e=this.zeros);else{var t=this.getBuiltinMatrixByValue(e);t?e=t:("
+    },
+    {
+      "path": "Blockly.FieldMatrixIcons.prototype.getValue",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13791775,
+      "end": 13791858,
+      "sha256": "7d96aa0ccadd86e13de507df2d602ea3a904453307091f76a816d0cd6bbf7501",
+      "excerpt": "Blockly.FieldMatrixIcons.prototype.getValue=function(){return String(this.matrix_)}"
+    },
+    {
+      "path": "Blockly.FieldInfraredBtns",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13837096,
+      "end": 13837309,
+      "sha256": "b3e101553ae50bd853df22ef84a02e4d6e90027b4135339262427e7a3a68c3f9",
+      "excerpt": "Blockly.FieldInfraredBtns=function(e,t,n,o){this.height_=Number(o),this.width_=Number(n),this.size_=new goog.math.Size(this.width_,this.height_),this.setValue(t),this.setStrArr(e),this.addArgType(\"infrared-btns\")}"
+    },
+    {
+      "path": "Blockly.FieldInfraredBtns.prototype.getValue",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13838773,
+      "end": 13838848,
+      "sha256": "105445c12deff3bb0b276371aa4c2b6499fc0fe48a6f9192e54253096dc8ce44",
+      "excerpt": "Blockly.FieldInfraredBtns.prototype.getValue=function(){return this.value_}"
+    },
+    {
+      "path": "Blockly.FieldInfraredBtns.prototype.setValue",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13838849,
+      "end": 13839114,
+      "sha256": "f939d04445696e6b0a1a99f7166f19a817efd4c95cc8b9f65360e9c1be5900d6",
+      "excerpt": "Blockly.FieldInfraredBtns.prototype.setValue=function(e){null!==e&&(this.sourceBlock_&&Blockly.Events.isEnabled()&&this.value_!=e&&Blockly.Events.fire(new Blockly.Events.BlockChange(this.sourceBlock_,\"field\",this.name,th"
+    },
+    {
+      "path": "Blockly.FieldInfraredBtns.fromJson",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13841177,
+      "end": 13841493,
+      "sha256": "c99679a49b925302156c6083e8a0adc80012e4bef1c2908a13a030a62ac880a3",
+      "excerpt": "Blockly.FieldInfraredBtns.fromJson=function(e){var t=Blockly.utils.replaceMessageReferences(e.arrbtns),n=Blockly.utils.replaceMessageReferences(e.value),o=Number(Blockly.utils.replaceMessageReferences(e.width));return e="
+    },
+    {
+      "path": "Blockly.FieldMqttSettings",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13851540,
+      "end": 13851834,
+      "sha256": "29528348b648a719113b99f8ede64593f86064065c4d67e3024f6e97268a52d2",
+      "excerpt": "Blockly.FieldMqttSettings=function(e,t,n,o,a){this.sourceBlock_=null,this.height_=Number(n),this.width_=Number(t),this.size_=new goog.math.Size(this.width_,this.height_),this.text_=o||\"\",this.flipRTL_=a,this.showDropDown"
+    },
+    {
+      "path": "Blockly.FieldMqttSettings.prototype.getValue",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13855080,
+      "end": 13855155,
+      "sha256": "cff5181e2e5908133a7ff8aa8346eeb538dc98d28cf47662df2b6672426e6811",
+      "excerpt": "Blockly.FieldMqttSettings.prototype.getValue=function(){return this.value_}"
+    },
+    {
+      "path": "Blockly.FieldMqttSettings.prototype.setValue",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13855156,
+      "end": 13855405,
+      "sha256": "12aab7a2b6647683376e9b2fe33d7da90d8f7e7a61848e3e9386165f210ca599",
+      "excerpt": "Blockly.FieldMqttSettings.prototype.setValue=function(e){null!==e&&(this.sourceBlock_&&Blockly.Events.isEnabled()&&this.value_!=e&&Blockly.Events.fire(new Blockly.Events.BlockChange(this.sourceBlock_,\"field\",this.name,th"
+    },
+    {
+      "path": "Blockly.FieldMqttSettings.fromJson",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13866610,
+      "end": 13866954,
+      "sha256": "7427c5812736968abbc07e306b84a8ef51d188e0ce98583e929f64fd6147e2cc",
+      "excerpt": "Blockly.FieldMqttSettings.fromJson=function(e){var t=Blockly.utils.replaceMessageReferences(e.initialInfo),n=Number(Blockly.utils.replaceMessageReferences(e.width)),o=Number(Blockly.utils.replaceMessageReferences(e.heigh"
+    },
+    {
+      "path": "Blockly.FieldObloqSettings",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13869053,
+      "end": 13869371,
+      "sha256": "f83713084fa4b76bae43f900faf4df8c20ac1a8dde29491cb9029b8ccc66c420",
+      "excerpt": "Blockly.FieldObloqSettings=function(e,t,n,o,a,i){this.sourceBlock_=null,this.height_=Number(o),this.width_=Number(n),this.size_=new goog.math.Size(this.width_,this.height_),this.text_=a||\"\",this.flipRTL_=i,this.showDropD"
+    },
+    {
+      "path": "Blockly.FieldObloqSettings.prototype.getValue",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13871544,
+      "end": 13871620,
+      "sha256": "c15396a69c286b317a34c8d44bfd4da4aa068754cb80f96d347aade9111a7472",
+      "excerpt": "Blockly.FieldObloqSettings.prototype.getValue=function(){return this.value_}"
+    },
+    {
+      "path": "Blockly.FieldObloqSettings.prototype.setValue",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13871621,
+      "end": 13871924,
+      "sha256": "bd46fa3716b2432ad636d23fff818c5d01521735ae19169915ed4070000ad513",
+      "excerpt": "Blockly.FieldObloqSettings.prototype.setValue=function(e){null!==e&&(this.sourceBlock_&&Blockly.Events.isEnabled()&&this.value_!=e&&Blockly.Events.fire(new Blockly.Events.BlockChange(this.sourceBlock_,\"field\",this.name,t"
+    },
+    {
+      "path": "Blockly.FieldObloqSettings.fromJson",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13880169,
+      "end": 13880526,
+      "sha256": "7178fb13b98c44329507d33ffaae75a2314a45e21a24dd8491ed4b7d517e689b",
+      "excerpt": "Blockly.FieldObloqSettings.fromJson=function(e){var t=Blockly.utils.replaceMessageReferences(e.initialInfo),n=Number(Blockly.utils.replaceMessageReferences(e.width)),o=Number(Blockly.utils.replaceMessageReferences(e.heig"
+    },
+    {
+      "path": "Blockly.FieldBlockAsset",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13897857,
+      "end": 13898050,
+      "sha256": "83ebb662ca837cde2d7225123660c92bb8f322f8f646b9a7d547be8d83b96e8d",
+      "excerpt": "Blockly.FieldBlockAsset=function(e,t,n,o){this.sourceBlock_=null,this.height_=Number(t),this.width_=Number(e),this.size_=new goog.math.Size(this.width_,this.height_),this.alt=n,this.flip_rtl=o}"
+    },
+    {
+      "path": "Blockly.FieldBlockAsset.prototype.getValue",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13899100,
+      "end": 13899177,
+      "sha256": "73f0b285c823dd41642fe115bf79b3997ea2d3d2e22beaf76bd91557537a4263",
+      "excerpt": "Blockly.FieldBlockAsset.prototype.getValue=function(){return this.value_||\"\"}"
+    },
+    {
+      "path": "Blockly.FieldBlockAsset.prototype.setValue",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13899178,
+      "end": 13899425,
+      "sha256": "806eee14e4f73a98ac84831675874749eded8136ea9ccdbb760c7a50ca0b8e07",
+      "excerpt": "Blockly.FieldBlockAsset.prototype.setValue=function(e){null!==e&&(this.sourceBlock_&&Blockly.Events.isEnabled()&&this.value_!=e&&Blockly.Events.fire(new Blockly.Events.BlockChange(this.sourceBlock_,\"field\",this.name,this"
+    },
+    {
+      "path": "Blockly.FieldBlockAsset.fromJson",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13903804,
+      "end": 13904086,
+      "sha256": "874026a50f6f7cbf2dca596a8da11c7fb1d97e2b9d7e07c8934caf5fc918c25c",
+      "excerpt": "Blockly.FieldBlockAsset.fromJson=function(e){var t=Number(Blockly.utils.replaceMessageReferences(e.width)),n=Number(Blockly.utils.replaceMessageReferences(e.height)),o=Blockly.utils.replaceMessageReferences(e.alt);return"
+    },
+    {
+      "path": "Blockly.FieldNote",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13909934,
+      "end": 13910453,
+      "sha256": "1d5faa96e00983d8e95de9ab27b120933530f7ce1b9d89d9c07683342849e89c",
+      "excerpt": "Blockly.FieldNote=function(e,t){e=e&&!isNaN(e)?String(e):\"0\",Blockly.FieldNote.superClass_.constructor.call(this,e,t),this.addArgType(\"note\"),this.fieldEditorHeight_=this.fieldEditorWidth_=0,this.pianoSVG_=null,this.keyS"
+    },
+    {
+      "path": "Blockly.FieldNote.fromJson",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13911705,
+      "end": 13911781,
+      "sha256": "119d4a3c452eed839bb08c5c5d962cd454f75d4bf8d0a9248e07ff5cf262ad2d",
+      "excerpt": "Blockly.FieldNote.fromJson=function(e){return new Blockly.FieldNote(e.note)}"
+    },
+    {
+      "path": "Blockly.FieldNote.prototype.classValidator",
+      "file": ".runtime/mindplus-web-backend-20261207/upload-main.412a2633.chunk.js",
+      "coordinateSpace": "UTF16-half-open",
+      "start": 13920755,
+      "end": 13920950,
+      "sha256": "ab2d3de27cb8815c4ad8eb02e9c73c7f0e434168c5c82e596e537d036c824ae3",
+      "excerpt": "Blockly.FieldNote.prototype.classValidator=function(e){return null===e?null:(e=parseFloat(e||0),isNaN(e)?null:(0>e&&(e=0),e>Blockly.FieldNote.MAX_NOTE&&(e=Blockly.FieldNote.MAX_NOTE),String(e)))}"
+    }
+  ],
+  "findings": [
+    "Native customFieldTypes shadow projection exists, GUI does not consume the emitted field-registration event. Register using actual attached Blockly.Field.register before own shadows are instantiated.",
+    "Mind+ piano values are Hz, native FieldNote is MIDI-like 0..130; aliasing piano to note destroys values. Original web note itself has same 130 validator: note default247 is an upstream contradiction, not permission to silently change raw metadata.",
+    "Original Mind+ converter caches inputParams, propagates inputTypes and emits EVENTHEADINNER mutation. Current OpenBlock converter does not implement these contracts.",
+    "Function items receiver is real dropdown; named menu callback receiver is provider + target ID.",
+    "Builtin Matrix cannot reproduce built-in icon identifiers, RGB payloads/split/isSwitch/disabled channels.",
+    "Form/MQTT/Obloq/image/asset fields carry serialized values and resource/hook contracts; rendering as string or default0 loses behavior."
+  ],
+  "matrix": [
+    {
+      "type": "slider",
+      "count": 940,
+      "status": "native-base-needs-slot-projection",
+      "native": "Blockly.FieldSlider / field_slider",
+      "required": "Map rangeMin/rangeMax/step/defaultValue to own shadow value/min/max/precision; native clamp validator differs from original reject validator."
+    },
+    {
+      "type": "piano",
+      "count": 40,
+      "status": "new-widget",
+      "native": "No native FieldPiano; native FieldNote is not frequency piano",
+      "required": "Preserve Hz (131 etc), labels and arbitrary numeric Hz."
+    },
+    {
+      "type": "matrix_icons",
+      "count": 32,
+      "status": "new-widget-on-native-base",
+      "native": "Blockly.FieldMatrix / field_matrix only plain bit matrix",
+      "required": "Preserve rows/columns, builtin identifiers, split/RGB/color map and serialized JSON or bit-string."
+    },
+    {
+      "type": "colour_palette",
+      "count": 95,
+      "status": "native-base-needs-palette-wrapper",
+      "native": "Blockly.FieldColour.setColours/setColumns",
+      "required": "Preserve colour/color, palette and columns; distinct from native HSV colour slider."
+    },
+    {
+      "type": "specialBlock_eventHead_origin",
+      "count": 32,
+      "status": "external-graph-mutation-and-runtime-binding",
+      "native": "Native procedures mutation machinery exists, no Mind+ special branch",
+      "required": "Preserve parent/inner reporter/sourceType, parameter names/IDs/type and event payload scope."
+    },
+    {
+      "type": "infraredBtn",
+      "count": 4,
+      "status": "new-widget",
+      "native": "No native FieldInfraredBtns",
+      "required": "Preserve exact Power/VOL+/FUNC/STOP etc tokens, draw remote button grid."
+    },
+    {
+      "type": "text_preview",
+      "count": 2,
+      "status": "new-widget-with-graph-preview-port",
+      "native": "No native FieldTextPreview",
+      "required": "Preview action reads sibling inputs/render port; not a data string slot."
+    },
+    {
+      "type": "img_preview",
+      "count": 6,
+      "status": "new-widget-with-asset-codec",
+      "native": "No native FieldImgPreview",
+      "required": "Preserve JSON imgSrc/imgAddr/imgWidth/imgHeight plus conversion/gray/size callbacks; no import-time decode/I/O."
+    },
+    {
+      "type": "mqtt_setting_parameter",
+      "count": 3,
+      "status": "new-widget",
+      "native": "No native FieldMqttSettings",
+      "required": "Preserve JSON platform/params and all topics/credentials; editing alone never connects."
+    },
+    {
+      "type": "cameralist_menu",
+      "count": 1,
+      "status": "runtime-menu-adapter",
+      "native": "FieldDropdown exists, GUI has no getCameraList",
+      "required": "Bind actual video device list only after user action/permission; preserve device ID, no dummy camera."
+    },
+    {
+      "type": "dir_setting",
+      "count": 1,
+      "status": "new-widget-with-file-capability",
+      "native": "No native FieldDirSetting",
+      "required": "Persist original value; browser directory handle versus original host path needs explicit runtime capability."
+    },
+    {
+      "type": "block_asset",
+      "count": 14,
+      "status": "new-widget-with-project-assets",
+      "native": "No native FieldBlockAsset",
+      "required": "Persist asset reference and include resource bytes in archive; blob preview URL is not persistent identity."
+    },
+    {
+      "type": "form_settings",
+      "count": 15,
+      "status": "new-data-driven-widget",
+      "native": "No native FieldFormSettings",
+      "required": "Preserve JSON values, nested child forms, names/types/defaults/validation/options; do not stringify all fields into one text input."
+    },
+    {
+      "type": "textarea",
+      "count": 3,
+      "status": "new-multiline-widget",
+      "native": "Native FieldTextInput is single-line",
+      "required": "Preserve all newlines and exact string, emit actual field changes/undo."
+    },
+    {
+      "type": "obloq_initial_parameter",
+      "count": 3,
+      "status": "new-widget-with-reviewed-validator",
+      "native": "No native FieldObloqSettings",
+      "required": "Preserve JSON wifi/iot/server and actual trusted validation callback identity."
+    },
+    {
+      "type": "settings",
+      "count": 2,
+      "status": "menu-path-current-two-slots",
+      "native": "Native FieldDropdown",
+      "required": "Both observed slots supply menus, original converter takes menu branch before type shadow; generic field_settings registration remains unproven."
+    },
+    {
+      "type": "note",
+      "count": 2,
+      "status": "native-with-explicit-upstream-conflict",
+      "native": "Blockly.FieldNote / note / NOTE",
+      "required": "Native and original FieldNote both cap130; observed third-party default247 conflicts upstream. Keep raw247 and diagnose rather than claim frequency compatibility."
+    },
+    {
+      "type": "color",
+      "count": 13,
+      "status": "native-with-slot-params",
+      "native": "ArgumentType.COLOR -> colour_picker / COLOUR",
+      "required": "Native map exists; forward inputParams.color/colour/showPicker defaults into own slot shadow."
+    },
+    {
+      "type": "undefined",
+      "count": 9,
+      "status": "per-slot-shape-review",
+      "native": "Nine raw undefined markers, not nine guaranteed dropdowns",
+      "required": "If valid menu exists use real menu branch without inventing type. Missing shape needs exact package diagnosis."
+    }
+  ]
+}

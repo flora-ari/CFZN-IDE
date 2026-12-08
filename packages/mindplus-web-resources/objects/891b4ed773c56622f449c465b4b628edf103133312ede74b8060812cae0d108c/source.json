@@ -1,0 +1,47 @@
+{
+  "id": "DFR0024",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "DS18B20温度传感器",
+    "en": "DS18B20 Temperature Sensor"
+  },
+  "description": {
+    "zh-cn": "测量温度，范围－55～＋125℃",
+    "en": "Detect ambient temperature with large range of -55~+125℃ "
+  },
+  "cover": "_images/DFR0024.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_DS18B20@1.0.1"
+  ],
+  "compatibilityId": "dsTSensor",
+  "isDevice": false,
+  "sku": "DFR0024|kit0021|DFR0198",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

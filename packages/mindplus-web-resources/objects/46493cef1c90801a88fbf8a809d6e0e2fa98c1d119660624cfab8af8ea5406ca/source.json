@@ -1,0 +1,27 @@
+{
+  "id": "HAODAMIDI",
+  "author": "DianShiTech",
+  "version": "0.1.1",
+  "name": {
+    "zh-cn": "haodaMIDI 音乐模块",
+    "en": "haodaMIDI Music Module"
+  },
+  "description": {
+    "zh-cn": "haodaMIDI 音乐模块的 Mind+ V2 兼容扩展，支持 Arduino AVR、ESP32 和 ESP32-S3。",
+    "en": "A Mind+ V2 compatibility extension for the haodaMIDI music module, supporting Arduino AVR, ESP32 and ESP32-S3."
+  },
+  "cover": "cover.png",
+  "isDevice": false,
+  "sku": "HAODA_MIDI",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [],
+  "supportArch": [
+    "mindplus:avr",
+    "esp32:esp32",
+    "esp32:esp32s3"
+  ],
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

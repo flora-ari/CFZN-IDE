@@ -1,0 +1,11 @@
+{
+  "result": "PASS isolated source component",
+  "verificationSha256": "ec2fc5303bea7af733304a75f61f085ba2891d1cf1b16a268e19d8c84fdc6643",
+  "candidateFiles": 232,
+  "productFiles": 215,
+  "tests": 39,
+  "sourceSpans": 93,
+  "baseFunctions": 43,
+  "strictNoEmit": true,
+  "boundary": "no promotion, original factory, SDK, GUI or devices; parameter ABI not board menu qualification"
+}

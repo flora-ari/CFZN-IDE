@@ -1,0 +1,36 @@
+{
+  "id": "HTTP",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "HTTP",
+    "en": "HTTP"
+  },
+  "description": {
+    "zh-cn": "让设备通过HTTP请求信息",
+    "en": "Let the device request information via HTTP"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "compatibilityId": "http",
+  "sku": "",
+  "isDevice": false,
+  "feature": [
+    "internet"
+  ],
+  "libraryConfig": [
+    "DFRobot_Mindplus_HTTPClient@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

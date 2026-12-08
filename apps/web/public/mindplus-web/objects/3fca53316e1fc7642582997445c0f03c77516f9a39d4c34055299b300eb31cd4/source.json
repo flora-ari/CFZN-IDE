@@ -1,0 +1,22 @@
+{
+  "id": "UmiOCRLive",
+  "author": "wyh",
+  "version": "2.0.0",
+  "name": {
+    "zh-cn": "UmiOCR文字识别",
+    "en": "UmiOCR Text Recognition"
+  },
+  "description": {
+    "zh-cn": "通过HTTP接口调用本机或行空板M10的Umi-OCR服务。",
+    "en": "Recognize text with a local or remote Umi-OCR HTTP service."
+  },
+  "cover": "cover.png",
+  "isDevice": false,
+  "main": "main.js",
+  "mode": "realtime",
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  },
+  "isSupportStage": true,
+  "compatibilityId": "wyh-umiocr-live-thirdex"
+}

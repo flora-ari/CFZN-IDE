@@ -1,0 +1,33 @@
+{
+  "id": "GamepadExpansion",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "游戏手柄扩展板",
+    "en": "Gamepad Expansion Board"
+  },
+  "description": {
+    "zh-cn": "适用于 micro:bit 及掌控板的游戏手柄扩展板",
+    "en": "Gamepad expansion board for micro:bit and mpython"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "compatibilityId": "tom-gamepad-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

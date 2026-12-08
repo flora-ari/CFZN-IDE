@@ -1,0 +1,30 @@
+{
+  "id": "TEA5765",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "TEA5767 FM立体声收音机",
+    "en": "TEA5765 FM Stereo Radio"
+  },
+  "description": {
+    "zh-cn": "TEA5767 FM立体声收音机模块 By:DouDad",
+    "en": "TEA5765 FM Stereo Radio Module By:DouDad"
+  },
+  "author": "DFRobot",
+  "cover": "./_images/featured.png",
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1"
+  },
+  "compatibilityId": "doudad-tea5765-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

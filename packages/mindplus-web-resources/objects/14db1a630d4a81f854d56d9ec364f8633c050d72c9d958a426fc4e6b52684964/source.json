@@ -1,0 +1,30 @@
+{
+	"id": "ssd1306oled",
+	"version": "4.0.0",
+	"name": {
+		"zh-cn": "FACEFUTURE OLED屏",
+		"en": "SSD1306 OLED Display"
+	},
+	"description": {
+		"zh-cn": "SSD1306 OLED显示屏库，支持显示文本、图形等信息，适用于Arduino平台",
+		"en": "SSD1306 OLED display library for Arduino, supporting text and graphics display"
+	},
+	"cover": "cover.png",
+	"author": "DFRobot",
+	"compatibilityId": "facefuture-tsc-ssd1306_oled-thirdex",
+	"feature": [
+		"function"
+	],
+	"isDevice": false,
+	"sku": "",
+	"main": "main.js",
+	"libraryConfig": [],
+	"supportDevices": {
+		"dev-DFRobot-arduinoUno": "^0.0.1",
+		"dev-DFRobot-arduinoNano": "^0.0.1"
+	},
+	"mode": "upload",
+	"meta": {
+		"extVersion": "0.1"
+	}
+}

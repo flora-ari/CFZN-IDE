@@ -1,0 +1,45 @@
+{
+  "result": "PASS",
+  "scope": "Root actual fixed HTTPS library body -> fresh owned cache -> size/SHA -> content -> new-manager warm; no ZIP execution/unpack, no CLI/SDK install, no listener/port/GUI/deploy",
+  "sha256": "52585fd29cc6268ed3c340625cb363cb70d5209ab59fde0cdf6df9af62890cbd",
+  "sizeBytes": 1303,
+  "source": "https://resource.mindplus.top/mindplus/arduino-libraries/DFRobot_Mindplus_DFString-1.0.0.zip",
+  "directory": "D:\\CFZN\\CFZN-IDE\\.runtime\\qa\\mindplus-root-cold\\cache-GEuUhj",
+  "before": {
+    "sha256": "52585fd29cc6268ed3c340625cb363cb70d5209ab59fde0cdf6df9af62890cbd",
+    "state": "missing",
+    "sizeBytes": 1303,
+    "receivedBytes": 0,
+    "error": null
+  },
+  "after": {
+    "sha256": "52585fd29cc6268ed3c340625cb363cb70d5209ab59fde0cdf6df9af62890cbd",
+    "state": "ready",
+    "sizeBytes": 1303,
+    "receivedBytes": 1303,
+    "error": null
+  },
+  "coldMs": 528,
+  "networkCalls": [
+    {
+      "url": "https://resource.mindplus.top/mindplus/arduino-libraries/DFRobot_Mindplus_DFString-1.0.0.zip",
+      "startedAt": "2026-12-07T13:08:37.086Z",
+      "httpStatus": 200,
+      "finalUrl": "https://resource.mindplus.top/mindplus/arduino-libraries/DFRobot_Mindplus_DFString-1.0.0.zip",
+      "contentLength": "1303"
+    }
+  ],
+  "warmMs": 4,
+  "warmFetch": 0,
+  "warmResult": {
+    "ready": true,
+    "status": {
+      "sha256": "52585fd29cc6268ed3c340625cb363cb70d5209ab59fde0cdf6df9af62890cbd",
+      "state": "ready",
+      "sizeBytes": 1303,
+      "receivedBytes": 1303,
+      "error": null
+    }
+  },
+  "sourceFreezeSha256": "534560ca76ed5da71478266db5087dc01639613405198d65cd50cd5a336d8fbe"
+}

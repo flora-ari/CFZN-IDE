@@ -1,0 +1,3819 @@
+{
+  "schemaVersion": 1,
+  "status": "static-contract-proposal-no-product-or-candidate-edits",
+  "sourceAudit": {
+    "path": "docs/design/mindplus-cpp-generator-closure-20261207.json",
+    "sha256": "441e8577c08e37c8a8f2443afcdd083c5301e3a076b55ea90d83b7b2bc728e12"
+  },
+  "counts": {
+    "selectedClasses": 3,
+    "selectedMethods": 15,
+    "pureHelpers": 3,
+    "checkedSourceSpans": 51,
+    "remainingComplexClasses": 28
+  },
+  "selected": [
+    {
+      "id": "tel0157",
+      "provider": {
+        "sourcePath": "dist/chunks/fea148ff503af9937ce8.chunk.js",
+        "sourceSha256": "387a23b8b4370579b77616cb5325253ee7c241c49660361de80f320e691b44f2",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3804,
+        "factoryStartUtf16": 89,
+        "factoryEndUtf16": 5133,
+        "factorySha256": "a288dd8cd67f2a02c8feb370232468fde441b1c3da0809be4e589eed81ba565f"
+      },
+      "constructors": [
+        {
+          "startUtf16": 481,
+          "endUtf16": 555,
+          "sha256": "214095a318cd6cb2b4f4f9b9f06d87c8812d1439388012c8899397c4d8ffb293",
+          "parameterNames": [],
+          "bodySha256": "c1dd2229505b5b63b70653a39108c3f6bcaf9e3660afeedfffe9707c5d66fed1",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "helper": {
+        "id": "dist/chunks/fea148ff503af9937ce8.chunk.js:3804:3755:strToCode",
+        "name": "strToCode",
+        "sourcePath": "dist/chunks/fea148ff503af9937ce8.chunk.js",
+        "moduleId": 3804,
+        "startUtf16": 3843,
+        "endUtf16": 5082,
+        "sha256": "c8a61d7b1c6af17fa54a6352e9e4e7fb9c8b7a15fc01744052dabc9b7c19b3ba",
+        "kind": "module-function",
+        "dependencies": [],
+        "writes": [],
+        "nonDeterministicCalls": [],
+        "source": "function strToCode(string) {\n  var code = \"\";\n  switch (string) {\n    case \"YMD\":\n      code = \"(String(date.year)+'/'+String(date.month)+'/'+String(date.date))\";\n      break;\n    case \"HMS\":\n      code = \"(String(utc.hour)+':'+String(utc.minute)+':'+String(utc.second))\";\n      break;\n    case \"year\":\n      code = \"(date.year)\";\n      break;\n    case \"month\":\n      code = \"(date.month)\";\n      break;\n    case \"date\":\n      code = \"(date.date)\";\n      break;\n    case \"hour\":\n      code = \"(utc.hour)\";\n      break;\n    case \"minute\":\n      code = \"(utc.minute)\";\n      break;\n    case \"second\":\n      code = \"(utc.second)\";\n      break;\n    case \"gnss_num\":\n      code = \"starUserd\";\n      break;\n    case \"lonitude_degree\":\n      code = \"lon.lonitudeDegree\";\n      break;\n    case \"lon_direction\":\n      code = \"((char)lon.lonDirection)\";\n      break;\n    case \"latitude_degree\":\n      code = \"lat.latitudeDegree\";\n      break;\n    case \"lat_direction\":\n      code = \"((char)lat.latDirection)\";\n      break;\n    case \"gnss_alt\":\n      code = \"high\";\n      break;\n    case \"gnss_sog\":\n      code = \"sog\";\n      break;\n    case \"gnss_cog\":\n      code = \"cog\";\n      break;\n    default:\n      code = \"\";\n      break;\n  }\n  return code;\n}",
+        "ast": {
+          "parameters": [
+            "string"
+          ],
+          "locals": [
+            "strToCode",
+            "string",
+            "code"
+          ],
+          "freeIdentifiers": [],
+          "calls": 0,
+          "thisReferences": 0,
+          "newExpressions": 0,
+          "executesSource": false
+        }
+      },
+      "methods": [
+        {
+          "name": "hsInit",
+          "scope": "instance",
+          "kind": "value",
+          "function": {
+            "startUtf16": 1150,
+            "endUtf16": 1831,
+            "sha256": "e31438e163211692577221b0e17b1213168feec7158feb982a5c09e2b2f754e1"
+          },
+          "body": {
+            "startUtf16": 1184,
+            "endUtf16": 1831,
+            "sha256": "ba983bc1a09c7202df699c8ac4468006f2ddfa7066665060a28ceb6636a99236"
+          },
+          "descriptor": {
+            "startUtf16": 1118,
+            "endUtf16": 1835,
+            "sha256": "ca8fba740502ecf98b13b44da89e7eda97875c56268852e0d4d2f08a4320af8a"
+          },
+          "parameters": [
+            "block",
+            "parameter"
+          ],
+          "argumentCodes": [
+            "HS",
+            "RX",
+            "TX"
+          ],
+          "freeBindings": [],
+          "contextMethods": [
+            "addInclude",
+            "addObject",
+            "addSetup"
+          ],
+          "contextProperties": [],
+          "libraries": [
+            {
+              "arguments": [
+                "'DFRobot_GNSS.h'",
+                "'#include \"DFRobot_GNSS.h\"'"
+              ],
+              "literalCode": "#include \"DFRobot_GNSS.h\""
+            }
+          ],
+          "rawReturn": "undefined",
+          "channel": "side-effects-only"
+        },
+        {
+          "name": "readData",
+          "scope": "instance",
+          "kind": "value",
+          "function": {
+            "startUtf16": 1871,
+            "endUtf16": 2706,
+            "sha256": "ff9c5f46dff9b2a2a54d256e8085281517911e7a7b231312e7152b37b2d395d4"
+          },
+          "body": {
+            "startUtf16": 1907,
+            "endUtf16": 2706,
+            "sha256": "56e6a84ea58b75116dddf5024e321b71fa2715aab77def1ac521875d0dcc8c03"
+          },
+          "descriptor": {
+            "startUtf16": 1837,
+            "endUtf16": 2710,
+            "sha256": "db024b626af29c3a20ba0fad6b757340c2bc445700828c01cdc79125a8cd8743"
+          },
+          "parameters": [
+            "block",
+            "parameter"
+          ],
+          "argumentCodes": [],
+          "freeBindings": [],
+          "contextMethods": [
+            "addCode",
+            "addFunction",
+            "addInclude",
+            "addObject"
+          ],
+          "contextProperties": [],
+          "libraries": [
+            {
+              "arguments": [
+                "'DFRobot_GNSS.h'",
+                "'#include \"DFRobot_GNSS.h\"'"
+              ],
+              "literalCode": "#include \"DFRobot_GNSS.h\""
+            }
+          ],
+          "rawReturn": "undefined",
+          "channel": "original-addCode-string"
+        },
+        {
+          "name": "getDate",
+          "scope": "instance",
+          "kind": "value",
+          "function": {
+            "startUtf16": 2745,
+            "endUtf16": 3268,
+            "sha256": "117a30588a2f7bfd863f7d52dd06bc7892fc29ea8e7442bfa885de7a917ddd2b"
+          },
+          "body": {
+            "startUtf16": 2780,
+            "endUtf16": 3268,
+            "sha256": "7102a430274f4145dfda7aa7745ea09595edb0f116b17325ba46c47c8a76a7ff"
+          },
+          "descriptor": {
+            "startUtf16": 2712,
+            "endUtf16": 3272,
+            "sha256": "611702774b5992eb7ae5d03a44c80b832fdf095897270665cbba7fb94138fd47"
+          },
+          "parameters": [
+            "block",
+            "parameter"
+          ],
+          "argumentCodes": [
+            "DATE"
+          ],
+          "freeBindings": [
+            {
+              "name": "strToCode",
+              "classification": "module-binding",
+              "moduleId": null,
+              "firstReference": {
+                "startUtf16": 3244,
+                "endUtf16": 3253,
+                "sha256": "9320fe6f86e6e88f0517adaf78069fc745ab30c12c9e844e7b34cc2b5ee70d19"
+              },
+              "referenceSnippet": "8_t', 'starUserd;');\n      this.addCode(\"\".concat(strToCode(date)));\n    }",
+              "declaration": {
+                "startUtf16": 3843,
+                "endUtf16": 5082,
+                "sha256": "c8a61d7b1c6af17fa54a6352e9e4e7fb9c8b7a15fc01744052dabc9b7c19b3ba"
+              },
+              "bindingId": "dist/chunks/fea148ff503af9937ce8.chunk.js:3804:3755:strToCode",
+              "memberAccess": []
+            }
+          ],
+          "contextMethods": [
+            "addCode",
+            "addInclude",
+            "addObject"
+          ],
+          "contextProperties": [],
+          "libraries": [
+            {
+              "arguments": [
+                "'DFRobot_GNSS.h'",
+                "'#include \"DFRobot_GNSS.h\"'"
+              ],
+              "literalCode": "#include \"DFRobot_GNSS.h\""
+            }
+          ],
+          "rawReturn": "undefined",
+          "channel": "original-addCode-string"
+        },
+        {
+          "name": "getData",
+          "scope": "instance",
+          "kind": "value",
+          "function": {
+            "startUtf16": 3307,
+            "endUtf16": 3830,
+            "sha256": "fdb90556b912a5910d5d7ad6616ecf8ac7e794bd4cc83849434808c72230ad74"
+          },
+          "body": {
+            "startUtf16": 3342,
+            "endUtf16": 3830,
+            "sha256": "e9557886ed59f582b9d40fdd46258bf2e79615b2f362c13d4cee0c3255922b1e"
+          },
+          "descriptor": {
+            "startUtf16": 3274,
+            "endUtf16": 3834,
+            "sha256": "edb879285400f7789e6dfdbbf34aadf4efc7535afbc82d8953f8846e31e805d4"
+          },
+          "parameters": [
+            "block",
+            "parameter"
+          ],
+          "argumentCodes": [
+            "DATA"
+          ],
+          "freeBindings": [
+            {
+              "name": "strToCode",
+              "classification": "module-binding",
+              "moduleId": null,
+              "firstReference": {
+                "startUtf16": 3806,
+                "endUtf16": 3815,
+                "sha256": "9320fe6f86e6e88f0517adaf78069fc745ab30c12c9e844e7b34cc2b5ee70d19"
+              },
+              "referenceSnippet": "8_t', 'starUserd;');\n      this.addCode(\"\".concat(strToCode(data)));\n    }",
+              "declaration": {
+                "startUtf16": 3843,
+                "endUtf16": 5082,
+                "sha256": "c8a61d7b1c6af17fa54a6352e9e4e7fb9c8b7a15fc01744052dabc9b7c19b3ba"
+              },
+              "bindingId": "dist/chunks/fea148ff503af9937ce8.chunk.js:3804:3755:strToCode",
+              "memberAccess": []
+            }
+          ],
+          "contextMethods": [
+            "addCode",
+            "addInclude",
+            "addObject"
+          ],
+          "contextProperties": [],
+          "libraries": [
+            {
+              "arguments": [
+                "'DFRobot_GNSS.h'",
+                "'#include \"DFRobot_GNSS.h\"'"
+              ],
+              "literalCode": "#include \"DFRobot_GNSS.h\""
+            }
+          ],
+          "rawReturn": "undefined",
+          "channel": "original-addCode-string"
+        }
+      ],
+      "vmRegistration": {
+        "registrationId": "tel0157",
+        "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+        "registryOffsetUtf16": 8587995,
+        "chunks": [
+          0,
+          57
+        ],
+        "constructorModuleCandidates": [
+          795
+        ],
+        "sourceMatches": [
+          {
+            "sourcePath": "dist/chunks/61df07512e8bb40a26ef.chunk.js",
+            "realm": "webpackJsonpVirtualMachine",
+            "chunkIds": [
+              57
+            ],
+            "constructors": [
+              {
+                "moduleId": 795,
+                "start": 98,
+                "end": 18762,
+                "getInfos": [
+                  {
+                    "namespace": "tel0157",
+                    "functionStartUtf16": 10591,
+                    "unitId": "83e1063ccea3b66172ec"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sourcePath": "dist/chunks/e8b898128046ddf7fdb4.chunk.js",
+            "realm": "webpackJsonpVirtualMachine",
+            "chunkIds": [
+              0
+            ],
+            "constructors": []
+          }
+        ],
+        "namespaces": [
+          "tel0157"
+        ],
+        "status": "static-loader-constructor-identity-joined"
+      },
+      "cppRegistration": {
+        "id": "tel0157",
+        "offsetUtf16": 20799009,
+        "chunks": [
+          32
+        ],
+        "constructors": [
+          3804
+        ],
+        "matches": [
+          {
+            "sourcePath": "dist/chunks/fea148ff503af9937ce8.chunk.js",
+            "sourceSha256": "387a23b8b4370579b77616cb5325253ee7c241c49660361de80f320e691b44f2",
+            "moduleId": 3804,
+            "startUtf16": 70,
+            "endUtf16": 5140
+          }
+        ],
+        "status": "app-registry-factory-joined"
+      },
+      "getInfo": {
+        "unitId": "83e1063ccea3b66172ec",
+        "sourcePath": "dist/chunks/61df07512e8bb40a26ef.chunk.js",
+        "moduleId": null,
+        "namespace": "tel0157",
+        "identityExpression": "'tel0157'",
+        "functionStartUtf16": 10591,
+        "functionEndUtf16": 14537,
+        "blocksStartUtf16": 10912,
+        "blocksEndUtf16": 14411,
+        "blocksExpression": null,
+        "sourceSha256": "1b7d2856836467bd7259169cd083cd740c7f01c1f9723d4873dd4d96286fe478",
+        "functionSha256": "1c323e3681926370ab8bc165e9246017ac388fc5444833934ece58513566fb93"
+      },
+      "menus": [
+        {
+          "name": "DATE",
+          "startUtf16": 9980,
+          "endUtf16": 10101,
+          "sha256": "647d5f38ec3fe9ea083d424ecda97fa3cac2a57ed1ced753c815f8ccbf1c7fa0",
+          "source": "var DATE = {\n  A: 'YMD',\n  B: 'HMS',\n  C: 'year',\n  D: 'month',\n  E: 'date',\n  F: 'hour',\n  G: 'minute',\n  H: 'second'\n};"
+        },
+        {
+          "name": "DATA",
+          "startUtf16": 10102,
+          "endUtf16": 10276,
+          "sha256": "dc46f1ba1a4671eb60b334c7129f190b585ffc30094484f9073727b54a4a08f3",
+          "source": "var DATA = {\n  A: 'gnss_num',\n  B: 'lonitude_degree',\n  C: 'lon_direction',\n  D: 'latitude_degree',\n  E: 'lat_direction',\n  F: 'gnss_alt',\n  G: 'gnss_sog',\n  H: 'gnss_cog'\n};"
+        }
+      ],
+      "specials": [],
+      "state": {
+        "mutableModuleState": [],
+        "instanceState": [],
+        "generatedStateOwner": "one SourceContext per generation; original keyed first-write/coverage/arrays"
+      }
+    },
+    {
+      "id": "bleKey",
+      "provider": {
+        "sourcePath": "dist/chunks/957e840646a59a02c7c6.chunk.js",
+        "sourceSha256": "6edd6643ecab02bbd0d484e3939ff589ef95565c1781f51f53cf6bb829b73843",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3802,
+        "factoryStartUtf16": 89,
+        "factoryEndUtf16": 4554,
+        "factorySha256": "ed77f348c41410f95de49122b83dcf0c9dea9d343e9a8cdcbf1d8636ca3151ae"
+      },
+      "constructors": [
+        {
+          "startUtf16": 480,
+          "endUtf16": 552,
+          "sha256": "0a3d4eca40170e390d446c5a1b06070e579e39521b65ae64e5472464e889ef17",
+          "parameterNames": [],
+          "bodySha256": "728a1d485afac234938bc8854aa3e2840f1d07510b090d95987677e43757c323",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "helper": {
+        "id": "dist/chunks/957e840646a59a02c7c6.chunk.js:3802:2971:getKey",
+        "name": "getKey",
+        "sourcePath": "dist/chunks/957e840646a59a02c7c6.chunk.js",
+        "moduleId": 3802,
+        "startUtf16": 3059,
+        "endUtf16": 4504,
+        "sha256": "6fcb09957bc9320afb9420706ab06ec7d2d116d6da826b3650c7d89ea7bb3323",
+        "kind": "module-function",
+        "dependencies": [],
+        "writes": [],
+        "nonDeterministicCalls": [],
+        "source": "function getKey(key) {\n  switch (key) {\n    case \"NONE\":\n      return \"NONE\";\n    case \"Ctrl\":\n      return \"KEY_LEFT_CTRL\";\n    case \"Shift\":\n      return \"KEY_LEFT_SHIFT\";\n    case \"Alt\":\n      return \"KEY_LEFT_ALT\";\n    case \"GUI\":\n      return \"KEY_LEFT_GUI\";\n    case \"↑\":\n      return \"KEY_UP_ARROW\";\n    case \"↓\":\n      return \"KEY_DOWN_ARROW\";\n    case \"←\":\n      return \"KEY_LEFT_ARROW\";\n    case \"→\":\n      return \"KEY_RIGHT_ARROW\";\n    case \"Backspace0\":\n      return \"KEY_BACKSPACE\";\n    case \"Tab\":\n      return \"KEY_TAB\";\n    case \"Enter\":\n      return \"KEY_RETURN\";\n    case \"Esc\":\n      return \"KEY_ESC\";\n    case \"Insert\":\n      return \"KEY_INSERT\";\n    case \"Delete\":\n      return \"KEY_DELETE\";\n    case \"Page Up\":\n      return \"KEY_PAGE_UP\";\n    case \"Page Down\":\n      return \"KEY_PAGE_DOWN\";\n    case \"Home\":\n      return \"KEY_HOME\";\n    case \"End\":\n      return \"KEY_END\";\n    case \"Caps Lock\":\n      return \"KEY_CAPS_LOCK\";\n    case \"F1\":\n      return \"KEY_F1\";\n    case \"F2\":\n      return \"KEY_F2\";\n    case \"F3\":\n      return \"KEY_F3\";\n    case \"F4\":\n      return \"KEY_F4\";\n    case \"F5\":\n      return \"KEY_F5\";\n    case \"F6\":\n      return \"KEY_F6\";\n    case \"F7\":\n      return \"KEY_F7\";\n    case \"F8\":\n      return \"KEY_F8\";\n    case \"F9\":\n      return \"KEY_F9\";\n    case \"F10\":\n      return \"KEY_F10\";\n    case \"F11\":\n      return \"KEY_F11\";\n    case \"F12\":\n      return \"KEY_F12\";\n    default:\n      return key;\n  }\n}",
+        "ast": {
+          "parameters": [
+            "key"
+          ],
+          "locals": [
+            "getKey",
+            "key"
+          ],
+          "freeIdentifiers": [],
+          "calls": 0,
+          "thisReferences": 0,
+          "newExpressions": 0,
+          "executesSource": false
+        }
+      },
+      "methods": [
+        {
+          "name": "begin",
+          "scope": "instance",
+          "kind": "value",
+          "function": {
+            "startUtf16": 689,
+            "endUtf16": 1020,
+            "sha256": "97d527c8c3468f296599e5d7c567e3be2fd062c3877b8f6e89d12e3b66a22910"
+          },
+          "body": {
+            "startUtf16": 722,
+            "endUtf16": 1020,
+            "sha256": "60215010285a8801252ac95930383a7cc376e087b5d6f7ffc09556bce6eb3f6b"
+          },
+          "descriptor": {
+            "startUtf16": 658,
+            "endUtf16": 1024,
+            "sha256": "2042649e8e28641b9bf8fe12fccac0c94b6b0c4494a49e3202d695a4938d22c0"
+          },
+          "parameters": [
+            "block",
+            "parameter"
+          ],
+          "argumentCodes": [
+            "NAME"
+          ],
+          "freeBindings": [],
+          "contextMethods": [
+            "addInclude",
+            "addObject",
+            "addSetup"
+          ],
+          "contextProperties": [],
+          "libraries": [
+            {
+              "arguments": [
+                "'BleKeyboard'",
+                "'#include <BleKeyboard.h>'"
+              ],
+              "literalCode": "#include <BleKeyboard.h>"
+            }
+          ],
+          "rawReturn": "undefined",
+          "channel": "side-effects-only"
+        },
+        {
+          "name": "isConnected",
+          "scope": "instance",
+          "kind": "value",
+          "function": {
+            "startUtf16": 1063,
+            "endUtf16": 1343,
+            "sha256": "715ae746c1bc883ddbcb46a64883a093c3789a3141b991ddd554b6d94362b43e"
+          },
+          "body": {
+            "startUtf16": 1102,
+            "endUtf16": 1343,
+            "sha256": "1c16277c80cae8c25980b26ce599c506a816b0a8c8bfa28705f182f64664b97d"
+          },
+          "descriptor": {
+            "startUtf16": 1026,
+            "endUtf16": 1347,
+            "sha256": "8211773908d354fbfe6be52a0b50be9cab3e05dbbb01ef0802bf83b4e263b417"
+          },
+          "parameters": [
+            "block",
+            "parameter"
+          ],
+          "argumentCodes": [],
+          "freeBindings": [],
+          "contextMethods": [
+            "addCode",
+            "addInclude",
+            "addObject"
+          ],
+          "contextProperties": [],
+          "libraries": [
+            {
+              "arguments": [
+                "'BleKeyboard'",
+                "'#include <BleKeyboard.h>'"
+              ],
+              "literalCode": "#include <BleKeyboard.h>"
+            }
+          ],
+          "rawReturn": "undefined",
+          "channel": "original-addCode-string"
+        },
+        {
+          "name": "print",
+          "scope": "instance",
+          "kind": "value",
+          "function": {
+            "startUtf16": 1380,
+            "endUtf16": 1704,
+            "sha256": "11f5ab2cd6601b484a43cfad25b40a080c6882df0cd04cfd84b80a5885200162"
+          },
+          "body": {
+            "startUtf16": 1413,
+            "endUtf16": 1704,
+            "sha256": "d3255057ca8a52c1a9c2c3436e2ed9b159194c321c6bdc8da7876e66635a6cf9"
+          },
+          "descriptor": {
+            "startUtf16": 1349,
+            "endUtf16": 1708,
+            "sha256": "fa54bb4f99c1f43cc5091a03a932357cec489294dcb339bd5229b6475bcb0bdd"
+          },
+          "parameters": [
+            "block",
+            "parameter"
+          ],
+          "argumentCodes": [
+            "WORD"
+          ],
+          "freeBindings": [],
+          "contextMethods": [
+            "addCode",
+            "addInclude",
+            "addObject"
+          ],
+          "contextProperties": [],
+          "libraries": [
+            {
+              "arguments": [
+                "'BleKeyboard'",
+                "'#include <BleKeyboard.h>'"
+              ],
+              "literalCode": "#include <BleKeyboard.h>"
+            }
+          ],
+          "rawReturn": "undefined",
+          "channel": "original-addCode-string"
+        },
+        {
+          "name": "sendCombKey",
+          "scope": "instance",
+          "kind": "value",
+          "function": {
+            "startUtf16": 1747,
+            "endUtf16": 2673,
+            "sha256": "83072e1f7acbb7f3e6c83610fe6fc77bd7aba1bce982e0af686b06a0b97179a8"
+          },
+          "body": {
+            "startUtf16": 1786,
+            "endUtf16": 2673,
+            "sha256": "5c462d741f30fec21ddfd6d2b4f59bc71b831f163ee38cf57125c8f68dfb18aa"
+          },
+          "descriptor": {
+            "startUtf16": 1710,
+            "endUtf16": 2677,
+            "sha256": "eedff14e26845ae10dd6b344e0d4c27dfad1658723938898cc423d1238bf1410"
+          },
+          "parameters": [
+            "block",
+            "parameter"
+          ],
+          "argumentCodes": [
+            "FUNCKEY1",
+            "FUNCKEY2",
+            "KEY"
+          ],
+          "freeBindings": [
+            {
+              "name": "getKey",
+              "classification": "module-binding",
+              "moduleId": null,
+              "firstReference": {
+                "startUtf16": 2132,
+                "endUtf16": 2138,
+                "sha256": "d449482042145534d825efd4b413e4eeef77e94d09dcd41ce30ba107c7b2aef9"
+              },
+              "referenceSnippet": "board\\\", \\\"Espressif\\\", 100);\", false);\n      if (getKey(funckey1) !== \"NONE\") {\n        this.addCode(\"bleKeyboard.press(\".concat(getKey(funckey1)",
+              "declaration": {
+                "startUtf16": 3059,
+                "endUtf16": 4504,
+                "sha256": "6fcb09957bc9320afb9420706ab06ec7d2d116d6da826b3650c7d89ea7bb3323"
+              },
+              "bindingId": "dist/chunks/957e840646a59a02c7c6.chunk.js:3802:2971:getKey",
+              "memberAccess": []
+            }
+          ],
+          "contextMethods": [
+            "addCode",
+            "addInclude",
+            "addObject"
+          ],
+          "contextProperties": [],
+          "libraries": [
+            {
+              "arguments": [
+                "'BleKeyboard'",
+                "'#include <BleKeyboard.h>'"
+              ],
+              "literalCode": "#include <BleKeyboard.h>"
+            }
+          ],
+          "rawReturn": "undefined",
+          "channel": "original-addCode-string"
+        },
+        {
+          "name": "mediaWrite",
+          "scope": "instance",
+          "kind": "value",
+          "function": {
+            "startUtf16": 2715,
+            "endUtf16": 3046,
+            "sha256": "50a94f485cb7caf0a6458192faaf02bc1d4f010067e30f7c528ed5bd303e2f4e"
+          },
+          "body": {
+            "startUtf16": 2753,
+            "endUtf16": 3046,
+            "sha256": "32d2d0bdd4772398123937e1c89ed066736bbfa95f31eaa0767f668f9cb9f074"
+          },
+          "descriptor": {
+            "startUtf16": 2679,
+            "endUtf16": 3050,
+            "sha256": "9b0ecd4f11d4995385c59d3b76755f07aa5253719e193f34ae8ca9f496bc5776"
+          },
+          "parameters": [
+            "block",
+            "parameter"
+          ],
+          "argumentCodes": [
+            "KEYMEDIA"
+          ],
+          "freeBindings": [],
+          "contextMethods": [
+            "addCode",
+            "addInclude",
+            "addObject"
+          ],
+          "contextProperties": [],
+          "libraries": [
+            {
+              "arguments": [
+                "'BleKeyboard'",
+                "'#include <BleKeyboard.h>'"
+              ],
+              "literalCode": "#include <BleKeyboard.h>"
+            }
+          ],
+          "rawReturn": "undefined",
+          "channel": "original-addCode-string"
+        }
+      ],
+      "vmRegistration": {
+        "registrationId": "bleKey",
+        "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+        "registryOffsetUtf16": 8587427,
+        "chunks": [
+          58
+        ],
+        "constructorModuleCandidates": [
+          793
+        ],
+        "sourceMatches": [
+          {
+            "sourcePath": "dist/chunks/5e8a391e3a190e76f908.chunk.js",
+            "realm": "webpackJsonpVirtualMachine",
+            "chunkIds": [
+              58
+            ],
+            "constructors": [
+              {
+                "moduleId": 793,
+                "start": 98,
+                "end": 19138,
+                "getInfos": [
+                  {
+                    "namespace": "bleKey",
+                    "functionStartUtf16": 11327,
+                    "unitId": "8656a514b1386c66e6e3"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "namespaces": [
+          "bleKey"
+        ],
+        "status": "static-loader-constructor-identity-joined"
+      },
+      "cppRegistration": {
+        "id": "bleKey",
+        "offsetUtf16": 20798735,
+        "chunks": [
+          24
+        ],
+        "constructors": [
+          3802
+        ],
+        "matches": [
+          {
+            "sourcePath": "dist/chunks/957e840646a59a02c7c6.chunk.js",
+            "sourceSha256": "6edd6643ecab02bbd0d484e3939ff589ef95565c1781f51f53cf6bb829b73843",
+            "moduleId": 3802,
+            "startUtf16": 70,
+            "endUtf16": 4561
+          }
+        ],
+        "status": "app-registry-factory-joined"
+      },
+      "getInfo": {
+        "unitId": "8656a514b1386c66e6e3",
+        "sourcePath": "dist/chunks/5e8a391e3a190e76f908.chunk.js",
+        "moduleId": null,
+        "namespace": "bleKey",
+        "identityExpression": "'bleKey'",
+        "functionStartUtf16": 11327,
+        "functionEndUtf16": 15717,
+        "blocksStartUtf16": 11646,
+        "blocksEndUtf16": 15069,
+        "blocksExpression": null,
+        "sourceSha256": "eef95b4e50ecd156ca9f6d5f38786accf8f03c3337910a39b3a614d410faec14",
+        "functionSha256": "511dd4bc243aea753e81a897de914846016220885e320228ee923661317c3a20"
+      },
+      "menus": [
+        {
+          "name": "FUNCKEY",
+          "startUtf16": 9888,
+          "endUtf16": 9969,
+          "sha256": "3948c2150b37207973d8c1967ed9a95ae16881f84744bb7053a2c2dc7fd1c03d",
+          "source": "var FUNCKEY = {\n  A: 'NONE',\n  B: 'Ctrl',\n  C: 'Shift',\n  D: 'Alt',\n  E: 'GUI'\n};"
+        },
+        {
+          "name": "KEY",
+          "startUtf16": 9970,
+          "endUtf16": 10728,
+          "sha256": "8fd9c2b152ffa4cac5ed38c25f74d07d4d9fb3a2b95d78137298798b48868bd8",
+          "source": "var KEY = {\n  A: 'a',\n  B: 'b',\n  C: 'c',\n  D: 'd',\n  E: 'e',\n  F: 'f',\n  G: 'g',\n  H: 'h',\n  I: 'i',\n  J: 'j',\n  K: 'k',\n  L: 'l',\n  M: 'm',\n  N: 'n',\n  O: 'o',\n  P: 'p',\n  Q: 'q',\n  R: 'r',\n  S: 's',\n  T: 't',\n  U: 'u',\n  V: 'v',\n  W: 'w',\n  X: 'x',\n  Y: 'y',\n  Z: 'z',\n  K1: '1',\n  K2: '2',\n  K3: '3',\n  K4: '4',\n  K5: '5',\n  K6: '6',\n  K7: '7',\n  K8: '8',\n  K9: '9',\n  K0: '0',\n  X1: '↑',\n  X2: '↓',\n  X3: '←',\n  X4: '→',\n  X5: 'Backspace0',\n  X6: 'Tab',\n  X7: 'Enter',\n  X8: 'Esc',\n  X9: 'Insert',\n  X10: 'Delete',\n  X11: 'Page Up',\n  X12: 'Page Down',\n  X13: 'Home',\n  X14: 'End',\n  X15: 'Caps Lock',\n  F1: 'F1',\n  F2: 'F2',\n  F3: 'F3',\n  F4: 'F4',\n  F5: 'F5',\n  F6: 'F6',\n  F7: 'F7',\n  F8: 'F8',\n  F9: 'F9',\n  F10: 'F10',\n  F11: 'F11',\n  F12: 'F12'\n};"
+        },
+        {
+          "name": "KEYMEDIA",
+          "startUtf16": 10729,
+          "endUtf16": 11023,
+          "sha256": "2bfb2e7992c3ee580d80f675e7be4163c249fad8766dd2b9044145b93d5850f6",
+          "source": "var KEYMEDIA = {\n  A: 'KEY_MEDIA_NEXT_TRACK',\n  B: 'KEY_MEDIA_PREVIOUS_TRACK',\n  C: 'KEY_MEDIA_STOP',\n  D: 'KEY_MEDIA_PLAY_PAUSE',\n  E: 'KEY_MEDIA_MUTE',\n  F: 'KEY_MEDIA_VOLUME_UP',\n  G: 'KEY_MEDIA_VOLUME_DOWN',\n  H: 'KEY_MEDIA_WWW_HOME',\n  I: 'KEY_MEDIA_WWW_STOP',\n  J: 'KEY_MEDIA_WWW_BACK'\n};"
+        }
+      ],
+      "specials": [],
+      "state": {
+        "mutableModuleState": [],
+        "instanceState": [],
+        "generatedStateOwner": "one SourceContext per generation; original keyed first-write/coverage/arrays"
+      }
+    },
+    {
+      "id": "dfr0999",
+      "provider": {
+        "sourcePath": "dist/chunks/179162aee529f929de8c.chunk.js",
+        "sourceSha256": "747300975884af653a77cec2222dbf0be0628a93181f25ddd9e7e36ec06c5cd6",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3828,
+        "factoryStartUtf16": 89,
+        "factoryEndUtf16": 4141,
+        "factorySha256": "7d24a85e84a89b940a23a5496e090cef787ce71d1018401457f83c9c3fa4be5e"
+      },
+      "constructors": [
+        {
+          "startUtf16": 481,
+          "endUtf16": 555,
+          "sha256": "55c6bd592590d88e7beba1c027a5136d5e38f6be796c113eed40b69b3f9e6b40",
+          "parameterNames": [],
+          "bodySha256": "ca1dec43467114ce5fe4e7cc82ee460178136767de049eaa1593e97b9b48b835",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "helper": {
+        "id": "dist/chunks/179162aee529f929de8c.chunk.js:3828:3761:getSCI",
+        "name": "getSCI",
+        "sourcePath": "dist/chunks/179162aee529f929de8c.chunk.js",
+        "moduleId": 3828,
+        "startUtf16": 3849,
+        "endUtf16": 4090,
+        "sha256": "7dc9db2f68e496c5a2069f1129dc501cd292ca8262de596d242a26944e706978",
+        "kind": "module-function",
+        "dependencies": [],
+        "writes": [],
+        "nonDeterministicCalls": [],
+        "source": "function getSCI(obj) {\n  if (obj === 'SCI1') {\n    return [\"0x21\", \"sci1\"];\n  } else if (obj === 'SCI2') {\n    return [\"0x22\", \"sci2\"];\n  } else if (obj === 'SCI3') {\n    return [\"0x23\", \"sci3\"];\n  } else {\n    return [\"0x21\", \"sci1\"];\n  }\n}",
+        "ast": {
+          "parameters": [
+            "obj"
+          ],
+          "locals": [
+            "getSCI",
+            "obj"
+          ],
+          "freeIdentifiers": [],
+          "calls": 0,
+          "thisReferences": 0,
+          "newExpressions": 0,
+          "executesSource": false
+        }
+      },
+      "methods": [
+        {
+          "name": "init",
+          "scope": "instance",
+          "kind": "value",
+          "function": {
+            "startUtf16": 632,
+            "endUtf16": 1088,
+            "sha256": "45f28fe05bce016286e263d33e4c383202b2b26b824d321222613b967b3fa8c6"
+          },
+          "body": {
+            "startUtf16": 664,
+            "endUtf16": 1088,
+            "sha256": "39e96b3a530828ad10d2943fb2d8c6967aaa7a5e06c58356a265e45f435b80f9"
+          },
+          "descriptor": {
+            "startUtf16": 602,
+            "endUtf16": 1092,
+            "sha256": "63fadc2ebed4ceb4ac3ccfe9a9f5fe6937281db06df130cfbc9ccb18f2c7848f"
+          },
+          "parameters": [
+            "block",
+            "parameter"
+          ],
+          "argumentCodes": [
+            "OBJ"
+          ],
+          "freeBindings": [
+            {
+              "name": "getSCI",
+              "classification": "module-binding",
+              "moduleId": null,
+              "firstReference": {
+                "startUtf16": 722,
+                "endUtf16": 728,
+                "sha256": "0dae77d35667264324d378391d7957fd9d532a3d3c5da0012dface6cf9d18d8d"
+              },
+              "referenceSnippet": "var obj = parameter.OBJ.code;\n      var objName = getSCI(obj)[1];\n      this.addInclude('DFRobot_RP2040_SCI.h', '#include \"DFRobot_RP2040_SCI.h\"')",
+              "declaration": {
+                "startUtf16": 3849,
+                "endUtf16": 4090,
+                "sha256": "7dc9db2f68e496c5a2069f1129dc501cd292ca8262de596d242a26944e706978"
+              },
+              "bindingId": "dist/chunks/179162aee529f929de8c.chunk.js:3828:3761:getSCI",
+              "memberAccess": []
+            }
+          ],
+          "contextMethods": [
+            "addInclude",
+            "addObject",
+            "addSetup"
+          ],
+          "contextProperties": [],
+          "libraries": [
+            {
+              "arguments": [
+                "'DFRobot_RP2040_SCI.h'",
+                "'#include \"DFRobot_RP2040_SCI.h\"'"
+              ],
+              "literalCode": "#include \"DFRobot_RP2040_SCI.h\""
+            }
+          ],
+          "rawReturn": "undefined",
+          "channel": "side-effects-only"
+        },
+        {
+          "name": "getKeyValueOrUnit",
+          "scope": "instance",
+          "kind": "value",
+          "function": {
+            "startUtf16": 1137,
+            "endUtf16": 1649,
+            "sha256": "8ddb4ae314185ce1e6c59fc6e1f6857d5613a28726746ee5c3b39bfcff50fe20"
+          },
+          "body": {
+            "startUtf16": 1182,
+            "endUtf16": 1649,
+            "sha256": "dafcc7d3f46f99e755d27e16be09c42cd22fad6edd42b1f56f2831518936b683"
+          },
+          "descriptor": {
+            "startUtf16": 1094,
+            "endUtf16": 1653,
+            "sha256": "56bf22e9c2ef37f7415cf50456fd8de1795cc7e8f4a351a57a8df2e2070d740d"
+          },
+          "parameters": [
+            "block",
+            "parameter"
+          ],
+          "argumentCodes": [
+            "OBJ",
+            "KEY",
+            "VOU"
+          ],
+          "freeBindings": [
+            {
+              "name": "getSCI",
+              "classification": "module-binding",
+              "moduleId": null,
+              "firstReference": {
+                "startUtf16": 1312,
+                "endUtf16": 1318,
+                "sha256": "0dae77d35667264324d378391d7957fd9d532a3d3c5da0012dface6cf9d18d8d"
+              },
+              "referenceSnippet": "var vou = parameter.VOU.code;\n      var objName = getSCI(obj)[1];\n      this.addInclude('DFRobot_RP2040_SCI.h', '#include \"DFRobot_RP2040_SCI.h\"')",
+              "declaration": {
+                "startUtf16": 3849,
+                "endUtf16": 4090,
+                "sha256": "7dc9db2f68e496c5a2069f1129dc501cd292ca8262de596d242a26944e706978"
+              },
+              "bindingId": "dist/chunks/179162aee529f929de8c.chunk.js:3828:3761:getSCI",
+              "memberAccess": []
+            }
+          ],
+          "contextMethods": [
+            "addCode",
+            "addInclude",
+            "addObject"
+          ],
+          "contextProperties": [],
+          "libraries": [
+            {
+              "arguments": [
+                "'DFRobot_RP2040_SCI.h'",
+                "'#include \"DFRobot_RP2040_SCI.h\"'"
+              ],
+              "literalCode": "#include \"DFRobot_RP2040_SCI.h\""
+            }
+          ],
+          "rawReturn": "undefined",
+          "channel": "original-addCode-string"
+        },
+        {
+          "name": "getPortKeyValue",
+          "scope": "instance",
+          "kind": "value",
+          "function": {
+            "startUtf16": 1696,
+            "endUtf16": 2284,
+            "sha256": "87d76430701514178f4efb54b6e02da126a9c64c5c3514bbfd29dbd496b48234"
+          },
+          "body": {
+            "startUtf16": 1739,
+            "endUtf16": 2284,
+            "sha256": "8a4f5e262887082d105591a6b6bf0785a53259bd0c47c57ef8beb4a41da05be0"
+          },
+          "descriptor": {
+            "startUtf16": 1655,
+            "endUtf16": 2288,
+            "sha256": "c8f436650c4ecb1b3140b57ae86341886d74a9144da0354641e36dd8a50c07a7"
+          },
+          "parameters": [
+            "block",
+            "parameter"
+          ],
+          "argumentCodes": [
+            "OBJ",
+            "PORT",
+            "KEY",
+            "VOU"
+          ],
+          "freeBindings": [
+            {
+              "name": "getSCI",
+              "classification": "module-binding",
+              "moduleId": null,
+              "firstReference": {
+                "startUtf16": 1907,
+                "endUtf16": 1913,
+                "sha256": "0dae77d35667264324d378391d7957fd9d532a3d3c5da0012dface6cf9d18d8d"
+              },
+              "referenceSnippet": "var vou = parameter.VOU.code;\n      var objName = getSCI(obj)[1];\n      this.addInclude('DFRobot_RP2040_SCI.h', '#include \"DFRobot_RP2040_SCI.h\"')",
+              "declaration": {
+                "startUtf16": 3849,
+                "endUtf16": 4090,
+                "sha256": "7dc9db2f68e496c5a2069f1129dc501cd292ca8262de596d242a26944e706978"
+              },
+              "bindingId": "dist/chunks/179162aee529f929de8c.chunk.js:3828:3761:getSCI",
+              "memberAccess": []
+            }
+          ],
+          "contextMethods": [
+            "addCode",
+            "addInclude",
+            "addObject"
+          ],
+          "contextProperties": [],
+          "libraries": [
+            {
+              "arguments": [
+                "'DFRobot_RP2040_SCI.h'",
+                "'#include \"DFRobot_RP2040_SCI.h\"'"
+              ],
+              "literalCode": "#include \"DFRobot_RP2040_SCI.h\""
+            }
+          ],
+          "rawReturn": "undefined",
+          "channel": "original-addCode-string"
+        },
+        {
+          "name": "getVersion",
+          "scope": "instance",
+          "kind": "value",
+          "function": {
+            "startUtf16": 2326,
+            "endUtf16": 2778,
+            "sha256": "258e7a7260ac686fdc9f073ad3298c8f170c80ba60590b9e9ec42d05424e106c"
+          },
+          "body": {
+            "startUtf16": 2364,
+            "endUtf16": 2778,
+            "sha256": "618e5ecd8fe9b77e0c0d079d7d2cf96eff603e85cae7276159e41dac1c308aa8"
+          },
+          "descriptor": {
+            "startUtf16": 2290,
+            "endUtf16": 2782,
+            "sha256": "93565f325af73e1c79517e75908a2a10df579e362cb1be27f8b999b2cf35dc25"
+          },
+          "parameters": [
+            "block",
+            "parameter"
+          ],
+          "argumentCodes": [
+            "OBJ"
+          ],
+          "freeBindings": [
+            {
+              "name": "getSCI",
+              "classification": "module-binding",
+              "moduleId": null,
+              "firstReference": {
+                "startUtf16": 2422,
+                "endUtf16": 2428,
+                "sha256": "0dae77d35667264324d378391d7957fd9d532a3d3c5da0012dface6cf9d18d8d"
+              },
+              "referenceSnippet": "var obj = parameter.OBJ.code;\n      var objName = getSCI(obj)[1];\n      this.addInclude('DFRobot_RP2040_SCI.h', '#include \"DFRobot_RP2040_SCI.h\"')",
+              "declaration": {
+                "startUtf16": 3849,
+                "endUtf16": 4090,
+                "sha256": "7dc9db2f68e496c5a2069f1129dc501cd292ca8262de596d242a26944e706978"
+              },
+              "bindingId": "dist/chunks/179162aee529f929de8c.chunk.js:3828:3761:getSCI",
+              "memberAccess": []
+            }
+          ],
+          "contextMethods": [
+            "addCode",
+            "addInclude",
+            "addObject"
+          ],
+          "contextProperties": [],
+          "libraries": [
+            {
+              "arguments": [
+                "'DFRobot_RP2040_SCI.h'",
+                "'#include \"DFRobot_RP2040_SCI.h\"'"
+              ],
+              "literalCode": "#include \"DFRobot_RP2040_SCI.h\""
+            }
+          ],
+          "rawReturn": "undefined",
+          "channel": "original-addCode-string"
+        },
+        {
+          "name": "getTimeStamp",
+          "scope": "instance",
+          "kind": "value",
+          "function": {
+            "startUtf16": 2822,
+            "endUtf16": 3234,
+            "sha256": "74da2dcd90ca7875e5dd5363db71a47fb1c496bda768e41577a471a96cc1270d"
+          },
+          "body": {
+            "startUtf16": 2862,
+            "endUtf16": 3234,
+            "sha256": "895af888c6e990aae6425cbf5f0f7f3880f8ccb7e7a3d9e6a582be7d053a427b"
+          },
+          "descriptor": {
+            "startUtf16": 2784,
+            "endUtf16": 3238,
+            "sha256": "474a2ad330cd6033fb20ac859bac6c0646e1dd7dec53d1235b71c95687ae3c76"
+          },
+          "parameters": [
+            "block",
+            "parameter"
+          ],
+          "argumentCodes": [
+            "OBJ"
+          ],
+          "freeBindings": [
+            {
+              "name": "getSCI",
+              "classification": "module-binding",
+              "moduleId": null,
+              "firstReference": {
+                "startUtf16": 2920,
+                "endUtf16": 2926,
+                "sha256": "0dae77d35667264324d378391d7957fd9d532a3d3c5da0012dface6cf9d18d8d"
+              },
+              "referenceSnippet": "var obj = parameter.OBJ.code;\n      var objName = getSCI(obj)[1];\n      this.addInclude('DFRobot_RP2040_SCI.h', '#include \"DFRobot_RP2040_SCI.h\"')",
+              "declaration": {
+                "startUtf16": 3849,
+                "endUtf16": 4090,
+                "sha256": "7dc9db2f68e496c5a2069f1129dc501cd292ca8262de596d242a26944e706978"
+              },
+              "bindingId": "dist/chunks/179162aee529f929de8c.chunk.js:3828:3761:getSCI",
+              "memberAccess": []
+            }
+          ],
+          "contextMethods": [
+            "addCode",
+            "addInclude",
+            "addObject"
+          ],
+          "contextProperties": [],
+          "libraries": [
+            {
+              "arguments": [
+                "'DFRobot_RP2040_SCI.h'",
+                "'#include \"DFRobot_RP2040_SCI.h\"'"
+              ],
+              "literalCode": "#include \"DFRobot_RP2040_SCI.h\""
+            }
+          ],
+          "rawReturn": "undefined",
+          "channel": "original-addCode-string"
+        },
+        {
+          "name": "setRecord",
+          "scope": "instance",
+          "kind": "value",
+          "function": {
+            "startUtf16": 3275,
+            "endUtf16": 3836,
+            "sha256": "0e1cc30da0989b49f7f18c4365d114ef05acbd2255e68e31d189952c5193d13e"
+          },
+          "body": {
+            "startUtf16": 3312,
+            "endUtf16": 3836,
+            "sha256": "5f2a92a04aab9a414444085317cbc0ac6e46f186949ac0d5cc40239d34c8548c"
+          },
+          "descriptor": {
+            "startUtf16": 3240,
+            "endUtf16": 3840,
+            "sha256": "5de1035361c1856bf930d32e816c69ad9d595bf0993109f797e6dc291b4700dd"
+          },
+          "parameters": [
+            "block",
+            "parameter"
+          ],
+          "argumentCodes": [
+            "OBJ",
+            "SWITCH"
+          ],
+          "freeBindings": [
+            {
+              "name": "getSCI",
+              "classification": "module-binding",
+              "moduleId": null,
+              "firstReference": {
+                "startUtf16": 3408,
+                "endUtf16": 3414,
+                "sha256": "0dae77d35667264324d378391d7957fd9d532a3d3c5da0012dface6cf9d18d8d"
+              },
+              "referenceSnippet": "r sw = parameter.SWITCH.code;\n      var objName = getSCI(obj)[1];\n      this.addInclude('DFRobot_RP2040_SCI.h', '#include \"DFRobot_RP2040_SCI.h\"')",
+              "declaration": {
+                "startUtf16": 3849,
+                "endUtf16": 4090,
+                "sha256": "7dc9db2f68e496c5a2069f1129dc501cd292ca8262de596d242a26944e706978"
+              },
+              "bindingId": "dist/chunks/179162aee529f929de8c.chunk.js:3828:3761:getSCI",
+              "memberAccess": []
+            }
+          ],
+          "contextMethods": [
+            "addCode",
+            "addInclude",
+            "addObject"
+          ],
+          "contextProperties": [],
+          "libraries": [
+            {
+              "arguments": [
+                "'DFRobot_RP2040_SCI.h'",
+                "'#include \"DFRobot_RP2040_SCI.h\"'"
+              ],
+              "literalCode": "#include \"DFRobot_RP2040_SCI.h\""
+            }
+          ],
+          "rawReturn": "undefined",
+          "channel": "original-addCode-string"
+        }
+      ],
+      "vmRegistration": {
+        "registrationId": "dfr0999",
+        "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+        "registryOffsetUtf16": 8604106,
+        "chunks": [
+          61
+        ],
+        "constructorModuleCandidates": [
+          849
+        ],
+        "sourceMatches": [
+          {
+            "sourcePath": "dist/chunks/f2ac224422351e72a2e4.chunk.js",
+            "realm": "webpackJsonpVirtualMachine",
+            "chunkIds": [
+              61
+            ],
+            "constructors": [
+              {
+                "moduleId": 849,
+                "start": 98,
+                "end": 16698,
+                "getInfos": [
+                  {
+                    "namespace": "dfr0999",
+                    "functionStartUtf16": 6848,
+                    "unitId": "24fe01d72b0e471a7afa"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "namespaces": [
+          "dfr0999"
+        ],
+        "status": "static-loader-constructor-identity-joined"
+      },
+      "cppRegistration": {
+        "id": "dfr0999",
+        "offsetUtf16": 20802489,
+        "chunks": [
+          50
+        ],
+        "constructors": [
+          3828
+        ],
+        "matches": [
+          {
+            "sourcePath": "dist/chunks/179162aee529f929de8c.chunk.js",
+            "sourceSha256": "747300975884af653a77cec2222dbf0be0628a93181f25ddd9e7e36ec06c5cd6",
+            "moduleId": 3828,
+            "startUtf16": 70,
+            "endUtf16": 4148
+          }
+        ],
+        "status": "app-registry-factory-joined"
+      },
+      "getInfo": {
+        "unitId": "24fe01d72b0e471a7afa",
+        "sourcePath": "dist/chunks/f2ac224422351e72a2e4.chunk.js",
+        "moduleId": null,
+        "namespace": "dfr0999",
+        "identityExpression": "'dfr0999'",
+        "functionStartUtf16": 6848,
+        "functionEndUtf16": 13049,
+        "blocksStartUtf16": 7118,
+        "blocksEndUtf16": 12833,
+        "blocksExpression": null,
+        "sourceSha256": "368670bdf1c7f84203941e7c9970fcbb3f755ddebe289893276887df8b2d6045",
+        "functionSha256": "f163e167ae0821907c4a7ee511b3c2cd7722ed9f3c7ef6f451dd354f18a694cd"
+      },
+      "menus": [
+        {
+          "name": "OBJ",
+          "startUtf16": 6327,
+          "endUtf16": 6379,
+          "sha256": "284f956912cdb225e31180fafd0e8b854d40027fe7f5bf6b20775a8e452e6252",
+          "source": "var OBJ = {\n  A: 'SCI1',\n  B: 'SCI2',\n  C: 'SCI3'\n};"
+        },
+        {
+          "name": "VOU",
+          "startUtf16": 6380,
+          "endUtf16": 6420,
+          "sha256": "79e84139f28bed1a78cabb2886152b135b65e3308b5092413bc38a0c758e8969",
+          "source": "var VOU = {\n  A: 'Value',\n  B: 'Unit'\n};"
+        },
+        {
+          "name": "PORT",
+          "startUtf16": 6421,
+          "endUtf16": 6493,
+          "sha256": "950123d83d3977c7fb2f3a7e242480ceff074551c489d62db889c1cd7ceb8263",
+          "source": "var PORT = {\n  A: 'eALL',\n  B: 'ePort1',\n  C: 'ePort2',\n  D: 'ePort3'\n};"
+        },
+        {
+          "name": "SWITCH",
+          "startUtf16": 6494,
+          "endUtf16": 6533,
+          "sha256": "735978870b45265e78f2e74a159e8e57d8326743ba3a5ebced0dfb34e602e297",
+          "source": "var SWITCH = {\n  A: 'ON',\n  B: 'OFF'\n};"
+        }
+      ],
+      "specials": [],
+      "state": {
+        "mutableModuleState": [],
+        "instanceState": [],
+        "generatedStateOwner": "one SourceContext per generation; original keyed first-write/coverage/arrays"
+      }
+    }
+  ],
+  "nativePackages": [
+    {
+      "directory": "D:/Mind+/Arduino/libraries/DFRobot_GNSS",
+      "files": [
+        {
+          "path": "config.json",
+          "sizeBytes": 56,
+          "sha256": "3840e04f6a829c7c975f13ab81aa26877c3681595b72206c7275ced47a20ddbf",
+          "includes": []
+        },
+        {
+          "path": "DFRobot_GNSS.cpp",
+          "sizeBytes": 8990,
+          "sha256": "f6b72d801c111381ef2fb63e9c29efcde866217d368bbf21575b5a5d45f68ba8",
+          "includes": [
+            "DFRobot_GNSS.h"
+          ]
+        },
+        {
+          "path": "DFRobot_GNSS.h",
+          "sizeBytes": 7577,
+          "sha256": "41bf8f3dc9dffd51bcb3cbec3c320d9402c3e7718e8668fbe2ffba5633af832d",
+          "includes": [
+            "Arduino.h",
+            "Wire.h",
+            "SoftwareSerial.h",
+            "HardwareSerial.h"
+          ]
+        }
+      ],
+      "contentIdentitySha256": "057c5d0a437c3429b2e09acbb8b9c43644980a44a66f4ee3557b3e9c142aadbd",
+      "config": {
+        "esp32s3bit": true,
+        "include": "DFRobot_GNSS.h"
+      },
+      "version": null,
+      "externalIncludes": [
+        "Arduino.h",
+        "Wire.h",
+        "SoftwareSerial.h",
+        "HardwareSerial.h"
+      ],
+      "status": "local-sources-locked-not-published-or-native-qualified"
+    },
+    {
+      "directory": "D:/Mind+/Arduino/libraries/ESP32-BLE-Keyboard",
+      "files": [
+        {
+          "path": "BleConnectionStatus.cpp",
+          "sizeBytes": 540,
+          "sha256": "365bc9484798b1c31cb3fd2a417822efd4732d28f25db37b1936cf1892805f61",
+          "includes": [
+            "BleConnectionStatus.h"
+          ]
+        },
+        {
+          "path": "BleConnectionStatus.h",
+          "sizeBytes": 572,
+          "sha256": "14d28fe3ec3fbe526c503be192c3e56599084530bef17a518ccaafea114fff5d",
+          "includes": [
+            "sdkconfig.h",
+            "BLEServer.h",
+            "BLE2902.h",
+            "BLECharacteristic.h"
+          ]
+        },
+        {
+          "path": "BleKeyboard.cpp",
+          "sizeBytes": 15472,
+          "sha256": "6ffd5a6727126e7961aafe3aa10a7639180e2fdb7ec88baa43ff7456d631b721",
+          "includes": [
+            "BLEDevice.h",
+            "BLEUtils.h",
+            "BLEServer.h",
+            "BLE2902.h",
+            "BLEHIDDevice.h",
+            "HIDTypes.h",
+            "driver/adc.h",
+            "sdkconfig.h",
+            "BleConnectionStatus.h",
+            "KeyboardOutputCallbacks.h",
+            "BleKeyboard.h",
+            "esp32-hal-log.h",
+            "esp_log.h"
+          ]
+        },
+        {
+          "path": "BleKeyboard.h",
+          "sizeBytes": 4316,
+          "sha256": "449f374db06df36da0c314846d4f1b6fb50723c983a979816805c100be55de4e",
+          "includes": [
+            "sdkconfig.h",
+            "BleConnectionStatus.h",
+            "BLEHIDDevice.h",
+            "BLECharacteristic.h",
+            "Print.h"
+          ]
+        },
+        {
+          "path": "config.json",
+          "sizeBytes": 73,
+          "sha256": "e0949b0ac6daf8f7ef579ca4e6e513e2771b5ddbd55c1dfa5400e74fb41a6d5f",
+          "includes": []
+        },
+        {
+          "path": "examples/SendKeyStrokes/SendKeyStrokes.ino",
+          "sizeBytes": 990,
+          "sha256": "0e1b2c9d5f8ebf3e72c8cdaa6ac485f1e6dc6e5713c7071c5224cd93a624089a",
+          "includes": []
+        },
+        {
+          "path": "KeyboardOutputCallbacks.cpp",
+          "sizeBytes": 453,
+          "sha256": "6208fd484e93314b5fef16f2581c3039aedcb6a575b01e8cf29fd880606d1d81",
+          "includes": [
+            "KeyboardOutputCallbacks.h",
+            "esp32-hal-log.h",
+            "esp_log.h"
+          ]
+        },
+        {
+          "path": "KeyboardOutputCallbacks.h",
+          "sizeBytes": 469,
+          "sha256": "779a72c1bad961864bb87c721d2c791777e97715754c5369ea51182834acc45f",
+          "includes": [
+            "sdkconfig.h",
+            "BLEServer.h",
+            "BLE2902.h",
+            "BLECharacteristic.h"
+          ]
+        }
+      ],
+      "contentIdentitySha256": "9e4640b927fc8754d183fdd5e6c24203938e652cd2ed6401e3249ac38d1d4195",
+      "config": {
+        "mpython": true,
+        "esp32s3bit": true,
+        "include": "BleKeyboard.h"
+      },
+      "version": null,
+      "externalIncludes": [
+        "sdkconfig.h",
+        "BLEServer.h",
+        "BLE2902.h",
+        "BLECharacteristic.h",
+        "BLEDevice.h",
+        "BLEUtils.h",
+        "BLEHIDDevice.h",
+        "HIDTypes.h",
+        "driver/adc.h",
+        "esp32-hal-log.h",
+        "esp_log.h",
+        "Print.h"
+      ],
+      "status": "local-sources-locked-not-published-or-native-qualified"
+    },
+    {
+      "directory": "D:/Mind+/Arduino/libraries/DFRobot_RP2040_SUAB",
+      "files": [
+        {
+          "path": "config.json",
+          "sizeBytes": 332,
+          "sha256": "f99819c2468314f57eca9fde963ef2e59bc1ea3c5830e98af82ca687d873ecf4",
+          "includes": []
+        },
+        {
+          "path": "DFRobot_RP2040_SCI.cpp",
+          "sizeBytes": 49087,
+          "sha256": "beb95ca667d385fffdd559adac51d2d54174a6bc23b68ee342836f94f80f927e",
+          "includes": [
+            "Arduino.h",
+            "DFRobot_RP2040_SCI.h"
+          ]
+        },
+        {
+          "path": "DFRobot_RP2040_SCI.h",
+          "sizeBytes": 39302,
+          "sha256": "f9486816b2885ca020e55b927ee44da4c5f3d7ee2ee6e21464b99542af253c9a",
+          "includes": [
+            "Arduino.h",
+            "WProgram.h",
+            "Wire.h"
+          ]
+        }
+      ],
+      "contentIdentitySha256": "32f19f450fedd7bb3fdf03c94e352a5107d8fef74d2e5a46e1cedc58ee9351d1",
+      "config": {
+        "uno": true,
+        "nano": true,
+        "mpython": true,
+        "telloesp32": true,
+        "microbit": true,
+        "microbitV2": true,
+        "leonardo": true,
+        "mega2560": true,
+        "beetleProMini": false,
+        "fireBeetleEsp32": true,
+        "fireBeetleEsp32E": true,
+        "esp8266": false,
+        "pico": false,
+        "esp32s3bit": true,
+        "include": "DFRobot_RP2040_SCI.h"
+      },
+      "version": null,
+      "externalIncludes": [
+        "Arduino.h",
+        "WProgram.h",
+        "Wire.h"
+      ],
+      "status": "local-sources-locked-not-published-or-native-qualified"
+    }
+  ],
+  "remaining": [
+    {
+      "id": "iobox",
+      "provider": {
+        "sourcePath": "dist/chunks/3c547b080cd59690053f.chunk.js",
+        "sourceSha256": "c2a0e4e5bed1ad39f10f01bf74557da334e6653a1cf95f4bde8eb427ebeb237c",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3680,
+        "factoryStartUtf16": 90,
+        "factoryEndUtf16": 2668,
+        "factorySha256": "e441756a782fb8a62a58ae4d3b198757f14cb75831d133123888bb0edad58636"
+      },
+      "constructors": [
+        {
+          "startUtf16": 584,
+          "endUtf16": 654,
+          "sha256": "089a716a9201c7cf45757879f89c8e8749aea307b46fe862ce912b68e6d4be48",
+          "parameterNames": [],
+          "bodySha256": "2e32f0ab74fd5286f5aee7f377fb205c63ffedb8a9ac37940223470616c814bd",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 7,
+      "directBindings": [
+        {
+          "id": "dist/chunks/3c547b080cd59690053f.chunk.js:3680:420:maqueen",
+          "name": "maqueen",
+          "sourcePath": "dist/chunks/3c547b080cd59690053f.chunk.js",
+          "moduleId": 3680,
+          "startUtf16": 509,
+          "endUtf16": 541,
+          "sha256": "f3b64c730a037fd4d815159fb3e4826cd94f2f8dbabbd2f5dc526e0c0e4a7cdc",
+          "kind": "delegate-instance",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 1211
+        },
+        {
+          "id": "dist/chunks/3c547b080cd59690053f.chunk.js:3680:354:_maqueen",
+          "name": "_maqueen",
+          "sourcePath": "dist/chunks/3c547b080cd59690053f.chunk.js",
+          "moduleId": 3680,
+          "startUtf16": 443,
+          "endUtf16": 503,
+          "sha256": "02def337bf01774922b265838f17cc3bcb838fd5331e545e6b6e98cd9772e804",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 1211
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 1211,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 10203648,
+          "factoryEndUtf16": 10228880,
+          "factorySha256": "c8c6a4e5cd2cf41067dcef1c621b8ef9f95e51760d886f992130bbfd22f669ed",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5,
+            421
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [
+        "#include <DFRobot_NeoPixel.h>",
+        "#include <IOBOX_Motor.h>"
+      ],
+      "gap": "maqueen instance/static delegates → app1211 → microbit421; delegated receiver/board and native libraries not yet extracted/qualified.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "microIoT",
+      "provider": {
+        "sourcePath": "dist/lib.min.js",
+        "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+        "realm": "app/webpackJsonp",
+        "moduleId": 1208,
+        "factoryStartUtf16": 10188146,
+        "factoryEndUtf16": 10203603,
+        "factorySha256": "e713d05bb5c8471d540a89c9faad7d5522a26a55d8e6d4dce341d864113671a2"
+      },
+      "constructors": [
+        {
+          "startUtf16": 10188771,
+          "endUtf16": 10188847,
+          "sha256": "16d481a508aaf9b258e681b3bbc9c1d5a3cf8f22d90d775a22ca5e5b561095c0",
+          "parameterNames": [],
+          "bodySha256": "a2e3e65a95a73ad0ae391c31bfc5b11358d2710bf805b99f20aef71c696e0f01",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 24,
+      "directBindings": [
+        {
+          "id": "dist/lib.min.js:1208:540:_fontToBitmap",
+          "name": "_fontToBitmap",
+          "sourcePath": "dist/lib.min.js",
+          "moduleId": 1208,
+          "startUtf16": 10188685,
+          "endUtf16": 10188725,
+          "sha256": "5ba43183b7616092c328d7c51d890cee125fa55cf49d8dc0aacbbcdaa8fd3388",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 265
+        },
+        {
+          "id": "dist/lib.min.js:1208:416:_esp",
+          "name": "_esp",
+          "sourcePath": "dist/lib.min.js",
+          "moduleId": 1208,
+          "startUtf16": 10188561,
+          "endUtf16": 10188616,
+          "sha256": "82ef9c5f80424e8ed6362a1320e62a9ffc4fb443a5b7572f6930eb079ec5f0f8",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 607
+        },
+        {
+          "id": "dist/lib.min.js:1208:477:_obloq",
+          "name": "_obloq",
+          "sourcePath": "dist/lib.min.js",
+          "moduleId": 1208,
+          "startUtf16": 10188622,
+          "endUtf16": 10188679,
+          "sha256": "3cefb3e54d83631bab2e36cdce75632b7bd592f48172044aeb4561148061c9f3",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 608
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 265,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+          "sourceSha256": "8474711b476369ea3b3ceec5e51df9f40930b88b40704f48632a22d50c2cb213",
+          "factoryStartUtf16": 20320754,
+          "factoryEndUtf16": 20324968,
+          "factorySha256": "6dc8b69753de6213c7902775792d6c2ccdbfaaf0b5cd2f20311d602ac54fb1bf",
+          "exports": [
+            "decodeFromGb2312",
+            "encodeToGb2312",
+            "getChineseCode",
+            "getOneChineseArr"
+          ],
+          "requires": [
+            2,
+            2946
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [
+            "Buffer",
+            "document"
+          ],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        },
+        {
+          "moduleId": 607,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 6745116,
+          "factoryEndUtf16": 6773507,
+          "factorySha256": "ae91d6c0c1420d5ec84119f3d8ae19a51b376f73e7ebdf24d065fa51ea85add7",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5,
+            264
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        },
+        {
+          "moduleId": 608,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 6773527,
+          "factoryEndUtf16": 6785943,
+          "factorySha256": "03bcb63964761ec7d49fa999eafaf3d97fc133b8cfc411e569aad7c221788832",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5,
+            41
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [
+        "#include <DFRobot_SSD1306_I2C.h>",
+        "#include <DFRobot_NeoPixel.h>",
+        "#include <DFRobot_MicroIot.h>"
+      ],
+      "gap": "font265→2946 Buffer/document plus esp607 and obloq608; per-export closure and adapters/native resources not closed.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "microIoTCloud",
+      "provider": {
+        "sourcePath": "dist/chunks/166784c6804e12347379.chunk.js",
+        "sourceSha256": "cceb844bc958bdd6497abeeaf0b378ffb42e7a94fa0622d89fca98aade78b700",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3684,
+        "factoryStartUtf16": 90,
+        "factoryEndUtf16": 20623,
+        "factorySha256": "ff75f26b2585e6a6384bf14b3285fc107ff7cad53a813bd941516fb4d529e6fa"
+      },
+      "constructors": [
+        {
+          "startUtf16": 720,
+          "endUtf16": 806,
+          "sha256": "e5abb1a7d84a3867ef71a37cac3771c74af0649a8bc106e3c82781859065f9f0",
+          "parameterNames": [],
+          "bodySha256": "c7a14a61e386dfc3eed3b6c3ad41e7eaa8cf0b6444b43da5b612ecf271780602",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 39,
+      "directBindings": [
+        {
+          "id": "dist/chunks/166784c6804e12347379.chunk.js:3684:540:_fontToBitmap",
+          "name": "_fontToBitmap",
+          "sourcePath": "dist/chunks/166784c6804e12347379.chunk.js",
+          "moduleId": 3684,
+          "startUtf16": 629,
+          "endUtf16": 669,
+          "sha256": "5ba43183b7616092c328d7c51d890cee125fa55cf49d8dc0aacbbcdaa8fd3388",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 265
+        },
+        {
+          "id": "dist/chunks/166784c6804e12347379.chunk.js:3684:416:_esp",
+          "name": "_esp",
+          "sourcePath": "dist/chunks/166784c6804e12347379.chunk.js",
+          "moduleId": 3684,
+          "startUtf16": 505,
+          "endUtf16": 560,
+          "sha256": "82ef9c5f80424e8ed6362a1320e62a9ffc4fb443a5b7572f6930eb079ec5f0f8",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 607
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 265,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+          "sourceSha256": "8474711b476369ea3b3ceec5e51df9f40930b88b40704f48632a22d50c2cb213",
+          "factoryStartUtf16": 20320754,
+          "factoryEndUtf16": 20324968,
+          "factorySha256": "6dc8b69753de6213c7902775792d6c2ccdbfaaf0b5cd2f20311d602ac54fb1bf",
+          "exports": [
+            "decodeFromGb2312",
+            "encodeToGb2312",
+            "getChineseCode",
+            "getOneChineseArr"
+          ],
+          "requires": [
+            2,
+            2946
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [
+            "Buffer",
+            "document"
+          ],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        },
+        {
+          "moduleId": 607,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 6745116,
+          "factoryEndUtf16": 6773507,
+          "factorySha256": "ae91d6c0c1420d5ec84119f3d8ae19a51b376f73e7ebdf24d065fa51ea85add7",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5,
+            264
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [
+        "#include <DFRobot_SSD1306_I2C.h>",
+        "#include <DFRobot_NeoPixel.h>",
+        "#include <DFRobot_MicroIotCloud.h>"
+      ],
+      "gap": "font265→2946 Buffer/document plus esp607; per-export closure and board/native resources not closed.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "microNaturalScience",
+      "provider": {
+        "sourcePath": "dist/chunks/52b96640c1d5655bcfcf.chunk.js",
+        "sourceSha256": "69cce59c263e0ee9fe8493826588696d1a64989b9e3db1b078debc225968b3c5",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3685,
+        "factoryStartUtf16": 90,
+        "factoryEndUtf16": 6673,
+        "factorySha256": "b93a54695d3d4d4219e7a6d5f96dfb117ec29bda44c2153c43ea6730951085a6"
+      },
+      "constructors": [
+        {
+          "startUtf16": 787,
+          "endUtf16": 885,
+          "sha256": "2f92349c9dba6e21623ee2ea2c2fccd176a56cb9cfa3ad8dee864ac8adf42e36",
+          "parameterNames": [],
+          "bodySha256": "cb4f07d3bc0235f8f086964d271e0c2f1c9a265b9166e3d04ffd27b7d5fc44fd",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 19,
+      "directBindings": [
+        {
+          "id": "dist/chunks/52b96640c1d5655bcfcf.chunk.js:3685:607:microIot",
+          "name": "microIot",
+          "sourcePath": "dist/chunks/52b96640c1d5655bcfcf.chunk.js",
+          "moduleId": 3685,
+          "startUtf16": 696,
+          "endUtf16": 730,
+          "sha256": "570ff6d2683c16e87b1948763e2ce6796ca52f69f25ea65bc392e49457f6796e",
+          "kind": "delegate-instance",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 1208
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 1208,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 10188146,
+          "factoryEndUtf16": 10203603,
+          "factorySha256": "e713d05bb5c8471d540a89c9faad7d5522a26a55d8e6d4dce341d864113671a2",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5,
+            265,
+            420,
+            607,
+            608
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [
+        "#include <DFRobot_BME280.h>",
+        "#include <DFRobot_DS18B20.h>",
+        "#include <DFRobot_MicroNatural.h>"
+      ],
+      "gap": "microIot instance → app1208; inherits font/esp/obloq graph, not merely local wrapper.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "pinpongBread",
+      "provider": {
+        "sourcePath": "dist/chunks/cd24e8097648073ee835.chunk.js",
+        "sourceSha256": "49f7231e05d5d138728f54823791dbf922232071af4dc898c84c0464117fd506",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3690,
+        "factoryStartUtf16": 90,
+        "factoryEndUtf16": 9263,
+        "factorySha256": "02a9d6a64ef20d0b483d21ad337c21ed1d6c87d66f3b6d33525db3988ff8f31d"
+      },
+      "constructors": [
+        {
+          "startUtf16": 533,
+          "endUtf16": 617,
+          "sha256": "1b762fd2fc6ca958297710bc91dbbc0da39993f400154eeb4261a7fde856aa59",
+          "parameterNames": [],
+          "bodySha256": "a239c4b6c3aabac153a41b23713120d67aec3b5ff9b552b9a937cebb634322dc",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 21,
+      "directBindings": [
+        {
+          "id": "dist/chunks/cd24e8097648073ee835.chunk.js:3690:354:_fontToBitmap",
+          "name": "_fontToBitmap",
+          "sourcePath": "dist/chunks/cd24e8097648073ee835.chunk.js",
+          "moduleId": 3690,
+          "startUtf16": 443,
+          "endUtf16": 483,
+          "sha256": "5ba43183b7616092c328d7c51d890cee125fa55cf49d8dc0aacbbcdaa8fd3388",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 265
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 265,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+          "sourceSha256": "8474711b476369ea3b3ceec5e51df9f40930b88b40704f48632a22d50c2cb213",
+          "factoryStartUtf16": 20320754,
+          "factoryEndUtf16": 20324968,
+          "factorySha256": "6dc8b69753de6213c7902775792d6c2ccdbfaaf0b5cd2f20311d602ac54fb1bf",
+          "exports": [
+            "decodeFromGb2312",
+            "encodeToGb2312",
+            "getChineseCode",
+            "getOneChineseArr"
+          ],
+          "requires": [
+            2,
+            2946
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [
+            "Buffer",
+            "document"
+          ],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [
+        "#include <DFRobot_pinpongBread.h>",
+        "#include <DFRobot_NeoPixel.h>",
+        "#include<DFRobot_SHTC3.h>"
+      ],
+      "gap": "font265 selected exports; Buffer/document/font data boundary unresolved.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "xiamiboard",
+      "provider": {
+        "sourcePath": "dist/chunks/2e4477880ea21d2edb23.chunk.js",
+        "sourceSha256": "bb28803dbc6c58b910bff214ee53cb64b5eef451b0c4cb9a9bea7af9f12b7394",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3692,
+        "factoryStartUtf16": 90,
+        "factoryEndUtf16": 11596,
+        "factorySha256": "37707508cde5f0dc6011a407db200c7cfddeaffb679812bd9cfce42518a13df5"
+      },
+      "constructors": [
+        {
+          "startUtf16": 531,
+          "endUtf16": 611,
+          "sha256": "fa16839c788d6e101c6732640c84e1b574410316119f91fb854b6b29d7b6e87b",
+          "parameterNames": [],
+          "bodySha256": "f422de288504d9fee24b1673ff74551898b70d8796f450d59ed512bdd41327a5",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 22,
+      "directBindings": [
+        {
+          "id": "dist/chunks/2e4477880ea21d2edb23.chunk.js:3692:354:_fontToBitmap",
+          "name": "_fontToBitmap",
+          "sourcePath": "dist/chunks/2e4477880ea21d2edb23.chunk.js",
+          "moduleId": 3692,
+          "startUtf16": 443,
+          "endUtf16": 483,
+          "sha256": "5ba43183b7616092c328d7c51d890cee125fa55cf49d8dc0aacbbcdaa8fd3388",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 265
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 265,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+          "sourceSha256": "8474711b476369ea3b3ceec5e51df9f40930b88b40704f48632a22d50c2cb213",
+          "factoryStartUtf16": 20320754,
+          "factoryEndUtf16": 20324968,
+          "factorySha256": "6dc8b69753de6213c7902775792d6c2ccdbfaaf0b5cd2f20311d602ac54fb1bf",
+          "exports": [
+            "decodeFromGb2312",
+            "encodeToGb2312",
+            "getChineseCode",
+            "getOneChineseArr"
+          ],
+          "requires": [
+            2,
+            2946
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [
+            "Buffer",
+            "document"
+          ],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [
+        "#include <DFRobot_XiaMi.h>",
+        "#include <DFRobot_SSD1306_I2C.h>",
+        "#include <DFRobot_IRremote.h>",
+        "#include <DFRobot_NeoPixel.h>"
+      ],
+      "gap": "font265 selected exports; Buffer/document/font data boundary unresolved.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "arduinoCosmoPlus",
+      "provider": {
+        "sourcePath": "dist/chunks/f424ddeccc419ab37fec.chunk.js",
+        "sourceSha256": "6efd0469c4f0823de0825017f8f911a3d7c1fae6bf1b14f1aeaaa7599a091846",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3693,
+        "factoryStartUtf16": 90,
+        "factoryEndUtf16": 11941,
+        "factorySha256": "452e715b28b13e19e0144b8b52d09d795d7e368eb2a2b06b7381a6b47c0b5fda"
+      },
+      "constructors": [
+        {
+          "startUtf16": 491,
+          "endUtf16": 583,
+          "sha256": "2b6368f6da5a4c290a6f37c732a410ec62b76428424e858716130fdf32dd4a0c",
+          "parameterNames": [],
+          "bodySha256": "3aa4139bcdff67ba2c435f9bf7958ae0b620083d6e168008a7aff359477a7c03",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 26,
+      "directBindings": [
+        {
+          "id": "dist/chunks/f424ddeccc419ab37fec.chunk.js:3693:11209:colorConversion",
+          "name": "colorConversion",
+          "sourcePath": "dist/chunks/f424ddeccc419ab37fec.chunk.js",
+          "moduleId": 3693,
+          "startUtf16": 11298,
+          "endUtf16": 11881,
+          "sha256": "49053f03ac10a24ddfe2df08e096253d312f5c21c5d107e98ba0375acb7b9aaf",
+          "kind": "module-function",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": []
+        },
+        {
+          "id": "dist/chunks/f424ddeccc419ab37fec.chunk.js:3693:10859:getCross",
+          "name": "getCross",
+          "sourcePath": "dist/chunks/f424ddeccc419ab37fec.chunk.js",
+          "moduleId": 3693,
+          "startUtf16": 10948,
+          "endUtf16": 11297,
+          "sha256": "e08a059425c4901ce6a7fe7f2c412ec17bc5a4e5f60e2dfe528c267c411d03a9",
+          "kind": "module-function",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": []
+        }
+      ],
+      "importProviders": [],
+      "nativeHeaders": [
+        "#include \"DFRobot_Cosmo.h\""
+      ],
+      "gap": "local colorConversion/getCross helpers must be independently AST-extracted and method ABI/native board joins verified; direct no-dependency audit alone is not a component.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "arduinonano",
+      "provider": {
+        "sourcePath": "dist/chunks/af73eb06e62ce6100563.chunk.js",
+        "sourceSha256": "b29056d1af23f0548d8811c7d66ec72d7ede57084086c2bb987ea9d003568615",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3695,
+        "factoryStartUtf16": 89,
+        "factoryEndUtf16": 6101,
+        "factorySha256": "7e4db8e6a31162ffa324f148cf53d3a5be5221657d0d6ca815b6c70b701127de"
+      },
+      "constructors": [
+        {
+          "startUtf16": 597,
+          "endUtf16": 679,
+          "sha256": "7d4d7d56675d3c2ae297460827560a2b891cfb34ac5b36b6defa6cfda8237c7a",
+          "parameterNames": [],
+          "bodySha256": "8c5ebfb0d05ca153373f7dd9286fd81e6827753bfae05e7a9797c0721520ccdd",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 17,
+      "directBindings": [
+        {
+          "id": "dist/chunks/af73eb06e62ce6100563.chunk.js:3695:422:arduinouno",
+          "name": "arduinouno",
+          "sourcePath": "dist/chunks/af73eb06e62ce6100563.chunk.js",
+          "moduleId": 3695,
+          "startUtf16": 510,
+          "endUtf16": 548,
+          "sha256": "7922b153c6a35f1a6452a6516048afddcc6911814877f7564fa1a1e4f3c2d985",
+          "kind": "delegate-instance",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 264
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 264,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 4965489,
+          "factoryEndUtf16": 4979203,
+          "factorySha256": "e70bee4ff9c61aac9bc4104e41547f0c76c58fc932e402b8edfaff05dff6c33c",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [],
+      "gap": "Uno264 delegate instance; preserve receiver and source-board branches; controlled full program/native mapping absent.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "leonardo",
+      "provider": {
+        "sourcePath": "dist/chunks/43aad13b83788532437f.chunk.js",
+        "sourceSha256": "699c8881f395bc755c049fa9a8ecae2fd5b539df95d097205a4528cc76539060",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3696,
+        "factoryStartUtf16": 89,
+        "factoryEndUtf16": 8013,
+        "factorySha256": "6239dc26bc28d86d1b3ac614878c35d04e35a89d71c4124afcd9710739037249"
+      },
+      "constructors": [
+        {
+          "startUtf16": 594,
+          "endUtf16": 670,
+          "sha256": "cbe84f8e999684bb988a8b3fe4aa22c834b39a6c8f0923ef18314060163d06ae",
+          "parameterNames": [],
+          "bodySha256": "d466a8f7b91f60f3bc0816ce410715b0215bcfa50d5c12431f21ac3b28942db1",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 17,
+      "directBindings": [
+        {
+          "id": "dist/chunks/43aad13b83788532437f.chunk.js:3696:422:arduinouno",
+          "name": "arduinouno",
+          "sourcePath": "dist/chunks/43aad13b83788532437f.chunk.js",
+          "moduleId": 3696,
+          "startUtf16": 510,
+          "endUtf16": 548,
+          "sha256": "7922b153c6a35f1a6452a6516048afddcc6911814877f7564fa1a1e4f3c2d985",
+          "kind": "delegate-instance",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 264
+        },
+        {
+          "id": "dist/chunks/43aad13b83788532437f.chunk.js:3696:354:_arduinouno",
+          "name": "_arduinouno",
+          "sourcePath": "dist/chunks/43aad13b83788532437f.chunk.js",
+          "moduleId": 3696,
+          "startUtf16": 442,
+          "endUtf16": 504,
+          "sha256": "b771fd89f45c47606b7dfb9330a1e1ee4e11e2b5d30a408e1c9e3971973416ed",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 264
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 264,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 4965489,
+          "factoryEndUtf16": 4979203,
+          "factorySha256": "e70bee4ff9c61aac9bc4104e41547f0c76c58fc932e402b8edfaff05dff6c33c",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [],
+      "gap": "Uno264 instance/static import delegates; receiver and board/native mapping absent.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "telloesp32",
+      "provider": {
+        "sourcePath": "dist/chunks/01701d0c272eb292b0fa.chunk.js",
+        "sourceSha256": "9b24d420074a6d35af6491a3f553a3897e9bc3dbb4be1f0085325dae92ebff57",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3697,
+        "factoryStartUtf16": 89,
+        "factoryEndUtf16": 69132,
+        "factorySha256": "1824172bb8024f29947d66f9347653026ab2814fd2c14cf369e0758b45e81cf6"
+      },
+      "constructors": [
+        {
+          "startUtf16": 1935,
+          "endUtf16": 2015,
+          "sha256": "2876deb2df5814274873dad113ce90b35139871cb19cb0187b7aeed04e1df15f",
+          "parameterNames": [],
+          "bodySha256": "f389713a224507847de952108864306c49a88f73e3496ba11734794ec12d2525",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 78,
+      "directBindings": [
+        {
+          "id": "dist/chunks/01701d0c272eb292b0fa.chunk.js:3697:418:_createForOfIteratorHelper",
+          "name": "_createForOfIteratorHelper",
+          "sourcePath": "dist/chunks/01701d0c272eb292b0fa.chunk.js",
+          "moduleId": 3697,
+          "startUtf16": 506,
+          "endUtf16": 1360,
+          "sha256": "810147b158c5c3251349d121b816f6e6954c7d11f903a1e57ce13505e34b3382",
+          "kind": "module-function",
+          "dependencies": [
+            {
+              "name": "Symbol",
+              "kind": "standard-global"
+            },
+            {
+              "name": "Array",
+              "kind": "standard-global"
+            },
+            {
+              "name": "_unsupportedIterableToArray",
+              "kind": "module-binding",
+              "bindingId": "dist/chunks/01701d0c272eb292b0fa.chunk.js:3697:1273:_unsupportedIterableToArray"
+            },
+            {
+              "name": "TypeError",
+              "kind": "standard-global"
+            }
+          ],
+          "writes": [],
+          "nonDeterministicCalls": []
+        },
+        {
+          "id": "dist/chunks/01701d0c272eb292b0fa.chunk.js:3697:354:_arduinouno",
+          "name": "_arduinouno",
+          "sourcePath": "dist/chunks/01701d0c272eb292b0fa.chunk.js",
+          "moduleId": 3697,
+          "startUtf16": 442,
+          "endUtf16": 504,
+          "sha256": "b771fd89f45c47606b7dfb9330a1e1ee4e11e2b5d30a408e1c9e3971973416ed",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 264
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 264,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 4965489,
+          "factoryEndUtf16": 4979203,
+          "factorySha256": "e70bee4ff9c61aac9bc4104e41547f0c76c58fc932e402b8edfaff05dff6c33c",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [
+        "#include <RMTT_Libs.h>",
+        "#include <Wire.h>",
+        "#include <WiFi.h>"
+      ],
+      "gap": "Uno264 static calls plus local iterator helper→unsupportedIterableToArray→arrayLikeToArray chain; iteration semantics and board/native joins absent.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "mega2560",
+      "provider": {
+        "sourcePath": "dist/chunks/cccf592fc6961a90c7a2.chunk.js",
+        "sourceSha256": "1676583e140365fb3f3b585d6b604771f2b2a2ba67a5cdf9952d34e373335761",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3698,
+        "factoryStartUtf16": 89,
+        "factoryEndUtf16": 10338,
+        "factorySha256": "137e25a8fd0d615a6d4649f139359c9ce733522a3979b5d897108bca43678c21"
+      },
+      "constructors": [
+        {
+          "startUtf16": 594,
+          "endUtf16": 670,
+          "sha256": "ba73f75c8037fb9427be68fef3b34a27e865abdebdf5bb9d3ecd6eafdf4b74ef",
+          "parameterNames": [],
+          "bodySha256": "94944ac75a19e1fa9759d92295a72932ee0c715c7b06428587f522194eeb4af2",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 18,
+      "directBindings": [
+        {
+          "id": "dist/chunks/cccf592fc6961a90c7a2.chunk.js:3698:422:arduinouno",
+          "name": "arduinouno",
+          "sourcePath": "dist/chunks/cccf592fc6961a90c7a2.chunk.js",
+          "moduleId": 3698,
+          "startUtf16": 510,
+          "endUtf16": 548,
+          "sha256": "7922b153c6a35f1a6452a6516048afddcc6911814877f7564fa1a1e4f3c2d985",
+          "kind": "delegate-instance",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 264
+        },
+        {
+          "id": "dist/chunks/cccf592fc6961a90c7a2.chunk.js:3698:354:_arduinouno",
+          "name": "_arduinouno",
+          "sourcePath": "dist/chunks/cccf592fc6961a90c7a2.chunk.js",
+          "moduleId": 3698,
+          "startUtf16": 442,
+          "endUtf16": 504,
+          "sha256": "b771fd89f45c47606b7dfb9330a1e1ee4e11e2b5d30a408e1c9e3971973416ed",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 264
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 264,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 4965489,
+          "factoryEndUtf16": 4979203,
+          "factorySha256": "e70bee4ff9c61aac9bc4104e41547f0c76c58fc932e402b8edfaff05dff6c33c",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [
+        "#include <DFRobot_IRremote.h>",
+        "#include <DFRobot_Servo.h>"
+      ],
+      "gap": "Uno264 instance/static import delegates; receiver and board/native mapping absent.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "firebeetleesp32",
+      "provider": {
+        "sourcePath": "dist/chunks/d139e37135e8abb14e4b.chunk.js",
+        "sourceSha256": "ac868499dfd6ef359fc832fc22f4c7edbfb82a8443263a82bbd2ca26c80bcd2d",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3699,
+        "factoryStartUtf16": 89,
+        "factoryEndUtf16": 13237,
+        "factorySha256": "f96f823c5f2ec5f0fc7eda3c1203e6af3ebbcae8604b2146d7d0a06f56cfb076"
+      },
+      "constructors": [
+        {
+          "startUtf16": 552,
+          "endUtf16": 632,
+          "sha256": "6b4e5ae0c0ba786bb4f90996677fabef9aacab364016d7b8066357a27b2bef78",
+          "parameterNames": [],
+          "bodySha256": "7df2a88e9778764add05b839b9b0ec514c64a0a21a59e781fe33d83b6772b7f4",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 18,
+      "directBindings": [
+        {
+          "id": "dist/chunks/d139e37135e8abb14e4b.chunk.js:3699:354:_arduinouno",
+          "name": "_arduinouno",
+          "sourcePath": "dist/chunks/d139e37135e8abb14e4b.chunk.js",
+          "moduleId": 3699,
+          "startUtf16": 442,
+          "endUtf16": 504,
+          "sha256": "b771fd89f45c47606b7dfb9330a1e1ee4e11e2b5d30a408e1c9e3971973416ed",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 264
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 264,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 4965489,
+          "factoryEndUtf16": 4979203,
+          "factorySha256": "e70bee4ff9c61aac9bc4104e41547f0c76c58fc932e402b8edfaff05dff6c33c",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [
+        "#include <DFRobot_URM10.h>",
+        "#include <MPython.h>",
+        "#include <DFRobot_IRremote.h>",
+        "#include <WiFi.h>"
+      ],
+      "gap": "Uno264 static import; source legacy board versus host identity and native pin/serial ABI absent.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "fireBeetleEsp32E",
+      "provider": {
+        "sourcePath": "dist/chunks/a96bfd2f2c378df11307.chunk.js",
+        "sourceSha256": "5765a0fe412387936e4ef3ac39d045dd93bdea40165a8c9941085ea032e643e7",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3700,
+        "factoryStartUtf16": 89,
+        "factoryEndUtf16": 13280,
+        "factorySha256": "f425df582e2f5391e1fd328cc0fbf7bc5ff0e02be988b540af09c8a8e5128fc9"
+      },
+      "constructors": [
+        {
+          "startUtf16": 558,
+          "endUtf16": 650,
+          "sha256": "d1bb5f1990bde05794e4e6c018ebdd65291c43e52c4794c75049ab183a7adb31",
+          "parameterNames": [],
+          "bodySha256": "8bc21fca066ce9c7a25f3b77c249d2172100dbd96311dcf2d0efc878b3b0d9f5",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 18,
+      "directBindings": [
+        {
+          "id": "dist/chunks/a96bfd2f2c378df11307.chunk.js:3700:354:_arduinouno",
+          "name": "_arduinouno",
+          "sourcePath": "dist/chunks/a96bfd2f2c378df11307.chunk.js",
+          "moduleId": 3700,
+          "startUtf16": 442,
+          "endUtf16": 504,
+          "sha256": "b771fd89f45c47606b7dfb9330a1e1ee4e11e2b5d30a408e1c9e3971973416ed",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 264
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 264,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 4965489,
+          "factoryEndUtf16": 4979203,
+          "factorySha256": "e70bee4ff9c61aac9bc4104e41547f0c76c58fc932e402b8edfaff05dff6c33c",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [
+        "#include <DFRobot_URM10.h>",
+        "#include <MPython.h>",
+        "#include <DFRobot_IRremote.h>",
+        "#include <WiFi.h>"
+      ],
+      "gap": "Uno264 static import; mixed-case source identity, board branches and native profile ABI absent.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "esp8266",
+      "provider": {
+        "sourcePath": "dist/chunks/179ff64467187c801145.chunk.js",
+        "sourceSha256": "27271ec7aac7a9c46cf75b92986add27b3bc848cb352dea8b233c53eb5108886",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3701,
+        "factoryStartUtf16": 89,
+        "factoryEndUtf16": 5857,
+        "factorySha256": "3ce548c65f5727bb90e47417ce6540bd5e136b4a90416b5f439a10fd0cad8a58"
+      },
+      "constructors": [
+        {
+          "startUtf16": 549,
+          "endUtf16": 623,
+          "sha256": "24b55818f147ece87022f62de2cfe5dd1bad456eafa5e234cfc648a8c2aa058f",
+          "parameterNames": [],
+          "bodySha256": "58b3ff64ce819f816d0c01238ac9b5a51ec8ddc1817c543802238c6e127681af",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 14,
+      "directBindings": [
+        {
+          "id": "dist/chunks/179ff64467187c801145.chunk.js:3701:354:_arduinouno",
+          "name": "_arduinouno",
+          "sourcePath": "dist/chunks/179ff64467187c801145.chunk.js",
+          "moduleId": 3701,
+          "startUtf16": 442,
+          "endUtf16": 504,
+          "sha256": "b771fd89f45c47606b7dfb9330a1e1ee4e11e2b5d30a408e1c9e3971973416ed",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 264
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 264,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 4965489,
+          "factoryEndUtf16": 4979203,
+          "factorySha256": "e70bee4ff9c61aac9bc4104e41547f0c76c58fc932e402b8edfaff05dff6c33c",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [
+        "#include <ESP8266WiFi.h>"
+      ],
+      "gap": "Uno264 static import; ESP8266 runtime/header/pin/serial qualification absent.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "esp32s3bit",
+      "provider": {
+        "sourcePath": "dist/chunks/b8435ed515a6a1d0be7b.chunk.js",
+        "sourceSha256": "de22cba006593f939c8528887a08c07f96179c947fbd3724162cd68dc99d9369",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3702,
+        "factoryStartUtf16": 89,
+        "factoryEndUtf16": 52736,
+        "factorySha256": "229ec05de56ad87b5c1e6842f08d6acb7e10b6aae6243173ab3ed67eb54943aa"
+      },
+      "constructors": [
+        {
+          "startUtf16": 552,
+          "endUtf16": 632,
+          "sha256": "65f9fa47d59c7022f6209727f1a456f84d772cea6c7db1bc8ecd701fbec21741",
+          "parameterNames": [],
+          "bodySha256": "19b9ac26ee7504b065d9a71a68084f651ca4436b61110c540df42b5514f54469",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 68,
+      "directBindings": [
+        {
+          "id": "dist/chunks/b8435ed515a6a1d0be7b.chunk.js:3702:354:_arduinouno",
+          "name": "_arduinouno",
+          "sourcePath": "dist/chunks/b8435ed515a6a1d0be7b.chunk.js",
+          "moduleId": 3702,
+          "startUtf16": 442,
+          "endUtf16": 504,
+          "sha256": "b771fd89f45c47606b7dfb9330a1e1ee4e11e2b5d30a408e1c9e3971973416ed",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 264
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 264,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 4965489,
+          "factoryEndUtf16": 4979203,
+          "factorySha256": "e70bee4ff9c61aac9bc4104e41547f0c76c58fc932e402b8edfaff05dff6c33c",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [
+        "#include \"unihiker_k10.h\"",
+        "#include \"arduino_image_cache.h\"",
+        "#include \"AIRecognition.h\"",
+        "#include \"asr.h\"",
+        "#include <WiFi.h>"
+      ],
+      "gap": "Uno264 static import; S3 source board/pins and native runtime qualification absent.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "maxbot",
+      "provider": {
+        "sourcePath": "dist/chunks/856e57aa7e98a822e953.chunk.js",
+        "sourceSha256": "399bbffae28b6a1fc60bf6524ab4832e59a54fddbea1c261c2c0f4afcb11c9b3",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3703,
+        "factoryStartUtf16": 89,
+        "factoryEndUtf16": 13803,
+        "factorySha256": "8f8f03110c81dd08aaa5ce5ddbbf51ff3421580366e1cf660b0a7fb2833182ba"
+      },
+      "constructors": [
+        {
+          "startUtf16": 586,
+          "endUtf16": 658,
+          "sha256": "4b7db4f1326871a2c321ca77de959f5ba2d675149ecfe0315582fa8f94e342de",
+          "parameterNames": [],
+          "bodySha256": "2d00bc1adfa46c39f208727ddf29fd06d1789e816f0855ded751d124ce7b4133",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 51,
+      "directBindings": [
+        {
+          "id": "dist/chunks/856e57aa7e98a822e953.chunk.js:3703:420:microbit",
+          "name": "microbit",
+          "sourcePath": "dist/chunks/856e57aa7e98a822e953.chunk.js",
+          "moduleId": 3703,
+          "startUtf16": 508,
+          "endUtf16": 542,
+          "sha256": "8f1f59cd38f7b916e5da5d3764cc7ed9fca6ce038442d10670ea36eeb2772a9f",
+          "kind": "delegate-instance",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 421
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 421,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 5791982,
+          "factoryEndUtf16": 5815278,
+          "factorySha256": "37b50dadb26c995965ea39310b51f96e5437f7f530ad57a5bad8cfd532613997",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5,
+            264
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [
+        "#include <Microbit_Sound.h>",
+        "#include <DFRobot_Libraries.h>",
+        "#include <DFRobot_URM10.h>"
+      ],
+      "gap": "microbit421 delegate instance→Uno264; receiver/board/native resource qualification absent.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "maqueen",
+      "provider": {
+        "sourcePath": "dist/lib.min.js",
+        "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+        "realm": "app/webpackJsonp",
+        "moduleId": 1211,
+        "factoryStartUtf16": 10203648,
+        "factoryEndUtf16": 10228880,
+        "factorySha256": "c8c6a4e5cd2cf41067dcef1c621b8ef9f95e51760d886f992130bbfd22f669ed"
+      },
+      "constructors": [
+        {
+          "startUtf16": 10204146,
+          "endUtf16": 10204220,
+          "sha256": "c047563978339a1f78904c9e9efc99dc3c812f1fb7ce0449034adfa03fe4215d",
+          "parameterNames": [],
+          "bodySha256": "c27e563db1b47fa0fb88c926a993e3fbff03aae3fb7c2bed3269cb7f96613aaa",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 72,
+      "directBindings": [
+        {
+          "id": "dist/lib.min.js:1211:420:microbit",
+          "name": "microbit",
+          "sourcePath": "dist/lib.min.js",
+          "moduleId": 1211,
+          "startUtf16": 10204067,
+          "endUtf16": 10204101,
+          "sha256": "8f1f59cd38f7b916e5da5d3764cc7ed9fca6ce038442d10670ea36eeb2772a9f",
+          "kind": "delegate-instance",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 421
+        },
+        {
+          "id": "dist/lib.min.js:1211:24599:colorConversion",
+          "name": "colorConversion",
+          "sourcePath": "dist/lib.min.js",
+          "moduleId": 1211,
+          "startUtf16": 10228246,
+          "endUtf16": 10228829,
+          "sha256": "49053f03ac10a24ddfe2df08e096253d312f5c21c5d107e98ba0375acb7b9aaf",
+          "kind": "module-function",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": []
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 421,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 5791982,
+          "factoryEndUtf16": 5815278,
+          "factorySha256": "37b50dadb26c995965ea39310b51f96e5437f7f530ad57a5bad8cfd532613997",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5,
+            264
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [
+        "#include <DFRobot_IRremote.h>",
+        "#include <Microbit_Sound.h>",
+        "#include <Maqueen_Motor.h>",
+        "#include <DFRobot_URM10.h>",
+        "#include \"DFRobot_MaqueenV5.h\"",
+        "#include <DFRobot_NeoPixel.h>"
+      ],
+      "gap": "microbit421 delegate→Uno264 plus local colorConversion; full selected-method closure not extracted/qualified.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "romeo",
+      "provider": {
+        "sourcePath": "dist/chunks/338e7f202fec38803b19.chunk.js",
+        "sourceSha256": "0f32009c8caccd897d063b0ce6bb09edea2dbed65a49646934be58fd6dd046a6",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3705,
+        "factoryStartUtf16": 89,
+        "factoryEndUtf16": 9063,
+        "factorySha256": "c7b80f54d243b55120035a5e24ebd1d74621ae9574afb945cf7eb48d4cef89a2"
+      },
+      "constructors": [
+        {
+          "startUtf16": 708,
+          "endUtf16": 778,
+          "sha256": "08d3e51014676a7a8aadbe50492f0c7b57445e2456ee2c5fd203e84385b0a618",
+          "parameterNames": [],
+          "bodySha256": "8439ab9c8709a896c40d3bfe555ebb82ce6a8b31d661cbd9e976fe708dce3535",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 25,
+      "directBindings": [
+        {
+          "id": "dist/chunks/338e7f202fec38803b19.chunk.js:3705:492:arduinouno",
+          "name": "arduinouno",
+          "sourcePath": "dist/chunks/338e7f202fec38803b19.chunk.js",
+          "moduleId": 3705,
+          "startUtf16": 580,
+          "endUtf16": 618,
+          "sha256": "7922b153c6a35f1a6452a6516048afddcc6911814877f7564fa1a1e4f3c2d985",
+          "kind": "delegate-instance",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 264
+        },
+        {
+          "id": "dist/chunks/338e7f202fec38803b19.chunk.js:3705:536:arduinounor3",
+          "name": "arduinounor3",
+          "sourcePath": "dist/chunks/338e7f202fec38803b19.chunk.js",
+          "moduleId": 3705,
+          "startUtf16": 624,
+          "endUtf16": 665,
+          "sha256": "f80e50cad9714f3967d7c3185091c6d3518f8d67e77be8c04616d6b024936123",
+          "kind": "delegate-instance",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 1212
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 264,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 4965489,
+          "factoryEndUtf16": 4979203,
+          "factorySha256": "e70bee4ff9c61aac9bc4104e41547f0c76c58fc932e402b8edfaff05dff6c33c",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        },
+        {
+          "moduleId": 1212,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 10228901,
+          "factoryEndUtf16": 10256037,
+          "factorySha256": "2ac6d11fb97abb265cb5f58da7b8f2d7d2f7a9868db75802840d5f1f8ee3362e",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5,
+            264,
+            265,
+            420,
+            421,
+            609
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [
+        "#include <DFRobot_Libraries.h>",
+        "#include <DFRobot_DS18B20.h>"
+      ],
+      "gap": "Uno264 and UnoR3 1212 delegate instances; 1212 transitive font265, mp609, microbit421 graph not closed.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "max",
+      "provider": {
+        "sourcePath": "dist/lib.min.js",
+        "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+        "realm": "app/webpackJsonp",
+        "moduleId": 1213,
+        "factoryStartUtf16": 10256058,
+        "factoryEndUtf16": 10273536,
+        "factorySha256": "1d639bd05c09c95772f956c5b6fa4fbed9eb2f9b762da0ae737652fa122e6fff"
+      },
+      "constructors": [
+        {
+          "startUtf16": 10256521,
+          "endUtf16": 10256601,
+          "sha256": "2a4834ae232f199412efc1f10dfc5a0f51b6f516da7a2c26ae0fa772f30249a5",
+          "parameterNames": [],
+          "bodySha256": "7df3bc9a11428581687f4a02cfc495a6c1593efebe5299681a4e6b6dbbf63408",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 28,
+      "directBindings": [
+        {
+          "id": "dist/lib.min.js:1213:354:_arduinouno",
+          "name": "_arduinouno",
+          "sourcePath": "dist/lib.min.js",
+          "moduleId": 1213,
+          "startUtf16": 10256411,
+          "endUtf16": 10256473,
+          "sha256": "b771fd89f45c47606b7dfb9330a1e1ee4e11e2b5d30a408e1c9e3971973416ed",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 264
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 264,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 4965489,
+          "factoryEndUtf16": 4979203,
+          "factorySha256": "e70bee4ff9c61aac9bc4104e41547f0c76c58fc932e402b8edfaff05dff6c33c",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [
+        "#include <DFRobot_MAX.h>"
+      ],
+      "gap": "Uno264 import and source Math branches; selected-method/native profile proof absent.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "arduinounor3",
+      "provider": {
+        "sourcePath": "dist/lib.min.js",
+        "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+        "realm": "app/webpackJsonp",
+        "moduleId": 1212,
+        "factoryStartUtf16": 10228901,
+        "factoryEndUtf16": 10256037,
+        "factorySha256": "2ac6d11fb97abb265cb5f58da7b8f2d7d2f7a9868db75802840d5f1f8ee3362e"
+      },
+      "constructors": [
+        {
+          "startUtf16": 10229644,
+          "endUtf16": 10229728,
+          "sha256": "4896c201ad523b2e4616159ef54251063dfbf50386515f86fb7b4bb16cc2d579",
+          "parameterNames": [],
+          "bodySha256": "ef6543b61dc5cd23b130a3065d26cc8696ca6fea0e06fec039dae0cedafcd9a9",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 45,
+      "directBindings": [
+        {
+          "id": "dist/lib.min.js:1212:656:arduinouno",
+          "name": "arduinouno",
+          "sourcePath": "dist/lib.min.js",
+          "moduleId": 1212,
+          "startUtf16": 10229556,
+          "endUtf16": 10229594,
+          "sha256": "7922b153c6a35f1a6452a6516048afddcc6911814877f7564fa1a1e4f3c2d985",
+          "kind": "delegate-instance",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 264
+        },
+        {
+          "id": "dist/lib.min.js:1212:422:_mp",
+          "name": "_mp",
+          "sourcePath": "dist/lib.min.js",
+          "moduleId": 1212,
+          "startUtf16": 10229322,
+          "endUtf16": 10229376,
+          "sha256": "31e9b3891832fba78a661ae20830fb1ce90772fde40c9d0555220fe6dca78116",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 609
+        },
+        {
+          "id": "dist/lib.min.js:1212:610:_fontToBitmap",
+          "name": "_fontToBitmap",
+          "sourcePath": "dist/lib.min.js",
+          "moduleId": 1212,
+          "startUtf16": 10229510,
+          "endUtf16": 10229550,
+          "sha256": "5ba43183b7616092c328d7c51d890cee125fa55cf49d8dc0aacbbcdaa8fd3388",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 265
+        },
+        {
+          "id": "dist/lib.min.js:1212:482:_microbit",
+          "name": "_microbit",
+          "sourcePath": "dist/lib.min.js",
+          "moduleId": 1212,
+          "startUtf16": 10229382,
+          "endUtf16": 10229442,
+          "sha256": "a28871e0c5596f864377925eec8f313abe4825ad854f32dbf69c81cfd178979b",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 421
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 264,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 4965489,
+          "factoryEndUtf16": 4979203,
+          "factorySha256": "e70bee4ff9c61aac9bc4104e41547f0c76c58fc932e402b8edfaff05dff6c33c",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        },
+        {
+          "moduleId": 609,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 6785963,
+          "factoryEndUtf16": 6794116,
+          "factorySha256": "9253c9a3d416e9d478a620d4c6098b81d87d61302174cd4b8a66c93b87388dc6",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        },
+        {
+          "moduleId": 265,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+          "sourceSha256": "8474711b476369ea3b3ceec5e51df9f40930b88b40704f48632a22d50c2cb213",
+          "factoryStartUtf16": 20320754,
+          "factoryEndUtf16": 20324968,
+          "factorySha256": "6dc8b69753de6213c7902775792d6c2ccdbfaaf0b5cd2f20311d602ac54fb1bf",
+          "exports": [
+            "decodeFromGb2312",
+            "encodeToGb2312",
+            "getChineseCode",
+            "getOneChineseArr"
+          ],
+          "requires": [
+            2,
+            2946
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [
+            "Buffer",
+            "document"
+          ],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        },
+        {
+          "moduleId": 421,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 5791982,
+          "factoryEndUtf16": 5815278,
+          "factorySha256": "37b50dadb26c995965ea39310b51f96e5437f7f530ad57a5bad8cfd532613997",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5,
+            264
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [
+        "#include <DFRobot_Libraries.h>",
+        "#include <DFRobot_Servo.h>",
+        "#include <DFRobot_IRremote.h>",
+        "#include <DFRobot_PlayerMini.h>",
+        "#include <DFRobot_DHT.h>",
+        "#include <DFRobot_TCS34725.h>",
+        "#include <DFRobot_NeoPixel.h>",
+        "#include <DFRobot_LiquidCrystal_I2C.h>",
+        "#include <DFRobot_TM1650.h>",
+        "#include <DFRobot_SSD1306_I2C.h>",
+        "#include <DFRobot_LedControl.h>"
+      ],
+      "gap": "Uno264/mp609/microbit421/font265 imports and Uno instance; selected-method/transitive closure including environment font adapter absent.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "motucamera",
+      "provider": {
+        "sourcePath": "dist/chunks/46648ff1ccea64fd5f07.chunk.js",
+        "sourceSha256": "618337d04e9289303063fddc7a8795bc8592146a964101dba58f675872c2a892",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3707,
+        "factoryStartUtf16": 90,
+        "factoryEndUtf16": 43290,
+        "factorySha256": "c89f3935f832147f7fa9fe4349bdd1218600bde7d7818891754f121e7a114f76"
+      },
+      "constructors": [
+        {
+          "startUtf16": 497,
+          "endUtf16": 577,
+          "sha256": "1187bb1c58625fce6f16bee0df46ce51281eee94be9d470a4c21b884bfba3646",
+          "parameterNames": [],
+          "bodySha256": "67ab3995d5175d001e7d51c1ac4d0f29caa8fee37298ad9830658fd3bda134e7",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 34,
+      "directBindings": [
+        {
+          "id": "dist/chunks/46648ff1ccea64fd5f07.chunk.js:3707:354:serial",
+          "name": "serial",
+          "sourcePath": "dist/chunks/46648ff1ccea64fd5f07.chunk.js",
+          "moduleId": 3707,
+          "startUtf16": 443,
+          "endUtf16": 449,
+          "sha256": "0144b1defcf7561087015f8d830d65b16f024ad7eb9245fcd4e437a1552b138a",
+          "kind": "uninitialized-module-state",
+          "dependencies": [],
+          "writes": [
+            {
+              "startUtf16": 33630,
+              "code": "serial = MOTUCAMERA.getSerial(parameter.SERIALPORT.code)"
+            },
+            {
+              "startUtf16": 42769,
+              "code": "serial = 'Serial'"
+            },
+            {
+              "startUtf16": 42848,
+              "code": "serial = 'Serial1'"
+            },
+            {
+              "startUtf16": 42928,
+              "code": "serial = 'Serial2'"
+            },
+            {
+              "startUtf16": 43008,
+              "code": "serial = 'Serial3'"
+            },
+            {
+              "startUtf16": 43087,
+              "code": "serial = 'softSerial'"
+            },
+            {
+              "startUtf16": 43154,
+              "code": "serial = 'Serial'"
+            }
+          ],
+          "nonDeterministicCalls": []
+        }
+      ],
+      "importProviders": [],
+      "nativeHeaders": [
+        "#include <MuVisionSensor.h>",
+        "#include <MuVisionSensor3_AT.h>",
+        "#include <SoftwareSerial.h>",
+        "#include <basic.h>"
+      ],
+      "gap": "uninitialized module variable serial has seven recorded writes; generated UART symbol requires per-generation state factory and read-before-init behavior, not a physical COM handle.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "sen0117",
+      "provider": {
+        "sourcePath": "dist/chunks/30dd815ac769fd2ecc40.chunk.js",
+        "sourceSha256": "27724dae96049f5481a39b349be1d05c5076ec56a120cc1f6bdeae50f7b49ce9",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3792,
+        "factoryStartUtf16": 88,
+        "factoryEndUtf16": 5753,
+        "factorySha256": "ec1ecdf1cbc43ef4ef7f719bfe4a185b34cd2ccb73e19631f62bc4f35757c8c0"
+      },
+      "constructors": [
+        {
+          "startUtf16": 602,
+          "endUtf16": 676,
+          "sha256": "22d09501842a2a2f06d6d6f05f4e6634db6b9515003d74ff7db010bbd965124b",
+          "parameterNames": [],
+          "bodySha256": "003ae45778ec62a09ea6655e485d21d1342e33da40bbdf4195ecd880e458eaa1",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 10,
+      "directBindings": [
+        {
+          "id": "dist/chunks/30dd815ac769fd2ecc40.chunk.js:3792:354:_mp",
+          "name": "_mp",
+          "sourcePath": "dist/chunks/30dd815ac769fd2ecc40.chunk.js",
+          "moduleId": 3792,
+          "startUtf16": 441,
+          "endUtf16": 495,
+          "sha256": "31e9b3891832fba78a661ae20830fb1ce90772fde40c9d0555220fe6dca78116",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 609
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 609,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 6785963,
+          "factoryEndUtf16": 6794116,
+          "factorySha256": "9253c9a3d416e9d478a620d4c6098b81d87d61302174cd4b8a66c93b87388dc6",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [
+        "#include <DFRobot_SYN6288.h>\n#include <SoftwareSerial.h>",
+        "#include <DFRobot_SYN6288.h>"
+      ],
+      "gap": "mp609 static import; selected native serial helper ABI and board/library qualification absent.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "tel0094",
+      "provider": {
+        "sourcePath": "dist/chunks/c3d5a5af625344609fec.chunk.js",
+        "sourceSha256": "02789c5e7cbaa2dd585d459d1e8927c1f225ac413760b8eb38ed5127c7fc049a",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3797,
+        "factoryStartUtf16": 89,
+        "factoryEndUtf16": 2588,
+        "factorySha256": "5549aa9145fe1559a5c9809f496a4209a6727f47daee386f9f0233904c1b27bb"
+      },
+      "constructors": [
+        {
+          "startUtf16": 541,
+          "endUtf16": 615,
+          "sha256": "009aae510d6fd8a3aa8d9b5928ec1c9ba626e39e6d4871c732b73db959667653",
+          "parameterNames": [],
+          "bodySha256": "82ae7a364ca81e0a557ad23c68f0b54fcf1820a6b71babd5324feb590ddfba12",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 4,
+      "directBindings": [
+        {
+          "id": "dist/chunks/c3d5a5af625344609fec.chunk.js:3797:354:_mp",
+          "name": "_mp",
+          "sourcePath": "dist/chunks/c3d5a5af625344609fec.chunk.js",
+          "moduleId": 3797,
+          "startUtf16": 442,
+          "endUtf16": 496,
+          "sha256": "31e9b3891832fba78a661ae20830fb1ce90772fde40c9d0555220fe6dca78116",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 609
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 609,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 6785963,
+          "factoryEndUtf16": 6794116,
+          "factorySha256": "9253c9a3d416e9d478a620d4c6098b81d87d61302174cd4b8a66c93b87388dc6",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [
+        "#include <DFRobot_GPS.h>\n#include <SoftwareSerial.h>",
+        "#include <DFRobot_GPS.h>"
+      ],
+      "gap": "mp609 static import; selected native serial helper ABI and board/library qualification absent.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "oled",
+      "provider": {
+        "sourcePath": "dist/lib.min.js",
+        "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+        "realm": "app/webpackJsonp",
+        "moduleId": 420,
+        "factoryStartUtf16": 5787870,
+        "factoryEndUtf16": 5791962,
+        "factorySha256": "37cbd9a4dcf301680519c3cbdd07c7585c536659508ebc2d2517e099cd56ed36"
+      },
+      "constructors": [
+        {
+          "startUtf16": 5788309,
+          "endUtf16": 5788385,
+          "sha256": "3ea80158f81f3b972725c5969c2508276ce8dc9a369c0cb5d722c34f7e189eb4",
+          "parameterNames": [],
+          "bodySha256": "2431dc49ce35de264024c04186f3c96ff0015e4bd489491a3789ad24003b1d43",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 5,
+      "directBindings": [
+        {
+          "id": "dist/lib.min.js:420:354:_fontToBitmap",
+          "name": "_fontToBitmap",
+          "sourcePath": "dist/lib.min.js",
+          "moduleId": 420,
+          "startUtf16": 5788223,
+          "endUtf16": 5788263,
+          "sha256": "5ba43183b7616092c328d7c51d890cee125fa55cf49d8dc0aacbbcdaa8fd3388",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 265
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 265,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+          "sourceSha256": "8474711b476369ea3b3ceec5e51df9f40930b88b40704f48632a22d50c2cb213",
+          "factoryStartUtf16": 20320754,
+          "factoryEndUtf16": 20324968,
+          "factorySha256": "6dc8b69753de6213c7902775792d6c2ccdbfaaf0b5cd2f20311d602ac54fb1bf",
+          "exports": [
+            "decodeFromGb2312",
+            "encodeToGb2312",
+            "getChineseCode",
+            "getOneChineseArr"
+          ],
+          "requires": [
+            2,
+            2946
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [
+            "Buffer",
+            "document"
+          ],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [
+        "#include <DFRobot_SSD1306_I2C.h>"
+      ],
+      "gap": "font265 exports, Buffer/document/font payloads; no empty DOM substitute or whole-provider approval.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "matrix8_8",
+      "provider": {
+        "sourcePath": "dist/chunks/41e4d2a46f06b20a2de2.chunk.js",
+        "sourceSha256": "48e614889cba061b739dda3aad602621bf7160848cd709cb71a61f54eea61963",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3812,
+        "factoryStartUtf16": 89,
+        "factoryEndUtf16": 2387,
+        "factorySha256": "ae2a5548a2fbf04cbaab4d9ef77d706ed3cc8d612ae4c2167ac7a6dd9c0585dc"
+      },
+      "constructors": [
+        {
+          "startUtf16": 549,
+          "endUtf16": 627,
+          "sha256": "36a31b8bdc8f6b53607939fb559b21da21454e12f81b8ea2190f33b2e982362c",
+          "parameterNames": [],
+          "bodySha256": "422cf0bfeaf64734f6d026b0c0bebca90e0cbb8f611345b247edae202e3b2e96",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 2,
+      "directBindings": [
+        {
+          "id": "dist/chunks/41e4d2a46f06b20a2de2.chunk.js:3812:354:_microbit",
+          "name": "_microbit",
+          "sourcePath": "dist/chunks/41e4d2a46f06b20a2de2.chunk.js",
+          "moduleId": 3812,
+          "startUtf16": 442,
+          "endUtf16": 502,
+          "sha256": "a28871e0c5596f864377925eec8f313abe4825ad854f32dbf69c81cfd178979b",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 421
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 421,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 5791982,
+          "factoryEndUtf16": 5815278,
+          "factorySha256": "37b50dadb26c995965ea39310b51f96e5437f7f530ad57a5bad8cfd532613997",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5,
+            264
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [
+        "#include <DFRobot_LedControl.h>"
+      ],
+      "gap": "microbit421 static import→Uno264; selected-method receiver/native resources absent.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "rgbEmotion8_16",
+      "provider": {
+        "sourcePath": "dist/chunks/6fe9ed72bcb7e3c755c8.chunk.js",
+        "sourceSha256": "f946e92cd0ba9dcfbbbf50f05b1f37896d740374b4a352e0a476e1e9ede75945",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3813,
+        "factoryStartUtf16": 89,
+        "factoryEndUtf16": 4376,
+        "factorySha256": "d8cc1d9809b1f143350ddbde0400d5a4ef27c1298853652a04e1403c8176444c"
+      },
+      "constructors": [
+        {
+          "startUtf16": 553,
+          "endUtf16": 641,
+          "sha256": "727674008b3cf8521b8a41c15af0ee67ae45cab6be07c3b8bfde8f04e5160153",
+          "parameterNames": [],
+          "bodySha256": "049966efd6118a53fda6999c10fe8072c379600f2010be4791f7349df35ba5db",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 6,
+      "directBindings": [
+        {
+          "id": "dist/chunks/6fe9ed72bcb7e3c755c8.chunk.js:3813:354:_maxrob",
+          "name": "_maxrob",
+          "sourcePath": "dist/chunks/6fe9ed72bcb7e3c755c8.chunk.js",
+          "moduleId": 3813,
+          "startUtf16": 442,
+          "endUtf16": 501,
+          "sha256": "76d0d38443cfe3a67bd39f7c4bd97630d599303aa1fbdf93152b22939552da4b",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 1213
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 1213,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 10256058,
+          "factoryEndUtf16": 10273536,
+          "factorySha256": "1d639bd05c09c95772f956c5b6fa4fbed9eb2f9b762da0ae737652fa122e6fff",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5,
+            264
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [
+        "#include <DFRobot_RGBPanel.h>"
+      ],
+      "gap": "maxrob1213 static import→Uno264; selected-method/board/native resources absent.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "softSerialport",
+      "provider": {
+        "sourcePath": "dist/chunks/2615a71db654dd57184f.chunk.js",
+        "sourceSha256": "b62bf920d346933f84d71fb01037c7d65a8793cfb26d87d42ceb4b57e23bbaae",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3815,
+        "factoryStartUtf16": 89,
+        "factoryEndUtf16": 4457,
+        "factorySha256": "a170168e58fd5162a039d0f0070e5337243e9849bb8ddb1a55d9d3b44345204b"
+      },
+      "constructors": [
+        {
+          "startUtf16": 556,
+          "endUtf16": 644,
+          "sha256": "d9566bd61d450a55d46bd6c95890d7b0b2b98f0db97ad207e4cc7cd8c85068cb",
+          "parameterNames": [],
+          "bodySha256": "bfe26cd0d60f1d71419e13a1a2d90ee11508d99611dcb4fa1815d7394adc8705",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 6,
+      "directBindings": [
+        {
+          "id": "dist/chunks/2615a71db654dd57184f.chunk.js:3815:354:_arduinouno",
+          "name": "_arduinouno",
+          "sourcePath": "dist/chunks/2615a71db654dd57184f.chunk.js",
+          "moduleId": 3815,
+          "startUtf16": 442,
+          "endUtf16": 504,
+          "sha256": "b771fd89f45c47606b7dfb9330a1e1ee4e11e2b5d30a408e1c9e3971973416ed",
+          "kind": "imported-module",
+          "dependencies": [],
+          "writes": [],
+          "nonDeterministicCalls": [],
+          "requiredModuleId": 264
+        }
+      ],
+      "importProviders": [
+        {
+          "moduleId": 264,
+          "status": "locked-app-factory-located",
+          "sourcePath": "dist/lib.min.js",
+          "sourceSha256": "97fbf5fcb279871affd52ae673736627654fa8473b29c6df18983975ec659520",
+          "factoryStartUtf16": 4965489,
+          "factoryEndUtf16": 4979203,
+          "factorySha256": "e70bee4ff9c61aac9bc4104e41547f0c76c58fc932e402b8edfaff05dff6c33c",
+          "exports": [
+            "default"
+          ],
+          "requires": [
+            2,
+            4,
+            5
+          ],
+          "nativeRequires": [],
+          "environmentReferences": [],
+          "review": "Provider identity/direct dependencies only. Importing an entire provider is not approved pure extraction."
+        }
+      ],
+      "nativeHeaders": [
+        "#include <SoftwareSerial.h>"
+      ],
+      "gap": "Uno264 static import; SoftwareSerial runtime and selected source pin/serial semantics absent.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    },
+    {
+      "id": "mqtt",
+      "provider": {
+        "sourcePath": "dist/chunks/876a75403b7a6c167aa5.chunk.js",
+        "sourceSha256": "db9f112e9ccfc46ec5a1e786ddc7e86b149fc987665b9d052fa603a1f7e9bd55",
+        "realm": "app/webpackJsonp",
+        "moduleId": 3830,
+        "factoryStartUtf16": 89,
+        "factoryEndUtf16": 23911,
+        "factorySha256": "81bfa8eafdc4a9ab8c024b56c754693495cf3e197d9c3d5608b43b14c1856d2b"
+      },
+      "constructors": [
+        {
+          "startUtf16": 573,
+          "endUtf16": 641,
+          "sha256": "147960c70af6b0d5941eccd6b65b9934dcbd71b97a8bb580695c937d52def1fe",
+          "parameterNames": [],
+          "bodySha256": "04ad590de9701d134645c1d1b89f529262bd8ba661381966260959d0ba1555da",
+          "onlyBabelClassCheck": true
+        }
+      ],
+      "methods": 14,
+      "directBindings": [
+        {
+          "id": "dist/chunks/876a75403b7a6c167aa5.chunk.js:3830:354:getClientId",
+          "name": "getClientId",
+          "sourcePath": "dist/chunks/876a75403b7a6c167aa5.chunk.js",
+          "moduleId": 3830,
+          "startUtf16": 442,
+          "endUtf16": 531,
+          "sha256": "abbff6ecc233a6c298b550eb72416400bd985faf734da0893e38bc7891667c17",
+          "kind": "module-function",
+          "dependencies": [
+            {
+              "name": "Math",
+              "kind": "standard-global"
+            }
+          ],
+          "writes": [],
+          "nonDeterministicCalls": [
+            {
+              "callee": "Math.random",
+              "startUtf16": 490
+            }
+          ]
+        }
+      ],
+      "importProviders": [],
+      "nativeHeaders": [
+        "#include <DFRobot_Esp8266MQTT.h>",
+        "#include <DFRobot_Iot.h>"
+      ],
+      "gap": "getClientId helper uses Math.random plus method-level random; deterministic/replay policy and per-generation event/topic state/IR absent.",
+      "status": "not-implemented; direct-graph-only-not-transitive-closure"
+    }
+  ],
+  "sourceValueABI": {
+    "path": ".runtime/mindplus-sensor-20261207/modules/586-20773009.js",
+    "fileSha256": "c9cddf62e99ccadf09852b2c24101b70a8a35a9302662a52df926c4b8210a2a0",
+    "startUtf16": 53255,
+    "endUtf16": 54277,
+    "functionSha256": "3d6753faa04160405ad1f1aa4d2b5d8c86aa05571947e3697dfea408b12ab016",
+    "source": "function valueToCode(block, order) {\n      if (isNaN(order)) {\n        throw \"Expecting valid order from block\".concat(block.type);\n      }\n      if (!block) {\n        return '';\n      }\n      var currentCode = \"\";\n      var tuple = this.blockToCode(block);\n      if ((0, _typeof2.default)(tuple) === \"object\") {\n        var code = tuple[0];\n        var innerOrder = tuple[1];\n        if (isNaN(innerOrder)) {\n          throw \"Expecting valid order from value block \".concat(block.type);\n        }\n        if (code && order <= innerOrder) {\n          if (order == innerOrder && (order == 0 || order == 99)) {} else {\n            code = '(' + code + ')';\n          }\n        }\n        currentCode = code;\n      } else if (typeof tuple === \"string\") {\n        currentCode = tuple;\n      }\n      var nextCode = this.valueToCode(block.getNextBlock(), this.ORDER_UNARY_POSTFIX);\n      var symbol = nextCode && nextCode !== '' && currentCode && currentCode !== '' ? '\\n' : '';\n      return currentCode + symbol + nextCode;\n    }",
+    "basis": "Original tuple branch handles precedence; original string branch passes through without invented order. Parsed only, not executed."
+  },
+  "boundary": {
+    "sourceExecuted": false,
+    "factoriesExecuted": false,
+    "nativeCompile": false,
+    "servicesOrHardware": false,
+    "fullCompatibilityClaimed": false
+  }
+}

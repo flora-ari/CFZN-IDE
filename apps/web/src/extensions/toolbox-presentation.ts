@@ -11,6 +11,8 @@ export class ToolboxPresentation {
   private moduleXML = new Map<string, { xml: string; entry?: ModuleEntry }>();
   private rendered = { deviceId: '', xml: '' };
   private controllerMenus: string[] = [];
+  private webCategories = new Set<string>();
+  setWebCategories(ids: readonly string[]) { this.webCategories = new Set(ids); }
   capture(info: any, locale: string, currentDeviceId?: string) {
     let deviceId = info.deviceId, categories = info.categoryInfoArray;
     if (!deviceId) {
@@ -38,7 +40,10 @@ export class ToolboxPresentation {
   }
   removeModule(id: string) { this.moduleXML.delete(id); }
   controllerOpcodes(id: string) { return new Set(this.controller?.id === id ? [...this.controllerMenus, ...this.controller.groups.flatMap(group => group.blocks.map(block => block.opcode).filter(Boolean))] : []); }
-  reset() { this.controller = undefined; this.controllerMenus = []; this.moduleXML.clear(); this.rendered = { deviceId: '', xml: '' }; }
+  reset(keepController = false) {
+    if (!keepController) { this.controller = undefined; this.controllerMenus = []; }
+    this.moduleXML.clear(); this.rendered = { deviceId: '', xml: '' };
+  }
   plan(deviceId: string, locale: string, isStage: boolean, realtime: boolean, loaded: string[]) {
     const board = this.controller?.id === deviceId && this.controller.locale === locale ? this.controller : undefined;
     const groups = board?.groups.map(group => ({ ...group, blocks: group.blocks
@@ -122,7 +127,7 @@ export class ToolboxPresentation {
       root.appendChild(node('sep')); root.appendChild(category);
     }
     for (const entry of plan.modules) { root.appendChild(node('sep')); appendXML(entry.xml, entry.disabled); }
-    if (realtime) for (const entry of unique.values()) if (!coreIds.has(entry.id)) { root.appendChild(node('sep')); appendXML(entry.xml); }
+    for (const entry of unique.values()) if (!coreIds.has(entry.id) && (realtime || this.webCategories.has(entry.id))) { root.appendChild(node('sep')); appendXML(entry.xml); }
     const result = serializer.serializeToString(root);
     this.rendered = { deviceId, xml: result }; return result;
   }

@@ -1,0 +1,38 @@
+{
+	"id": "YFRobotI2CSonarV3",
+	"version": "0.0.3",
+	"name": {
+		"zh-cn": "I2C超声波V0.0.3",
+		"en": "I2C SonarV0.0.3"
+	},
+	"description": {
+		"zh-cn": "V0.0.3，YFROBOT I2C 超声波模块。",
+		"en": "V0.0.3, YFROBOT I2C Sonar."
+	},
+	"cover": "cover.png",
+	"author": "DFRobot",
+	"compatibilityId": "yfrobot-yfrobot_i2c_sonar-thirdex",
+	"feature": [
+		"function"
+	],
+	"isDevice": false,
+	"sku": "",
+	"main": "main.js",
+	"libraryConfig": [],
+	"supportDevices": {
+		"dev-DFRobot-microbitV2": "^0.0.1",
+		"dev-DFRobot-handpyEsp32": "^0.0.1",
+		"dev-DFRobot-firebeetleEsp32": "^0.0.1",
+		"dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+		"dev-DFRobot-telloEsp32": "^0.0.1",
+		"dev-DFRobot-arduinoUno": "^0.0.1",
+		"dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+		"dev-DFRobot-arduinoNano": "^0.0.1",
+		"dev-DFRobot-arduinoMega2560": "^0.0.1",
+		"dev-DFRobot-arduinoLeonardo": "^0.0.1"
+	},
+	"mode": "upload",
+	"meta": {
+		"extVersion": "0.1"
+	}
+}

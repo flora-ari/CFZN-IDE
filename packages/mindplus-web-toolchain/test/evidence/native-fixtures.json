@@ -1,0 +1,322 @@
+{
+  "fixtureCleanup": "PASS",
+  "assertions": "Use the Node test output; this file records dependencies and cleanup only.",
+  "scope": "Actual bridge/client/ownership/CLI authorization and ordinary filesystem; fake resource archive bodies, unzip boundary and CLI runner. No archive SHA/GCC/hardware proof.",
+  "fixtures": [
+    {
+      "root": "D:\\CFZN\\CFZN-IDE\\.runtime\\qa\\mindplus-web-toolchain-20261207/run-FPuFiF",
+      "sourceIdentities": [
+        {
+          "name": "light-bridge-server.cjs",
+          "sha256": "5cc957318d27c6234b5f5168281341372729f1655fed312b7f788636279aee1e"
+        },
+        {
+          "name": "light-bridge-files.cjs",
+          "sha256": "f14ac8174db10b0769ff55fdabc5f578228ca9592b9aabb2f36886de7a77235c"
+        },
+        {
+          "name": "light-bridge-cli.cjs",
+          "sha256": "91872a0cfd70a44c7127384ef849a8a41866ab3c23a5218cd413492940e23d58"
+        }
+      ],
+      "closed": true,
+      "network": "Only random loopback; resource HTTP/download and CLI runner are explicit fakes",
+      "realCliCalls": 0,
+      "realPortCalls": 0
+    },
+    {
+      "root": "D:\\CFZN\\CFZN-IDE\\.runtime\\qa\\mindplus-web-toolchain-20261207/run-FOrYVt",
+      "sourceIdentities": [
+        {
+          "name": "light-bridge-server.cjs",
+          "sha256": "5cc957318d27c6234b5f5168281341372729f1655fed312b7f788636279aee1e"
+        },
+        {
+          "name": "light-bridge-files.cjs",
+          "sha256": "f14ac8174db10b0769ff55fdabc5f578228ca9592b9aabb2f36886de7a77235c"
+        },
+        {
+          "name": "light-bridge-cli.cjs",
+          "sha256": "91872a0cfd70a44c7127384ef849a8a41866ab3c23a5218cd413492940e23d58"
+        }
+      ],
+      "closed": true,
+      "network": "Only random loopback; resource HTTP/download and CLI runner are explicit fakes",
+      "realCliCalls": 0,
+      "realPortCalls": 0
+    },
+    {
+      "root": "D:\\CFZN\\CFZN-IDE\\.runtime\\qa\\mindplus-web-toolchain-20261207/run-QcG4NZ",
+      "sourceIdentities": [
+        {
+          "name": "light-bridge-server.cjs",
+          "sha256": "5cc957318d27c6234b5f5168281341372729f1655fed312b7f788636279aee1e"
+        },
+        {
+          "name": "light-bridge-files.cjs",
+          "sha256": "f14ac8174db10b0769ff55fdabc5f578228ca9592b9aabb2f36886de7a77235c"
+        },
+        {
+          "name": "light-bridge-cli.cjs",
+          "sha256": "91872a0cfd70a44c7127384ef849a8a41866ab3c23a5218cd413492940e23d58"
+        }
+      ],
+      "closed": true,
+      "network": "Only random loopback; resource HTTP/download and CLI runner are explicit fakes",
+      "realCliCalls": 0,
+      "realPortCalls": 0
+    },
+    {
+      "root": "D:\\CFZN\\CFZN-IDE\\.runtime\\qa\\mindplus-web-toolchain-20261207/run-y9ernt",
+      "sourceIdentities": [
+        {
+          "name": "light-bridge-server.cjs",
+          "sha256": "5cc957318d27c6234b5f5168281341372729f1655fed312b7f788636279aee1e"
+        },
+        {
+          "name": "light-bridge-files.cjs",
+          "sha256": "f14ac8174db10b0769ff55fdabc5f578228ca9592b9aabb2f36886de7a77235c"
+        },
+        {
+          "name": "light-bridge-cli.cjs",
+          "sha256": "91872a0cfd70a44c7127384ef849a8a41866ab3c23a5218cd413492940e23d58"
+        }
+      ],
+      "closed": true,
+      "network": "Only random loopback; resource HTTP/download and CLI runner are explicit fakes",
+      "realCliCalls": 0,
+      "realPortCalls": 0
+    },
+    {
+      "root": "D:\\CFZN\\CFZN-IDE\\.runtime\\qa\\mindplus-web-toolchain-20261207/run-eqPnj1",
+      "sourceIdentities": [
+        {
+          "name": "light-bridge-server.cjs",
+          "sha256": "5cc957318d27c6234b5f5168281341372729f1655fed312b7f788636279aee1e"
+        },
+        {
+          "name": "light-bridge-files.cjs",
+          "sha256": "f14ac8174db10b0769ff55fdabc5f578228ca9592b9aabb2f36886de7a77235c"
+        },
+        {
+          "name": "light-bridge-cli.cjs",
+          "sha256": "91872a0cfd70a44c7127384ef849a8a41866ab3c23a5218cd413492940e23d58"
+        }
+      ],
+      "closed": true,
+      "network": "Only random loopback; resource HTTP/download and CLI runner are explicit fakes",
+      "realCliCalls": 0,
+      "realPortCalls": 0
+    },
+    {
+      "root": "D:\\CFZN\\CFZN-IDE\\.runtime\\qa\\mindplus-web-toolchain-20261207/run-OrTgcb",
+      "sourceIdentities": [
+        {
+          "name": "light-bridge-server.cjs",
+          "sha256": "5cc957318d27c6234b5f5168281341372729f1655fed312b7f788636279aee1e"
+        },
+        {
+          "name": "light-bridge-files.cjs",
+          "sha256": "f14ac8174db10b0769ff55fdabc5f578228ca9592b9aabb2f36886de7a77235c"
+        },
+        {
+          "name": "light-bridge-cli.cjs",
+          "sha256": "91872a0cfd70a44c7127384ef849a8a41866ab3c23a5218cd413492940e23d58"
+        }
+      ],
+      "closed": true,
+      "network": "Only random loopback; resource HTTP/download and CLI runner are explicit fakes",
+      "realCliCalls": 0,
+      "realPortCalls": 0
+    },
+    {
+      "root": "D:\\CFZN\\CFZN-IDE\\.runtime\\qa\\mindplus-web-toolchain-20261207/run-OeVIg2",
+      "sourceIdentities": [
+        {
+          "name": "light-bridge-server.cjs",
+          "sha256": "5cc957318d27c6234b5f5168281341372729f1655fed312b7f788636279aee1e"
+        },
+        {
+          "name": "light-bridge-files.cjs",
+          "sha256": "f14ac8174db10b0769ff55fdabc5f578228ca9592b9aabb2f36886de7a77235c"
+        },
+        {
+          "name": "light-bridge-cli.cjs",
+          "sha256": "91872a0cfd70a44c7127384ef849a8a41866ab3c23a5218cd413492940e23d58"
+        }
+      ],
+      "closed": true,
+      "network": "Only random loopback; resource HTTP/download and CLI runner are explicit fakes",
+      "realCliCalls": 0,
+      "realPortCalls": 0
+    },
+    {
+      "root": "D:\\CFZN\\CFZN-IDE\\.runtime\\qa\\mindplus-web-toolchain-20261207/run-gXSiWC",
+      "sourceIdentities": [
+        {
+          "name": "light-bridge-server.cjs",
+          "sha256": "5cc957318d27c6234b5f5168281341372729f1655fed312b7f788636279aee1e"
+        },
+        {
+          "name": "light-bridge-files.cjs",
+          "sha256": "f14ac8174db10b0769ff55fdabc5f578228ca9592b9aabb2f36886de7a77235c"
+        },
+        {
+          "name": "light-bridge-cli.cjs",
+          "sha256": "91872a0cfd70a44c7127384ef849a8a41866ab3c23a5218cd413492940e23d58"
+        }
+      ],
+      "closed": true,
+      "network": "Only random loopback; resource HTTP/download and CLI runner are explicit fakes",
+      "realCliCalls": 0,
+      "realPortCalls": 0
+    },
+    {
+      "root": "D:\\CFZN\\CFZN-IDE\\.runtime\\qa\\mindplus-web-toolchain-20261207/run-OJqefJ",
+      "sourceIdentities": [
+        {
+          "name": "light-bridge-server.cjs",
+          "sha256": "5cc957318d27c6234b5f5168281341372729f1655fed312b7f788636279aee1e"
+        },
+        {
+          "name": "light-bridge-files.cjs",
+          "sha256": "f14ac8174db10b0769ff55fdabc5f578228ca9592b9aabb2f36886de7a77235c"
+        },
+        {
+          "name": "light-bridge-cli.cjs",
+          "sha256": "91872a0cfd70a44c7127384ef849a8a41866ab3c23a5218cd413492940e23d58"
+        }
+      ],
+      "closed": true,
+      "network": "Only random loopback; resource HTTP/download and CLI runner are explicit fakes",
+      "realCliCalls": 0,
+      "realPortCalls": 0
+    },
+    {
+      "root": "D:\\CFZN\\CFZN-IDE\\.runtime\\qa\\mindplus-web-toolchain-20261207/run-Dur3vq",
+      "sourceIdentities": [
+        {
+          "name": "light-bridge-server.cjs",
+          "sha256": "5cc957318d27c6234b5f5168281341372729f1655fed312b7f788636279aee1e"
+        },
+        {
+          "name": "light-bridge-files.cjs",
+          "sha256": "f14ac8174db10b0769ff55fdabc5f578228ca9592b9aabb2f36886de7a77235c"
+        },
+        {
+          "name": "light-bridge-cli.cjs",
+          "sha256": "91872a0cfd70a44c7127384ef849a8a41866ab3c23a5218cd413492940e23d58"
+        }
+      ],
+      "closed": true,
+      "network": "Only random loopback; resource HTTP/download and CLI runner are explicit fakes",
+      "realCliCalls": 0,
+      "realPortCalls": 0
+    },
+    {
+      "root": "D:\\CFZN\\CFZN-IDE\\.runtime\\qa\\mindplus-web-toolchain-20261207/run-8R94yQ",
+      "sourceIdentities": [
+        {
+          "name": "light-bridge-server.cjs",
+          "sha256": "5cc957318d27c6234b5f5168281341372729f1655fed312b7f788636279aee1e"
+        },
+        {
+          "name": "light-bridge-files.cjs",
+          "sha256": "f14ac8174db10b0769ff55fdabc5f578228ca9592b9aabb2f36886de7a77235c"
+        },
+        {
+          "name": "light-bridge-cli.cjs",
+          "sha256": "91872a0cfd70a44c7127384ef849a8a41866ab3c23a5218cd413492940e23d58"
+        }
+      ],
+      "closed": true,
+      "network": "Only random loopback; resource HTTP/download and CLI runner are explicit fakes",
+      "realCliCalls": 0,
+      "realPortCalls": 0
+    },
+    {
+      "root": "D:\\CFZN\\CFZN-IDE\\.runtime\\qa\\mindplus-web-toolchain-20261207/run-DP9aaU",
+      "sourceIdentities": [
+        {
+          "name": "light-bridge-server.cjs",
+          "sha256": "5cc957318d27c6234b5f5168281341372729f1655fed312b7f788636279aee1e"
+        },
+        {
+          "name": "light-bridge-files.cjs",
+          "sha256": "f14ac8174db10b0769ff55fdabc5f578228ca9592b9aabb2f36886de7a77235c"
+        },
+        {
+          "name": "light-bridge-cli.cjs",
+          "sha256": "91872a0cfd70a44c7127384ef849a8a41866ab3c23a5218cd413492940e23d58"
+        }
+      ],
+      "closed": true,
+      "network": "Only random loopback; resource HTTP/download and CLI runner are explicit fakes",
+      "realCliCalls": 0,
+      "realPortCalls": 0
+    },
+    {
+      "root": "D:\\CFZN\\CFZN-IDE\\.runtime\\qa\\mindplus-web-toolchain-20261207/run-eoY4WH",
+      "sourceIdentities": [
+        {
+          "name": "light-bridge-server.cjs",
+          "sha256": "5cc957318d27c6234b5f5168281341372729f1655fed312b7f788636279aee1e"
+        },
+        {
+          "name": "light-bridge-files.cjs",
+          "sha256": "f14ac8174db10b0769ff55fdabc5f578228ca9592b9aabb2f36886de7a77235c"
+        },
+        {
+          "name": "light-bridge-cli.cjs",
+          "sha256": "91872a0cfd70a44c7127384ef849a8a41866ab3c23a5218cd413492940e23d58"
+        }
+      ],
+      "closed": true,
+      "network": "Only random loopback; resource HTTP/download and CLI runner are explicit fakes",
+      "realCliCalls": 0,
+      "realPortCalls": 0
+    },
+    {
+      "root": "D:\\CFZN\\CFZN-IDE\\.runtime\\qa\\mindplus-web-toolchain-20261207/run-fRPB2x",
+      "sourceIdentities": [
+        {
+          "name": "light-bridge-server.cjs",
+          "sha256": "5cc957318d27c6234b5f5168281341372729f1655fed312b7f788636279aee1e"
+        },
+        {
+          "name": "light-bridge-files.cjs",
+          "sha256": "f14ac8174db10b0769ff55fdabc5f578228ca9592b9aabb2f36886de7a77235c"
+        },
+        {
+          "name": "light-bridge-cli.cjs",
+          "sha256": "91872a0cfd70a44c7127384ef849a8a41866ab3c23a5218cd413492940e23d58"
+        }
+      ],
+      "closed": true,
+      "network": "Only random loopback; resource HTTP/download and CLI runner are explicit fakes",
+      "realCliCalls": 0,
+      "realPortCalls": 0
+    },
+    {
+      "root": "D:\\CFZN\\CFZN-IDE\\.runtime\\qa\\mindplus-web-toolchain-20261207/run-NtQWlw",
+      "sourceIdentities": [
+        {
+          "name": "light-bridge-server.cjs",
+          "sha256": "5cc957318d27c6234b5f5168281341372729f1655fed312b7f788636279aee1e"
+        },
+        {
+          "name": "light-bridge-files.cjs",
+          "sha256": "f14ac8174db10b0769ff55fdabc5f578228ca9592b9aabb2f36886de7a77235c"
+        },
+        {
+          "name": "light-bridge-cli.cjs",
+          "sha256": "91872a0cfd70a44c7127384ef849a8a41866ab3c23a5218cd413492940e23d58"
+        }
+      ],
+      "closed": true,
+      "network": "Only random loopback; resource HTTP/download and CLI runner are explicit fakes",
+      "realCliCalls": 0,
+      "realPortCalls": 0
+    }
+  ]
+}

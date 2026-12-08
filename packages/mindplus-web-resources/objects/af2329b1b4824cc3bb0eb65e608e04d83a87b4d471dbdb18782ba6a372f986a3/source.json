@@ -1,0 +1,46 @@
+{
+  "id": "gravityDHT20",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "DHT20温湿度传感器",
+    "en": "Temperature&Humidity Sensor"
+  },
+  "description": {
+    "zh-cn": "SEN0497:I2C通信的新一代温湿度传感器，是DHT11的升级产品。",
+    "en": "SEN0497:Gravity Capacitive Fingerprint Sensor."
+  },
+  "cover": "_images/gravityDHT20.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_User_DHT20@1.0.0"
+  ],
+  "compatibilityId": "liliang-gravitydht20-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

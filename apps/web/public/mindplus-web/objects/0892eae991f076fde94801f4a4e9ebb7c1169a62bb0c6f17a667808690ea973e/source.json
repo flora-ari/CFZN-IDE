@@ -1,0 +1,33 @@
+{
+  "id": "serialPort",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "跨模式数据传输",
+    "en": "receive upload mode data"
+  },
+  "description": {
+    "zh-cn": "便捷实现上传、实时、Python模式之间利用串口互相收发多组键值对数据",
+    "en": "Conveniently realize the function of sending multiple sets of data in upload mode, and receiving data through serial port in real-time mode"
+  },
+  "cover": "_images/iicscan.jpg",
+  "author": "DFRobot",
+  "feature": [
+    "functionalModule"
+  ],
+  "supportDevices": {},
+  "isSupportStage": true,
+  "protocol": "serial",
+  "compatibilityId": "serialPort",
+  "main": "main.js",
+  "isDevice": false,
+  "mode": "Scratch",
+  "supportMode": [
+    "online"
+  ],
+  "supportPlatforms": [
+    "win"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

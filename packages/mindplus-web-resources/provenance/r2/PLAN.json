@@ -1,0 +1,3043 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Root-authorized exact source metadata/JavaScript capture plan, not SDK/archive downloads and not code execution. No HTTP performed by this branch.",
+  "catalogSha256": "4d6f8c0fb6243081eb77369334b2e80a0a13e0fcb8c68b387f83f4f736e00b52",
+  "selectorSha256": "1c432d54f5d6c1b520e428d2277ddb70dd592b69d0dce79ab871de9ccae1723e",
+  "evidence": {
+    "path": "docs/design/mindplus-web-version-availability-20261207.json",
+    "sha256": "c9e5494c85ff36713e8f7e50fada1c41ab161d3a320518e9c29d9b411049c128"
+  },
+  "counts": {
+    "currentPriorityVersions": 55,
+    "realProjectAdditionalVersions": 4,
+    "uniqueVersions": 59,
+    "expectedHttpObjects": 118
+  },
+  "candidates": [
+    {
+      "mode": "upload",
+      "resourceId": "dev-DFRobot-microbitV2@0.0.3",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/projects/2/pages/0/extensions/1"
+      ],
+      "reason": "literal exact project extensions[]",
+      "sourceBoards": [],
+      "kind": "device",
+      "author": "DFRobot",
+      "id": "microbitV2",
+      "version": "0.0.3",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+        "url": "https://resource.mindplus.top/mindplus/upload/devices/dev.json",
+        "arrayIndex": 36
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/devices/dev-DFRobot-microbitV2@0.0.3/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/devices/dev-DFRobot-microbitV2@0.0.3/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "dev-DFRobot-unihikerK10@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/projects/3/pages/0/extensions/0"
+      ],
+      "reason": "literal exact project extensions[]",
+      "sourceBoards": [],
+      "kind": "device",
+      "author": "DFRobot",
+      "id": "unihikerK10",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "add378308b848b6746d2ff6b5c4c6d404c5151767b09ddb5a239c52fd679ceae",
+        "url": "https://resource.mindplus.top/mindplus/upload/devices/dev.json",
+        "arrayIndex": 80
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/devices/dev-DFRobot-unihikerK10@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/devices/dev-DFRobot-unihikerK10@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-Actuator@0.0.2",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/10"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "Actuator",
+      "version": "0.0.2",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 134
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-Actuator@0.0.2/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-Actuator@0.0.2/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0022@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/39"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0022",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 58
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0022@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0022@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0026@0.0.2",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/45"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0026",
+      "version": "0.0.2",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 133
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0026@0.0.2/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0026@0.0.2/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0028@0.0.2",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/35"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0028",
+      "version": "0.0.2",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 164
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0028@0.0.2/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0028@0.0.2/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0029@0.0.2",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/47"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0029",
+      "version": "0.0.2",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 326
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0029@0.0.2/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0029@0.0.2/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0030@0.0.2",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/40"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0030",
+      "version": "0.0.2",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 529
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0030@0.0.2/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0030@0.0.2/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0033@0.0.2",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/49"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0033",
+      "version": "0.0.2",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 772
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0033@0.0.2/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0033@0.0.2/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0034@0.0.2",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/43"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0034",
+      "version": "0.0.2",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 113
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0034@0.0.2/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0034@0.0.2/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0052@0.0.2",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/38"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0052",
+      "version": "0.0.2",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 304
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0052@0.0.2/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0052@0.0.2/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0058@0.0.2",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/33"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0058",
+      "version": "0.0.2",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 316
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0058@0.0.2/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0058@0.0.2/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0061@0.0.2",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/34"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0061",
+      "version": "0.0.2",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 54
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0061@0.0.2/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0061@0.0.2/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0063@0.0.2",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/36"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0063",
+      "version": "0.0.2",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 171
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0063@0.0.2/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0063@0.0.2/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0076@0.0.2",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/44"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0076",
+      "version": "0.0.2",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 523
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0076@0.0.2/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0076@0.0.2/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0117@0.0.2",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/7"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0117",
+      "version": "0.0.2",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 99
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0117@0.0.2/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0117@0.0.2/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0143@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/32"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0143",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 0
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0143@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0143@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0151@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/51"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0151",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 660
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0151@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0151@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0469@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/16"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0469",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 247
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0469@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0469@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0486@0.0.3",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/2"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0486",
+      "version": "0.0.3",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 778
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0486@0.0.3/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0486@0.0.3/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0486@0.0.5",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/53"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-handpyEsp32",
+          "boardVersion": "0.0.7"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0486",
+      "version": "0.0.5",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 169
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0486@0.0.5/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0486@0.0.5/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0552@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/15"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0552",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 493
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0552@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0552@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0553@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/23"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0553",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 448
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0553@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0553@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0576@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/9"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0576",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 131
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0576@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0576@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0645@0.0.2",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/5"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0645",
+      "version": "0.0.2",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 84
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0645@0.0.2/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0645@0.0.2/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0715@0.0.2",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/8"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0715",
+      "version": "0.0.2",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 127
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0715@0.0.2/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0715@0.0.2/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0760@0.0.2",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/1"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0760",
+      "version": "0.0.2",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 689
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0760@0.0.2/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0760@0.0.2/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-DFR0991@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/20"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "DFR0991",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 336
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0991@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0991@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-KIT0176@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/19"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "KIT0176",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 512
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-KIT0176@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-KIT0176@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-SEN0018@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/50"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "SEN0018",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 564
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0018@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0018@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-SEN0114@0.0.2",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/46"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "SEN0114",
+      "version": "0.0.2",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 381
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0114@0.0.2/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0114@0.0.2/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-SEN0121@0.0.2",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/37"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "SEN0121",
+      "version": "0.0.2",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 481
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0121@0.0.2/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0121@0.0.2/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-SEN0132@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/48"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "SEN0132",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 329
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0132@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0132@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-SEN0204@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/52"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "SEN0204",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 705
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0204@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0204@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-SEN0206@0.0.2",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/6"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "SEN0206",
+      "version": "0.0.2",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 96
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0206@0.0.2/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0206@0.0.2/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-SEN0224@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/13"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "SEN0224",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 176
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0224@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0224@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-SEN0226@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/41"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "SEN0226",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 793
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0226@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0226@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-SEN0228@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/42"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "SEN0228",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 106
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0228@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0228@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-SEN0236@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/18"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "SEN0236",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 286
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0236@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0236@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-SEN0245@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/31"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "SEN0245",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 776
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0245@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0245@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-SEN0248@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/0"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "SEN0248",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 477
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0248@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0248@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-SEN0250@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/12"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "SEN0250",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 174
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0250@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0250@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-SEN0251@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/21"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "SEN0251",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 390
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0251@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0251@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-sen0253@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/14"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "sen0253",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 202
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0253@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0253@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-sen0290@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/54"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "sen0290",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 404
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0290@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0290@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-sen0291@0.0.2",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/17"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "sen0291",
+      "version": "0.0.2",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 267
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0291@0.0.2/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0291@0.0.2/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-SEN0304@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/25"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "SEN0304",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 786
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0304@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0304@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-sen0315@0.0.2",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/30"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "sen0315",
+      "version": "0.0.2",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 763
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0315@0.0.2/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0315@0.0.2/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-sen0318@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/11"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "sen0318",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 280
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0318@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0318@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-SEN0321@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/28"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "SEN0321",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 717
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0321@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0321@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-sen0359@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/27"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "sen0359",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 488
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0359@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0359@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-sen0364@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/24"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "sen0364",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 452
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0364@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0364@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-SEN0376@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/22"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "SEN0376",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 412
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0376@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0376@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-SEN0497@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/4"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "SEN0497",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 233
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0497@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0497@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-sen0514@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/3"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "sen0514",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 146
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0514@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0514@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-SEN0517@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/29"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "SEN0517",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 623
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0517@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0517@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-SEN0638@0.1.8",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/projects/2/pages/0/extensions/0"
+      ],
+      "reason": "literal exact project extensions[]",
+      "sourceBoards": [],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "SEN0638",
+      "version": "0.1.8",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 465
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0638@0.1.8/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0638@0.1.8/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-DFRobot-tcs34725@0.0.1",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/selectedMissing/26"
+      ],
+      "reason": "current-board-compatible selector priority",
+      "sourceBoards": [
+        {
+          "sourceBoard": "dev-DFRobot-telloEsp32",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0148",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitEdu0047",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRobt0137",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0147",
+          "boardVersion": "0.0.6"
+        },
+        {
+          "sourceBoard": "dev-DFRobot-dfrobotKitRob0135",
+          "boardVersion": "0.0.5"
+        }
+      ],
+      "kind": "extension",
+      "author": "DFRobot",
+      "id": "tcs34725",
+      "version": "0.0.1",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 496
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-tcs34725@0.0.1/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-tcs34725@0.0.1/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    },
+    {
+      "mode": "upload",
+      "resourceId": "ext-drobotnyx-expansion@0.0.4",
+      "evidence": [
+        "docs/design/mindplus-web-version-availability-20261207.json#/projects/3/pages/0/extensions/1"
+      ],
+      "reason": "literal exact project extensions[]",
+      "sourceBoards": [],
+      "kind": "extension",
+      "author": "drobotnyx",
+      "id": "expansion",
+      "version": "0.0.4",
+      "codePinned": false,
+      "rawSource": {
+        "sha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext.json",
+        "arrayIndex": 317
+      },
+      "files": [
+        {
+          "fileName": "config.json",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-drobotnyx-expansion@0.0.4/config.json",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        },
+        {
+          "fileName": "main.js",
+          "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-drobotnyx-expansion@0.0.4/main.js",
+          "expectedSha256": null,
+          "expectedSizeBytes": null,
+          "status": "not-fetched"
+        }
+      ]
+    }
+  ],
+  "notIncluded": "43 historical-board-only conditional module versions are not added automatically. Existing resource catalog/source-lock and supply component remain unchanged."
+}

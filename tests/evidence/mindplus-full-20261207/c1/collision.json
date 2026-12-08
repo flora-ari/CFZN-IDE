@@ -1,0 +1,8 @@
+{
+  "result": "PASS",
+  "cleanSerializerCalls": 0,
+  "sameLogicalPathDifferentPayloadIsolated": true,
+  "sourceUnchanged": true,
+  "unsupportedPageRejectedWithoutActiveChange": true,
+  "boundary": "Actual frontend document session on real source plus explicitly derived red/blue SVG fixtures; no VM renderer/browser execution"
+}

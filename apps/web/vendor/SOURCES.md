@@ -1,5 +1,11 @@
 # Built-in extension sources
 
+`extensions/mindplusCppCore/` and `mindplus/cpp-core-ui.json` are site-owned C3 Blockly definitions and toolbox metadata. They use the reviewed C++ program ABI through the external graph adapter, without inserting handlers into OpenBlock's Arduino generator or changing VM/Blockly factories. `mindplus/{cpp-definition-set,import-v1.1-definition-set}.json` record the exact source inputs for the separate graph and import identities. The bundled `mindplus/cpp-runtime-resources.json` is generated from the frozen `packages/mindplus-runtime-resources/manifest.json` and its five original SimpleList/DFString files, preserving their UTF-8 content and original license comments; see that package's README for provenance and licenses. Preparation verifies these inputs and never regenerates an identity implicitly.
+
+`extensions/mindplusCompat/` is a site-owned compatibility module added on 2026-12-07. Its CFZN sensor behavior and menu values follow the user's MIT-licensed `cfzn-insensor-thirdex` 0.0.1 source. `mindplus/cfzn-insensor-0.0.1.json` retains that small reviewed source as inert audit data for exact import matching; it is never evaluated or loaded as a plugin. The comparison generator implements the verified Mind+ 1.8.1 literal-coercion behavior externally. This module supplies all generated C++ inline and has no executor-side library/module dependency.
+
+The C0 addition shares that comparison implementation for `<=` and `>=`. `src/compat/native-stage-catalog.ts` records the exact 40 old stage aliases from the reviewed Mind+ 1.8.1 module 346 (source SHA `803845e80780802380b6644e9be8b7fb3bac57ebfff0419e8175996bf7076a0a`) and their pinned OpenBlock argument/menu ABI. It does not copy or execute Mind+ runtime implementations. Stage behavior remains supplied by the unchanged licensed OpenBlock runtime. Translation language menu codes come from the pinned upstream inert language JSON; source references and limits are recorded in the catalog and the C0 contract.
+
 Imported on 2026-11-06 from the user's existing Aijite IDE checkout. This tree is versioned application input; preparation and the shipped site never read that checkout.
 
 | Local path | Original path relative to `aijite-editor-release/aijite-editor-release/packages` | Accompanying license |

@@ -1,0 +1,26 @@
+{
+  "id": "xxk10tf",
+  "author": "Fengyouyang",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "K10 TF卡文件",
+    "en": "K10 TF Card Files"
+  },
+  "description": {
+    "zh-cn": "行空板K10 专用：读写 TF 卡文本文件、按行读取、目录管理，并可通过 USB 串口把电脑上的文件直接传到卡里",
+    "en": "For UNIHIKER K10: read/write text files on the TF card, read by line, manage folders, and transfer files from the PC over USB serial"
+  },
+  "cover": "cover.png",
+  "isDevice": false,
+  "mode": "upload",
+  "main": "main.js",
+  "supportDevices": {
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  },
+  "sku": "",
+  "libraryConfig": [],
+  "compatibilityId": ""
+}

@@ -1,0 +1,345 @@
+{
+  "result": "PASS",
+  "checkedAt": "2026-12-08T02:31:14.022Z",
+  "release": "20261208T022549Z-653a6b31",
+  "archiveSha256": "bbc764c004c0836c0d5bb368d81e4eed165b34a1adcb4813fc951f0f71df2f1f",
+  "health": {
+    "status": "ok",
+    "storage": "minio",
+    "auth": "maker"
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 891,
+      "sha256": "de7ae176b190638657c2dbdde739dd7f0339fa6643db491ee1b38348f9cb1618",
+      "cacheControl": "no-cache",
+      "contentType": "text/html"
+    },
+    {
+      "path": "/openblock.html",
+      "status": 200,
+      "bytes": 4390,
+      "sha256": "627f6ac24da366c68180bd7a721748c952bc7e4f8b237de0a6b8e3d51e446dc4",
+      "cacheControl": "no-cache",
+      "contentType": "text/html"
+    },
+    {
+      "path": "/login",
+      "status": 200,
+      "bytes": 842,
+      "sha256": "a283f4c1d076c5b83636588b131daf21fb40b3e66e37b14baf8fb4e17b8f0f2a",
+      "cacheControl": "no-store",
+      "contentType": "text/html"
+    },
+    {
+      "path": "/sso",
+      "status": 200,
+      "bytes": 776,
+      "sha256": "79b3f6520beb6ae373b31d97e1f2d799decf2103d7a554478e2dbc57459615a1",
+      "cacheControl": "no-store",
+      "contentType": "text/html"
+    },
+    {
+      "path": "/downloads/CCraft-Link-latest.json",
+      "status": 200,
+      "bytes": 197,
+      "sha256": "81421e862f54a155d2949d1283e10b5fd22badcb11552f2747ca91ba98905bc6",
+      "cacheControl": "no-cache",
+      "contentType": "application/json"
+    },
+    {
+      "path": "/downloads/CCraft-Link-Setup.exe",
+      "status": 200,
+      "bytes": 53435599,
+      "sha256": "5c7c7a45549f8804539e07bec1b595a95d960dfb3f699835154c2b771ca788b6",
+      "cacheControl": "no-cache",
+      "contentType": "application/octet-stream"
+    },
+    {
+      "path": "/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js",
+      "status": 200,
+      "bytes": 17568396,
+      "sha256": "b25989b3fbfe03cd1ce254011c028e05f88b893c1029c98a8555eb15e90138d1",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "contentType": "application/javascript"
+    },
+    {
+      "path": "/assets/app-BlCJ2yC0.js",
+      "status": 200,
+      "bytes": 45999,
+      "sha256": "c4027c27c0469027a93f82e0079100c1630b963916c48c29082a808a92163875",
+      "cacheControl": "max-age=31536000",
+      "contentType": "application/javascript"
+    },
+    {
+      "path": "/assets/ide-config-DcIXnYWW.js",
+      "status": 200,
+      "bytes": 1468,
+      "sha256": "28add005c6d0efd8859710a2d442bdb60f516f12973aaf2bf5c4109add9cef85",
+      "cacheControl": "max-age=31536000",
+      "contentType": "application/javascript"
+    },
+    {
+      "path": "/assets/style-o7rEQdN5.js",
+      "status": 200,
+      "bytes": 194885,
+      "sha256": "cb4b3498970c6a3e66641961e1b1ac22000f14cee35f3adb90e14911acbfa04e",
+      "cacheControl": "max-age=31536000",
+      "contentType": "application/javascript"
+    },
+    {
+      "path": "/assets/index-DOC_gBAK.js",
+      "status": 200,
+      "bytes": 66,
+      "sha256": "a22b2e3d923ad92e8e48057655452b14e9267cabebdd96249b3752c90c4d2908",
+      "cacheControl": "max-age=31536000",
+      "contentType": "application/javascript"
+    },
+    {
+      "path": "/assets/session-D5T2lCJ6.js",
+      "status": 200,
+      "bytes": 161916,
+      "sha256": "f2370c3e270d77e033ce141077541a48102a8d32c9bdc4f26f255df97b8d9a44",
+      "cacheControl": "max-age=31536000",
+      "contentType": "application/javascript"
+    },
+    {
+      "path": "/assets/style-CnH3oCfA.css",
+      "status": 200,
+      "bytes": 6715,
+      "sha256": "7f3c3a3e26d9581435486dcf4bbd7e582123f1d845b675027a91ccc8d6e3b436",
+      "cacheControl": "max-age=31536000",
+      "contentType": "text/css"
+    },
+    {
+      "path": "/assets/editor-2jm6Tt1-.js",
+      "status": 200,
+      "bytes": 1447633,
+      "sha256": "4f16ebc93e66fe274668b4e7001ed1d920e6b36997da3b042d9f3abba377c3ec",
+      "cacheControl": "max-age=31536000",
+      "contentType": "application/javascript"
+    },
+    {
+      "path": "/assets/editor-DVjmfuH-.css",
+      "status": 200,
+      "bytes": 45212,
+      "sha256": "5786a283e0b02e46a31ee2bd99df5eb0218db342df85675171dc67e2c17db690",
+      "cacheControl": "max-age=31536000",
+      "contentType": "text/css"
+    },
+    {
+      "path": "/openblock-vendor/react-16.min.js",
+      "status": 200,
+      "bytes": 12463,
+      "sha256": "5cef9367d2bcaba25b74d20e0e139d2cf900e9123e5fde26101aee7f40f6b5cf",
+      "cacheControl": "no-cache",
+      "contentType": "application/javascript"
+    },
+    {
+      "path": "/openblock-vendor/react-dom-16.min.js",
+      "status": 200,
+      "bytes": 118656,
+      "sha256": "4949f4e1cff9e8a960b44c9a8be70bc4bb10216eb4d0123ca61753e0908a0f87",
+      "cacheControl": "no-cache",
+      "contentType": "application/javascript"
+    },
+    {
+      "path": "/assets/login-CsFUw00o.js",
+      "status": 200,
+      "bytes": 1722,
+      "sha256": "af9be3990016a09f410bcfdc912a1042816564e6388264f237b407082fea9936",
+      "cacheControl": "max-age=31536000",
+      "contentType": "application/javascript"
+    },
+    {
+      "path": "/assets/ide-login-BFSycsRR.css",
+      "status": 200,
+      "bytes": 962,
+      "sha256": "3f73acec838cc2407e4ace0d46ddf9ec0abd1b76c35dbdc40f5e537bafe1bcd2",
+      "cacheControl": "max-age=31536000",
+      "contentType": "text/css"
+    },
+    {
+      "path": "/assets/sso-DhSWHVaU.js",
+      "status": 200,
+      "bytes": 1020,
+      "sha256": "4a689d8bf6e1b90fceeaa428d6b8b0565c11e88926b2b9c7df832c5221ef788f",
+      "cacheControl": "max-age=31536000",
+      "contentType": "application/javascript"
+    },
+    {
+      "path": "/mindplus-web/catalog/1809898196feb46b2ecd94838ff2d8d6fcec14b42941940309f9f973a074cc0c/index.json",
+      "status": 200,
+      "bytes": 932910,
+      "sha256": "1809898196feb46b2ecd94838ff2d8d6fcec14b42941940309f9f973a074cc0c",
+      "cacheControl": "no-cache",
+      "contentType": "application/json"
+    },
+    {
+      "path": "/mindplus-web/objects/5a987a6e2e4ffdc90e03682806b651d71fd50b2127ea537b64fa68b6aa13390a/source.json",
+      "status": 200,
+      "bytes": 996,
+      "sha256": "5a987a6e2e4ffdc90e03682806b651d71fd50b2127ea537b64fa68b6aa13390a",
+      "cacheControl": "no-cache",
+      "contentType": "application/json"
+    },
+    {
+      "path": "/mindplus-web/objects/9a4d36443ae75d929f8d9e30dcd56a38b17a48cfbd85442887753db524f283b6/bundle.js",
+      "status": 200,
+      "bytes": 90826,
+      "sha256": "9a4d36443ae75d929f8d9e30dcd56a38b17a48cfbd85442887753db524f283b6",
+      "cacheControl": "no-cache",
+      "contentType": "application/javascript"
+    },
+    {
+      "path": "/mindplus-web/objects/9dfc5b1bd35e3e74734de0f05e4b2bbb206f1a1b3e232bbc9773bd58ab060021/asset.png",
+      "status": 200,
+      "bytes": 125275,
+      "sha256": "9dfc5b1bd35e3e74734de0f05e4b2bbb206f1a1b3e232bbc9773bd58ab060021",
+      "cacheControl": "no-cache",
+      "contentType": "image/png"
+    },
+    {
+      "path": "/mindplus-web/objects/0987b9fe2c232929676f24a22c57f6532de39d2a230dba3c9303cbb73a5080b7/asset.jpg",
+      "status": 200,
+      "bytes": 1562910,
+      "sha256": "0987b9fe2c232929676f24a22c57f6532de39d2a230dba3c9303cbb73a5080b7",
+      "cacheControl": "no-cache",
+      "contentType": "image/jpeg"
+    },
+    {
+      "path": "/runtime-assets/mindplus/web/93d6fdd2e03565f362b16f8a0fa258ba5b63a41127fbb181e45fed6ae8fe1236/package_mindplus_index.json",
+      "status": 200,
+      "bytes": 230595,
+      "sha256": "93d6fdd2e03565f362b16f8a0fa258ba5b63a41127fbb181e45fed6ae8fe1236",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "path": "/runtime-assets/mindplus/web/5629ccded4fd82bda7938b0c7e2ce6fc9a47a9d0af7b35608904263531181e36/library_index.json",
+      "status": 200,
+      "bytes": 196202,
+      "sha256": "5629ccded4fd82bda7938b0c7e2ce6fc9a47a9d0af7b35608904263531181e36",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "path": "/api/v1/ide/auth/me/",
+      "status": 401
+    },
+    {
+      "path": "/api/v1/projects",
+      "status": 401
+    }
+  ],
+  "scope": "Full response byte SHA for HTML, startup scripts/styles, immutable catalog, exact SDK metadata indexes and Link installer; no SDK archive or physical operation.",
+  "githubBackupEvidence": "docs/evidence/github-v015-backups-20261208.json",
+  "gui": {
+    "result": "PASS",
+    "editorAsset": "editor-2jm6Tt1-.js",
+    "observedBy": "root CUA actual auth=true guest production UI; actual toolbar chooser, SVG fields and Monaco visible code",
+    "flow": [
+      "Existing legacy Uno OB loaded",
+      "Raw derived Mind+ v2 imported with only dirty confirmation, no mode/page dialog",
+      "Actual fields 200/C3/Half rendered and source category visible/enabled",
+      "Visible code digitalWrite2/HIGH analogWrite3,200 DFTone.play9,131,500",
+      "Actual slider input opened and edited to201, visible code updated201",
+      "Actual UI export and reopen retains201/131 and complete code",
+      "Actual user gas .mp imported and generated Serial9600/println气体指数/analogRead36>=0, exported"
+    ],
+    "consoleErrors": [],
+    "artifacts": [
+      {
+        "source": "C:/Users/flora/Downloads/derived-uno-fields-v2.ob",
+        "path": ".runtime/qa/mindplus-release-20261208/gui-fields-imported.ob",
+        "bytes": 27014,
+        "sha256": "cf35e8db87a1b44193342219690078fc1e22ac00b56e44b5fb58ba413ddd897b",
+        "entries": 8,
+        "sidecar": [
+          "cfzn/mindplus/document.json"
+        ],
+        "mode": "upload",
+        "targetCounts": [
+          {
+            "stage": true,
+            "blocks": 6
+          }
+        ]
+      },
+      {
+        "source": "C:/Users/flora/Downloads/derived-uno-fields-v2 (1).ob",
+        "path": ".runtime/qa/mindplus-release-20261208/gui-fields-edited.ob",
+        "bytes": 27715,
+        "sha256": "8c4046db80043bacda208cb46d8ee2e2bea493e70921a8278cc47eca8f7b5a18",
+        "entries": 9,
+        "sidecar": [
+          "cfzn/mindplus/document.json"
+        ],
+        "mode": "upload",
+        "targetCounts": [
+          {
+            "stage": true,
+            "blocks": 6
+          }
+        ]
+      },
+      {
+        "source": "C:/Users/flora/Downloads/模拟气体传感器.ob",
+        "path": ".runtime/qa/mindplus-release-20261208/gui-gas-original.ob",
+        "bytes": 200319,
+        "sha256": "7f6b54727351f873d10abbf2d8ff47ca349dc80712663e096f852226db02cc9d",
+        "entries": 26,
+        "sidecar": [
+          "cfzn/mindplus/document.json"
+        ],
+        "mode": "upload",
+        "targetCounts": [
+          {
+            "stage": true,
+            "blocks": 0
+          },
+          {
+            "stage": false,
+            "blocks": 12
+          }
+        ]
+      }
+    ],
+    "physicalCalls": 0,
+    "scope": "Four reviewed exact web factories and existing legacy gas compatibility, not full523 runtime support, no real SDK/CLI/hardware compilation.",
+    "initialFailures": ".runtime/qa/mindplus-release-20261208/gui-initial-failures.json",
+    "fieldsFailure": ".runtime/qa/mindplus-release-20261208/gui-fields-first.json",
+    "staleTabCaveat": "An interim IAB reload retained B46 editor; excluded and fresh tab5 verified final2jm module URL before all PASS actions.",
+    "publicSmoke": {
+      "url": "https://ide.xiaodaiyang.top/?mode=guest",
+      "editorAsset": "editor-2jm6Tt1-.js",
+      "originalUiOpens": true,
+      "extensionLibraryOpens": true,
+      "fourObservedCovers": {
+        "complete": true,
+        "naturalWidth": 600
+      },
+      "consoleErrors": [],
+      "scope": "Read-only public startup and extension directory; no public project upload/SDK/physical action"
+    }
+  },
+  "sourceSnapshot": ".runtime/qa/mindplus-release-20261208/palette-source/SNAPSHOT.json",
+  "independentReports": [
+    "tests/MINDPLUS-PALETTE-FIELDS-INDEPENDENT-20261208-REPORT.md",
+    "tests/MINDPLUS-WEB-C1-CROSS-INDEPENDENT-20261208-REPORT.md"
+  ],
+  "installer": {
+    "exitCode": 0,
+    "apiPort": 9113,
+    "target": "/home/wwwroot/cfzn-ide/releases/20261208T022549Z-653a6b31",
+    "backup": "/home/wwwroot/cfzn-ide/backups/20261208T022549Z-653a6b31"
+  },
+  "boundaries": [
+    "Four reviewed exact web factories executable; full catalog/cover/code resources do not mean all523 modules have runtime coverage.",
+    "Realtime SerialFacade not connected; no new Python editor/heavy engine/embedded SDK.",
+    "No actual SDK/CLI compile, serial or physical upload in this release acceptance.",
+    "Native0.1.9 published download, user0.1.5 installation not replaced."
+  ]
+}

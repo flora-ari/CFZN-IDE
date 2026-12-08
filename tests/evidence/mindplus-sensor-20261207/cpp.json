@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "file": "apps/web/evidence/mindplus-sensor-20261207/sensor.cpp",
+  "sha256": "c158b107bc27b6841973fc3fdb57f81936c14aad2c79afc2039f8d3deb2d13bf",
+  "bytes": 346,
+  "adcReads": 2,
+  "comparisonReads": 1,
+  "emptyTextGeneratedAsZero": true,
+  "serialBaud": 9600,
+  "source": "Frontend final bundle GUI actual generator output, independently asserted text here; not this branch browser run",
+  "boundary": "No compile/hardware execution; GUI save/reopen final report still pending"
+}

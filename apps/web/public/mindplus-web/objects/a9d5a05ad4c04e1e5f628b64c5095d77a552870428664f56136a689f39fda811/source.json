@@ -1,0 +1,38 @@
+{
+  "id": "RTC",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "实时时钟模块",
+    "en": "RTC Module"
+  },
+  "description": {
+    "zh-cn": "支持 YFROBOT: RTC-DS1307、PCF8563、DS3231三种实时时钟模块。",
+    "en": "Support YFROBOT: RTC-DS1307, PCF8563, DS3231, three real-time clock modules."
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "compatibilityId": "yfrobot-yfrobot_rtc-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

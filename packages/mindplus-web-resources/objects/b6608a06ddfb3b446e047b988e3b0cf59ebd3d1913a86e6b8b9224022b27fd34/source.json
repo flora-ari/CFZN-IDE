@@ -1,0 +1,44 @@
+{
+  "id": "GravitySCI",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "Gravity SCI 采集模块",
+    "en": "Gravity SCI"
+  },
+  "description": {
+    "zh-cn": "SKU:DFR0999 SCI采集模块是一款多功能数据采集模块，可连接多种传感器，自动识别统一数据输出。",
+    "en": "SKU:DFR0999 Gravity SCI"
+  },
+  "cover": "_images/GravitySCI.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_User_RP2040_SCI@1.0.0"
+  ],
+  "compatibilityId": "liliang-gravitysci-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

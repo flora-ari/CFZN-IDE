@@ -1,0 +1,33 @@
+{
+  "id": "MBT0012-SD",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "物联网主题扩展板",
+    "en": "micro:IoT Board for Cloud"
+  },
+  "description": {
+    "zh-cn": "支持插WiFi卡联网的micro:bit扩展板，为物联网课堂教学提供了出色的解决方案",
+    "en": "The micro:bit expansion board supports WiFi card interconnection, providing an excellent solution for Internet of Things classroom teaching"
+  },
+  "cover": "_images/MBT0012-SD.png",
+  "author": "DFRobot",
+  "feature": [
+    "shield"
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_SSD1306@1.0.2",
+    "DFRobot_Mindplus_NeoPixel@1.0.1",
+    "DFRobot_Mindplus_MicroIotCloud@1.0.0"
+  ],
+  "compatibilityId": "microIoTCloud",
+  "sku": "MBT0012-SD",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "@ccraft/mindplus-codegen-program",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": { "types": "./index.d.ts", "import": "./index.mjs" } },
+  "scripts": { "test": "node --test test/*.test.mjs", "fixture": "node fixtures/export.mjs" },
+  "engines": { "node": ">=22.12.0" }
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "proposalSha256": "7c23529287a40b639512a5c6f9c59cce81a879a0aab2bb4a92404efe89df3e12",
+  "mapSha256": "d33424ba86dacc9d04a70c91e371304d662f274579515d9bacdfcfbd4ee7e5a9",
+  "references": 677,
+  "archives": 534,
+  "declaredArchiveBytes": 13974269401,
+  "indexes": [
+    {
+      "source": "core",
+      "fileName": "package_mindplus_index.json",
+      "sha256": "93d6fdd2e03565f362b16f8a0fa258ba5b63a41127fbb181e45fed6ae8fe1236",
+      "sizeBytes": 230595,
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/93d6fdd2e03565f362b16f8a0fa258ba5b63a41127fbb181e45fed6ae8fe1236/package_mindplus_index.json",
+      "rawSha256": "ee348d3625650b884cabc6bc8c90ad9e41d78235d5f2124fea8f4eb449eacd1e"
+    },
+    {
+      "source": "library",
+      "fileName": "library_index.json",
+      "sha256": "5629ccded4fd82bda7938b0c7e2ce6fc9a47a9d0af7b35608904263531181e36",
+      "sizeBytes": 196202,
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/web/5629ccded4fd82bda7938b0c7e2ce6fc9a47a9d0af7b35608904263531181e36/library_index.json",
+      "rawSha256": "23de10e08c9361b55a7fdf3725668301ed35f2dac089083edb4fa5620efdab06"
+    }
+  ]
+}

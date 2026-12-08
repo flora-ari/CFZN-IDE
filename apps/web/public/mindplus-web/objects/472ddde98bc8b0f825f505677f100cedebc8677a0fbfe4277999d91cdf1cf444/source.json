@@ -1,0 +1,32 @@
+{
+  "id": "DawnMotor",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "曙光编程马达驱动",
+    "en": "Motor drive of DAWN"
+  },
+  "description": {
+    "zh-cn": "通过D5、D6、A1、A2引脚驱动两个马达",
+    "en": "Drive two motors through D5, D6, A1, A2 pins"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1"
+  },
+  "compatibilityId": "dawn-dawnmotor-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

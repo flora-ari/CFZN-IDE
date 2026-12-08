@@ -1,0 +1,23 @@
+✔ real server identity, two authenticated WS, false/0/empty/null and service paths (61.2918ms)
+✔ shared ordinals, accepted failure consumes while synchronous busy rejection does not (26.9096ms)
+✔ lost file and spawn responses reconcile original keys without duplicate execution (230.3155ms)
+✔ a timed-out request with a missing record remains unknown, never silently reused (65.4004ms)
+✔ accepted failure with lost status must not guess a preaccept rejection or reuse ordinal (66.1818ms)
+✔ preflight frame failure consumes no ordinal; queued intent is captured immutably (40.8493ms)
+✔ paged UTF8 logs deduplicate notifications; tail cursor stays stable; nonzero fails (22.9229ms)
+✔ unknown blocks mutations, status/cancel bypass queue, confirmed cancellation releases real ownership (11.5378ms)
+✔ byte chunks preserve an emoji split at 512000, EOF/empty/strict UTF8 and 16MiB guards (479.2064ms)
+✔ unknown write chunk stops append and reconnect only queries original identity (311.304ms)
+✔ real server retained-log truncation remains visible and empty tail never rewinds (313.2486ms)
+✔ closing this client command socket does not cancel its other process socket (29.2301ms)
+✔ malformed terminal status and conflicting event identities are never success (10.4114ms)
+✔ 404 and untruthful product/version are rejected without any engine fallback (7.762ms)
+✔ instance change permanently retires old handles; no new client or spawn replay (15.7603ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1939.2183

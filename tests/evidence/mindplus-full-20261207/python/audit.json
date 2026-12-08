@@ -1,0 +1,72 @@
+{
+  "result": "PASS static source inventory",
+  "registrations": 75,
+  "sourcesVerified": 71,
+  "exportClasses": 75,
+  "slots": 844,
+  "scope": {
+    "instance": 824,
+    "static": 20
+  },
+  "spans": 2532,
+  "groups": {
+    "pure-body-extraction-candidate": 64,
+    "environment-adaptation": 3,
+    "unresolved-free-binding": 1,
+    "module-or-constructor-review": 7
+  },
+  "unbound": [
+    {
+      "id": "operator",
+      "method": "operator_join",
+      "name": "code",
+      "parameters": [
+        "block",
+        "parameter"
+      ]
+    },
+    {
+      "id": "operator",
+      "method": "operator_letter_of",
+      "name": "parameter",
+      "parameters": [
+        "block"
+      ]
+    },
+    {
+      "id": "operator",
+      "method": "operator_contains",
+      "name": "parameter",
+      "parameters": [
+        "block"
+      ]
+    },
+    {
+      "id": "operator",
+      "method": "operator_round",
+      "name": "parameter",
+      "parameters": [
+        "block"
+      ]
+    }
+  ],
+  "environmentReferences": [
+    {
+      "id": "control",
+      "method": "control_wait_esp32_mpy",
+      "name": "console"
+    },
+    {
+      "id": "esp32",
+      "method": "esp32_getNote",
+      "name": "eval"
+    },
+    {
+      "id": "radio",
+      "method": "radio_receivingSpecificEven",
+      "name": "Buffer"
+    }
+  ],
+  "emptySlots": 8,
+  "boundary": "Static default class/descriptor/source identity only; CPP comparison context list not Python collector closure, no generation/runtime/board support claim"
+}

@@ -1,0 +1,11 @@
+{
+  "result": "PASS",
+  "scope": "Root independent declared-file rehash and original-vs-new 1059-row deep comparison; no source factory, network or promotion",
+  "freezeSha256": "dc984469ef24595106753a5f6099d77aa1e12429eea0f476055a709b6bc3fea3",
+  "declaredFiles": 1096,
+  "declaredBytes": 42382311,
+  "oldCatalog": "4d6f8c0fb6243081eb77369334b2e80a0a13e0fcb8c68b387f83f4f736e00b52",
+  "newCatalog": "7590e2f592be079b2098e851c0912d46575f2aad83434d2a14cff330ccecb79b",
+  "changedVersions": 59,
+  "codePinned": 523
+}

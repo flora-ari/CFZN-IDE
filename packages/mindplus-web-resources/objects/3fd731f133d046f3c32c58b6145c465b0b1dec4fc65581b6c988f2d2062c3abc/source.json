@@ -1,0 +1,46 @@
+{
+  "id": "sen0514",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "ENS160空气质量传感器",
+    "en": "ENS160 Air Quality Sensor"
+  },
+  "description": {
+    "zh-cn": "测量TVOC（总挥发性有机化合物）、eCO2（相对二氧化碳）、AQI（空气质量指数）",
+    "en": "Measures TVOC (Total Volatile Organic Compounds), eCO2 (Relative Carbon) "
+  },
+  "cover": "_images/SEN0514.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "isDevice": false,
+  "compatibilityId": "sen0514",
+  "sku": "SEN0514",
+  "libraryConfig": [
+    "DFRobot_Mindplus_ENS160@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

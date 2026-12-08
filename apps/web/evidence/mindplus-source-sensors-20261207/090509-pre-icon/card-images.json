@@ -1,0 +1,57 @@
+{
+  "cardImages": [
+    {
+      "src": "http://127.0.0.1:51999/cfzn-extensions/extensions/dfr0022/assets/block.svg",
+      "currentSrc": "http://127.0.0.1:51999/cfzn-extensions/extensions/dfr0022/assets/block.svg",
+      "complete": true,
+      "naturalWidth": 356,
+      "naturalHeight": 281,
+      "box": {
+        "width": 235.71875,
+        "height": 186
+      },
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "src": "http://127.0.0.1:51999/cfzn-extensions/extensions/sen0114/assets/block.svg",
+      "currentSrc": "http://127.0.0.1:51999/cfzn-extensions/extensions/sen0114/assets/block.svg",
+      "complete": true,
+      "naturalWidth": 188,
+      "naturalHeight": 257,
+      "box": {
+        "width": 135.75,
+        "height": 186
+      },
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "src": "http://127.0.0.1:51999/cfzn-extensions/extensions/dfr0076/assets/block.svg",
+      "currentSrc": "http://127.0.0.1:51999/cfzn-extensions/extensions/dfr0076/assets/block.svg",
+      "complete": true,
+      "naturalWidth": 356,
+      "naturalHeight": 281,
+      "box": {
+        "width": 235.71875,
+        "height": 186
+      },
+      "background": "rgba(0, 0, 0, 0)"
+    }
+  ],
+  "imageResponses": [
+    {
+      "url": "http://127.0.0.1:51999/cfzn-extensions/extensions/dfr0022/assets/block.svg",
+      "status": 200,
+      "contentType": "image/svg+xml"
+    },
+    {
+      "url": "http://127.0.0.1:51999/cfzn-extensions/extensions/sen0114/assets/block.svg",
+      "status": 200,
+      "contentType": "image/svg+xml"
+    },
+    {
+      "url": "http://127.0.0.1:51999/cfzn-extensions/extensions/dfr0076/assets/block.svg",
+      "status": 200,
+      "contentType": "image/svg+xml"
+    }
+  ]
+}

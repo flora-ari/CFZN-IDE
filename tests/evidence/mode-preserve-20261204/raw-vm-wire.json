@@ -1,0 +1,39 @@
+{
+  "result": "PASS narrow non-reproduction",
+  "real": "bundled VM/runtime/Arduino device and serial RPC implementation",
+  "transport": "controlled wire only, not physical serial or GUI",
+  "selected": "arduinoUno",
+  "events": [
+    {
+      "realtime": false,
+      "device": "arduinoUno"
+    },
+    {
+      "realtime": true,
+      "device": "arduinoUno"
+    }
+  ],
+  "calls": [
+    {
+      "op": "open"
+    },
+    {
+      "op": "rpc",
+      "method": "discover"
+    },
+    {
+      "op": "rpc",
+      "method": "connect"
+    },
+    {
+      "op": "rpc",
+      "method": "read"
+    },
+    {
+      "op": "rpc",
+      "method": "updateBaudrate"
+    }
+  ],
+  "modeInducedCloses": 0,
+  "scope": "immediate raw mode roundtrip only; no native GUI mount, no firmata readiness/long-term heartbeat, no claim user fault reproduced"
+}

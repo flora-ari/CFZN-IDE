@@ -1,0 +1,37 @@
+{
+  "id": "L298N",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "L298N 微型电机驱动",
+    "en": " L298N "
+  },
+  "description": {
+    "zh-cn": "L298N 微型电机驱动",
+    "en": "L298N Miniature motor drive "
+  },
+  "cover": "_images/L298N.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "compatibilityId": "nick-l298n-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

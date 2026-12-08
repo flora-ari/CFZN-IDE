@@ -182,6 +182,7 @@ test('connection, direct native discover/upload and controller start reject miss
   const source = { deviceId: 'arduinoUno', code: 'void setup(){}', documentId: 1, editVersion: 1, realtime: false, moduleIds: [] };
   const hardware = new HardwareController(session, () => source, base, () => {}, async () => { requests++; throw new Error('must not request'); });
   hardware.setLinkGuard(link);
+  hardware.portId = 'COM3'; // This test reaches the Link guard after the explicit-selection precondition.
   const socket = new NativeSerialSocket(hardware), replies: any[] = []; socket.setHandleMessage(reply => replies.push(reply)); socket.open();
   try {
     await assert.rejects(Promise.resolve(hardware.start(false)), /安装并启动 CCraft Link/);
@@ -208,7 +209,7 @@ test('identified Link with no ports and no toolchain stays ready without downloa
     await hardware.refresh(); assert.equal(link.showingGuide, false);
     online = true; await hardware.refresh();
     assert.equal(link.state.status, 'ready'); assert.equal(hardware.snapshot().localService.status, 'online'); assert.deepEqual(hardware.ports, []);
-    assert.match(hardware.startDisabledReason(false), /工具链/); assert.equal(link.showingGuide, false); assert.equal(posts, 0); assert.equal(hardware.busy, false);
+    assert.match(hardware.startDisabledReason(false), /串口未选择/); assert.equal(link.showingGuide, false); assert.equal(posts, 0); assert.equal(hardware.busy, false);
     await hardware.refresh(); assert.equal(posts, 0);
   } finally { link.dispose(); }
 });

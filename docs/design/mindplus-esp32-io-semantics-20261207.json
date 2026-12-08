@@ -1,0 +1,771 @@
+{
+  "schemaVersion": 1,
+  "scope": "官方上传主板小包的静态IO和串口证据；未执行插件或硬件。仅所列版本；不从名称外推其它版本/板型。",
+  "packages": [
+    {
+      "deviceId": "dev-DFRobot-Esp32@0.0.3",
+      "url": "https://resource.mindplus.top/mindplus/upload/devices/dev-DFRobot-Esp32@0.0.3.zip",
+      "zipBytes": 132798,
+      "zipSha256": "4f24d8f232e0dfb93e0fe98061396236d260dd79f297a405d84fa31f22d76962",
+      "mainSha256": "e2609de1828a31a82b98172983ccae3084fb1b58808c4aa6daf9b65ecc9e694b",
+      "config": {
+        "id": "Esp32",
+        "version": "0.0.3",
+        "author": "DFRobot",
+        "name": {
+          "zh-cn": "ESP32",
+          "en": "ESP32"
+        },
+        "boardConfig": {
+          "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json",
+          "board": "esp32:esp32:esp32",
+          "fqbn": "esp32:esp32:esp32:UploadSpeed=921600,CPUFreq=240,FlashFreq=80,FlashMode=qio,FlashSize=4M,PartitionScheme=default,DebugLevel=none,PSRAM=disabled,LoopCore=1,EventsCore=1,EraseFlash=none,JTAGAdapter=default,ZigbeeMode=default",
+          "version": "3.3.7-df",
+          "showMenu": true
+        }
+      },
+      "blocks": [
+        {
+          "opcode": "start",
+          "blockType": "l.default.HAT",
+          "arguments": {}
+        },
+        {
+          "opcode": "set_pinMode",
+          "blockType": "l.default.COMMAND",
+          "arguments": {
+            "PIN": "{type:u.default.NUMBER,defaultValue:16,inputTypes:(0,g.default)(C.default.NUMBER)}",
+            "PINMODE": "{type:u.default.STRING,menu:\"pinModeMenu\",defaultValue:L.A}"
+          }
+        },
+        {
+          "opcode": "read_analog",
+          "blockType": "l.default.REPORTER",
+          "arguments": {
+            "PIN": "{type:u.default.NUMBER,defaultValue:25,inputTypes:(0,g.default)(C.default.NUMBER)}"
+          }
+        },
+        {
+          "opcode": "set_pwm",
+          "blockType": "l.default.COMMAND",
+          "arguments": {
+            "PIN": "{type:u.default.NUMBER,defaultValue:16,inputTypes:(0,g.default)(C.default.NUMBER)}",
+            "VALUE": "{type:u.default.SLIDER,inputParams:{rangeMax:255,rangeMin:0},defaultValue:200,inputTypes:(0,g.default)(C.default.NUMBER)}"
+          }
+        },
+        {
+          "opcode": "set_digital",
+          "blockType": "l.default.COMMAND",
+          "arguments": {
+            "PIN": "{type:u.default.NUMBER,defaultValue:16,inputTypes:(0,g.default)(C.default.NUMBER)}",
+            "LEVEL": "{type:u.default.STRING,menu:\"levelMenu\",defaultValue:c}"
+          }
+        },
+        {
+          "opcode": "serial_send",
+          "blockType": "l.default.COMMAND",
+          "arguments": {
+            "WAY": "{type:u.default.STRING,menu:\"printWayMenu\",defaultValue:j}",
+            "STRING": "{type:u.default.STRING,defaultValue:\"hello\",inputTypes:[].concat((0,g.default)(C.default.NUMBER),[C.default.STRING])}",
+            "LINE": "{type:u.default.STRING,menu:\"lineMenu\",defaultValue:p}"
+          }
+        },
+        {
+          "opcode": "readserialdata",
+          "blockType": "l.default.REPORTER",
+          "arguments": {}
+        },
+        {
+          "opcode": "set_serial",
+          "blockType": "l.default.COMMAND",
+          "arguments": {
+            "BAUD": "{type:u.default.STRING,menu:\"baudMenu\",defaultValue:x.D}"
+          }
+        },
+        {
+          "opcode": "readserialIntfloat",
+          "blockType": "l.default.REPORTER",
+          "arguments": {
+            "READTYPE": "{type:u.default.STRING,menu:\"typeMenu\",defaultValue:d}"
+          }
+        },
+        {
+          "opcode": "read_dig",
+          "blockType": "l.default.BOOLEAN",
+          "arguments": {
+            "PIN": "{type:u.default.NUMBER,defaultValue:16,inputTypes:(0,g.default)(C.default.NUMBER)}"
+          }
+        },
+        {
+          "opcode": "havenumberread",
+          "blockType": "l.default.BOOLEAN",
+          "arguments": {}
+        }
+      ],
+      "methods": [
+        {
+          "name": "set_pinMode",
+          "sourceOffset": 13803,
+          "source": "function(e,t,i){var M=i.PIN.code,g=i.PINMODE.code;return e.addSetup(\"set_pinMode_\".concat(M),\"\",9,!0),\"pinMode(\".concat(M,\", \").concat(g,\");\")}"
+        },
+        {
+          "name": "read_analog",
+          "sourceOffset": 14162,
+          "source": "function(e,t,i){var M=i.PIN.code;return[\"analogRead(\".concat(M,\")\"),e.ORDER_UNARY_POSTFIX]}"
+        },
+        {
+          "name": "set_digital",
+          "sourceOffset": 14280,
+          "source": "function(e,t,i){var M=i.PIN.code,g=i.LEVEL.code;return e.addSetup(\"set_pinMode_\".concat(M),\"pinMode(\".concat(M,\", OUTPUT);\"),9),\"digitalWrite(\".concat(M,\", \").concat(g,\");\")}"
+        },
+        {
+          "name": "set_pwm",
+          "sourceOffset": 14481,
+          "source": "function(e,t,i){var M=i.PIN.code,g=i.VALUE.code;return\"analogWrite(\".concat(M,\", \").concat(g,\");\")}"
+        },
+        {
+          "name": "serial_send",
+          "sourceOffset": 14603,
+          "source": "function(t,i,M){var g,I=M.WAY.code,T=M.LINE.code,u=M.STRING.code,l=M.STRING.parType;return g=e.getArduinoPrintStr(I,T,u,\"Serial\",l,M.STRING,t),t.addSetup(\"Serial\",\"Serial.begin(9600);\",9),g}"
+        },
+        {
+          "name": "readserialdata",
+          "sourceOffset": 14963,
+          "source": "function(e,t,i){return e.addSetup(\"Serial\",\"Serial.begin(9600);\",9),[\"Serial.read()\",e.ORDER_ATOMIC]}"
+        },
+        {
+          "name": "set_serial",
+          "sourceOffset": 15094,
+          "source": "function(e,t,i){var M=i.BAUD.code;return e.addSetup(\"Serial\",\"\",9,!0),\"Serial.begin(\".concat(M,\");\")}"
+        },
+        {
+          "name": "readserialIntfloat",
+          "sourceOffset": 15221,
+          "source": "function(e,t,i){var M=i.READTYPE.code,g=\"\";return g=\"int\"===M?\"Serial.parseInt()\":\"float\"===M?\"Serial.parseFloat()\":\"Serial.readStringUntil('\\\\n')\",e.addSetup(\"Serial\",\"Serial.begin(9600);\",9),[g,e.ORDER_ATOMIC]}"
+        },
+        {
+          "name": "getArduinoPrintStr",
+          "sourceOffset": 16497,
+          "source": "function(t,i,M,g,I,T,u){var l=\"\";if(\"text\"===T.parType&&(isNaN(Number(M))&&(M=u.escapeCharacter(M,[/\\\\/g,/\\\"/g],[\"\\\\\\\\\",'\\\\\"'])),M='\"'+M+'\"'),\"original output\"===t){if(\"text\"!==T.parType)\"string\"===e.typeJudgment(T.checkType||[\"\"])&&(M+=\".c_str()\");else-1!==M.indexOf('\"')&&(M=M.slice(1,M.length-1)),M=M.match(/^[ ]+$/)||isNaN(Number(M))||-1!==M.indexOf(\" \")?'\"'.concat(M,'\"'):Number(M);l=\"Wrap\"===i?g+\".write((int)\"+M+\");\\n\\t\"+g+\".println();\":g+\".write((int)\"+M+\");\"}else if(\"string output\"===t)l=\"Wrap\"===i?g+\".println(\"+M+\");\":g+\".print(\"+M+\");\";else if(\"HEX output\"===t){if(\"text\"!==T.parType)M=\"string\"===e.typeJudgment(T.checkType||[\"\"])?\"String(\".concat(M,\").charAt(0)\"):\"int32_t(\".concat(M,\")\");else-1!==M.indexOf('\"')&&(M=M.slice(1,M.length-1)),isNaN(Number(M))?M='String(\"'.concat(M,'\").charAt(0)'):-1!==M.indexOf(\"0x\")||(M=Number(M));l=\"Wrap\"===i?g+\".println(\"+M+\", HEX);\":g+\".print(\"+M+\", HEX);\"}return l}"
+        },
+        {
+          "name": "getSerialPortName",
+          "sourceOffset": 59975,
+          "source": "function(e,t){var i=\"\".concat(e.toLowerCase(),\":\").concat(t.toLowerCase());if(\"ea60:10c4\"===i||\"7523:1a86\"===i)return\"ESP32 Device\"}"
+        },
+        {
+          "name": "read_dig",
+          "sourceOffset": 13973,
+          "source": "function(e,t,i){var M=i.PIN.code;return e.addSetup(\"set_pinMode_\".concat(M),\"pinMode(\".concat(M,\", INPUT);\"),9),[\"digitalRead(\".concat(M,\")\"),e.ORDER_UNARY_POSTFIX]}"
+        },
+        {
+          "name": "havenumberread",
+          "sourceOffset": 14820,
+          "source": "function(e,t,i){return e.addSetup(\"Serial\",\"Serial.begin(9600);\",9),[\"Serial.available()\",e.ORDER_UNARY_POSTFIX]}"
+        }
+      ],
+      "constants": {
+        "c": "HIGH",
+        "y": "LOW",
+        "j": "string output",
+        "r": "original output",
+        "n": "HEX output",
+        "p": "Wrap",
+        "w": "No-Wrap"
+      }
+    },
+    {
+      "deviceId": "dev-DFRobot-firebeetleEsp32E@0.0.3",
+      "url": "https://resource.mindplus.top/mindplus/upload/devices/dev-DFRobot-firebeetleEsp32E@0.0.3.zip",
+      "zipBytes": 109578,
+      "zipSha256": "c52d6821afc145c755ef1232da246120a0fe2889fb7fa79423966a60cb3c5025",
+      "mainSha256": "e8dbf9c1abdfa5b4146358d597dac733690526fbfc0bfc8b59d354738facfc3b",
+      "config": {
+        "id": "firebeetleEsp32E",
+        "version": "0.0.3",
+        "author": "DFRobot",
+        "compatibilityId": "fireBeetleEsp32E",
+        "name": {
+          "zh-cn": "FireBeetle ESP32-E",
+          "en": "FireBeetle ESP32-E"
+        },
+        "boardConfig": {
+          "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json",
+          "board": "mindplus:esp32:fireBeetleEsp32E",
+          "fqbn": "mindplus:esp32:fireBeetleEsp32E:FlashFreq=80,UploadSpeed=921600,DebugLevel=none",
+          "version": "0.0.1"
+        }
+      },
+      "blocks": [
+        {
+          "opcode": "start",
+          "blockType": "r.default.HAT",
+          "arguments": {}
+        },
+        {
+          "opcode": "firebeetle_set_pinMode",
+          "blockType": "r.default.COMMAND",
+          "arguments": {
+            "PIN": "{type:u.default.STRING,menu:\"digMenu\",defaultValue:this.digitalReadPins[0].value}",
+            "PINMODE": "{type:u.default.STRING,menu:\"pinModeMenu\",defaultValue:P.A}"
+          }
+        },
+        {
+          "opcode": "firebeetle_read_analog",
+          "blockType": "r.default.REPORTER",
+          "arguments": {
+            "PIN": "{type:u.default.STRING,menu:\"anaMenu\",defaultValue:this.analogReadPins[0].value}"
+          }
+        },
+        {
+          "opcode": "firebeetle_set_pwm",
+          "blockType": "r.default.COMMAND",
+          "arguments": {
+            "PIN": "{type:u.default.STRING,menu:\"pwmMenu\",defaultValue:this.analogWritePins[3].value}",
+            "VALUE": "{type:u.default.SLIDER,inputParams:{rangeMax:1023,rangeMin:0},defaultValue:666,inputTypes:(0,a.default)(g.default.NUMBER)}"
+          }
+        },
+        {
+          "opcode": "firebeetle_set_digital",
+          "blockType": "r.default.COMMAND",
+          "arguments": {
+            "PIN": "{type:u.default.STRING,menu:\"digMenu\",defaultValue:this.digitalWritePins[0].value}",
+            "LEVEL": "{type:u.default.STRING,menu:\"levelMenu\",defaultValue:X}"
+          }
+        },
+        {
+          "opcode": "firebeetle_read_pin_level",
+          "blockType": "r.default.REPORTER",
+          "arguments": {
+            "PIN": "{type:u.default.STRING,menu:\"digMenu\",defaultValue:this.digitalReadPins[0].value}",
+            "LEVEL": "{type:u.default.STRING,menu:\"levelMenu\",defaultValue:X}",
+            "TIMEOUT": "{type:u.default.NUMBER,defaultValue:2e4,inputTypes:(0,a.default)(g.default.NUMBER)}"
+          }
+        },
+        {
+          "opcode": "firebeetle_serial_send",
+          "blockType": "r.default.COMMAND",
+          "arguments": {
+            "WAY": "{type:u.default.STRING,menu:\"printWayMenu\",defaultValue:K}",
+            "STRING": "{type:u.default.STRING,defaultValue:\"hello\",inputTypes:[].concat((0,a.default)(g.default.NUMBER),[g.default.STRING])}",
+            "LINE": "{type:u.default.STRING,menu:\"lineMenu\",defaultValue:ee}"
+          }
+        },
+        {
+          "opcode": "firebeetle_readserialdata",
+          "blockType": "r.default.REPORTER",
+          "arguments": {}
+        },
+        {
+          "opcode": "firebeetle_set_serial",
+          "blockType": "r.default.COMMAND",
+          "arguments": {
+            "BAUD": "{type:u.default.STRING,menu:\"baudMenu\",defaultValue:le.D}"
+          }
+        },
+        {
+          "opcode": "firebeetle_readserialIntfloat",
+          "blockType": "r.default.REPORTER",
+          "arguments": {
+            "READTYPE": "{type:u.default.STRING,menu:\"typeMenu\",defaultValue:ie}"
+          }
+        },
+        {
+          "opcode": "firebeetle_read_dig",
+          "blockType": "r.default.BOOLEAN",
+          "arguments": {
+            "PIN": "{type:u.default.STRING,menu:\"digMenu\",defaultValue:this.digitalReadPins[0].value}"
+          }
+        },
+        {
+          "opcode": "firebeetle_havenumberread",
+          "blockType": "r.default.BOOLEAN",
+          "arguments": {}
+        }
+      ],
+      "methods": [
+        {
+          "name": "_initPWM",
+          "sourceOffset": 14953,
+          "source": "function(){return[{text:\"D5/IO0\",value:A},{text:\"D9/IO2\",value:p},{text:\"D8/IO5\",value:M},{text:\"D7/IO13\",value:C},{text:\"A4/IO15\",value:N},{text:\"D2/IO25\",value:y},{text:\"D3/IO26\",value:f},{text:\"D4/IO27\",value:m}]}"
+        },
+        {
+          "name": "firebeetle_set_pinMode",
+          "sourceOffset": 19301,
+          "source": "function(e,t,l){var i=l.PIN.code,a=l.PINMODE.code;return e.addSetup(\"set_pinMode_\".concat(i),\"\",9,!0),\"pinMode(\".concat(i,\", \").concat(a,\");\")}"
+        },
+        {
+          "name": "firebeetle_read_analog",
+          "sourceOffset": 19682,
+          "source": "function(e,t,l){var i=l.PIN.code;return[\"analogRead(\".concat(i,\")\"),e.ORDER_UNARY_POSTFIX]}"
+        },
+        {
+          "name": "firebeetle_set_digital",
+          "sourceOffset": 19811,
+          "source": "function(e,t,l){var i=l.PIN.code,a=l.LEVEL.code;return e.addSetup(\"set_pinMode_\".concat(i),\"pinMode(\".concat(i,\", OUTPUT);\"),9),\"digitalWrite(\".concat(i,\", \").concat(a,\");\")}"
+        },
+        {
+          "name": "firebeetle_set_pwm",
+          "sourceOffset": 20023,
+          "source": "function(e,t,l){var i=l.PIN.code,a=l.VALUE.code;return\"analogWrite(\".concat(i,\", \").concat(a,\");\")}"
+        },
+        {
+          "name": "firebeetle_read_pin_level",
+          "sourceOffset": 21125,
+          "source": "function(e,t,l){var i=l.PIN.code,a=l.LEVEL.code,o=l.TIMEOUT.code;return[\"pulseIn(\".concat(i,\", \").concat(a,\", \").concat(o,\")\"),e.ORDER_ATOMIC]}"
+        },
+        {
+          "name": "firebeetle_serial_send",
+          "sourceOffset": 21309,
+          "source": "function(t,l,i){var a,o=i.WAY.code,I=i.LINE.code,u=i.STRING.code,r=i.STRING.parType;return a=e.getArduinoPrintStr(o,I,u,\"Serial\",r,i.STRING,t),t.addSetup(\"Serial\",\"Serial.begin(9600);\",9),a}"
+        },
+        {
+          "name": "firebeetle_readserialdata",
+          "sourceOffset": 21691,
+          "source": "function(e,t,l){return e.addSetup(\"Serial\",\"Serial.begin(9600);\",9),[\"Serial.read()\",e.ORDER_ATOMIC]}"
+        },
+        {
+          "name": "firebeetle_set_serial",
+          "sourceOffset": 21833,
+          "source": "function(e,t,l){var i=l.BAUD.code;return e.addSetup(\"Serial\",\"\",9,!0),\"Serial.begin(\".concat(i,\");\")}"
+        },
+        {
+          "name": "firebeetle_readserialIntfloat",
+          "sourceOffset": 21971,
+          "source": "function(e,t,l){var i=l.READTYPE.code,a=\"\";return a=\"int\"===i?\"Serial.parseInt()\":\"float\"===i?\"Serial.parseFloat()\":\"Serial.readStringUntil('\\\\n')\",e.addSetup(\"Serial\",\"Serial.begin(9600);\",9),[a,e.ORDER_ATOMIC]}"
+        },
+        {
+          "name": "getArduinoPrintStr",
+          "sourceOffset": 23283,
+          "source": "function(t,l,i,a,o,I,u){var r=\"\";if(\"text\"===I.parType&&(isNaN(Number(i))&&(i=u.escapeCharacter(i,[/\\\\/g,/\\\"/g],[\"\\\\\\\\\",'\\\\\"'])),i='\"'+i+'\"'),\"original output\"===t){if(\"text\"!==I.parType)\"string\"===e.typeJudgment(I.checkType||[\"\"])&&(i+=\".c_str()\");else-1!==i.indexOf('\"')&&(i=i.slice(1,i.length-1)),i=i.match(/^[ ]+$/)||isNaN(Number(i))||-1!==i.indexOf(\" \")?'\"'.concat(i,'\"'):Number(i);r=\"Wrap\"===l?a+\".write(\"+i+\");\\n\\t\"+a+\".println();\":a+\".write(\"+i+\");\"}else if(\"string output\"===t)r=\"Wrap\"===l?a+\".println(\"+i+\");\":a+\".print(\"+i+\");\";else if(\"HEX output\"===t){if(\"text\"!==I.parType)i=\"string\"===e.typeJudgment(I.checkType||[\"\"])?\"String(\".concat(i,\").charAt(0)\"):\"int32_t(\".concat(i,\")\");else-1!==i.indexOf('\"')&&(i=i.slice(1,i.length-1)),isNaN(Number(i))?i='String(\"'.concat(i,'\").charAt(0)'):-1!==i.indexOf(\"0x\")||(i=Number(i));r=\"Wrap\"===l?a+\".println(\"+i+\", HEX);\":a+\".print(\"+i+\", HEX);\"}return r}"
+        },
+        {
+          "name": "firebeetle_read_dig",
+          "sourceOffset": 19482,
+          "source": "function(e,t,l){var i=l.PIN.code;return e.addSetup(\"set_pinMode_\".concat(i),\"pinMode(\".concat(i,\", INPUT);\"),9),[\"digitalRead(\".concat(i,\")\"),e.ORDER_UNARY_POSTFIX]}"
+        },
+        {
+          "name": "firebeetle_havenumberread",
+          "sourceOffset": 21537,
+          "source": "function(e,t,l){return e.addSetup(\"Serial\",\"Serial.begin(9600);\",9),[\"Serial.available()\",e.ORDER_UNARY_POSTFIX]}"
+        }
+      ],
+      "constants": {
+        "A": "0",
+        "p": "2",
+        "M": "5",
+        "C": "13",
+        "N": "15",
+        "y": "25",
+        "f": "26",
+        "m": "27",
+        "X": "HIGH",
+        "_": "LOW",
+        "V": "1",
+        "F": "2",
+        "Q": "4",
+        "K": "string output",
+        "q": "original output",
+        "$": "HEX output",
+        "ee": "Wrap",
+        "te": "No-Wrap"
+      }
+    },
+    {
+      "deviceId": "dev-DFRobot-firebeetleEsp32E@0.0.7",
+      "url": "https://resource.mindplus.top/mindplus/upload/devices/dev-DFRobot-firebeetleEsp32E@0.0.7.zip",
+      "zipBytes": 112032,
+      "zipSha256": "40199b0ea557d6c7cfe333992c3f81e3fce2491b1da9cdba3ef26aab998fc938",
+      "mainSha256": "c762c960e9d9ebc81c8832c1e62adb2b538a199f85f3d7a0eaec7510f176f4ae",
+      "config": {
+        "id": "firebeetleEsp32E",
+        "version": "0.0.7",
+        "author": "DFRobot",
+        "compatibilityId": "fireBeetleEsp32E",
+        "name": {
+          "zh-cn": "FireBeetle ESP32-E",
+          "en": "FireBeetle ESP32-E"
+        },
+        "boardConfig": {
+          "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json",
+          "board": "mindplus:esp32:fireBeetleEsp32E",
+          "fqbn": "mindplus:esp32:fireBeetleEsp32E:FlashFreq=80,UploadSpeed=921600,DebugLevel=none",
+          "version": "0.0.4"
+        }
+      },
+      "blocks": [
+        {
+          "opcode": "start",
+          "blockType": "g.default.HAT",
+          "arguments": {}
+        },
+        {
+          "opcode": "firebeetle_set_pinMode",
+          "blockType": "g.default.COMMAND",
+          "arguments": {
+            "PIN": "{type:u.default.STRING,menu:\"digMenu\",defaultValue:this.digitalReadPins[0].value}",
+            "PINMODE": "{type:u.default.STRING,menu:\"pinModeMenu\",defaultValue:w.A}"
+          }
+        },
+        {
+          "opcode": "firebeetle_read_analog",
+          "blockType": "g.default.REPORTER",
+          "arguments": {
+            "PIN": "{type:u.default.STRING,menu:\"anaMenu\",defaultValue:this.analogReadPins[0].value}"
+          }
+        },
+        {
+          "opcode": "firebeetle_set_pwm",
+          "blockType": "g.default.COMMAND",
+          "arguments": {
+            "PIN": "{type:u.default.STRING,menu:\"pwmMenu\",defaultValue:this.analogWritePins[3].value}",
+            "VALUE": "{type:u.default.SLIDER,inputParams:{rangeMax:1023,rangeMin:0},defaultValue:666,inputTypes:(0,a.default)(I.default.NUMBER)}"
+          }
+        },
+        {
+          "opcode": "firebeetle_set_digital",
+          "blockType": "g.default.COMMAND",
+          "arguments": {
+            "PIN": "{type:u.default.STRING,menu:\"digMenu\",defaultValue:this.digitalWritePins[0].value}",
+            "LEVEL": "{type:u.default.STRING,menu:\"levelMenu\",defaultValue:X}"
+          }
+        },
+        {
+          "opcode": "firebeetle_read_pin_level",
+          "blockType": "g.default.REPORTER",
+          "arguments": {
+            "PIN": "{type:u.default.STRING,menu:\"digMenu\",defaultValue:this.digitalReadPins[0].value}",
+            "LEVEL": "{type:u.default.STRING,menu:\"levelMenu\",defaultValue:X}",
+            "TIMEOUT": "{type:u.default.NUMBER,defaultValue:2e4,inputTypes:(0,a.default)(I.default.NUMBER)}"
+          }
+        },
+        {
+          "opcode": "firebeetle_serial_send",
+          "blockType": "g.default.COMMAND",
+          "arguments": {
+            "WAY": "{type:u.default.STRING,menu:\"printWayMenu\",defaultValue:K}",
+            "STRING": "{type:u.default.STRING,defaultValue:\"hello\",inputTypes:[].concat((0,a.default)(I.default.NUMBER),[I.default.STRING])}",
+            "LINE": "{type:u.default.STRING,menu:\"lineMenu\",defaultValue:ee}"
+          }
+        },
+        {
+          "opcode": "firebeetle_readserialdata",
+          "blockType": "g.default.REPORTER",
+          "arguments": {}
+        },
+        {
+          "opcode": "firebeetle_set_serial",
+          "blockType": "g.default.COMMAND",
+          "arguments": {
+            "BAUD": "{type:u.default.STRING,menu:\"baudMenu\",defaultValue:le.D}"
+          }
+        },
+        {
+          "opcode": "firebeetle_readserialIntfloat",
+          "blockType": "g.default.REPORTER",
+          "arguments": {
+            "READTYPE": "{type:u.default.STRING,menu:\"typeMenu\",defaultValue:ie}"
+          }
+        },
+        {
+          "opcode": "firebeetle_read_dig",
+          "blockType": "g.default.BOOLEAN",
+          "arguments": {
+            "PIN": "{type:u.default.STRING,menu:\"digMenu\",defaultValue:this.digitalReadPins[0].value}"
+          }
+        },
+        {
+          "opcode": "firebeetle_havenumberread",
+          "blockType": "g.default.BOOLEAN",
+          "arguments": {}
+        }
+      ],
+      "methods": [
+        {
+          "name": "_initPWM",
+          "sourceOffset": 14953,
+          "source": "function(){return[{text:\"D5/IO0\",value:p},{text:\"D9/IO2\",value:y},{text:\"D8/IO5\",value:f},{text:\"D7/IO13\",value:A},{text:\"A4/IO15\",value:N},{text:\"D2/IO25\",value:M},{text:\"D3/IO26\",value:C},{text:\"D4/IO27\",value:m}]}"
+        },
+        {
+          "name": "firebeetle_set_pinMode",
+          "sourceOffset": 19301,
+          "source": "function(e,t,l){var i=l.PIN.code,a=l.PINMODE.code;return e.addSetup(\"set_pinMode_\".concat(i),\"\",9,!0),\"pinMode(\".concat(i,\", \").concat(a,\");\")}"
+        },
+        {
+          "name": "firebeetle_read_analog",
+          "sourceOffset": 19682,
+          "source": "function(e,t,l){var i=l.PIN.code;return[\"analogRead(\".concat(i,\")\"),e.ORDER_UNARY_POSTFIX]}"
+        },
+        {
+          "name": "firebeetle_set_digital",
+          "sourceOffset": 19811,
+          "source": "function(e,t,l){var i=l.PIN.code,a=l.LEVEL.code;return e.addSetup(\"set_pinMode_\".concat(i),\"pinMode(\".concat(i,\", OUTPUT);\"),9),\"digitalWrite(\".concat(i,\", \").concat(a,\");\")}"
+        },
+        {
+          "name": "firebeetle_set_pwm",
+          "sourceOffset": 20023,
+          "source": "function(e,t,l){var i=l.PIN.code,a=l.VALUE.code;return\"analogWrite(\".concat(i,\", \").concat(a,\");\")}"
+        },
+        {
+          "name": "firebeetle_read_pin_level",
+          "sourceOffset": 21125,
+          "source": "function(e,t,l){var i=l.PIN.code,a=l.LEVEL.code,o=l.TIMEOUT.code;return[\"pulseIn(\".concat(i,\", \").concat(a,\", \").concat(o,\")\"),e.ORDER_ATOMIC]}"
+        },
+        {
+          "name": "firebeetle_serial_send",
+          "sourceOffset": 21309,
+          "source": "function(t,l,i){var a,o=i.WAY.code,r=i.LINE.code,u=i.STRING.code,g=i.STRING.parType;return a=e.getArduinoPrintStr(o,r,u,\"Serial\",g,i.STRING,t),t.addSetup(\"Serial\",\"Serial.begin(9600);\",9),a}"
+        },
+        {
+          "name": "firebeetle_readserialdata",
+          "sourceOffset": 21691,
+          "source": "function(e,t,l){return e.addSetup(\"Serial\",\"Serial.begin(9600);\",9),[\"Serial.read()\",e.ORDER_ATOMIC]}"
+        },
+        {
+          "name": "firebeetle_set_serial",
+          "sourceOffset": 21833,
+          "source": "function(e,t,l){var i=l.BAUD.code;return e.addSetup(\"Serial\",\"\",9,!0),\"Serial.begin(\".concat(i,\");\")}"
+        },
+        {
+          "name": "firebeetle_readserialIntfloat",
+          "sourceOffset": 21971,
+          "source": "function(e,t,l){var i=l.READTYPE.code,a=\"\";return a=\"int\"===i?\"Serial.parseInt()\":\"float\"===i?\"Serial.parseFloat()\":\"Serial.readStringUntil('\\\\n')\",e.addSetup(\"Serial\",\"Serial.begin(9600);\",9),[a,e.ORDER_ATOMIC]}"
+        },
+        {
+          "name": "getArduinoPrintStr",
+          "sourceOffset": 23283,
+          "source": "function(t,l,i,a,o,r,u){var g=\"\";if(\"text\"===r.parType&&(isNaN(Number(i))&&(i=u.escapeCharacter(i,[/\\\\/g,/\\\"/g],[\"\\\\\\\\\",'\\\\\"'])),i='\"'+i+'\"'),\"original output\"===t){if(\"text\"!==r.parType)\"string\"===e.typeJudgment(r.checkType||[\"\"])&&(i+=\".c_str()\");else-1!==i.indexOf('\"')&&(i=i.slice(1,i.length-1)),i=i.match(/^[ ]+$/)||isNaN(Number(i))||-1!==i.indexOf(\" \")?'\"'.concat(i,'\"'):Number(i);g=\"Wrap\"===l?a+\".write(\"+i+\");\\n\\t\"+a+\".println();\":a+\".write(\"+i+\");\"}else if(\"string output\"===t)g=\"Wrap\"===l?a+\".println(\"+i+\");\":a+\".print(\"+i+\");\";else if(\"HEX output\"===t){if(\"text\"!==r.parType)i=\"string\"===e.typeJudgment(r.checkType||[\"\"])?\"String(\".concat(i,\").charAt(0)\"):\"int32_t(\".concat(i,\")\");else-1!==i.indexOf('\"')&&(i=i.slice(1,i.length-1)),isNaN(Number(i))?i='String(\"'.concat(i,'\").charAt(0)'):-1!==i.indexOf(\"0x\")||(i=Number(i));g=\"Wrap\"===l?a+\".println(\"+i+\", HEX);\":a+\".print(\"+i+\", HEX);\"}return g}"
+        },
+        {
+          "name": "firebeetle_read_dig",
+          "sourceOffset": 19482,
+          "source": "function(e,t,l){var i=l.PIN.code;return e.addSetup(\"set_pinMode_\".concat(i),\"pinMode(\".concat(i,\", INPUT);\"),9),[\"digitalRead(\".concat(i,\")\"),e.ORDER_UNARY_POSTFIX]}"
+        },
+        {
+          "name": "firebeetle_havenumberread",
+          "sourceOffset": 21537,
+          "source": "function(e,t,l){return e.addSetup(\"Serial\",\"Serial.begin(9600);\",9),[\"Serial.available()\",e.ORDER_UNARY_POSTFIX]}"
+        }
+      ],
+      "constants": {
+        "p": "0",
+        "y": "2",
+        "f": "5",
+        "A": "13",
+        "N": "15",
+        "M": "25",
+        "C": "26",
+        "m": "27",
+        "X": "HIGH",
+        "_": "LOW",
+        "V": "1",
+        "J": "2",
+        "Q": "4",
+        "K": "string output",
+        "q": "original output",
+        "$": "HEX output",
+        "ee": "Wrap",
+        "te": "No-Wrap"
+      }
+    },
+    {
+      "deviceId": "dev-DFRobot-firebeetleEsp32@0.0.3",
+      "url": "https://resource.mindplus.top/mindplus/upload/devices/dev-DFRobot-firebeetleEsp32@0.0.3.zip",
+      "zipBytes": 201189,
+      "zipSha256": "85708033b7af4d8e16e1037c8a595bb95cd71463070ef962a92aa213fdeca9ff",
+      "mainSha256": "159eaff70619556cccd5afcd09e403909bfa8ac8b02b0f9f63be1a8653031c73",
+      "config": {
+        "id": "firebeetleEsp32",
+        "version": "0.0.3",
+        "author": "DFRobot",
+        "compatibilityId": "firebeetleesp32",
+        "name": {
+          "zh-cn": "FireBeetle ESP32",
+          "en": "FireBeetle ESP32"
+        },
+        "boardConfig": {
+          "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json",
+          "board": "mindplus:esp32:fireBeetleEsp32",
+          "fqbn": "mindplus:esp32:fireBeetleEsp32:FlashMode=dio,FlashFreq=80,UploadSpeed=750000,DebugLevel=none",
+          "version": "0.0.1"
+        }
+      },
+      "blocks": [
+        {
+          "opcode": "start",
+          "blockType": "g.default.HAT",
+          "arguments": {}
+        },
+        {
+          "opcode": "firebeetle_set_pinMode",
+          "blockType": "g.default.COMMAND",
+          "arguments": {
+            "PIN": "{type:u.default.STRING,menu:\"digMenu\",defaultValue:this.digitalReadPins[0].value}",
+            "PINMODE": "{type:u.default.STRING,menu:\"pinModeMenu\",defaultValue:L.A}"
+          }
+        },
+        {
+          "opcode": "firebeetle_read_analog",
+          "blockType": "g.default.REPORTER",
+          "arguments": {
+            "PIN": "{type:u.default.STRING,menu:\"anaMenu\",defaultValue:this.analogReadPins[0].value}"
+          }
+        },
+        {
+          "opcode": "firebeetle_set_pwm",
+          "blockType": "g.default.COMMAND",
+          "arguments": {
+            "PIN": "{type:u.default.STRING,menu:\"pwmMenu\",defaultValue:this.analogWritePins[3].value}",
+            "VALUE": "{type:u.default.SLIDER,inputParams:{rangeMax:1023,rangeMin:0},defaultValue:666,inputTypes:(0,a.default)(I.default.NUMBER)}"
+          }
+        },
+        {
+          "opcode": "firebeetle_set_digital",
+          "blockType": "g.default.COMMAND",
+          "arguments": {
+            "PIN": "{type:u.default.STRING,menu:\"digMenu\",defaultValue:this.digitalWritePins[0].value}",
+            "LEVEL": "{type:u.default.STRING,menu:\"levelMenu\",defaultValue:x}"
+          }
+        },
+        {
+          "opcode": "firebeetle_read_pin_level",
+          "blockType": "g.default.REPORTER",
+          "arguments": {
+            "PIN": "{type:u.default.STRING,menu:\"digMenu\",defaultValue:this.digitalWritePins[0].value}",
+            "LEVEL": "{type:u.default.STRING,menu:\"levelMenu\",defaultValue:x}",
+            "TIMEOUT": "{type:u.default.NUMBER,defaultValue:2e4,inputTypes:(0,a.default)(I.default.NUMBER)}"
+          }
+        },
+        {
+          "opcode": "firebeetle_serial_send",
+          "blockType": "g.default.COMMAND",
+          "arguments": {
+            "WAY": "{type:u.default.STRING,menu:\"printWayMenu\",defaultValue:v}",
+            "STRING": "{type:u.default.STRING,defaultValue:\"hello\",inputTypes:[].concat((0,a.default)(I.default.NUMBER),[I.default.STRING])}",
+            "LINE": "{type:u.default.STRING,menu:\"lineMenu\",defaultValue:S}"
+          }
+        },
+        {
+          "opcode": "firebeetle_readserialdata",
+          "blockType": "g.default.REPORTER",
+          "arguments": {}
+        },
+        {
+          "opcode": "firebeetle_set_serial",
+          "blockType": "g.default.COMMAND",
+          "arguments": {
+            "BAUD": "{type:u.default.STRING,menu:\"baudMenu\",defaultValue:W.D}"
+          }
+        },
+        {
+          "opcode": "firebeetle_readserialIntfloat",
+          "blockType": "g.default.REPORTER",
+          "arguments": {
+            "READTYPE": "{type:u.default.STRING,menu:\"typeMenu\",defaultValue:Y}"
+          }
+        },
+        {
+          "opcode": "firebeetle_read_dig",
+          "blockType": "g.default.BOOLEAN",
+          "arguments": {
+            "PIN": "{type:u.default.STRING,menu:\"digMenu\",defaultValue:this.digitalReadPins[0].value}"
+          }
+        },
+        {
+          "opcode": "firebeetle_havenumberread",
+          "blockType": "g.default.BOOLEAN",
+          "arguments": {}
+        }
+      ],
+      "methods": [
+        {
+          "name": "_initPWM",
+          "sourceOffset": 13872,
+          "source": "function(){return[{text:(0,n.formatMessage)({id:\"gui.blocklyText.firebeetleesp32.pwm1\",description:\"Label for the blocklyText of pwm1\",default:\"D5\"}),value:p},{text:(0,n.formatMessage)({id:\"gui.blocklyText.firebeetleesp32.pwm2\",description:\"Label for the blocklyText of pwm2\",default:\"D9\"}),value:A},{text:(0,n.formatMessage)({id:\"gui.blocklyText.firebeetleesp32.pwm3\",description:\"Label for the blocklyText of pwm3\",default:\"D8\"}),value:M},{text:(0,n.formatMessage)({id:\"gui.blocklyText.firebeetleesp32.pwm4\",description:\"Label for the blocklyText of pwm4\",default:\"D7\"}),value:f},{text:(0,n.formatMessage)({id:\"gui.blocklyText.firebeetleesp32.pwm5\",description:\"Label for the blocklyText of pwm5\",default:\"A4\"}),value:C},{text:(0,n.formatMessage)({id:\"gui.blocklyText.firebeetleesp32.pwm6\",description:\"Label for the blocklyText of pwm6\",default:\"D2\"}),value:y},{text:(0,n.formatMessage)({id:\"gui.blocklyText.firebeetleesp32.pwm7\",description:\"Label for the blocklyText of pwm7\",default:\"D3\"}),value:N},{text:(0,n.formatMessage)({id:\"gui.blocklyText.firebeetleesp32.pwm8\",description:\"Label for the blocklyText of pwm8\",default:\"D4\"}),value:m},{text:(0,n.formatMessage)({id:\"gui.blocklyText.firebeetleesp32.pwm9\",description:\"Label for the blocklyText of pwm9\",default:\"D6\"}),value:k}]}"
+        },
+        {
+          "name": "firebeetle_set_pinMode",
+          "sourceOffset": 20484,
+          "source": "function(e,t,l){var i=l.PIN.code,a=l.PINMODE.code;return e.addSetup(\"set_pinMode_\".concat(i),\"\",9,!0),\"pinMode(\".concat(i,\", \").concat(a,\");\")}"
+        },
+        {
+          "name": "firebeetle_read_analog",
+          "sourceOffset": 20865,
+          "source": "function(e,t,l){var i=l.PIN.code;return[\"analogRead(\".concat(i,\")\"),e.ORDER_UNARY_POSTFIX]}"
+        },
+        {
+          "name": "firebeetle_set_digital",
+          "sourceOffset": 20994,
+          "source": "function(e,t,l){var i=l.PIN.code,a=l.LEVEL.code;return e.addSetup(\"set_pinMode_\".concat(i),\"pinMode(\".concat(i,\", OUTPUT);\"),9),\"digitalWrite(\".concat(i,\", \").concat(a,\");\")}"
+        },
+        {
+          "name": "firebeetle_set_pwm",
+          "sourceOffset": 21206,
+          "source": "function(e,t,l){var i=l.PIN.code,a=l.VALUE.code;return\"analogWrite(\".concat(i,\", \").concat(a,\");\")}"
+        },
+        {
+          "name": "firebeetle_read_pin_level",
+          "sourceOffset": 22308,
+          "source": "function(e,t,l){var i=l.PIN.code,a=l.LEVEL.code,o=l.TIMEOUT.code;return[\"pulseIn(\".concat(i,\", \").concat(a,\", \").concat(o,\")\"),e.ORDER_ATOMIC]}"
+        },
+        {
+          "name": "firebeetle_serial_send",
+          "sourceOffset": 22492,
+          "source": "function(t,l,i){var a,o=i.WAY.code,r=i.LINE.code,u=i.STRING.code,g=i.STRING.parType;return a=e.getArduinoPrintStr(o,r,u,\"Serial\",g,i.STRING,t),t.addSetup(\"Serial\",\"Serial.begin(9600);\",9),a}"
+        },
+        {
+          "name": "firebeetle_readserialdata",
+          "sourceOffset": 22874,
+          "source": "function(e,t,l){return e.addSetup(\"Serial\",\"Serial.begin(9600);\",9),[\"Serial.read()\",e.ORDER_ATOMIC]}"
+        },
+        {
+          "name": "firebeetle_set_serial",
+          "sourceOffset": 23016,
+          "source": "function(e,t,l){var i=l.BAUD.code;return e.addSetup(\"Serial\",\"\",9,!0),\"Serial.begin(\".concat(i,\");\")}"
+        },
+        {
+          "name": "firebeetle_readserialIntfloat",
+          "sourceOffset": 23154,
+          "source": "function(e,t,l){var i=l.READTYPE.code,a=\"\";return a=\"int\"===i?\"Serial.parseInt()\":\"float\"===i?\"Serial.parseFloat()\":\"Serial.readStringUntil('\\\\n')\",e.addSetup(\"Serial\",\"Serial.begin(9600);\",9),[a,e.ORDER_ATOMIC]}"
+        },
+        {
+          "name": "getArduinoPrintStr",
+          "sourceOffset": 24466,
+          "source": "function(t,l,i,a,o,r,u){var g=\"\";if(\"text\"===r.parType&&(isNaN(Number(i))&&(i=u.escapeCharacter(i,[/\\\\/g,/\\\"/g],[\"\\\\\\\\\",'\\\\\"'])),i='\"'+i+'\"'),\"original output\"===t){if(\"text\"!==r.parType)\"string\"===e.typeJudgment(r.checkType||[\"\"])&&(i+=\".c_str()\");else-1!==i.indexOf('\"')&&(i=i.slice(1,i.length-1)),i=i.match(/^[ ]+$/)||isNaN(Number(i))||-1!==i.indexOf(\" \")?'\"'.concat(i,'\"'):Number(i);g=\"Wrap\"===l?a+\".write(\"+i+\");\\n\\t\"+a+\".println();\":a+\".write(\"+i+\");\"}else if(\"string output\"===t)g=\"Wrap\"===l?a+\".println(\"+i+\");\":a+\".print(\"+i+\");\";else if(\"HEX output\"===t){if(\"text\"!==r.parType)i=\"string\"===e.typeJudgment(r.checkType||[\"\"])?\"String(\".concat(i,\").charAt(0)\"):\"int32_t(\".concat(i,\")\");else-1!==i.indexOf('\"')&&(i=i.slice(1,i.length-1)),isNaN(Number(i))?i='String(\"'.concat(i,'\").charAt(0)'):-1!==i.indexOf(\"0x\")||(i=Number(i));g=\"Wrap\"===l?a+\".println(\"+i+\", HEX);\":a+\".print(\"+i+\", HEX);\"}return g}"
+        },
+        {
+          "name": "firebeetle_read_dig",
+          "sourceOffset": 20665,
+          "source": "function(e,t,l){var i=l.PIN.code;return e.addSetup(\"set_pinMode_\".concat(i),\"pinMode(\".concat(i,\", INPUT);\"),9),[\"digitalRead(\".concat(i,\")\"),e.ORDER_UNARY_POSTFIX]}"
+        },
+        {
+          "name": "firebeetle_havenumberread",
+          "sourceOffset": 22720,
+          "source": "function(e,t,l){return e.addSetup(\"Serial\",\"Serial.begin(9600);\",9),[\"Serial.available()\",e.ORDER_UNARY_POSTFIX]}"
+        }
+      ],
+      "constants": {
+        "p": "9",
+        "A": "2",
+        "M": "5",
+        "f": "13",
+        "C": "15",
+        "y": "25",
+        "N": "26",
+        "m": "27",
+        "k": "10",
+        "x": "HIGH",
+        "D": "LOW",
+        "O": "1",
+        "E": "2",
+        "Z": "4",
+        "v": "string output",
+        "G": "original output",
+        "z": "HEX output",
+        "S": "Wrap",
+        "w": "No-Wrap"
+      }
+    }
+  ],
+  "errors": []
+}

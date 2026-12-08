@@ -1,0 +1,21 @@
+{
+  "result": "PASS",
+  "freeze": {
+    "apps/web/src/App.tsx": "aaf8c17e3dbd9c6d6a3bd6a8890e92e327a02b49d06588696a7331a4aecb544c",
+    "apps/web/src/ProjectDrawer.tsx": "b6258f975c5b764389ec41f06fa45398e9845f29ec19ea704859cef87f3a0e16",
+    "apps/web/src/project-import.ts": "7fd2d2adb434515397be66b3a0165475fac50d51ed3cc974f9c967a2a0bcd2a0",
+    "apps/web/src/editor-protocol.ts": "3750e42eebdd6515b1d397776c90fd4819148c7865d40d068aab46156efbb87e",
+    "apps/web/src/native-project-toolbar.ts": "55ec8a6085b8ac20f939e5619fed675536c48676fc4510dbeefd2544589a191a",
+    "apps/web/src/extensions/adapter.ts": "1fe4e23e84763a625a3ded18784b0ee82c94d47b78e4ae912fae8e7dac12690a",
+    "apps/web/src/openblock.ts": "b26d6b85438798899be0db745335b8c56ed32dcf64c4009b29aae3244851660b",
+    "apps/web/src/style.css": "a6217faebfa8d7bf3ecc1ab4102b86353fc9fdd5696a2e42cb9de60892f539ba",
+    "apps/web/src/mindplus-document/archive.ts": "be67520853e31335943969564331af19ccec1cde1e9897f1d9da7822aa201d9b",
+    "apps/web/src/mindplus-document/schema.ts": "7f07b24519f40f265e5baaea04c4344000f9e68ecd863834debb359da944e3d6",
+    "apps/web/src/mindplus-document/session.ts": "6b8e5c86bbc45d377129e0ed3f33691f01789fdce677be62a18661cc49269e00",
+    "apps/web/src/mindplus-document/types.ts": "e84e5f4babd257b93437c3b9a25bf1c5d05bc96558cfcd475948502f39fb6cd4",
+    "apps/web/src/mindplus-document/types.shared.ts": "6dd1ef07fb44a8ba70b4a1d8133e348e776945911220a719fb5fc29004bb6527",
+    "apps/web/vendor/mindplus/document-v1.schema.json": "3ebb31b6928c640a99c38b027f7a8489513cedd1ad196bfb3988c8c5cbdc096e"
+  },
+  "tests": 11,
+  "boundary": "Actual session and source-extracted iframe transaction tests, not full GUI. Other independent cross/collision evidence recorded separately."
+}

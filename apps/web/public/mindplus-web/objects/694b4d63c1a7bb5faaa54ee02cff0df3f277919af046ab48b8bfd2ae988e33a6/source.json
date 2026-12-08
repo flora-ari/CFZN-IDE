@@ -1,0 +1,32 @@
+{
+  "id": "yfrobotgpble",
+  "version": "0.1.2",
+  "name": {
+    "zh-cn": "YFROBOT BLE蓝牙手柄",
+    "en": "YFROBOT BLE Gamepad"
+  },
+  "description": {
+    "zh-cn": "V0.1.2 BLE蓝牙手柄适配ESP32/掌控板/行空板K10。",
+    "en": "V0.1.2 BLE Bluetooth controller is compatible with ESP32/Master Control Board/Space Board K10."
+  },
+  "author": "YFROBOT",
+  "compatibilityId": "yfrobot-yfrobot_gpble-thirdex",
+  "cover": "cover.png",
+  "isDevice": false,
+  "sku": "YFROBOT",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [],
+  "supportDevices": {
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-Esp32": "^0.0.1",
+    "dev-DFRobot-Esp32S3": "^0.0.1",
+    "dev-DFRobot-handpyESP32S3": "^0.0.1"
+  },
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  }
+}

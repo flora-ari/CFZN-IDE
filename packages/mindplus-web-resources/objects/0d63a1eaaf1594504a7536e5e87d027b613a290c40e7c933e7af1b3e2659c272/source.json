@@ -1,0 +1,31 @@
+{
+  "id": "DFR0647",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "OLED-12832显示屏",
+    "en": "OLED-12832 Display"
+  },
+  "description": {
+    "zh-cn": "小体积显示屏,可用于智能穿戴设备的显示器",
+    "en": "I2C OLED-12832 Display Module"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    "display"
+  ],
+  "isDevice": false,
+  "compatibilityId": "oled12832",
+  "sku": "DFR0647",
+  "libraryConfig": [
+    "DFRobot_Mindplus_U8g2@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

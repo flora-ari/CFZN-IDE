@@ -47,6 +47,7 @@ async function fixture() {
 
 test('connected terminals get service-specific unknown/checking/offline/incompatible blockers before empty Profile, with no POST or close', async () => {
   const f = await fixture(), pending = deferred<Response>();
+  f.hardware.portId = 'COM-MOCK'; // Isolate service diagnostics after all user selections exist.
   const blocked = (reason: RegExp) => {
     for (const upload of [false, true]) {
       assert.match(f.hardware.startDisabledReason(upload), reason);
@@ -54,8 +55,8 @@ test('connected terminals get service-specific unknown/checking/offline/incompat
     }
     const tree = f.view(), [body, actions] = tree.children as Element[];
     assert.equal(button(tree, '编译检查').props.disabled, true); assert.equal(button(tree, '编译并上传').props.disabled, true);
-    assert.match(text(body), reason); assert.match(text(actions), reason);
-    assert.match(text(body), /终端：已连接 · 编译上传：等待本机服务/);
+    assert.match(text(body), reason);
+    assert.doesNotMatch(text(body), /终端：已连接 · 编译上传：等待本机服务/);
     assert.doesNotMatch(text(actions), /请先选择当前主控的 Profile/);
     assert.equal(f.port.closes, 0); assert.equal(f.session.status, 'open'); assert.equal(f.posts().length, 0); assert.equal(f.stopped(), 0);
   };
@@ -75,15 +76,15 @@ test('connected terminals get service-specific unknown/checking/offline/incompat
 test('offline recovery repairs the current Profile and clears preflight feedback, but requires an explicit OS choice and explicit upload', async () => {
   const f = await fixture(), pending = deferred<Response>();
   try {
-    f.failCaps(true); await f.hardware.refresh(); assert.throws(() => f.model.start(true), /Failed to fetch/);
+    f.failCaps(true); await f.hardware.refresh(); assert.throws(() => f.model.start(false), /串口未选择/);
     f.hardware.profileId = 'removed-profile';
     f.pending(pending.promise); const recovering = f.hardware.refresh();
     assert.equal(f.hardware.snapshot().localService.status, 'checking'); assert.equal(f.model.message, '');
     pending.resolve(Response.json(capability())); await recovering; f.pending(); f.failCaps(false);
     assert.equal(f.hardware.profileId, 'esp32'); assert.equal(f.hardware.portId, ''); assert.equal(f.model.message, '');
-    assert.match(f.hardware.startDisabledReason(true), /明确选择本机烧录端口/); assert.equal(f.hardware.startDisabledReason(false), '');
+    assert.match(f.hardware.startDisabledReason(true), /串口未选择/); assert.equal(f.hardware.startDisabledReason(false), '串口未选择');
     assert.equal(f.posts().length, 0); assert.equal(f.port.closes, 0);
-    f.model.configure('esp32', 'COM-MOCK'); assert.match(text(f.view()), /当前配置已就绪/);
+    f.model.configure('esp32', 'COM-MOCK'); assert.equal(button(f.view(), '编译并上传').props.disabled, false);
     button(f.view(), '编译并上传').props.onClick(); await until(() => !f.hardware.busy);
     assert.deepEqual(f.posts().map(call => call.path), ['/api/builds', '/api/uploads']);
     assert.deepEqual(f.posts()[1].body, { buildId: 'build', portId: 'COM-MOCK' });
@@ -130,22 +131,23 @@ test('a delayed successful health response cannot change busy captured configura
   } finally { f.hardware.busy = false; await f.close(); }
 });
 
-test('ports failure blocks upload with its real diagnostic while compile remains available and the terminal stays open', async () => {
+test('ports failure keeps its diagnostic and compile requires an explicit selection while the terminal stays open', async () => {
   const f = await fixture();
   try {
     await f.hardware.refresh(); f.hardware.configure('esp32', 'COM-MOCK');
     f.failPorts(true); await f.hardware.refresh();
     const reason = f.hardware.startDisabledReason(true);
     assert.match(reason, /mock OS enumeration denied.*刷新烧录端口/);
-    f.hardware.portId = ''; assert.equal(f.hardware.startDisabledReason(true), reason, 'enumeration failure precedes a missing selection');
-    const tree = f.view(); assert.equal(button(tree, '编译检查').props.disabled, false); assert.equal(button(tree, '编译并上传').props.disabled, true);
-    assert.match(text(tree.children[1]), /mock OS enumeration denied/); assert.match(text(tree.children[1]), /可先使用“编译检查”/);
-    assert.throws(() => f.model.start(true), /mock OS enumeration denied/); assert.equal(f.posts().length, 0);
+    f.hardware.portId = ''; assert.equal(f.hardware.startDisabledReason(true), '串口未选择', 'missing user selection precedes enumeration diagnostics');
+    const tree = f.view(); assert.equal(button(tree, '编译检查').props.disabled, false); assert.equal(button(tree, '编译并上传').props.disabled, false);
+    assert.match(text(tree.children[0]), /mock OS enumeration denied/);
+    assert.match(button(tree, '编译并上传').props.title, /串口未选择/);
+    assert.throws(() => f.model.start(true), /串口未选择/); assert.equal(f.posts().length, 0);
     button(tree, '编译检查').props.onClick(); await until(() => !f.hardware.busy);
-    assert.deepEqual(f.posts().map(call => call.path), ['/api/builds']); assert.equal(f.port.closes, 0); assert.equal(f.session.status, 'open');
+    assert.deepEqual(f.posts().map(call => call.path), []); assert.equal(f.port.closes, 0); assert.equal(f.session.status, 'open');
     f.hardware.error = 'real prior job failure'; f.hardware.restoreError = 'real restore failure'; const previousJob = f.hardware.job;
     f.failPorts(false); await f.hardware.refreshUploadPorts();
-    assert.equal(f.hardware.snapshot().portError, ''); assert.equal(f.hardware.portId, ''); assert.match(f.hardware.startDisabledReason(true), /明确选择/);
+    assert.equal(f.hardware.snapshot().portError, ''); assert.equal(f.hardware.portId, ''); assert.match(f.hardware.startDisabledReason(true), /串口未选择/);
     assert.equal(f.hardware.job, previousJob); assert.equal(f.hardware.error, 'real prior job failure'); assert.equal(f.hardware.restoreError, 'real restore failure');
     assert.equal(f.chooser(), 0);
   } finally { await f.close(); }

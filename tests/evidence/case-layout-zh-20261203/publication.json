@@ -1,0 +1,59 @@
+{
+  "result": "PASS",
+  "at": "2026-12-03T08:29:26.136Z",
+  "release": "20261203T082511Z-653a6b31",
+  "apiPort": 9113,
+  "version": "ecf7d0ff7410647fad1c2324e714996a7a867377e2d21bda95f97cee056d9587",
+  "checks": [
+    {
+      "check": "html",
+      "cacheControl": "no-cache",
+      "js": "editor-DIBNw3K2.js",
+      "css": "editor-DVflWqcD.css"
+    },
+    {
+      "check": "asset",
+      "path": "/assets/editor-DIBNw3K2.js",
+      "bytes": 233195,
+      "sha256": "43c57905372e3c92d40fe7e38346a63c89bb552c7437e5cd1c5690b90964a412"
+    },
+    {
+      "check": "asset",
+      "path": "/assets/editor-DVflWqcD.css",
+      "bytes": 43969,
+      "sha256": "81dacb9f40224ab7eac535f553d226ecdb3c8b3a4ad2e215728160fca060b024"
+    },
+    {
+      "check": "exact-chinese-catalog",
+      "version": "ecf7d0ff7410647fad1c2324e714996a7a867377e2d21bda95f97cee056d9587",
+      "cards": 192,
+      "variants": 298,
+      "chineseIntroductions": 101,
+      "minChars": 32,
+      "maxChars": 50
+    },
+    {
+      "check": "explore-chinese",
+      "total": 100
+    },
+    {
+      "check": "new-version-project",
+      "bytes": 94171,
+      "sha256": "85c8ebebe07ea05deac91ec70256062a83e657562358bc449d0de137a43aa58b"
+    },
+    {
+      "check": "new-version-cover",
+      "bytes": 8306
+    },
+    {
+      "check": "old-catalog-version",
+      "status": 409
+    },
+    {
+      "check": "health",
+      "status": "ok",
+      "storage": "minio",
+      "auth": "maker"
+    }
+  ]
+}

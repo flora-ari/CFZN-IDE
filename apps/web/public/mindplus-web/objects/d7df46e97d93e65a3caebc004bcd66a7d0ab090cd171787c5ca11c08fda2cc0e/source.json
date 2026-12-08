@@ -1,0 +1,34 @@
+{
+  "id": "MBT0013",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "自然主题扩展板",
+    "en": "micro:micro:naturalScience"
+  },
+  "description": {
+    "zh-cn": "集成多种环境传感器的micro:bit扩展板.",
+    "en": "Micro:bit expansion board with multiple environmental sensors"
+  },
+  "cover": "_images/MBT0013.png",
+  "author": "DFRobot",
+  "feature": [
+    "shield"
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_SSD1306@1.0.2",
+    "DFRobot_Mindplus_BME280@1.0.1",
+    "DFRobot_Mindplus_DS18B20@1.0.1",
+    "DFRobot_Mindplus_MicroNatural@1.0.0"
+  ],
+  "compatibilityId": "microNaturalScience",
+  "sku": "MBT0013",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

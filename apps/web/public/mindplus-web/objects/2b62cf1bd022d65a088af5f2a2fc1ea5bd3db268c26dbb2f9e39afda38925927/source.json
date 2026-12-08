@@ -1,0 +1,46 @@
+{
+  "id": "SEN0228",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "环境光传感器",
+    "en": "I2C VEML7700 Ambient Light Sensor"
+  },
+  "description": {
+    "zh-cn": "精确测量环境光强度",
+    "en": "A high accuracy ambient light digital 16-bit resolution sensor"
+  },
+  "cover": "_images/SEN0228.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_VEML7700@1.0.0"
+  ],
+  "compatibilityId": "sen0228",
+  "isDevice": false,
+  "sku": "SEN0228",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

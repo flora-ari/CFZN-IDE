@@ -1,0 +1,37 @@
+{
+  "id": "FIT0278",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "步进电机",
+    "en": "Stepper Motor"
+  },
+  "description": {
+    "zh-cn": "应用于3D打印机、移动机器人、中型移动平台",
+    "en": "Realize accurate and position control by pulse control"
+  },
+  "cover": "_images/FIT0278.png",
+  "author": "DFRobot",
+  "feature": [
+    "actuator"
+  ],
+  "compatibilityId": "steppermotor",
+  "sku": "FIT0278|FIT0349|FIT0503",
+  "isDevice": false,
+  "libraryConfig": [
+    "DFRobot_Mindplus_Stepper@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

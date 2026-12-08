@@ -1,0 +1,27 @@
+{
+    "id": "mgai",
+    "version": "2.1.0",
+    "name": {
+        "zh-cn": "人工智能实验箱",
+        "en": "Artificial Intelligence Experiment Box"
+    },
+    "description": {
+        "zh-cn": "人工智能实验箱 V2.1.0",
+        "en": "Artificial Intelligence Experiment Box V2.1.0"
+    },
+    "author": "mg",
+    "cover": "cover.png",
+    "main": "main.js",
+    "mode": "upload",
+    "isDevice": false,
+    "compatibilityId": "mg-ai-thirdex",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-arduinoNano": "^0.0.1",
+        "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+        "dev-DFRobot-handpyEsp32": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+        "dev-DFRobot-unihikerK10": "^0.0.1"
+    }
+}

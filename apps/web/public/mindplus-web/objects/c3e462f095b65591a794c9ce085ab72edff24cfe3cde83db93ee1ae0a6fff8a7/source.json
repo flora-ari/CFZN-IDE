@@ -1,0 +1,35 @@
+{
+  "id": "MpythonBT",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "掌控板蓝牙",
+    "en": "MpythonBT"
+  },
+  "description": {
+    "zh-cn": "掌控板的蓝牙功能",
+    "en": "MpythonBT"
+  },
+  "cover": "_images/MpythonBT.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_User_BluetoothSerial@1.0.0"
+  ],
+  "compatibilityId": "liliang-mpythonbt-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

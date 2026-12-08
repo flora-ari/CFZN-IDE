@@ -1,0 +1,38 @@
+{
+  "id": "8421Encoder",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "8421旋钮编码开关",
+    "en": "8421 Encoder"
+  },
+  "description": {
+    "zh-cn": "一款具有16档（0-F）的8421绝对位置编码器（立式、卧式均适用）",
+    "en": "16 Gear(0-F) Rotary Encoder Switch for both vertical and horizontal"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1"
+  },
+  "compatibilityId": "tom-encoder-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "result":"PASS",
+  "release":"20261205T060347Z-653a6b31",
+  "archiveSha256":"b86c0a6e5e70147c5c5b4d97fc53f3bbe3d63cfebe828d9dafe942e486c451e6",
+  "installationExit":0,
+  "apiPort":9111,
+  "source":"apps/web/src/mode-ui.ts",
+  "sourceSha256":"a49901f89d4ea44c26f42c2649061f5411ceb7998951f4d8817a8296b0ed7ff3",
+  "publicEditor":"/assets/editor-DqS1nChY.js",
+  "publicEditorBytes":273379,
+  "publicEditorSha256":"c8bb041c86c38b3cf93b90fa0a2023c5266d278b76d71099423a0ce70e9fa355",
+  "publicEditorMatchedStage":true,
+  "htmlReferencesFinalEditor":true,
+  "htmlCacheControl":"no-cache",
+  "apiFiles":55,
+  "apiDifferences":0,
+  "previousNewProjectFreezeStable":true,
+  "modeControls":{"programmingSettingsButtons":0,"uploadModeDuplicates":0,"workspaceSettingsPreserved":true,"workspaceUploadPreserved":true},
+  "testEvidence":"tests/evidence/mode-preserve-20261204/mode-controls-settings-removed-20261205.json",
+  "checks":"6 targeted checks, typecheck, production build, independent actual React static rendering/callbacks, server install and public editor bytes",
+  "transport":"First SSH attempt reset before upload; successful retry installed this release."
+}

@@ -1,0 +1,2724 @@
+{
+  "ext-Chen-Marxmakepbl": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-16ServoPCA9685": {
+    "category": [
+      "shield"
+    ]
+  },
+  "ext-DFRobot-57matrix": {
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "matrix"
+    ]
+  },
+  "ext-DFRobot-7x71RGB": {
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "matrix"
+    ]
+  },
+  "ext-DFRobot-8421Encoder": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "switches"
+    ]
+  },
+  "ext-DFRobot-AFMotorShield": {
+    "category": [
+      "shield"
+    ]
+  },
+  "ext-DFRobot-APDS9960": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ]
+  },
+  "ext-DFRobot-AS7341": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ]
+  },
+  "ext-DFRobot-Actuator": {
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-DFRobot-AirQuality": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ]
+  },
+  "ext-DFRobot-BMP180": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ]
+  },
+  "ext-DFRobot-BOS0055": {
+    "category": [
+      "shield"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-BadgeDisplay": {
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "led"
+    ]
+  },
+  "ext-DFRobot-Bemfa": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-DFRobot-BlynkIoT": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-DFRobot-C400124G": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "distance"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-CCS811": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ]
+  },
+  "ext-DFRobot-CodeBlock": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-CreatorEnlightenment": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-DFR0017": {
+    "actuatorTypes": [
+      "relay"
+    ],
+    "category": [
+      "actuator"
+    ],
+    "weights": 85
+  },
+  "ext-DFRobot-DFR0021": {
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "led"
+    ],
+    "weights": 85
+  },
+  "ext-DFRobot-DFR0022": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0023": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 85
+  },
+  "ext-DFRobot-DFR0024": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 85
+  },
+  "ext-DFRobot-DFR0026": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ],
+    "weights": 85
+  },
+  "ext-DFRobot-DFR0027": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "switches"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0028": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "switches"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0029": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "switches"
+    ],
+    "weights": 85
+  },
+  "ext-DFRobot-DFR0030": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "switches"
+    ],
+    "weights": 85
+  },
+  "ext-DFRobot-DFR0033": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "switches"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0034": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "sound"
+    ],
+    "weights": 85
+  },
+  "ext-DFRobot-DFR0051": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "electricity"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0052": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "switches"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0058": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "switches"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0061": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "switches"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0063": {
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "lcd"
+    ],
+    "weights": 85
+  },
+  "ext-DFRobot-DFR0067": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 88
+  },
+  "ext-DFRobot-DFR0072": {
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "digitalTube"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0076": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ],
+    "weights": 85
+  },
+  "ext-DFRobot-DFR0094": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "ir"
+    ],
+    "weights": 85
+  },
+  "ext-DFRobot-DFR0117": {
+    "category": [
+      "function"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0126": {
+    "category": [
+      "function"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0143": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "IMU"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0151": {
+    "category": [
+      "function"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0182": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "others"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0229": {
+    "category": [
+      "function"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0231": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "rfid"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0299": {
+    "actuatorTypes": [
+      "player"
+    ],
+    "category": [
+      "actuator"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0300": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "liquid"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0300-H": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "liquid"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0469": {
+    "category": [
+      "function"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0486": {
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "oled"
+    ],
+    "weights": 85
+  },
+  "ext-DFRobot-DFR0522": {
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "matrix"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0523": {
+    "actuatorTypes": [
+      "pump"
+    ],
+    "category": [
+      "actuator"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0534": {
+    "actuatorTypes": [
+      "player"
+    ],
+    "category": [
+      "actuator"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0548": {
+    "category": [
+      "shield"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0552": {
+    "category": [
+      "actuator"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0553": {
+    "category": [
+      "function"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0563": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "electricity"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0576": {
+    "category": [
+      "function"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0588": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 70
+  },
+  "ext-DFRobot-DFR0645": {
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "digitalTube"
+    ],
+    "weights": 70
+  },
+  "ext-DFRobot-DFR0646": {
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "digitalTube"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0647": {
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "oled"
+    ],
+    "weights": 70
+  },
+  "ext-DFRobot-DFR0699": {
+    "actuatorTypes": [
+      "player"
+    ],
+    "category": [
+      "actuator"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0715": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "sound"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0760": {
+    "actuatorTypes": [
+      "player"
+    ],
+    "category": [
+      "actuator"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0991": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "switches"
+    ],
+    "weights": 70
+  },
+  "ext-DFRobot-DFR0997": {
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "lcd"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR0999": {
+    "category": [
+      "function"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFR699": {
+    "actuatorTypes": [
+      "player"
+    ],
+    "category": [
+      "actuator"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-DFRobotI2CGNSS": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "gps"
+    ]
+  },
+  "ext-DFRobot-DawnMotor": {
+    "actuatorTypes": [
+      "motor"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-DFRobot-DigitalTube": {
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "digitalTube"
+    ]
+  },
+  "ext-DFRobot-EEPROM": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-Environment": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ]
+  },
+  "ext-DFRobot-FIT0278": {
+    "actuatorTypes": [
+      "steppingMotor"
+    ],
+    "category": [
+      "actuator"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-FIT0352": {
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "led"
+    ],
+    "weights": 88
+  },
+  "ext-DFRobot-FLY": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-GamepadExpansion": {
+    "category": [
+      "shield"
+    ]
+  },
+  "ext-DFRobot-GestureTouchSensor": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "switches"
+    ]
+  },
+  "ext-DFRobot-GoBle": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "bluetooth"
+    ]
+  },
+  "ext-DFRobot-GravityDigitalAmbientLight": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ]
+  },
+  "ext-DFRobot-GravitySCI": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-GravityVoiceRecognition": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "sound"
+    ]
+  },
+  "ext-DFRobot-HCHO": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ]
+  },
+  "ext-DFRobot-HTTP": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-DFRobot-I2CIOExt": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-I2CWeight": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "weight"
+    ]
+  },
+  "ext-DFRobot-IICScan": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-InfraredPositioning": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ]
+  },
+  "ext-DFRobot-InputModuel": {
+    "category": [
+      "sensor"
+    ]
+  },
+  "ext-DFRobot-IntelligentHardware": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-KIT0176": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "weight"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-L298N": {
+    "actuatorTypes": [
+      "motor"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-DFRobot-L298NRED": {
+    "actuatorTypes": [
+      "motor"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-DFRobot-L9110S": {
+    "actuatorTypes": [
+      "motor"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-DFRobot-LCD1602": {
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "lcd"
+    ]
+  },
+  "ext-DFRobot-LCD1602RGB": {
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "lcd"
+    ],
+    "weights": 70
+  },
+  "ext-DFRobot-LTR390UV": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ]
+  },
+  "ext-DFRobot-MBT0005": {
+    "category": [
+      "shield"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-MBT0012": {
+    "category": [
+      "shield"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-MBT0012-SD": {
+    "category": [
+      "shield"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-MBT0013": {
+    "category": [
+      "shield"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-MBT0014": {
+    "category": [
+      "shield"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-MBT0016": {
+    "category": [
+      "shield"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-MBT0021": {
+    "category": [
+      "shield"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-MBT0021-EN": {
+    "category": [
+      "shield"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-MBT0034": {
+    "category": [
+      "shield"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-MBT0042": {
+    "category": [
+      "shield"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-MQTT": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-DFRobot-MWN20": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-Motor": {
+    "actuatorTypes": [
+      "motor"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-DFRobot-MpythonBT": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "bluetooth"
+    ]
+  },
+  "ext-DFRobot-MpythonGeomagnetism": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "IMU"
+    ]
+  },
+  "ext-DFRobot-MultipleTM1637": {
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "digitalTube"
+    ]
+  },
+  "ext-DFRobot-NFC": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "rfid"
+    ]
+  },
+  "ext-DFRobot-NTP": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-DFRobot-O2Concentration": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ]
+  },
+  "ext-DFRobot-OBLOQIFTTT": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-DFRobot-OTTO": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-OzoneSensor": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ]
+  },
+  "ext-DFRobot-PAJ7620U2": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ]
+  },
+  "ext-DFRobot-QTR5RC": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ]
+  },
+  "ext-DFRobot-RFIDModule": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "rfid"
+    ]
+  },
+  "ext-DFRobot-ROB0148": {
+    "category": [
+      "shield"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-RS485": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ]
+  },
+  "ext-DFRobot-RTC": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-SCD4XCO2": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ]
+  },
+  "ext-DFRobot-SEN0001": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "distance"
+    ],
+    "weights": 88
+  },
+  "ext-DFRobot-SEN0014": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "distance"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0018": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "switches"
+    ],
+    "weights": 85
+  },
+  "ext-DFRobot-SEN0097": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0114": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "liquid"
+    ],
+    "weights": 85
+  },
+  "ext-DFRobot-SEN0121": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "liquid"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0132": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0160": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "weight"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0161": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "liquid"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0161-V2": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "liquid"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0165": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "liquid"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0170": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0177": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0202": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0203": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0204": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "liquid"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0206": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 83
+  },
+  "ext-DFRobot-SEN0224": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "IMU"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0226": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0228": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0236": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0237": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "liquid"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0244": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "liquid"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0245": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "distance"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0248": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0250": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "IMU"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0251": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0304": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "distance"
+    ],
+    "weights": 88
+  },
+  "ext-DFRobot-SEN0305": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ],
+    "weights": 85
+  },
+  "ext-DFRobot-SEN0307": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "distance"
+    ],
+    "weights": 83
+  },
+  "ext-DFRobot-SEN0314": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0321": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0322": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0334": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0376": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0497": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 88
+  },
+  "ext-DFRobot-SEN0517": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0536": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0540": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0575": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0619": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "IMU"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-SEN0638": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ],
+    "weights": 85
+  },
+  "ext-DFRobot-SER0006": {
+    "actuatorTypes": [
+      "servo"
+    ],
+    "category": [
+      "actuator"
+    ],
+    "weights": 88
+  },
+  "ext-DFRobot-SER0043": {
+    "actuatorTypes": [
+      "servo"
+    ],
+    "category": [
+      "actuator"
+    ],
+    "weights": 83
+  },
+  "ext-DFRobot-SHT20I2CWater": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ]
+  },
+  "ext-DFRobot-SHT30": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ]
+  },
+  "ext-DFRobot-SHT31F": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ]
+  },
+  "ext-DFRobot-SNR9816TTS": {
+    "actuatorTypes": [
+      "player"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-DFRobot-Sensor9in1": {
+    "category": [
+      "shield"
+    ]
+  },
+  "ext-DFRobot-SiliconflowAPI": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-DFRobot-SmartHome": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-Speech": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "sound"
+    ]
+  },
+  "ext-DFRobot-Stepper": {
+    "actuatorTypes": [
+      "steppingMotor"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-DFRobot-TB6612": {
+    "actuatorTypes": [
+      "motor"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-DFRobot-TCSColorSensor": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ]
+  },
+  "ext-DFRobot-TDSSensor": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "liquid"
+    ]
+  },
+  "ext-DFRobot-TEA5765": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "wifi"
+    ]
+  },
+  "ext-DFRobot-TEL0094": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "gps"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-TEL0118TEL0126": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "wifi"
+    ],
+    "weights": 82
+  },
+  "ext-DFRobot-TFT18Display": {
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "lcd"
+    ]
+  },
+  "ext-DFRobot-TM1637DigitalTube": {
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "digitalTube"
+    ]
+  },
+  "ext-DFRobot-TinyCar": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-TinyWebDB": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-DFRobot-UDP": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-DFRobot-URM09Trig": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "distance"
+    ]
+  },
+  "ext-DFRobot-VEML6075": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ]
+  },
+  "ext-DFRobot-VOICE68": {
+    "actuatorTypes": [
+      "player"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-DFRobot-ValonArduino": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-ValonESP32": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-VoiceRecognition": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "sound"
+    ]
+  },
+  "ext-DFRobot-WIFI": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-DFRobot-WULinkPython": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-YFRobotAPDS9960": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ]
+  },
+  "ext-DFRobot-YFRobotFPMV5": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ]
+  },
+  "ext-DFRobot-YFRobotGPS": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "gps"
+    ]
+  },
+  "ext-DFRobot-YFRobotI2CSonarV3": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "distance"
+    ]
+  },
+  "ext-DFRobot-YFRobotRFIDV9": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "rfid"
+    ]
+  },
+  "ext-DFRobot-ZDJH": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-alcohol": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ]
+  },
+  "ext-DFRobot-asr": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "sound"
+    ]
+  },
+  "ext-DFRobot-bleKey": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "bluetooth"
+    ]
+  },
+  "ext-DFRobot-bleKeyboard": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "bluetooth"
+    ]
+  },
+  "ext-DFRobot-blockServo": {
+    "actuatorTypes": [
+      "servo"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-DFRobot-button": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "switches"
+    ]
+  },
+  "ext-DFRobot-cloudvariable": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-DFRobot-colorSensor": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ]
+  },
+  "ext-DFRobot-deepseek": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-DFRobot-dfplayerMini": {
+    "actuatorTypes": [
+      "player"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-DFRobot-ds1302": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-esp32Servo": {
+    "actuatorTypes": [
+      "servo"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-DFRobot-espone": {
+    "category": [
+      "shield"
+    ]
+  },
+  "ext-DFRobot-fingerprint": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ]
+  },
+  "ext-DFRobot-flexitimer2": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-gS01GestureSensor": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-gravityDHT20": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ]
+  },
+  "ext-DFRobot-gravityasr": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "sound"
+    ]
+  },
+  "ext-DFRobot-gravitygnss": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "gps"
+    ]
+  },
+  "ext-DFRobot-gravityid809": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ]
+  },
+  "ext-DFRobot-gravitytts": {
+    "actuatorTypes": [
+      "player"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-DFRobot-graySensor": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ]
+  },
+  "ext-DFRobot-haodaBit": {
+    "category": [
+      "shield"
+    ]
+  },
+  "ext-DFRobot-haodamidi": {
+    "actuatorTypes": [
+      "player"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-DFRobot-infraredEmission": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "ir"
+    ],
+    "weights": 85
+  },
+  "ext-DFRobot-interrupt": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-json": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-keyboardMouse": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-keypad": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "switches"
+    ]
+  },
+  "ext-DFRobot-kljmi2cconnect": {
+    "category": [
+      "communication"
+    ]
+  },
+  "ext-DFRobot-kubitMaker": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-lekeOpenUvIndex": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ]
+  },
+  "ext-DFRobot-mPythonASR": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "sound"
+    ]
+  },
+  "ext-DFRobot-matrixlidardistancesensor": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "distance"
+    ]
+  },
+  "ext-DFRobot-max7219": {
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "matrix"
+    ]
+  },
+  "ext-DFRobot-midi": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "others"
+    ]
+  },
+  "ext-DFRobot-milliSmicros": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-motorControl": {
+    "actuatorTypes": [
+      "motor"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-DFRobot-motorFaceFuture": {
+    "actuatorTypes": [
+      "motor"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-DFRobot-multithread": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-nezha": {
+    "category": [
+      "shield"
+    ]
+  },
+  "ext-DFRobot-oled12864": {
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "oled"
+    ]
+  },
+  "ext-DFRobot-parrotshield": {
+    "category": [
+      "shield"
+    ]
+  },
+  "ext-DFRobot-pinmode": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-powerCode": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-DFRobot-radio": {
+    "category": [
+      "communication"
+    ]
+  },
+  "ext-DFRobot-rain": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ]
+  },
+  "ext-DFRobot-remoteControl": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "others"
+    ]
+  },
+  "ext-DFRobot-safeList": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-sen0117": {
+    "actuatorTypes": [
+      "player"
+    ],
+    "category": [
+      "actuator"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-sen0253": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "IMU"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-sen0290": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-sen0291": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "electricity"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-sen0315": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-sen0318": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-sen0359": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-sen0364": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-sen0514": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-sen0518": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-serialPort": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-softSerialport": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-softWareSerialmsq": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "others"
+    ]
+  },
+  "ext-DFRobot-ssd1306oled": {
+    "category": [
+      "display"
+    ],
+    "displayTypes": [
+      "oled"
+    ]
+  },
+  "ext-DFRobot-systemInitNew": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-tcs34725": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ],
+    "weights": 80
+  },
+  "ext-DFRobot-timeseriespattern": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DFRobot-touchPin": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "switches"
+    ]
+  },
+  "ext-DFRobot-unihikerioexpansion": {
+    "category": [
+      "shield"
+    ],
+    "weights": 85
+  },
+  "ext-DFRobot-voiceRecognition1": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "sound"
+    ]
+  },
+  "ext-DFRobot-weather": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-DFRobot-windDirection": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ]
+  },
+  "ext-DFRobot-windDirectionV2": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ]
+  },
+  "ext-DFRobot-windSpeed": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ]
+  },
+  "ext-DFRobot-xyxkcActuator": {
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-DFRobot-xyxkcInput": {
+    "category": [
+      "sensor"
+    ]
+  },
+  "ext-DFRobot-yeezb": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ]
+  },
+  "ext-DFRobot-yunque": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ]
+  },
+  "ext-DJKJ-arduinoCar": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-DouDad-weather": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-Emakefun-EMFiveTrackerV3": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ]
+  },
+  "ext-Emakefun-EmakefunEmMd40": {
+    "actuatorTypes": [
+      "motor"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-Emakefun-EmakefunEmPs3Thirdex": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "others"
+    ]
+  },
+  "ext-JasonWang-MPU6050": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "IMU"
+    ]
+  },
+  "ext-Nick-Buzzer": {
+    "actuatorTypes": [
+      "player"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-Nick-bmpProcessor": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-Nick-jsonparse": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-Nick-legoservo360": {
+    "actuatorTypes": [
+      "servo"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-Nick-memsmics": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ]
+  },
+  "ext-Nick-xiaozhimcp": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-SC-ScEmMakerEsp32Thirdex": {
+    "category": [
+      "shield"
+    ]
+  },
+  "ext-Sonia-mfrc522": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "rfid"
+    ]
+  },
+  "ext-YFROBOT-yfrobotespone": {
+    "category": [
+      "shield"
+    ]
+  },
+  "ext-Yang-armcontrolextension": {
+    "actuatorTypes": [
+      "servo"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-Yang-imakersensor": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-YangAI-classifierapp": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-aitosee-sentry2": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ]
+  },
+  "ext-cx-dfr1231": {
+    "category": [
+      "shield"
+    ]
+  },
+  "ext-drobotnyx-expansion": {
+    "category": [
+      "shield"
+    ]
+  },
+  "ext-eamkefun-emmp3": {
+    "actuatorTypes": [
+      "player"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-emakefun-emakefunrfid": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "rfid"
+    ]
+  },
+  "ext-emakefun-motordriverboard": {
+    "actuatorTypes": [
+      "motor"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-hockel-FMRADIO": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "others"
+    ]
+  },
+  "ext-kubit-esp32": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-kubit-kubitasr": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-lezao-lzboardkit": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-lzulsai-lzulsaigamepad": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "others"
+    ]
+  },
+  "ext-mg-mgai": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-nick-espmotor": {
+    "actuatorTypes": [
+      "motor"
+    ],
+    "category": [
+      "actuator"
+    ]
+  },
+  "ext-nick-rs485soil": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ]
+  },
+  "ext-xiao-doubao": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-yuntian-kimi": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-zrz-unihikerK10Box": {
+    "category": [
+      "shield"
+    ]
+  },
+  "ext-dfnyx-mindcolor": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ]
+  },
+  "ext-zt-ttscontroller": {
+    "category": [
+      "actuator"
+    ],
+    "actuatorTypes": [
+      "player"
+    ]
+  },
+  "ext-zt-ztspeechsynthesis": {
+    "category": [
+      "actuator"
+    ],
+    "actuatorTypes": [
+      "player"
+    ]
+  },
+  "ext-mengchangfeng-k10mimoasr": {
+    "category": [
+      "network"
+    ],
+    "weights": 70
+  },
+  "ext-mengchangfeng-k10webserver": {
+    "category": [
+      "network"
+    ],
+    "weights": 70
+  },
+  "ext-FengQingTianYa-blynk": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-Hinar-BMP58X": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ],
+    "weights": 70
+  },
+  "ext-asr-su03t01": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "sound"
+    ]
+  },
+  "ext-asr-su03t02": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "sound"
+    ]
+  },
+  "ext-asr-su03t02v2": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "sound"
+    ]
+  },
+  "ext-yeezb-sen0678": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment"
+    ]
+  },
+  "ext-yfrobot-yfrobotlegoduino": {
+    "category": [
+      "shield"
+    ]
+  },
+  "ext-Hinar-clabluetooth": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "bluetooth"
+    ],
+    "weights": 70
+  },
+  "ext-emakefun-emsmartfarm": {
+    "category": [
+      "shield"
+    ]
+  },
+  "ext-Hinar-espnow": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "wifi"
+    ],
+    "weights": 70
+  },
+  "ext-DianShiTech-HAODAMIDI": {
+    "category": [
+      "actuator"
+    ],
+    "actuatorTypes": [
+      "player"
+    ]
+  },
+  "ext-nick-bleserial": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "bluetooth"
+    ],
+    "weights": 70
+  },
+  "ext-LihoMqtt-mqttcenter": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-ZRZ-k10gamepad": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "bluetooth"
+    ],
+    "weights": 70
+  },
+  "ext-DJKJ-esp8266iot": {
+    "category": [
+      "shield"
+    ]
+  },
+  "ext-MH-smarthome": {
+    "category": [
+      "shield"
+    ]
+  },
+  "ext-ZhangLiang-kimiAI": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-ZhangLiang-zlJSON": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-Hinar-sen0691": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "distance",
+      "lightImage"
+    ],
+    "weights": 70
+  },
+  "ext-liliang-humanpose": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ],
+    "weights": 70
+  },
+  "ext-ZRZ-maqueenautonomousdriving": {
+    "category": [
+      "shield"
+    ],
+    "weights": 70
+  },
+  "ext-SHJ-HJBOX2609": {
+    "category": [
+      "shield"
+    ]
+  },
+  "ext-YFROBOT-yfrobotgpble": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "bluetooth"
+    ]
+  },
+  "ext-YFROBOT-yfroboti2cmotordriver": {
+    "category": [
+      "actuator"
+    ],
+    "actuatorTypes": [
+      "motor"
+    ]
+  },
+  "ext-YFROBOT-yfrobotinput": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "switches",
+      "environment",
+      "distance",
+      "sound",
+      "lightImage",
+      "IMU"
+    ]
+  },
+  "ext-YFROBOT-yfrobotps2uart": {
+    "category": [
+      "communication"
+    ],
+    "communicationTypes": [
+      "others"
+    ]
+  },
+  "ext-DeepXuan-baiduai": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-DeepXuan-xiaozhimcp": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-HaiLi-hx711": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "weight"
+    ]
+  },
+  "ext-JNCKSongShu-hss77pl": {
+    "category": [
+      "actuator"
+    ],
+    "actuatorTypes": [
+      "player"
+    ]
+  },
+  "ext-NEIL-4roadsensor": {
+    "category": [
+      "shield"
+    ]
+  },
+  "ext-XYXKC-xyxkcespe": {
+    "category": [
+      "shield"
+    ]
+  },
+  "ext-YFROBOT-yfrobotmdi2c1508": {
+    "category": [
+      "actuator"
+    ],
+    "actuatorTypes": [
+      "motor"
+    ]
+  },
+  "ext-liliang-GravityVoiceRecognitionEN": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "sound"
+    ],
+    "weights": 70
+  },
+  "ext-liliang-k10camera2base64": {
+    "category": [
+      "network"
+    ],
+    "weights": 70
+  },
+  "ext-yfrobot-yfrobotlinefollowsensori2c": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "switches"
+    ]
+  },
+  "ext-Boss-max30102": {
+    "category": [
+      "sensor"
+    ]
+  },
+  "ext-Fengyouyang-xxsensords": {
+    "category": [
+      "actuator"
+    ],
+    "actuatorTypes": [
+      "led"
+    ]
+  },
+  "ext-zhhhc-testmqtt": {
+    "category": [
+      "network"
+    ]
+  },
+  "ext-GeniusEDU-picorp2040keyboard": {
+    "category": [
+      "function"
+    ]
+  },
+  "ext-Hinar-sen0696": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "IMU"
+    ],
+    "weights": 70
+  },
+  "ext-DeepXuan-deepxuank230": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "lightImage"
+    ]
+  },
+  "ext-Fengyouyang-xxsensor": {
+    "category": [
+      "sensor"
+    ],
+    "sensorTypes": [
+      "environment",
+      "lightImage"
+    ]
+  }
+}

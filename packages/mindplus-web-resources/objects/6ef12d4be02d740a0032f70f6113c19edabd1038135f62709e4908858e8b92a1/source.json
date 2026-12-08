@@ -1,0 +1,33 @@
+{
+  "id": "touchPin",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "触摸引脚",
+    "en": "touchpin"
+  },
+  "description": {
+    "zh-cn": "使用ESP32的触摸引脚",
+    "en": "ESP32 touch pin function"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "compatibilityId": "伊娃老师-touchpin-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

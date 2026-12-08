@@ -2,12 +2,20 @@ import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { createReadStream } from 'node:fs';
 import { access, cp, mkdir, mkdtemp, readFile, readdir, rename, rm, writeFile } from 'node:fs/promises';
-import { join } from 'node:path';
+import { join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { moduleSource, patchOpenBlock } from './openblock-hooks.mjs';
 import { prepareDeviceDescriptions } from './prepare-device-descriptions.mjs';
 import { optimizeGui, guiOptimizerInputs } from './optimize-gui.mjs';
 import { fastGuiUrl } from './fast-gui-html.mjs';
+import { tutorialAssetExclusions } from './tutorial-assets.mjs';
+import { cppDefinitions } from './cpp-definition-set.mjs';
+import { cppRuntimeResources } from './cpp-runtime-resources.mjs';
+
+// A build consumes reviewed identities and the exact frozen resource bytes.
+// Preparation must not silently create a new compatibility definition set.
+cppDefinitions();
+cppRuntimeResources();
 
 const runtime = fileURLToPath(new URL('../../../.runtime/', import.meta.url));
 const archiveDir = join(runtime, 'upstream');
@@ -15,8 +23,9 @@ const output = join(runtime, 'web-openblock');
 const frontend = fileURLToPath(new URL('../', import.meta.url));
 const vendorSource = join(frontend, 'vendor');
 const publicSource = join(frontend, 'public');
-const builtinModuleIds = ['activateBuzzer', 'atomizer', 'pirSensor', 'flameSensor', 'raindropSensor', 'moreComments'];
+const builtinModuleIds = ['activateBuzzer', 'atomizer', 'pirSensor', 'flameSensor', 'raindropSensor', 'moreComments', 'mindplusCompat', 'mindplusCppCore'];
 const builtinModuleKinds = ['blocks', 'generator', 'toolbox', 'translations'];
+const moduleKinds = id => builtinModuleKinds.filter(kind => id !== 'mindplusCppCore' || kind !== 'generator');
 const requiredOutputs = [
   'openblock-vendor/openblock-gui.js',
   'branding/IDE.png',
@@ -24,7 +33,7 @@ const requiredOutputs = [
   'branding/ccraft-icon.svg',
   'branding/ccraft-tab-icon.png',
   'cfzn-extensions/module-loader.js',
-  ...builtinModuleIds.flatMap((id) => builtinModuleKinds.map((kind) => `cfzn-extensions/extensions/${id}/${kind}.mjs`)),
+  ...builtinModuleIds.flatMap((id) => moduleKinds(id).map((kind) => `cfzn-extensions/extensions/${id}/${kind}.mjs`)),
 ];
 async function fingerprint(directory, hash = createHash('sha256')) {
   for (const entry of (await readdir(directory, { withFileTypes: true })).sort((a, b) => a.name.localeCompare(b.name))) {
@@ -38,6 +47,7 @@ const inputs = await fingerprint(vendorSource);
 await fingerprint(publicSource, inputs);
 inputs.update(await readFile(new URL('./openblock-hooks.mjs', import.meta.url)));
 inputs.update(await readFile(new URL('./audio-unlock-hook.mjs', import.meta.url)));
+inputs.update(await readFile(new URL('./tutorial-assets.mjs', import.meta.url)));
 inputs.update(await readFile(new URL('./optimize-gui.mjs', import.meta.url)));
 inputs.update(await readFile(new URL('./gui-lexical-whitespace.mjs', import.meta.url)));
 inputs.update(await readFile(new URL('./fast-gui-html.mjs', import.meta.url)));
@@ -123,11 +133,19 @@ async function prepare() {
         continue;
       }
       const dist = join(pkg, 'dist');
-      await prepareDeviceDescriptions(await readFile(join(dist, 'openblock-gui.js.map'), 'utf8'), join(vendor, 'device-descriptions.json'));
-      await cp(join(pkg, 'static'), staticDir, { recursive: true });
-      await cp(join(dist, 'static'), staticDir, { recursive: true });
+      const guiMapText = await readFile(join(dist, 'openblock-gui.js.map'), 'utf8');
+      const chunkMaps = await Promise.all((await readdir(join(dist, 'chunks'))).filter(name => name.endsWith('.js.map')).map(async name =>
+        ({ name, map: JSON.parse(await readFile(join(dist, 'chunks', name), 'utf8')) })));
+      const excluded = tutorialAssetExclusions(JSON.parse(guiMapText), chunkMaps);
+      const copyFilter = (root, prefix = '') => source =>
+        !excluded.has([prefix, relative(root, source).split(sep).join('/')].filter(Boolean).join('/'));
+      await prepareDeviceDescriptions(guiMapText, join(vendor, 'device-descriptions.json'));
+      for (const root of [join(pkg, 'static'), join(dist, 'static')]) {
+        await cp(root, staticDir, { recursive: true, filter: copyFilter(root) });
+      }
       for (const directory of ['chunks', 'libraries']) {
-        await cp(join(dist, directory), join(staticDir, directory), { recursive: true });
+        const root = join(dist, directory);
+        await cp(root, join(staticDir, directory), { recursive: true, filter: copyFilter(root, directory) });
       }
       for (const fileName of await readdir(dist)) {
         if (!fileName.endsWith('worker.js')) continue;
@@ -147,7 +165,7 @@ async function prepare() {
     await cp(publicSource, generated, { recursive: true });
     await cp(vendorSource, resources, { recursive: true });
     for (const id of builtinModuleIds) {
-      for (const kind of builtinModuleKinds) {
+      for (const kind of moduleKinds(id)) {
         const directory = join(resources, 'extensions', id);
         await writeFile(join(directory, `${kind}.mjs`), moduleSource(await readFile(join(directory, `${kind}.js`), 'utf8'), kind));
       }

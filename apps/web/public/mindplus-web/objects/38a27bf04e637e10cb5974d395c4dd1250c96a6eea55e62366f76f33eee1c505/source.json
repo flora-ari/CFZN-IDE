@@ -1,0 +1,32 @@
+{
+  "id": "MWN20",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "4WD麦轮小车",
+    "en": "McNam Wheel Smart car"
+  },
+  "description": {
+    "zh-cn": "YFROBOT 4轮麦轮智能编程小车（Arduino）",
+    "en": "YFROBOT 4wd Mcnam Wheel Smart Programming Car（Arduino）"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1"
+  },
+  "compatibilityId": "yfrobot-yfrobot_mwn20_arduino-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

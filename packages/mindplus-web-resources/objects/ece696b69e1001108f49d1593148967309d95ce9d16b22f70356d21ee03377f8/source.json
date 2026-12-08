@@ -1,0 +1,31 @@
+{
+  "id": "weather",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "获取天气",
+    "en": "Get the Weather"
+  },
+  "description": {
+    "zh-cn": "通过网络获取天气信息,电脑需要联网",
+    "en": "To obtain weather information through the Internet, the computer needs to be connected to the Internet"
+  },
+  "cover": "_images/weather.jpg",
+  "author": "DFRobot",
+  "feature": [
+    "internetService"
+  ],
+  "isSupportStage": true,
+  "compatibilityId": "weather",
+  "main": "main.js",
+  "isDevice": false,
+  "mode": "Scratch",
+  "supportMode": [
+    "online"
+  ],
+  "supportPlatforms": [
+    "win"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

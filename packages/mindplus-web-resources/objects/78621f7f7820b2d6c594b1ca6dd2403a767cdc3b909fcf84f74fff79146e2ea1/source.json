@@ -1,0 +1,37 @@
+{
+  "id": "AirQuality",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "空气质量传感器",
+    "en": "Air Quality Sensor"
+  },
+  "description": {
+    "zh-cn": "SEN0460: Gravity接口的空气质量传感器，可测量PM2.5值",
+    "en": "Air Quality Sensor"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1"
+  },
+  "compatibilityId": "dfrobot-sen0460-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "windDirectionV2",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "RS485风向变送器V2 ",
+    "en": "RS485 Wind Direction V2"
+  },
+  "description": {
+    "zh-cn": "SEN0482:风向测量,需搭配RS485转UART模块使用(DFR0845)",
+    "en": "Used to measure horizontal wind direction"
+  },
+  "cover": "_images/windDirectionV2.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_User_RS485_Wind_Direction_Transmitter_V2@1.0.0"
+  ],
+  "compatibilityId": "liliang-dfr0845_sen0482_v2-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "adapterId": "ccraft-mindplus-import",
+  "adapterVersion": "1.0.0",
+  "definitionSetSha256": "413531e7f390dbd97990123b01d2b914528b8d4b40894964efbf5cdc23f1e6e4",
+  "recipe": "SHA256(UTF8(JSON.stringify(files))) with lexicographic ASCII path order",
+  "files": [
+    {
+      "path": "apps/web/src/compat/native-stage-catalog.ts",
+      "sha256": "0c482ed92246b026449a5ee5020ab055cb940e1f7d14057cb50c92b3f8585351"
+    },
+    {
+      "path": "apps/web/src/extensions/catalog.ts",
+      "sha256": "f6ecb13287ecc3da863cbaa3198cc2a085b162ebbc7e16f2ae3978faa1e870cd"
+    },
+    {
+      "path": "apps/web/src/mindplus-project.ts",
+      "sha256": "709412cd09a592edde854399d0dc8985bfb508e82f5583e05fcd8ec1ad2f06c9"
+    },
+    {
+      "path": "apps/web/vendor/extensions/mindplusCompat/blocks.js",
+      "sha256": "0858f5ff05cb428070e615b1051bc7cb0c08e6cd05dbe1703eb61943db7daec4"
+    },
+    {
+      "path": "apps/web/vendor/extensions/mindplusCompat/generator.js",
+      "sha256": "4f918450d82384d1450d6a4d45fcc6084ee9983a476026dda69439d1dcc0f316"
+    },
+    {
+      "path": "apps/web/vendor/extensions/mindplusCompat/toolbox.js",
+      "sha256": "b23445bd150b7a13c2ac9c93900a37041b86238f4c22d885e83c3ad46b9b74f8"
+    },
+    {
+      "path": "apps/web/vendor/extensions/mindplusCompat/translations.js",
+      "sha256": "9e247e2b1082ca7f33277459ae22a59b700326f69da73048866166a8ac5c48af"
+    },
+    {
+      "path": "apps/web/vendor/mindplus/cfzn-insensor-0.0.1.json",
+      "sha256": "59e6eae9d1c44779bace30b0a904726793cf1f2cc69906b1c234e214c375f37c"
+    }
+  ]
+}

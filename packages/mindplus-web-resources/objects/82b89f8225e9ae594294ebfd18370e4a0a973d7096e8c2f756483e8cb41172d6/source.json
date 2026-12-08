@@ -1,0 +1,24 @@
+{
+    "id": "mindcolor",
+    "version": "0.0.1",
+    "name": {
+        "zh-cn": "颜色识别传感器",
+        "en": "Color Recognition Sensor"
+    },
+    "description": {
+        "zh-cn": "识别物体表面颜色并输出RGB值",
+        "en": "Detect surface color and output RGB values"
+    },
+    "author": "dfnyx",
+    "cover": "cover.png",
+    "main": "main.js",
+    "mode": "upload",
+    "sku": "SEN0212",
+    "isDevice": false,
+    "compatibilityId": "df_nyx-mind_color-thirdex",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-unihikerK10": "^0.0.1",
+        "dev-DFRobot-handpyEsp32": "^0.0.1"
+    }
+}

@@ -1,0 +1,263 @@
+{
+    "category": { 
+        "name": "类型",
+        "order": 1, 
+        "checkbox": false, 
+
+        "items": [       
+            {
+                "label": "传感器", 
+                "value": "sensor", 
+                "order": 1
+            },
+            {
+                "label": "执行器", 
+                "value": "actuator", 
+                "order": 2
+            },
+            {
+                "label": "通信模块", 
+                "value": "communication", 
+                "order": 3
+            },
+            {
+                "label": "显示器", 
+                "value": "display", 
+                "order": 4
+            },
+            {
+                "label": "功能模块", 
+                "value": "function", 
+                "order": 5
+            },
+            {
+                "label": "网络服务", 
+                "value": "network", 
+                "order": 6
+            },
+            {
+                "label": "扩展板", 
+                "value": "shield", 
+                "order": 7
+            }
+
+        ]
+    },
+    "brand": {
+        "name": "品牌",
+        "order": 2, 
+        "checkbox": true, 
+        "items": [
+            {
+                "label": "DFRobot", 
+                "value": "dfrobot", 
+                "order": 1
+            },
+            {
+                "label": "Arduino",
+                "value": "arduino", 
+                "order": 2
+            },
+            {
+                "label": "UNIHIKER",
+                "value": "unihiker", 
+                "order": 3
+            },
+            {
+                "label": "Firebeetle",
+                "value": "firebeetle", 
+                "order": 4
+            },
+            {
+                "label": "micro:bit",
+                "value": "microbit", 
+                "order": 5
+            },
+            {
+                "label": "RaspberryPi",
+                "value": "raspberrypi", 
+                "order": 6
+            },
+            {
+                "label": "ESP",
+                "value": "esp", 
+                "order": 7
+            }
+        ]
+    },
+    "sensorTypes": {
+        "name": "传感器类型",
+        "order": 4, 
+        "checkbox": true,
+        "items": [
+            {
+                "label": "开关量", 
+                "value": "switches", 
+                "order": 1
+            },
+            {
+                "label": "温湿度", 
+                "value": "temperatureHumidity", 
+                "order": 2
+            },
+            {
+                "label": "液体", 
+                "value": "liquid", 
+                "order": 3
+            },
+            {
+                "label": "距离", 
+                "value": "distance", 
+                "order": 4
+            },
+            {
+                "label": "姿态", 
+                "value": "IMU", 
+                "order": 5
+            },
+            {
+                "label": "声音", 
+                "value": "sound", 
+                "order": 6
+            },
+            {
+                "label": "电", 
+                "value": "electricity", 
+                "order": 7
+            },
+            {
+                "label": "光和图像", 
+                "value": "lightImage", 
+                "order": 8
+            },
+            {
+                "label": "重量", 
+                "value": "weight", 
+                "order": 9
+            }
+        ]
+
+    },
+    "actuatorTypes": {
+        "name": "执行器类型",
+        "order": 5, 
+        "checkbox": true,        
+        "items": [
+            {
+                "label": "舵机", 
+                "value": "servo", 
+                "order": 1
+            },
+            {
+                "label": "电机", 
+                "value": "motor", 
+                "order": 2
+            },
+            {
+                "label": "步进电机", 
+                "value": "steppingMotor", 
+                "order": 3
+            },
+            {
+                "label": "泵", 
+                "value": "pump", 
+                "order": 4
+            },
+            {
+                "label": "继电器", 
+                "value": "relay", 
+                "order": 5
+            },
+            {
+                "label": "声音播放", 
+                "value": "player", 
+                "order": 6
+            },
+            {
+                "label": "屏幕", 
+                "value": "screen", 
+                "order": 7
+            },
+            {
+                "label": "灯", 
+                "value": "led", 
+                "order": 8
+            }
+        ]
+    },
+    "displayTypes": {
+        "name": "显示器类型",
+        "order": 6, 
+        "checkbox": true,        
+        "items": [
+            {
+                "label": "LED灯", 
+                "value": "led", 
+                "order": 1
+            },
+            {
+                "label": "LCD屏", 
+                "value": "lcd", 
+                "order": 2
+            },
+            {
+                "label": "OLED屏", 
+                "value": "oled", 
+                "order": 3
+            },
+            {
+                "label": "点阵屏", 
+                "value": "matrix", 
+                "order": 4
+            },
+            {
+                "label": "数码管", 
+                "value": "digitalTube", 
+                "order": 5
+            },
+            {
+                "label": "墨水屏", 
+                "value": "eink", 
+                "order": 6
+            }
+        ]
+    },
+    "communicationTypes": {
+        "name": "通信类型",
+        "order": 7, 
+        "checkbox": true,        
+        "items": [
+            {
+                "label": "红外", 
+                "value": "ir", 
+                "order": 1
+            },
+            {
+                "label": "Wi-Fi", 
+                "value": "wifi", 
+                "order": 2
+            },
+            {
+                "label": "蓝牙", 
+                "value": "bluetooth", 
+                "order": 3
+            },
+            {
+                "label": "GPS", 
+                "value": "gps", 
+                "order": 4
+            },
+            {
+                "label": "GSM", 
+                "value": "gsm", 
+                "order": 5
+            },
+            {
+                "label": "RFID", 
+                "value": "rfid", 
+                "order": 6
+            }
+        ]
+    }
+
+}

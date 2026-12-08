@@ -6,7 +6,7 @@ const clean = { title: 'project', editVersion: 3, documentId: 1, dirty: false, r
 test('toolbar status gives busy/readiness/dirty priority over a confirmed revision', () => {
   assert.equal(projectToolbarState(null, null, '', null).statusKind, 'pending');
   assert.equal(projectToolbarState(clean, null, '', null).statusText, '未保存项目');
-  assert.equal(projectToolbarState(clean, 7, '', null).statusText, '已保存 · v7');
+  assert.equal(projectToolbarState(clean, 7, '', null).statusText, '已保存');
   const newerEdit = projectToolbarState({ ...clean, dirty: true }, 7, '', 'projects');
   assert.equal(newerEdit.statusText, '未保存的更改');
   assert.equal(newerEdit.drawer, 'projects');

@@ -1,0 +1,31 @@
+{
+  "id": "TinyCar",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "Tiny小车",
+    "en": "Tiny car"
+  },
+  "description": {
+    "zh-cn": "Tiny小车扩展库",
+    "en": "Tiny car"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "compatibilityId": "罗博创客-tinycar-thirdex",
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

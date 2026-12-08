@@ -1,0 +1,35 @@
+{
+  "id": "VoiceRecognition",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "语音识别扩展板 ",
+    "en": "Voice Recognition Shield"
+  },
+  "description": {
+    "zh-cn": "离线语音识别的扩展板，支持Arduino uno。",
+    "en": "Expansion board for offline speech recognition, support Arduino uno."
+  },
+  "cover": "_images/VoiceRecognition.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_User_VoiceRecognition@1.0.0"
+  ],
+  "compatibilityId": "nick-dfrobot_dfr0177_voicerecognitionshield-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

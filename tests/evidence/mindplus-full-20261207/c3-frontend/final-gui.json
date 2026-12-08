@@ -1,0 +1,25 @@
+{
+  "result": "PASS actual final asset identity reviewed",
+  "bundle": "D:\\CFZN\\CFZN-IDE\\build\\deploy\\20261207T073659Z-653a6b31\\bundle\\web",
+  "assets": [
+    {
+      "name": "/assets/app-D8qJ5T-5.js",
+      "sha256": "f24279039b9dda141ad865981af70445bd8ddb5188167b571360ce54198d0427"
+    },
+    {
+      "name": "/assets/cpp-program-ydi4pXT3.js",
+      "sha256": "1c72259c1aeed60c77ab7674ea8678b7beeafe459064c273dc1de3612afa0e9e"
+    },
+    {
+      "name": "/assets/editor-wPrQzM0S.js",
+      "sha256": "8451d5e7130b9c88b263fe706b65ea2521e0c1fc4400c52c9ff42d9bb750ec92"
+    }
+  ],
+  "generatedBytes": 795,
+  "generatedSha256": "a07686818b1940e98f3ae0e1bad5e0586b42b32547df35c0fdf5c6e534305d0c",
+  "validationKind": "final bundle",
+  "errors": 0,
+  "physicalOpens": 0,
+  "source": "Frontend actual final GUI runner, independent report/artifact identity checks only; not test-branch browser execution",
+  "nativeCompile": "pending separately supplied terminal evidence"
+}

@@ -1,0 +1,11 @@
+{
+  "result": "PASS",
+  "tests": 33,
+  "skipped": 0,
+  "freezeFiles": 33,
+  "realCanonicalSamples": [
+    "UnoBlink original .mp",
+    "user gas original .mp"
+  ],
+  "boundary": "Source graph/model/controlled lifecycle tests; no final GUI/real Host/physical upload claim"
+}

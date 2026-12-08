@@ -1,0 +1,30 @@
+{
+	"id": "flexitimer2",
+	"version": "0.0.1",
+	"name": {
+		"zh-cn": "flexitimer2",
+		"en": "flexitimer2"
+	},
+	"description": {
+		"zh-cn": "flexitimer2",
+		"en": "flexitimer2"
+	},
+	"cover": "cover.png",
+	"author": "DFRobot",
+	"compatibilityId": "limb-flexitimer2-thirdex",
+	"feature": [
+		"function"
+	],
+	"isDevice": false,
+	"sku": "",
+	"main": "main.js",
+	"libraryConfig": [],
+	"supportDevices": {
+		"dev-DFRobot-arduinoUno": "^0.0.1",
+		"dev-DFRobot-arduinoNano": "^0.0.1"
+	},
+	"mode": "upload",
+	"meta": {
+		"extVersion": "0.1"
+	}
+}

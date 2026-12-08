@@ -1,0 +1,35 @@
+{
+  "id": "SmartHome",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "智能家居套件专用扩展",
+    "en": "Kubit smart home suite dedicated extension"
+  },
+  "description": {
+    "zh-cn": "酷比特智能家居套件专用扩展",
+    "en": "Kubit smart home suite dedicated extension"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "supportDevices": {
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_SSD1306@1.0.1"
+  ],
+  "compatibilityId": "hockel-smarthome-thirdex",
+  "isDevice": false,
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

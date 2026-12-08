@@ -1,0 +1,43 @@
+{
+  "result": "PASS final 954 literal matrices",
+  "rules": 954,
+  "boards": 22,
+  "languages": 4,
+  "verifiedCells": 83952,
+  "sourceOffsetsAndExpressions": 954,
+  "types": {
+    "add": 312,
+    "delete": 642
+  },
+  "pending": [],
+  "boundary": "Static AST offsets/constants and independent original-helper truth transcription only; no original target code executed or active palette/compiler/runtime claim Constants value/expression and truth transcription verified; cross-chunk require realm identity not yet established, so full alias binding is conditional.",
+  "rootCounts": {
+    "descriptors": 954,
+    "literal": 954,
+    "dynamic": 0
+  },
+  "anomalies": [
+    {
+      "key": "oled12832.displayInit",
+      "anomalies": [
+        "board-array-with-map-lookup-filter"
+      ],
+      "allFalse": true
+    },
+    {
+      "key": "oled12832.displayShowTextInXY",
+      "anomalies": [
+        "board-array-with-map-lookup-filter"
+      ],
+      "allFalse": true
+    },
+    {
+      "key": "oled12832.clear",
+      "anomalies": [
+        "board-array-with-map-lookup-filter"
+      ],
+      "allFalse": true
+    }
+  ],
+  "requireRealmStatus": "PASS VM static bootstrap/shared-table ancestry; see require-realm.json. C++ app realm remains backend-source evidence only."
+}

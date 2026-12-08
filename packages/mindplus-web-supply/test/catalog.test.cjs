@@ -1,0 +1,22 @@
+'use strict';
+const { test } = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const { construct, sha } = require('../construct.cjs');
+const root = path.join(__dirname, '..'), read = f => fs.readFileSync(path.join(root, f));
+test('the two raw indexes, 677 pointers and 534 archives reconstruct deterministically with only URL replacements', () => {
+  const raw = { core: read('raw/package_mindplus_index.json'), library: read('raw/library_index.json') };
+  const one = construct(raw, read('raw/source-map-proposal.json'));
+  const two = construct(raw, read('raw/source-map-proposal.json'));
+  assert.deepEqual(one, two);
+  assert.deepEqual(one.map, read('supply-map.json'));
+  assert.deepEqual(one.provenance, read('provenance.json'));
+  assert.equal(JSON.parse(one.map).objects.length, 534);
+  assert.equal(JSON.parse(one.provenance).references, 677);
+  for (const i of one.indexes) assert.deepEqual(i.bytes, read(`indexes/${i.fileName}`));
+  assert.equal(sha(raw.core), 'ee348d3625650b884cabc6bc8c90ad9e41d78235d5f2124fea8f4eb449eacd1e');
+  assert.equal(sha(raw.library), '23de10e08c9361b55a7fdf3725668301ed35f2dac089083edb4fa5620efdab06');
+  const mutated = { ...raw, core: Buffer.concat([raw.core, Buffer.from(' ')]) };
+  assert.throws(() => construct(mutated, read('raw/source-map-proposal.json')));
+});

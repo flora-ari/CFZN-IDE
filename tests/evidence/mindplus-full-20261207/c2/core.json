@@ -1,0 +1,31 @@
+{
+  "result": "PASS low-level core only",
+  "freezeFiles": 19,
+  "tests": 12,
+  "sourceCheck": true,
+  "declarationTypecheck": true,
+  "methodsIndependentlyFreeBindingChecked": 63,
+  "summaries": [
+    {
+      "family": "control",
+      "methods": 9,
+      "noImports": true
+    },
+    {
+      "family": "operator",
+      "methods": 31,
+      "noImports": true
+    },
+    {
+      "family": "data",
+      "methods": 17,
+      "noImports": true
+    },
+    {
+      "family": "procedures",
+      "methods": 6,
+      "noImports": true
+    }
+  ],
+  "boundary": "Original method provenance tests and independent generated AST symbol checks; no app bootstrap/VM patch/program emitter/GUI/real compilation or hardware proof"
+}

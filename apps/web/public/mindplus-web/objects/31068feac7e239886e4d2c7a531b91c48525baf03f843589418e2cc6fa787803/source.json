@@ -1,0 +1,46 @@
+{
+  "id": "gravityasr",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "I2C语音识别模块",
+    "en": "Speech Recognition(ASR)"
+  },
+  "description": {
+    "zh-cn": "DFR0715: Gravity接口的语音识别模块，无需联网。",
+    "en": "DFR0715: offline Speech Recognition."
+  },
+  "cover": "_images/gravityasr.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "compatibilityId": "liliang-gravityasr-thirdex",
+  "libraryConfig": [
+    "DFRobot_Mindplus_ASR_M@1.0.0"
+  ],
+  "sku": "",
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

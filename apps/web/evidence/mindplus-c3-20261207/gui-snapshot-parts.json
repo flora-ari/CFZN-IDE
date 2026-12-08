@@ -1,0 +1,980 @@
+{
+  "project": {
+    "targets": [
+      {
+        "isStage": true,
+        "name": "Stage",
+        "variables": {
+          "c3-count": [
+            "计数",
+            9821
+          ],
+          "c3-msg": [
+            "消息",
+            "saved text must not initialize C++"
+          ],
+          "e781d51e-c266-4c03-9a4e-1ab4b11a517c": [
+            "新布尔",
+            0
+          ]
+        },
+        "lists": {
+          "c3-items": [
+            "项目列表",
+            [
+              "saved list must not initialize C++"
+            ]
+          ]
+        },
+        "broadcasts": {},
+        "blocks": {},
+        "comments": {},
+        "currentCostume": 0,
+        "costumes": [
+          {
+            "assetId": "f82f50d42833251e922d2fe26fbf1772",
+            "name": "backdrop1",
+            "bitmapResolution": 1,
+            "md5ext": "f82f50d42833251e922d2fe26fbf1772.svg",
+            "dataFormat": "svg",
+            "rotationCenterX": 240,
+            "rotationCenterY": 180
+          }
+        ],
+        "sounds": [
+          {
+            "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+            "name": "pop",
+            "dataFormat": "wav",
+            "format": "",
+            "rate": 48000,
+            "sampleCount": 1123,
+            "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+          }
+        ],
+        "volume": 100,
+        "layerOrder": 0,
+        "tempo": 60,
+        "videoTransparency": 50,
+        "videoState": "off",
+        "textToSpeechLanguage": null
+      },
+      {
+        "isStage": false,
+        "name": "Mind+",
+        "variables": {},
+        "lists": {},
+        "broadcasts": {},
+        "blocks": {
+          "c3-hat": {
+            "opcode": "event_whenarduinobegin",
+            "next": "ccraft-import-0",
+            "parent": null,
+            "inputs": {},
+            "fields": {},
+            "shadow": false,
+            "topLevel": true,
+            "x": 64,
+            "y": 64
+          },
+          "c3-set": {
+            "opcode": "data_setStringto",
+            "next": "c3-add",
+            "parent": "ccraft-import-0",
+            "inputs": {
+              "VALUE": [
+                3,
+                "c3-substring",
+                [
+                  10,
+                  "hello"
+                ]
+              ]
+            },
+            "fields": {
+              "STRING": [
+                "消息",
+                "c3-msg"
+              ]
+            },
+            "shadow": false,
+            "topLevel": false
+          },
+          "c3-substring": {
+            "opcode": "operator_textsrobotseven",
+            "next": null,
+            "parent": "c3-set",
+            "inputs": {
+              "STRING1": [
+                1,
+                [
+                  10,
+                  "hello"
+                ]
+              ],
+              "STRING2": [
+                1,
+                [
+                  4,
+                  "1"
+                ]
+              ],
+              "STRING3": [
+                1,
+                [
+                  4,
+                  "3"
+                ]
+              ]
+            },
+            "fields": {
+              "LIST1": [
+                "first",
+                null
+              ],
+              "LIST2": [
+                "first",
+                null
+              ]
+            },
+            "shadow": false,
+            "topLevel": false
+          },
+          "c3-add": {
+            "opcode": "data_addtolist",
+            "next": "c3-count-set",
+            "parent": "c3-set",
+            "inputs": {
+              "ITEM": [
+                3,
+                "c3-string",
+                [
+                  10,
+                  ""
+                ]
+              ]
+            },
+            "fields": {
+              "LIST": [
+                "项目列表",
+                "c3-items"
+              ]
+            },
+            "shadow": false,
+            "topLevel": false
+          },
+          "c3-string": {
+            "opcode": "data_string",
+            "next": null,
+            "parent": "c3-add",
+            "inputs": {},
+            "fields": {
+              "STRING": [
+                "消息",
+                "c3-msg"
+              ]
+            },
+            "shadow": false,
+            "topLevel": false
+          },
+          "c3-count-set": {
+            "opcode": "data_setvariableto",
+            "next": "c3-call",
+            "parent": "c3-add",
+            "inputs": {
+              "VALUE": [
+                3,
+                "c3-length",
+                [
+                  4,
+                  "0"
+                ]
+              ]
+            },
+            "fields": {
+              "VARIABLE": [
+                "计数",
+                "c3-count"
+              ]
+            },
+            "shadow": false,
+            "topLevel": false
+          },
+          "c3-length": {
+            "opcode": "data_lengthoflist",
+            "next": null,
+            "parent": "c3-count-set",
+            "inputs": {},
+            "fields": {
+              "LIST": [
+                "项目列表",
+                "c3-items"
+              ]
+            },
+            "shadow": false,
+            "topLevel": false
+          },
+          "c3-call": {
+            "opcode": "procedures_call",
+            "next": "c3-loop",
+            "parent": "c3-count-set",
+            "inputs": {
+              "c3-arg": [
+                1,
+                [
+                  10,
+                  "中文"
+                ]
+              ]
+            },
+            "fields": {},
+            "shadow": false,
+            "topLevel": false,
+            "mutation": {
+              "tagName": "mutation",
+              "children": [],
+              "proccode": "显示 %s",
+              "argumentids": "[\"c3-arg\"]",
+              "warp": "false"
+            }
+          },
+          "c3-loop": {
+            "opcode": "control_forever",
+            "next": null,
+            "parent": "c3-call",
+            "inputs": {},
+            "fields": {},
+            "shadow": false,
+            "topLevel": false
+          },
+          "c3-definition": {
+            "opcode": "procedures_definition",
+            "next": "c3-serial",
+            "parent": null,
+            "inputs": {
+              "custom_block": [
+                1,
+                "c3-prototype"
+              ]
+            },
+            "fields": {},
+            "shadow": false,
+            "topLevel": true,
+            "x": 450,
+            "y": 64
+          },
+          "c3-prototype": {
+            "opcode": "procedures_prototype",
+            "next": null,
+            "parent": "c3-definition",
+            "inputs": {
+              "c3-arg": [
+                1,
+                "c3-argument-shadow"
+              ]
+            },
+            "fields": {},
+            "shadow": true,
+            "topLevel": false,
+            "mutation": {
+              "tagName": "mutation",
+              "children": [],
+              "proccode": "显示 %s",
+              "argumentids": "[\"c3-arg\"]",
+              "argumentnames": "[\"内容\"]",
+              "argumentdefaults": "[\"\"]",
+              "warp": "false"
+            }
+          },
+          "c3-argument-shadow": {
+            "opcode": "argument_reporter_string_number",
+            "next": null,
+            "parent": "c3-prototype",
+            "inputs": {},
+            "fields": {
+              "VALUE": [
+                "内容",
+                null
+              ]
+            },
+            "shadow": true,
+            "topLevel": false
+          },
+          "c3-serial": {
+            "opcode": "arduino_serial_serialPrint",
+            "next": null,
+            "parent": "c3-definition",
+            "inputs": {
+              "VALUE": [
+                3,
+                "c3-argument",
+                [
+                  10,
+                  ""
+                ]
+              ]
+            },
+            "fields": {
+              "EOL": [
+                "warp",
+                null
+              ]
+            },
+            "shadow": false,
+            "topLevel": false
+          },
+          "c3-argument": {
+            "opcode": "argument_reporter_string_number",
+            "next": null,
+            "parent": "c3-serial",
+            "inputs": {},
+            "fields": {
+              "VALUE": [
+                "内容",
+                null
+              ]
+            },
+            "shadow": false,
+            "topLevel": false
+          },
+          "ccraft-import-0": {
+            "opcode": "arduino_serial_serialBegin",
+            "next": "c3-set",
+            "parent": "c3-hat",
+            "inputs": {},
+            "fields": {
+              "VALUE": [
+                "9600",
+                null
+              ]
+            },
+            "shadow": false,
+            "topLevel": false
+          },
+          "c3-editable-condition": {
+            "opcode": "control_if_else_special",
+            "next": null,
+            "parent": null,
+            "inputs": {},
+            "fields": {
+              "COUNT": [
+                "2e",
+                null
+              ]
+            },
+            "shadow": false,
+            "topLevel": true,
+            "x": 128,
+            "y": 448,
+            "mutation": {
+              "tagName": "mutation",
+              "children": [],
+              "count": "1e"
+            }
+          }
+        },
+        "comments": {
+          "j_%WHR4cRcDU+|OKR!GG": {
+            "blockId": "(fgTt1PRfMbzexKueihd",
+            "x": 879.3982049447519,
+            "y": 275.48148148148147,
+            "width": 200,
+            "height": 200,
+            "minimized": false,
+            "text": "按下按钮，风扇开始转动"
+          },
+          ")WvDH4aasJ.?~QBY[T{/": {
+            "blockId": ":G-drC(XM+iaUR/B%B1;",
+            "x": 778.6574642040111,
+            "y": 637.5555555555555,
+            "width": 200,
+            "height": 200,
+            "minimized": false,
+            "text": "松开按钮，风扇停止转动"
+          },
+          "M`AJ_s]DVDsh/2IT[|HM": {
+            "blockId": "x=f8W[(V.dV.ACbDByDi",
+            "x": 1290.0333379109702,
+            "y": 304.962962962963,
+            "width": 200,
+            "height": 200,
+            "minimized": false,
+            "text": "利用200作为阈值"
+          },
+          "_*3nI[[Vse}64;[jd3{S": {
+            "blockId": "?p89-UN6sAxp-.-W9fz4",
+            "x": 1230.509316055863,
+            "y": 553.7037037037037,
+            "width": 200,
+            "height": 200,
+            "minimized": false,
+            "text": "对着麦克风吹气，LED灯熄灭，等待1秒后重新点亮LED"
+          },
+          "6MPlVK8VMe{.D.tyRfuw": {
+            "blockId": "ec9F@f2[eXPLMteeQxNP",
+            "x": 1984.790029172544,
+            "y": -52.666666666666615,
+            "width": 611.8515625,
+            "height": 143.70364379882812,
+            "minimized": false,
+            "text": "当读取旋钮值低于150时，2-7号灯熄灭，1号灯逐渐变色"
+          },
+          "2MI{wVty)F$k`3:LUO7%": {
+            "blockId": "ImMOk#0N.,xdMeUM*wx%",
+            "x": 1981.1218844166497,
+            "y": 201.1111111111112,
+            "width": 617.185302734375,
+            "height": 147.370361328125,
+            "minimized": false,
+            "text": "当读取旋钮值在150-300之间时，3-7号灯熄灭，1-2号灯逐渐变色"
+          },
+          ",L~D60+%@l3AB^(Br7B9": {
+            "blockId": "G-Sbgk]gSq{5y}yP3@1C",
+            "x": 1985.9345449518273,
+            "y": 472.5185185185186,
+            "width": 576.2962646484375,
+            "height": 142.22222900390625,
+            "minimized": false,
+            "text": "当读取旋钮值在300-450之间时，4-7号灯熄灭，1-3号灯逐渐变色"
+          },
+          "3xQq$J^2kim0!gQ+QvVT": {
+            "blockId": "ga~-6AoQ@=L59*lzV3=O",
+            "x": 1982.9715819888647,
+            "y": 748.9629629629629,
+            "width": 589.6295166015625,
+            "height": 122.96295166015625,
+            "minimized": false,
+            "text": "当读取旋钮值在450-600之间时，5-7号灯熄灭，1-4号灯逐渐变色"
+          },
+          "RnMb7CM?0y[$+0?BO;,,": {
+            "blockId": "%rnG_@,UxHj`Z2p0PPWN",
+            "x": 1980.0086190259017,
+            "y": 1016.5185185185186,
+            "width": 597.0369873046875,
+            "height": 122.96295166015625,
+            "minimized": false,
+            "text": "当读取旋钮值在600-750之间时，6-7号灯熄灭，1-5号灯逐渐变色"
+          },
+          "gS@PnJlSCtf*n)PSk]WR": {
+            "blockId": "I?l6HN6w2,|OXR7e!S7D",
+            "x": 1984.453063470346,
+            "y": 1291.4814814814815,
+            "width": 583.70361328125,
+            "height": 130.370361328125,
+            "minimized": false,
+            "text": "当读取旋钮值在750-900之间时，7号灯熄灭，1-6号灯逐渐变色"
+          },
+          "ZZ9SdTnzXk#`,HG^x@KZ": {
+            "blockId": "$*%?8@N3$P@hlVJ-0:YA",
+            "x": 1985.4037082813404,
+            "y": 1599.4814814814815,
+            "width": 571.851806640625,
+            "height": 133.33331298828125,
+            "minimized": false,
+            "text": "当读取旋钮值高于900是，全部灯渐变色"
+          },
+          "fW^@]|)U(!yd2Du:JK/~": {
+            "blockId": "UoYuRhO++$xtW?lF%ktY",
+            "x": 1469.9444554646811,
+            "y": -471.4814814814814,
+            "width": 299.2591552734375,
+            "height": 133.33334350585938,
+            "minimized": false,
+            "text": "设置等待参数，共7个灯，灯亮度255"
+          },
+          ".B04#WNyx#Es/t/mgsB5": {
+            "blockId": "5S9bOkiR6[-byU_^(8`2",
+            "x": 1564.5369603192364,
+            "y": -162.14814814814815,
+            "width": 186.666748046875,
+            "height": 127.40740966796875,
+            "minimized": false,
+            "text": "设置0-7灯显示渐变色从1-360"
+          },
+          "1G`y]*9VcU)-=:9d05/_": {
+            "blockId": "ZrF5,sa7{P[zZBz*F]o%",
+            "x": 1119.9528753492568,
+            "y": -41.85185185185182,
+            "width": 205.9259033203125,
+            "height": 122.96295166015625,
+            "minimized": false,
+            "text": "所有小灯移动一格"
+          },
+          "uqv}Y$XX2v|#C$%90CAZ": {
+            "blockId": "n]d,8/Lskn%D_B!viw}b",
+            "x": 982.5093007970738,
+            "y": -722.7407407407405,
+            "width": 228.14813232421875,
+            "height": 96.29638671875,
+            "minimized": false,
+            "text": "检测按钮是否被按下"
+          },
+          "jTQXb+NDGV*N$boxY1pp": {
+            "blockId": ":(MsukKhYTL!n6FFiO}+",
+            "x": 1481.2844554759838,
+            "y": -665.2592592592591,
+            "width": 201.4814453125,
+            "height": 127.40740966796875,
+            "minimized": false,
+            "text": "显示文字“SQUARE”"
+          },
+          "N0A-8Z:Y1gi9e{.76(yO": {
+            "blockId": "x_}3hpVdV6QjI{j1oW-t",
+            "x": 1144.6824208012333,
+            "y": -492.22222222222206,
+            "width": 161.4815673828125,
+            "height": 94.8148193359375,
+            "minimized": false,
+            "text": "舵机旋转90度"
+          },
+          "dlu@#|?C?6wytFQTC_X*": {
+            "blockId": "v8]0tRQ02h(tO]Iobcqz",
+            "x": 1131.8426589259395,
+            "y": -341.7037037037035,
+            "width": 194.0740966796875,
+            "height": 106.66668701171875,
+            "minimized": false,
+            "text": "舵机旋转0度"
+          },
+          "Fi,z~_SZS/,AfPc2-^%u": {
+            "blockId": "_/4EW}0wAwTv@h[@7+!%",
+            "x": 174.1847510161224,
+            "y": -399.185185185185,
+            "width": 207.40740966796875,
+            "height": 108.148193359375,
+            "minimized": false,
+            "text": "显示文字“NO”"
+          },
+          "}/o[C(rVwquq;thzJEzy": {
+            "blockId": "r*oKD+(Pk-q~(`6nNAQi",
+            "x": 1416.5163642388802,
+            "y": -739.3333333333331,
+            "width": 275.5555419921875,
+            "height": 87.40744018554688,
+            "minimized": false,
+            "text": "判断‘A’是否被按下"
+          },
+          "+gX:MyrOPBx|hoRJ%{/G": {
+            "blockId": "u|@J0i=BwqOC[FmL+0=*",
+            "x": 1417.1763042167381,
+            "y": -632.9629629629627,
+            "width": 274.0740966796875,
+            "height": 87.40740966796875,
+            "minimized": false,
+            "text": "向iot平台发送消息"
+          },
+          "Ev@(Su}m$Rmc#su~;yxj": {
+            "blockId": "HU308SJn`uwRNVb(.#]p",
+            "x": 1420.7665136831777,
+            "y": -530.1481481481479,
+            "width": 260.74072265625,
+            "height": 90.370361328125,
+            "minimized": false,
+            "text": "判断‘B’是否被按下"
+          },
+          "3ce.cGgpX(SK`ZOSQdL,": {
+            "blockId": "QmOnu9RtH2c;$bx*`.B]",
+            "x": 1425.8966991283276,
+            "y": -414.2962962962961,
+            "width": 272.5926513671875,
+            "height": 125.92584228515625,
+            "minimized": false,
+            "text": "判断'A'和'B'是否同时被按下"
+          },
+          "GzArTb.dgfW0ZV;gp;nm": {
+            "blockId": "tM|@-c__qlr*78ym`$pd",
+            "x": 1137.0399384321984,
+            "y": -245.70370370370512,
+            "width": 306.6666259765625,
+            "height": 102.22222900390625,
+            "minimized": false,
+            "text": "当Topic_x收到消息时运行"
+          },
+          "0RPTT]LPrNt]t`wYYwUl": {
+            "blockId": "h?y^R5B:Sxus4%m7^HHn",
+            "x": 543.8405592176648,
+            "y": -1147.185185185185,
+            "width": 459.25933837890625,
+            "height": 228.14813232421875,
+            "minimized": false,
+            "text": "                程序头部\n实验效果：\n 展示microbit无线功能，按下按键'A',无线发送一个\"A\",按下按键'B',无线发送一个\"B\",屏幕显示发送的内容"
+          },
+          "-CffzqLVVfY!a?_uZvY^": {
+            "blockId": "dMS;W;`PUr-lnC48fkH@",
+            "x": 1453.828429787247,
+            "y": -1021.2592592592623,
+            "width": 306.6666259765625,
+            "height": 137.77777099609375,
+            "minimized": false,
+            "text": "判断接收的无线数据值是否等于“button_A”"
+          },
+          "]Xob#pJ-O,_SsqOey:Qd": {
+            "blockId": "H2xqR9wv}/3A|#HG_8pD",
+            "x": 1432.8933892779878,
+            "y": -650.2962962962993,
+            "width": 328.888916015625,
+            "height": 131.851806640625,
+            "minimized": false,
+            "text": "判断接收的无线数据值是否等于“button_B”"
+          },
+          "G902fYChW^~YJ8BWp5(G": {
+            "blockId": "M5oYYTFj~RW%O!BHP,N3",
+            "x": 1469.1346858342486,
+            "y": -337.1111111111141,
+            "width": 354.073974609375,
+            "height": 128.88885498046875,
+            "minimized": false,
+            "text": "判断接收的无线数据值是否等于“button_A+B”"
+          },
+          "OXtxlaNX|l=cSL{}w!80": {
+            "blockId": "W-Jwn6=ezrmx)V4ag-.}",
+            "x": 466.8035221806279,
+            "y": -615.3333333333333,
+            "width": 539.2594604492188,
+            "height": 226.66671752929688,
+            "minimized": false,
+            "text": "这是主程序头部，主程序头部下面的模块序列，开机自动执行\nP0 接喇叭\n效果：\n通过接收不同无线数据，显示不同的文字"
+          },
+          "z[;Y~`!`^w5^Ogq5;mQi": {
+            "blockId": "%V1S,f~blN$1/t$S/[AP",
+            "x": 995.546334019414,
+            "y": -307.92592592592587,
+            "width": 417.77783203125,
+            "height": 121.4814453125,
+            "minimized": false,
+            "text": "一只手触摸GND，一只手触摸P0，这个条件将被触发5*5点阵显示头骨"
+          },
+          "2Vim_H/~dr;TJj|Xo$7u": {
+            "blockId": "L#}W/{?5wZecE.Jy[-oc",
+            "x": 994.0648525379324,
+            "y": -135.77777777777771,
+            "width": 422.2222900390625,
+            "height": 122.9630126953125,
+            "minimized": false,
+            "text": "一只手触摸GND，一只手触摸P1，这个条件将被触发5*5点阵显示头骨"
+          },
+          "*2%PXObzV`gqR[FV1yHT": {
+            "blockId": "slHrA{pj`3`i_n+6,vlR",
+            "x": 999.9907784638583,
+            "y": 23.037037037037095,
+            "width": 414.8148193359375,
+            "height": 115.55560302734375,
+            "minimized": false,
+            "text": "一只手触摸GND，一只手触摸P2，这个条件将被触发5*5点阵显示头骨"
+          },
+          "`*R4GnwaaT*d_nO;e7uC": {
+            "blockId": "t;=4p.VX|)$ovUD}mLs=",
+            "x": 1141.6204271669753,
+            "y": -138.74074074074076,
+            "width": 240,
+            "height": 106.66665649414062,
+            "minimized": false,
+            "text": "点亮P1引脚的LED灯"
+          },
+          "yJYJiV:_ON_08HgOV60.": {
+            "blockId": "l4R?8$ao+ww!F|NN$hIV",
+            "x": 900.4352419817891,
+            "y": -171.3333333333333,
+            "width": 244.4444580078125,
+            "height": 93.3333740234375,
+            "minimized": false,
+            "text": "熄灭P1引脚的LED灯"
+          },
+          "B28CvB=ztb%vHC+}pZlU": {
+            "blockId": "m^ixWJ33A/nr+QMi=.(r",
+            "x": 677.0740340197528,
+            "y": -6.740740740740691,
+            "width": 112.592529296875,
+            "height": 100.74072265625,
+            "minimized": false,
+            "text": "等待1秒"
+          },
+          "*$ETH:o|bqCh@A7}2bd3": {
+            "blockId": "{{CuyS?}e[oiXsne^J:_",
+            "x": 1159.1229799058701,
+            "y": -259.4814814814814,
+            "width": 280,
+            "height": 93.33334350585938,
+            "minimized": false,
+            "text": "判断按钮模块是否被按下"
+          },
+          "/nGdb/E21b7TN_Lq(q{M": {
+            "blockId": "t.+S5B}T(#Vqqz(}R=XO",
+            "x": 932.1668832567002,
+            "y": -72.37037037037032,
+            "width": 262.2222900390625,
+            "height": 99.25927734375,
+            "minimized": false,
+            "text": "P1输出P0读取的模拟值"
+          },
+          "?L|.C0;mRMZ8UaKI3ZpV": {
+            "blockId": "Hpo+V2=1_H[Desx=Kp)W",
+            "x": 1305.4566958392109,
+            "y": -315.7777777777777,
+            "width": 300.74072265625,
+            "height": 136.2962646484375,
+            "minimized": false,
+            "text": "用200作为阈值，判断是否吹气；数值可以自定义"
+          },
+          "9W,.0JHI={7?*aMUt!;7": {
+            "blockId": "w{O^$at{$%(BqOgDL@rk",
+            "x": 1205.324130870678,
+            "y": -62.59259259259251,
+            "width": 248.888916015625,
+            "height": 99.25927734375,
+            "minimized": false,
+            "text": "熄灭3秒后打开LED灯"
+          },
+          "#2+^~qe/9OH%x7J1Xqbg": {
+            "blockId": "(BlSb7wAzdmiF)3MC.jC",
+            "x": 1211.5674243503147,
+            "y": -197.25925925925918,
+            "width": 349.629638671875,
+            "height": 102.22222900390625,
+            "minimized": false,
+            "text": "检测P1引脚上的按钮是否被按下"
+          },
+          "97pz^+oND*8S-BWB!Ztf": {
+            "blockId": ";,%NSSk3olb/8g(}PerX",
+            "x": 1251.0719197944359,
+            "y": 15.629629629629704,
+            "width": 234.0740966796875,
+            "height": 96.29629516601562,
+            "minimized": false,
+            "text": "判断A是否被按下"
+          },
+          "@0gWajrD/Z30r(6II[|D": {
+            "blockId": "R49uxf12YgXpl[{|v#/8",
+            "x": 1239.555502149794,
+            "y": 117.55555555555563,
+            "width": 234.0740966796875,
+            "height": 100.74072265625,
+            "minimized": false,
+            "text": "5*5点阵屏显示文字A"
+          },
+          "{KD9yG)aj(G)f^0[*BX*": {
+            "blockId": "$t1GiCXer^Vylm]@061P",
+            "x": 1352.0688140304,
+            "y": 260.96296296296305,
+            "width": 188.1480712890625,
+            "height": 130.370361328125,
+            "minimized": false,
+            "text": "无线发送数据据“button_A”"
+          },
+          "v(xu=ds;|sBGjunp^-tK": {
+            "blockId": "z:Uzz?0xWArQ)I/TR:u-",
+            "x": 1367.9146618313262,
+            "y": 473.4074074074075,
+            "width": 226.666748046875,
+            "height": 102.22222900390625,
+            "minimized": false,
+            "text": "判断B是否被按下"
+          },
+          "!ulV[`Ayce$eQl8@qtIT": {
+            "blockId": "4M.LChUnoK(heezwyl!F",
+            "x": 302.25920585349763,
+            "y": -79.48148148148135,
+            "width": 237.03704833984375,
+            "height": 93.3333740234375,
+            "minimized": false,
+            "text": "5*5点阵屏显示文字B"
+          },
+          "t@2?#(=s+U^baMAX~73,": {
+            "blockId": "AUx=wAXg^{lXMTL:Hpdw",
+            "x": 312.3559957433632,
+            "y": 204.66666666666677,
+            "width": 197.03704833984375,
+            "height": 133.33331298828125,
+            "minimized": false,
+            "text": "无线发送数据据“button_B”"
+          },
+          "Mbic!rM8[MUyPd)uMIM9": {
+            "blockId": "Wj7,`M2:Xid7.XJ*WdJ`",
+            "x": 1358.230032461661,
+            "y": 697.1111111111112,
+            "width": 229.629638671875,
+            "height": 96.29638671875,
+            "minimized": false,
+            "text": "判断A+B是否被按下"
+          },
+          "5ki{`-hrZ=hg7D%X*~_M": {
+            "blockId": "b(1SV-(|{2?4J1pya:P0",
+            "x": 320.37828742133263,
+            "y": 410.888888888889,
+            "width": 220.74072265625,
+            "height": 134.81475830078125,
+            "minimized": false,
+            "text": "5*5点阵屏显示文字A+B"
+          },
+          "*;[?{Ig/HP*UH9}O8fwh": {
+            "blockId": "`+%(uR0TKdq@|j0U:;EJ",
+            "x": 379.11581081814256,
+            "y": 712.8148148148149,
+            "width": 220.74072265625,
+            "height": 130.3702392578125,
+            "minimized": false,
+            "text": "无线发送数据据“button_A+B”"
+          },
+          "w,fe:VAK~*.xurRyA;Ct": {
+            "blockId": "Y|j#8q.KP9U82Z_k9kvu",
+            "x": 651.6789837943184,
+            "y": -428.29629629629625,
+            "width": 238.5184326171875,
+            "height": 111.111083984375,
+            "minimized": false,
+            "text": "判断按钮是否被按下"
+          }
+        },
+        "currentCostume": 0,
+        "costumes": [
+          {
+            "assetId": "883726cafbc2997008ba711c3d348c19",
+            "name": "Mind+1",
+            "bitmapResolution": 1,
+            "md5ext": "883726cafbc2997008ba711c3d348c19.svg",
+            "dataFormat": "svg",
+            "rotationCenterX": 47,
+            "rotationCenterY": 55
+          },
+          {
+            "assetId": "35b56db213a27ab0e0fd69390e857c04",
+            "name": "Mind+2",
+            "bitmapResolution": 1,
+            "md5ext": "35b56db213a27ab0e0fd69390e857c04.svg",
+            "dataFormat": "svg",
+            "rotationCenterX": 47,
+            "rotationCenterY": 55
+          },
+          {
+            "assetId": "f6169fc1ab935eed85bd0d42bd06861a",
+            "name": "Mind+3",
+            "bitmapResolution": 1,
+            "md5ext": "f6169fc1ab935eed85bd0d42bd06861a.svg",
+            "dataFormat": "svg",
+            "rotationCenterX": 47,
+            "rotationCenterY": 55
+          }
+        ],
+        "sounds": [
+          {
+            "assetId": "83c36d806dc92327b9e7049a565c6bff",
+            "name": "Meow",
+            "dataFormat": "wav",
+            "format": "",
+            "rate": 48000,
+            "sampleCount": 40681,
+            "md5ext": "83c36d806dc92327b9e7049a565c6bff.wav"
+          }
+        ],
+        "volume": 100,
+        "layerOrder": 1,
+        "visible": true,
+        "x": 0,
+        "y": 0,
+        "size": 100,
+        "direction": 90,
+        "draggable": false,
+        "rotationStyle": "all around"
+      }
+    ],
+    "monitors": [],
+    "device": {
+      "deviceId": "arduinoUno",
+      "type": "arduino"
+    },
+    "programMode": "upload",
+    "extensions": [],
+    "deviceExtensions": [
+      "mindplusCppCore"
+    ],
+    "meta": {
+      "semver": "3.0.0",
+      "vm": "0.2.0-prerelease.20250609145235",
+      "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+    }
+  },
+  "editor": {
+    "codeMode": "generated"
+  },
+  "variableTypes": [
+    {
+      "source": {
+        "targetIndex": 0,
+        "variableId": "c3-count",
+        "table": "variables",
+        "declaredType": null,
+        "valueKind": "number"
+      },
+      "canonical": {
+        "targetIndex": 0,
+        "variableId": "c3-count",
+        "kind": "scalar",
+        "typeId": "string"
+      }
+    },
+    {
+      "source": {
+        "targetIndex": 0,
+        "variableId": "c3-msg",
+        "table": "strings",
+        "declaredType": null,
+        "valueKind": "string"
+      },
+      "canonical": {
+        "targetIndex": 0,
+        "variableId": "c3-msg",
+        "kind": "scalar",
+        "typeId": null
+      }
+    },
+    {
+      "source": {
+        "targetIndex": 0,
+        "variableId": "c3-items",
+        "table": "lists",
+        "declaredType": null,
+        "valueKind": "list"
+      },
+      "canonical": {
+        "targetIndex": 0,
+        "variableId": "c3-items",
+        "kind": "list",
+        "typeId": null
+      }
+    },
+    {
+      "source": null,
+      "canonical": {
+        "targetIndex": 0,
+        "variableId": "e781d51e-c266-4c03-9a4e-1ab4b11a517c",
+        "kind": "scalar",
+        "typeId": "boolean"
+      }
+    }
+  ],
+  "modules": [
+    {
+      "sourceId": "arduino",
+      "version": null,
+      "sourceSha256": null,
+      "reviewedRegistryId": "0870c46c8661d5d1b603765a0940af6d3fa70163f07157bf3397376832a035a9"
+    },
+    {
+      "sourceId": "mindplusCppCore",
+      "version": null,
+      "sourceSha256": null,
+      "reviewedRegistryId": "0870c46c8661d5d1b603765a0940af6d3fa70163f07157bf3397376832a035a9"
+    }
+  ],
+  "board": {
+    "sourceId": "arduino",
+    "deviceId": "arduinoUno",
+    "profileId": "uno-avr",
+    "profileIdentitySha256": null
+  },
+  "generator": {
+    "id": "ccraft-mindplus-cpp-canonical",
+    "version": "1.0.0",
+    "definitionSetSha256": "0870c46c8661d5d1b603765a0940af6d3fa70163f07157bf3397376832a035a9"
+  }
+}

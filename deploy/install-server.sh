@@ -90,7 +90,7 @@ ide_auth_locations() {
     for path in '= /api/v1/projects' '^~ /api/v1/projects/'; do
         cat <<EOF
     location $path {
-        client_max_body_size 80m;
+        client_max_body_size 129m;
         gzip off;
         $(gzip_static_setting off)
         proxy_pass http://127.0.0.1:$port;
@@ -289,7 +289,7 @@ fi
 [[ $need_cert == 0 || -f $ACME ]] || {
     echo 'A valid TLS certificate or the existing acme.sh installation is required.' >&2; exit 1;
 }
-install -d -m 755 "$BASE" "$BASE/releases" "$BASE/backups" "$BASE/runtime" "$TARGET" "$BASE/data"
+install -d -m 755 "$BASE" "$BASE/releases" "$BASE/backups" "$BASE/runtime" "$BASE/runtime-assets" "$TARGET" "$BASE/data"
 touch "$BASE/.cfzn-ide-managed"
 tar -xzf "$UPLOAD/cfzn-ide.tar.gz" -C "$TARGET"
 [[ -s $TARGET/web/index.html && -s $TARGET/web/openblock.html && -s $TARGET/api/dist/main.js ]]
@@ -311,6 +311,13 @@ runuser -u cfzn-ide -- "$NODE" -e 'require("fs").accessSync(process.argv[1])' "$
     echo 'Node and release files must be accessible to the cfzn-ide service account.' >&2; exit 1;
 }
 chown cfzn-ide:cfzn-ide "$BASE/data"
+for cache_path in "$BASE/runtime-assets-cache" "$BASE/runtime-assets-cache/mindplus-web"; do
+    [[ ! -L $cache_path && ( ! -e $cache_path || -d $cache_path ) ]] || {
+        echo 'The managed runtime asset cache must be a plain directory.' >&2; exit 1;
+    }
+done
+install -d -m 755 "$BASE/runtime-assets-cache"
+install -d -m 700 -o cfzn-ide -g cfzn-ide "$BASE/runtime-assets-cache/mindplus-web"
 backup="$BASE/backups/$release"
 if [[ $reuse_staged == 1 ]]; then backup="$backup-retry-$(date -u +%Y%m%dT%H%M%SZ)-$$"; fi
 install -d -m 700 "$backup"
@@ -371,6 +378,8 @@ cat > "$ENVFILE" <<EOF
 NODE_ENV=production
 PORT=$PORT
 PROJECT_DATA_DIR=$BASE/data
+IDE_MINDPLUS_SUPPLY_PACKAGE_DIR=$BASE/current/packages/mindplus-web-supply
+IDE_MINDPLUS_ASSET_DIR=$BASE/runtime-assets-cache/mindplus-web
 CUSTOM_MODULE_ORIGINS=https://$DOMAIN
 $(if [[ $ide_auth == true ]]; then printf 'IDE_AUTH_MODE=maker\n'; fi)
 EOF
@@ -393,7 +402,7 @@ RestartSec=3
 NoNewPrivileges=true
 PrivateTmp=true
 ProtectSystem=strict
-ReadWritePaths=$BASE/data
+ReadWritePaths=$BASE/data $BASE/runtime-assets-cache/mindplus-web
 UMask=0077
 [Install]
 WantedBy=multi-user.target
@@ -437,8 +446,9 @@ server {
     ssl_certificate_key $KEY;
     ssl_protocols TLSv1.2 TLSv1.3;
     root $BASE/current/web;
+$(if [[ -f /etc/nginx/snippets/cfzn-blocksense.conf ]]; then printf '    set $cfzn_blocksense_gateway "127.0.0.1:%s";\n    include /etc/nginx/snippets/cfzn-blocksense.conf;\n' "$PORT"; fi)
     index index.html;
-    client_max_body_size 21m;
+    client_max_body_size 129m;
     # Limit transfer changes to this IDE site. Stable URLs keep validator-based caching.
     gzip on;
     $(gzip_static_setting on)
@@ -463,6 +473,29 @@ $(if [[ $ide_auth == true ]]; then ide_auth_locations "$PORT"; fi)
         proxy_set_header X-Forwarded-For \$proxy_add_x_forwarded_for;
         proxy_set_header X-Forwarded-Proto \$scheme;
         proxy_read_timeout 120s;
+    }
+    # This fixed-map mirror sends only already verified objects through the API.
+    # Preparation/status remain explicit calls under /api/v1/mindplus-assets/.
+    location ^~ /runtime-assets/mindplus/web/ {
+        gzip off;
+        $(gzip_static_setting off)
+        proxy_pass http://127.0.0.1:$PORT/api/v1/mindplus-assets/content/;
+        proxy_http_version 1.1;
+        proxy_set_header Host \$http_host;
+        proxy_set_header X-Real-IP \$remote_addr;
+        proxy_set_header X-Forwarded-For \$proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto \$scheme;
+        proxy_read_timeout 120s;
+        limit_except GET HEAD { deny all; }
+    }
+    # Other hash-addressed archives/manifests survive website release rotation.
+    location ^~ /runtime-assets/ {
+        alias $BASE/runtime-assets/;
+        autoindex off;
+        expires 1y;
+        add_header Cache-Control "public, immutable";
+        add_header X-Content-Type-Options nosniff always;
+        limit_except GET HEAD { deny all; }
     }
     location ~ \\.mjs$ { types { application/javascript mjs; } try_files \$uri =404; expires -1; }
     location ~ \\.html$ { try_files \$uri =404; expires -1; }

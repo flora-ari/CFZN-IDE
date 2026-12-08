@@ -1,0 +1,50 @@
+{
+  "id": "DFR0760",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "语音合成模块",
+    "en": "voice synthesis module"
+  },
+  "description": {
+    "zh-cn": "Gravity接口的语音合成模块，无需联网即可合成语音",
+    "en": "You just type in the Chinese and English characters and Numbers and it will read"
+  },
+  "cover": "_images/DFR0760.png",
+  "author": "DFRobot",
+  "feature": [
+    "actuator"
+  ],
+  "compatibilityId": "dfr0760",
+  "sku": "DFR0760",
+  "isDevice": false,
+  "libraryConfig": [
+    "DFRobot_Mindplus_SpeechSynthesis_M@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-handpyESP32S3": "^0.0.1",
+    "dev-DFRobot-Esp32": "^0.0.1",
+    "dev-DFRobot-Esp32C3": "^0.0.1",
+    "dev-DFRobot-Esp32S3": "^0.0.1"
+  },
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

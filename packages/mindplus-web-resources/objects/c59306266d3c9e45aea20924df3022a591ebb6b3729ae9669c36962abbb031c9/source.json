@@ -1,0 +1,83 @@
+{
+  "id": "unihikerK10",
+  "version": "0.0.11",
+  "name": {
+    "zh-cn": "行空板 K10",
+    "en": "UNIHIKER K10",
+    "el": "UNIHIKER K10",
+    "es-419": "UNIHIKER K10",
+    "ko": "UNIHIKER K10",
+    "fr": "UNIHIKER K10",
+    "th": "UNIHIKER K10",
+    "tr": "UNIHIKER K10",
+    "hi": "UNIHIKER K10",
+    "zh-tw": "行空板 K10",
+    "km": "UNIHIKER K10",
+    "ja": "UNIHIKER K10",
+    "pt": "UNIHIKER K10",
+    "pt-br": "UNIHIKER K10",
+    "hu": "UNIHIKER K10",
+    "de": "UNIHIKER K10",
+    "hr": "UNIHIKER K10",
+    "ca": "UNIHIKER K10",
+    "vi": "UNIHIKER K10",
+    "pl": "UNIHIKER K10"
+  },
+  "description": {
+    "zh-cn": "集成人工智能和物联网的学习板",
+    "en": "A learning board integrating AI and IoT",
+    "el": "Μια εκπαιδευτική πλακέτα που ενσωματώνει AI και IoT",
+    "es-419": "Una placa educativa que integra IA e IoT",
+    "ko": "AI와 IoT를 통합한 학습 보드",
+    "fr": "Une carte d'apprentissage intégrant l'IA et l'IoT",
+    "th": "บอร์ดการเรียนรู้ที่ผสาน AI และ IoT",
+    "tr": "Yapay zeka ve IoT entegreli bir öğrenme kartı",
+    "hi": "AI और IoT को एकीकृत करने वाला शिक्षण बोर्ड",
+    "zh-tw": "整合人工智慧與物聯網的學習板",
+    "km": "បន្ទះសិក្សាដែលរួមបញ្ចូល AI និង IoT",
+    "ja": "AI と IoT を統合した学習ボード",
+    "pt": "Uma placa de aprendizagem que integra IA e IoT",
+    "pt-br": "Uma placa de aprendizado que integra IA e IoT",
+    "hu": "AI-t és IoT-t integráló oktatópanel",
+    "de": "Ein Lernboard mit integrierter KI und IoT",
+    "hr": "Ploča za učenje koja integrira AI i IoT",
+    "ca": "Una placa d'aprenentatge que integra IA i IoT",
+    "vi": "Bo mạch học tập tích hợp AI và IoT",
+    "pl": "Płytka edukacyjna integrująca AI i IoT"
+  },
+  "author": "DFRobot",
+  "cover": "./_images/esp32s3bit.png",
+  "main": "main.js",
+  "boardConfig": {
+    "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json",
+    "board": "mindplus:esp32s3:k10",
+    "fqbn": "mindplus:esp32s3:k10:CDCOnBoot=cdc",
+    "version": "1.0.3"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_DFString@1.0.0",
+    "DFRobot_Mindplus_SimpleList@1.0.0",
+    "DFRobot_Mindplus_ArduinoJson@1.0.0"
+  ],
+  "firmware": {
+    "usb_msv_SD": "firmware/usb_msv_SDspi_unihiker_k10_v0.1.bin",
+    "usb_webcam_jpeg": "firmware/usb_webcam_all_unihiker_k10&Box_v0.2_261124.bin",
+    "usb_webcam_all": "firmware/usb_webcam_jpeg_unihiker_k10&Box_v0.2_261124.bin"
+  },
+  "supportPlatforms": [
+    "win",
+    "web",
+    "macos-x64",
+    "macos-arm64",
+    "linux-loong64",
+    "linux-x64",
+    "linux-arm64"
+  ],
+  "isDevice": true,
+  "compatibilityId": "esp32s3bit",
+  "sku": "DFR0992",
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

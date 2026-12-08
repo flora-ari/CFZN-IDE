@@ -1,0 +1,46 @@
+{
+  "id": "sen0253",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "10DOF姿态传感器",
+    "en": "10DOF Attitude Sensor"
+  },
+  "description": {
+    "zh-cn": "BNO055+BMP280智能10DOF绝对定向传感器",
+    "en": "BBNO055 is a new sensor IC for implementing an intelligent 9-axis absolute"
+  },
+  "cover": "_images/SEN0253.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "isDevice": false,
+  "compatibilityId": "sen0253",
+  "sku": "SEN0253",
+  "libraryConfig": [
+    "DFRobot_Mindplus_BNO055@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

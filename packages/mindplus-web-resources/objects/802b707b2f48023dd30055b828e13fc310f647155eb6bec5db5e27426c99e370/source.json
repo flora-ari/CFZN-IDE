@@ -1,0 +1,26 @@
+{
+  "id": "xyxkcespe",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "小荧星科创 ESP32-E 主控板",
+    "en": "Xiaoyingxing Sci Tech Innovation ESP32-E Main Control Board"
+  },
+  "description": {
+    "zh-cn": "小荧星科创入门主控板：NFC、语音合成、按键、RGB led灯、OLED显示。V0.0.2",
+    "en": "Xiaoyingxing Sci Tech Innovation Beginner Control Board: NFC, voice synthesis, buttons, RGB LED lights, OLED display. V0.0.2"
+  },
+  "author": "XYXKC",
+  "compatibilityId": "xyxkc-xyxkc_esp_e-thirdex",
+  "cover": "cover.png",
+  "isDevice": false,
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": ["DFRobot_Mindplus_Servo@1.0.1"],
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  },
+  "supportDevices": {
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.3"
+  }
+}

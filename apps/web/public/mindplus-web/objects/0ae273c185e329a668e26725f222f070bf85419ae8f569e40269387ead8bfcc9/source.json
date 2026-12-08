@@ -1,0 +1,32 @@
+{
+  "id": "powerCode",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "Blynk",
+    "en": "Blynk"
+  },
+  "description": {
+    "zh-cn": "在 Arduino 上使用 Blynk (USB 连接方式)",
+    "en": "Using Blynk on Arduino (USB Connection Method)"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1"
+  },
+  "compatibilityId": "powercode-codeblock-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

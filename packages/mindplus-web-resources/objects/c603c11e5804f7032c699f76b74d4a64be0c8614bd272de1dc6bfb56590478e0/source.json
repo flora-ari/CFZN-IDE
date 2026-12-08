@@ -1,0 +1,42 @@
+{
+  "id": "Actuator",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "执行器 V0.1.0",
+    "en": "Actuator V0.1.0"
+  },
+  "description": {
+    "zh-cn": "YFROBOT 执行类-V0.1.0：LED模块、蜂鸣器、风扇模块、振动模块、继电器、交通灯模块、语音播报模块、音频播放模块、录放模块、水泵",
+    "en": "YFROBOT actuator-V0.1.0: LED module, buzzer, fan module, vibration module, relay, traffic light module, voice broadcasting module, audio broadcasting module, recording and playback module, water pump"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1"
+  },
+  "compatibilityId": "yfrobot-yfrobot_actuator-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

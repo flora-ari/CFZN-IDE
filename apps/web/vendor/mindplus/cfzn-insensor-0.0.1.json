@@ -1,0 +1,8 @@
+{
+  "source": "CFZN cfzn-insensor-thirdex-V0.0.1.mpext",
+  "author": "CFZN",
+  "id": "INSensor",
+  "version": "0.0.1",
+  "license": "MIT",
+  "mainSource": "enum IOFlag\n{\n    //% block=\"高电平\"\n    HIGH,\n    //% block=\"低电平\"\n    LOW\n}\n\nenum ControlList\n{\n    //% block=\"蜂鸣器\"\n    Beep,\n    //% block=\"雾化器\"\n    Mist,\n}\n\nenum SensorList\n{\n    //% block=\"光敏传感器\"\n    LightSensor,\n    //% block=\"雨水传感器\"\n    rainSensor,\n    //% block=\"模拟气体\"\n    MQ2,\n}\n\nenum IOList\n{\n     //% block=\"光照引脚\"\n    34,\n    //% block=\"气体引脚\"\n    36,\n    //% block=\"雨水引脚\"\n    39,\n}\n\n//% color=\"#AA278D\" iconWidth=50 iconHeight=40\nnamespace Sensor {\n    //% block=\"读取[Sensor] [IO]\" blockType=\"reporter\"\n    //% Sensor.shadow=\"dropdown\" Sensor.options=\"SensorList\" Sensor.defl=\"SensorList.光敏传感器\"\n    //% IO.shadow=\"dropdown\" IO.options=\"IOList\" IO.defl=\"IOList.光照引脚\"\n    export function GetSensorList(parameter: any, block: any) {\n        let sensorIO = parameter.IO.code;\n        Generator.addCode(`analogRead(${sensorIO})`)\n    }\n\n  /*  //% block=\"设置[Contro] [IO] [Flag]\" blockType=\"command\"\n    //% Contro.shadow=\"dropdown\" Contro.options=\"ControlList\" Contro.defl=\"ControlList.蜂鸣器\"\n    //% IO.shadow=\"dropdown\"     IO.options=\"IOList\" IO.defl=\"IOList.IO0\"\n    //% Flag.shadow=\"dropdown\"   Flag.options=\"IOFlag\" IO.defl=\"IOFlag.HIGH\"\n    export function SetControlList(parameter: any, block: any) {\n        let controlIO = parameter.IO.code;\n        let IOFlag = parameter.Flag.code;\n        Generator.addCode(`digitalWrite(${controlIO}, ${IOFlag});`)\n    }\n}\n*/"
+}

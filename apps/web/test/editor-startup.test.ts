@@ -5,6 +5,8 @@ import { runInNewContext } from 'node:vm';
 import { EditorBridge } from '../src/editor-bridge.ts';
 import type { EditorBootState } from '../src/editor-bridge.ts';
 import { envelope, isEnvelope } from '../src/editor-protocol.ts';
+import type { CaseOpenRequest, CaseOpenResult } from '../src/editor-protocol.ts';
+import { projectMaxBytes } from '../src/ide-config.ts';
 
 class Events {
   listeners = new Map<string, Set<(event: any) => void>>();
@@ -27,19 +29,66 @@ class Clock {
     this.now = end;
   }
 }
-function fixture() {
+function fixture(onCaseOpen?: (input: CaseOpenRequest) => Promise<CaseOpenResult>) {
   const events = new Events(), clock = new Clock(), outgoing: any[] = [];
   const fakeWindow = Object.assign(events, { location: { origin: 'http://mock', href: 'http://mock/openblock.html' }, setTimeout: clock.set, clearTimeout: clock.clear });
   const frame = Object.assign(new Events(), { contentWindow: { postMessage: (...args: any[]) => outgoing.push(args) } });
   const boots: EditorBootState[] = [], states: any[] = [], imports: any[] = [];
   const callbacks = { onBootState: (state: EditorBootState) => boots.push(state), onState: (state: any) => states.push(state), onReplace: (state: any) => states.push(state),
-    onImport: (file: any) => imports.push(file), onImportError: () => {}, onToolbarAction: () => {} };
+    onImport: (file: any) => imports.push(file), onImportError: () => {}, onToolbarAction: () => {}, onCaseOpen };
   const previous = (globalThis as any).window; (globalThis as any).window = fakeWindow;
   const create = (target = frame) => new EditorBridge(target as any, callbacks);
-  const message = (type: string, payload?: any, source: any = frame.contentWindow, origin = 'http://mock') => events.emit('message', { source, origin, data: envelope(type, payload) });
+  const message = (type: string, payload?: any, source: any = frame.contentWindow, origin = 'http://mock', requestId?: string) => events.emit('message', { source, origin, data: envelope(type, payload, requestId) });
   return { events, clock, outgoing, frame, boots, states, imports, create, message, restore: () => { (globalThis as any).window = previous; } };
 }
 const snapshot = { title: 'Existing OpenBlock title', dirty: false, running: false, documentId: 1, editVersion: 0 };
+
+test('the bridge refuses a project above 128 MiB before transferring it to the editor', async () => {
+  const f = fixture(), client = f.create();
+  try {
+    f.message('READY', snapshot); const count = f.outgoing.length;
+    await assert.rejects(client.request('LOAD_PROJECT', { bytes: new ArrayBuffer(projectMaxBytes + 1), title: 'Too large' }), /128 MiB/);
+    assert.equal(f.outgoing.length, count);
+  } finally { client.dispose(); f.restore(); }
+});
+
+test('case requests require the ready same-origin frame, frozen fields and correlated IDs; duplicates do not replace twice', async () => {
+  const calls: CaseOpenRequest[] = [];
+  let finish!: (result: CaseOpenResult) => void;
+  const pending = new Promise<CaseOpenResult>(resolve => { finish = resolve; });
+  const f = fixture(async input => { calls.push(input); return pending; }), client = f.create();
+  const input = { caseId: 'local-1-1', variantId: 'normal', version: 'a'.repeat(64) };
+  const send = (requestId: string, payload: unknown = input, source = f.frame.contentWindow, origin = 'http://mock') => f.message('CASE_OPEN_REQUEST', payload, source, origin, requestId);
+  try {
+    send('early'); f.message('READY', snapshot);
+    send('foreign', input, f.frame.contentWindow, 'http://foreign'); send('missing-version', { caseId: input.caseId, variantId: input.variantId });
+    send('invalid-id', { ...input, caseId: '../private' }); send('');
+    await new Promise(resolve => setImmediate(resolve)); assert.equal(calls.length, 0);
+    send('case-one'); send('case-one'); await new Promise(resolve => setImmediate(resolve)); assert.deepEqual(calls, [input]);
+    send('case-two'); assert.equal(f.outgoing.at(-1)[0].requestId, 'case-two'); assert.equal(f.outgoing.at(-1)[0].payload.outcome, 'failed');
+    finish({ outcome: 'opened' }); await new Promise(resolve => setImmediate(resolve));
+    const response = f.outgoing.at(-1); assert.equal(response[0].type, 'CASE_OPEN_RESULT'); assert.equal(response[0].requestId, 'case-one');
+    assert.equal(response[0].payload.outcome, 'opened'); assert.equal(response[1], 'http://mock'); assert.equal(calls.length, 1);
+  } finally { client.dispose(); f.restore(); }
+});
+
+test('case callback failures are returned and disposal prevents a late result reaching a replacement editor', async () => {
+  const input = { caseId: 'case', variantId: 'normal', version: 'a'.repeat(64) };
+  const failed = fixture(async () => { throw new Error('mock MinIO read failed'); }), one = failed.create();
+  try {
+    failed.message('READY', snapshot); failed.message('CASE_OPEN_REQUEST', input, failed.frame.contentWindow, 'http://mock', 'failure');
+    await new Promise(resolve => setImmediate(resolve));
+    assert.deepEqual(failed.outgoing.at(-1)[0].payload, { outcome: 'failed', message: 'mock MinIO read failed' });
+  } finally { one.dispose(); failed.restore(); }
+  let finish!: (value: CaseOpenResult) => void;
+  const pending = new Promise<CaseOpenResult>(resolve => { finish = resolve; });
+  const f = fixture(async () => pending), client = f.create();
+  try {
+    f.message('READY', snapshot); f.message('CASE_OPEN_REQUEST', input, f.frame.contentWindow, 'http://mock', 'late');
+    await new Promise(resolve => setImmediate(resolve)); const count = f.outgoing.length; client.dispose();
+    finish({ outcome: 'opened' }); await new Promise(resolve => setImmediate(resolve)); assert.equal(f.outgoing.length, count);
+  } finally { client.dispose(); f.restore(); }
+});
 
 test('45 seconds is a slow status; a real late READY clears only startup state and retains normal request timing', async () => {
   const f = fixture(), client = f.create();

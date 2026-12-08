@@ -1,0 +1,25 @@
+{
+    "id": "Marxmakepbl",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "Marxmake PBL",
+        "en": "Marxmake PBL"
+    },
+    "description": {
+        "zh-cn": "PBL是为普及STEAM创客教育、人工智能教育、编程教育研发的开源人工智能硬件。",
+        "en": "PBL is an open source artificial intelligence hardware developed for popularizing STEAM maker education, artificial intelligence education, and programming education."
+    },
+    "author": "Chen",
+    "email": "byebye99@qq.com",
+    "license": "MIT",
+    "cover": "cover.png",
+    "main": "main.js",
+    "mode": "upload",
+    "isDevice": false,
+    "compatibilityId": "chen-marxmake_pbl-thirdex",
+    "sku": "",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-arduinoUno": "^0.0.1"
+    }
+}

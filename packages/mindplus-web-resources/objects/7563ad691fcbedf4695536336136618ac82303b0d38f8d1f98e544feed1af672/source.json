@@ -1,0 +1,46 @@
+{
+  "id": "DFR0231",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "NFC模块",
+    "en": "NFC Module"
+  },
+  "description": {
+    "zh-cn": "用于近距离无线通讯，可以实现读卡写卡",
+    "en": "Suitable for short distance wireless communication"
+  },
+  "cover": "_images/851ad95b0f25cac00a676770718d27bd.png",
+  "author": "DFRobot",
+  "feature": [
+    "communication"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_NFC0231@1.0.1"
+  ],
+  "isDevice": false,
+  "compatibilityId": "dfr0231",
+  "sku": "DFR0231|DFR0231-H",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

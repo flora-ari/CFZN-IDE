@@ -1,0 +1,138 @@
+{
+  "dev-DFRobot-arduinoLeonardo": {
+    "brand": [
+      "dfrobot",
+      "arduino"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 98
+  },
+  "dev-DFRobot-arduinoNano": {
+    "brand": [
+      "dfrobot",
+      "arduino"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 98
+  },
+  "dev-DFRobot-arduinoUno": {
+    "brand": [
+      "dfrobot",
+      "arduino"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 99
+  },
+  "dev-DFRobot-calliopeMini": {
+    "brand": [
+      "calliope"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 70
+  },
+  "dev-DFRobot-calliopeMini3": {
+    "brand": [
+      "calliope"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 71
+  },
+  "dev-DFRobot-dfrobotKitEdu0047": {
+    "brand": [
+      "dfrobot",
+      "arduino"
+    ],
+    "category": [
+      "kit"
+    ]
+  },
+  "dev-DFRobot-dfrobotKitRob0116": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "kit"
+    ]
+  },
+  "dev-DFRobot-dfrobotKitRob0135": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "kit"
+    ]
+  },
+  "dev-DFRobot-dfrobotKitRob0147": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "kit"
+    ]
+  },
+  "dev-DFRobot-dfrobotKitRob0148": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "kit"
+    ]
+  },
+  "dev-DFRobot-firebeetleEsp32": {
+    "brand": [
+      "dfrobot",
+      "esp"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 80
+  },
+  "dev-DFRobot-firebeetleEsp32E": {
+    "brand": [
+      "dfrobot",
+      "esp"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 80
+  },
+  "dev-DFRobot-handpyEsp32": {
+    "brand": [
+      "esp"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 85
+  },
+  "dev-DFRobot-microbitV2": {
+    "brand": [
+      "microbit"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 100
+  },
+  "dev-DFRobot-piPico": {
+    "brand": [
+      "raspberrypi"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 80
+  }
+}

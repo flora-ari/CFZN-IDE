@@ -1,0 +1,46 @@
+{
+  "id": "SEN0305",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "HUSKYLENS AI摄像头",
+    "en": "HUSKYLEMS AI Camera"
+  },
+  "description": {
+    "zh-cn": "人工智能视觉传感器（二哈识图），支持人脸识别和学习等多种AI视觉功能",
+    "en": "Artificial intelligence visual sensor (HUSKYLENS ), supporting various AI visual functions such as face recognition and learning."
+  },
+  "cover": "_images/SEN0305.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "isDevice": false,
+  "compatibilityId": "huskylens",
+  "sku": "SEN0305|SEN0336",
+  "libraryConfig": [
+    "DFRobot_Mindplus_HuskyLens@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

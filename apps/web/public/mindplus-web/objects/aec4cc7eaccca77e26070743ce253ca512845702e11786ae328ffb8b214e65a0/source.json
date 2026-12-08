@@ -1,0 +1,32 @@
+{
+  "id": "AIImageIdentification",
+  "version": "0.0.5",
+  "name": {
+    "zh-cn": "AI图像识别",
+    "en": "AI Image Identification"
+  },
+  "description": {
+    "zh-cn": "使用图像AI，可以识别生活中有趣的东西，需要连接网络使用",
+    "en": "Using image AI, it is possible to identify interesting things in life, and it is necessary to connect to the Internet to use it"
+  },
+  "cover": "_images/AIImageIdentification.png",
+  "author": "DFRobot",
+  "feature": [
+    "internetService"
+  ],
+  "supportDevices": {},
+  "isSupportStage": true,
+  "compatibilityId": "pictureai",
+  "main": "main.js",
+  "isDevice": false,
+  "mode": "Scratch",
+  "supportMode": [
+    "online"
+  ],
+  "supportPlatforms": [
+    "win"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

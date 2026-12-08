@@ -1,0 +1,35 @@
+{
+  "id": "MultipleTM1637",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "多块TM1637数码管",
+    "en": "Multiple TM1637 DigitalTubes"
+  },
+  "description": {
+    "zh-cn": "可以同时控制多块TM1637数码管",
+    "en": "Can control multiple TM1637 digital tube at the same time."
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1"
+  },
+  "compatibilityId": "chenyiming-m_tm1637digitaltube-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

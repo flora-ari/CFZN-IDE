@@ -1,0 +1,24 @@
+2026-12-07T07:14:32.647Z
+TypeError: Cannot read properties of undefined (reading 'inputs')
+    at Blocks.moveBlock (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:20350:47)
+    at Blocks.blocklyListen (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:19931:18)
+    at VirtualMachine.blockListener (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:52603:39)
+    at http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:30905
+    at Blockly.Workspace.fireChangeListener (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:84386:240)
+    at Blockly.Events.fireNow_ (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:84324:374)
+2026-12-07T07:14:34.113Z
+TypeError: Cannot read properties of undefined (reading 'inputs')
+    at Blocks.moveBlock (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:20350:47)
+    at Blocks.blocklyListen (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:19931:18)
+    at VirtualMachine.blockListener (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:52603:39)
+    at http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:30905
+    at Blockly.Workspace.fireChangeListener (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:84386:240)
+    at Blockly.Events.fireNow_ (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:84324:374)
+2026-12-07T07:14:34.387Z
+TypeError: Cannot read properties of undefined (reading 'inputs')
+    at Blocks.moveBlock (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:20325:27)
+    at Blocks.blocklyListen (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:19931:18)
+    at VirtualMachine.blockListener (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:52603:39)
+    at http://127.0.0.1:51999/assets/editor-DDAnFixq.js:38:30905
+    at Blockly.Workspace.fireChangeListener (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:84386:240)
+    at Blockly.Events.fireNow_ (http://127.0.0.1:51999/openblock-vendor/openblock-gui.b25989b3fbfe03cd.js:84324:374)

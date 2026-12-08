@@ -1,0 +1,32 @@
+{
+  "id": "AFMotorShield",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "AFMotor电机驱动板",
+    "en": "AFMotor Shield"
+  },
+  "description": {
+    "zh-cn": "AFMotor 电机驱动板 By:hockel",
+    "en": "AFMotor Shield"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1"
+  },
+  "compatibilityId": "hockel-afmotor-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

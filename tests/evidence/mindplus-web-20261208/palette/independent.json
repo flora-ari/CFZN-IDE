@@ -1,0 +1,18 @@
+{
+  "result": "PASS focused source integration",
+  "mergedProducts": 29,
+  "testsRun": 3,
+  "skipped": 0,
+  "originalBlocklyHeadless": true,
+  "paletteDisableFunction": "Actual WorkspaceSvg.updateWorkspaceBlocksDisabledState on controlled view over live VM graph",
+  "generated": {
+    "path": ".runtime/mindplus-web-frontend-projection-20261207/populated-20261208/generated.ino",
+    "bytes": 255,
+    "sha256": "ac4aac81dca2dc4a7f2a35dc6b7b92b8cd135a9d8d0a996afaedb3b6da1260ca"
+  },
+  "boundaries": [
+    "Actual VM+Adapter+Host populated derived graph",
+    "Original B shadow init and source handlers; controlled palette workspace view",
+    "Not final SVG GUI, hardware, SDK or full media execution"
+  ]
+}

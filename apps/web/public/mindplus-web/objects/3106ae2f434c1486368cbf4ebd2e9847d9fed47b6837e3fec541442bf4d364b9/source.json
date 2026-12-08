@@ -1,0 +1,23 @@
+{
+    "id": "kimi",
+    "version": "1.0.2",
+    "name": {
+        "zh-cn": "kimi",
+        "en": "kimi"
+    },
+    "description": {
+        "zh-cn": "kimi AI 大语言模型",
+        "en": "kimi AI large language model"
+    },
+    "author": "yuntian",
+    "cover": "cover.png",
+    "isDevice": false,
+    "compatibilityId": "yuntian-kimi-thirdex",
+    "libraryConfig": ["DFRobot_Mindplus_ArduinoJson@1.0.0", "DFRobot_Mindplus_HTTPClient@1.0.0"],
+    "sku": "",
+    "supportDevices": {
+        "dev-DFRobot-unihikerK10": "^0.0.1"
+    },
+    "main": "main.js",
+    "mode": "upload"
+}

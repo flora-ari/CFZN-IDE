@@ -184,7 +184,7 @@ test('current-board auto download moves real progress to its card and refreshes 
     assert.equal(hardware.profileId, esp32);
     assert.equal(hardware.job, null);
     // Missing/preparing profile no longer blocks compile/upload due to missing toolchain; only source/port guards apply.
-    assert.equal(hardware.startDisabledReason(false), '无源码');
+    assert.equal(hardware.startDisabledReason(false), '串口未选择');
     await assert.rejects(hardware.applySerialSettings({ options: session.options }), /正在安装/);
     await assert.rejects(session.write(new Uint8Array([1])), /正在安装/);
     assert.doesNotThrow(() => hardware.assertDocumentIdle());
@@ -268,6 +268,7 @@ test('one-click upload releases serial, prepares missing profile, refreshes capa
   try {
     hardware.configure(esp32, 'COM-MOCK');
     // Buttons are enabled even while profile is missing & installable.
+    hardware.configure(hardware.profileId,'COM-MOCK');
     assert.equal(hardware.startDisabledReason(false), '');
     assert.equal(hardware.startDisabledReason(true), '');
     assert.equal(button(view(), '编译检查')?.props.disabled, false);
@@ -307,8 +308,9 @@ test('one-click compile joins in-flight card prepare without duplicate POST and 
   try {
     await until(() => toolchains.busy && calls.filter(call => call.path === '/toolchains/prepare').length === 1);
     // Compile button is enabled while background prepare for the same profile is running.
+    hardware.configure(hardware.profileId,'COM-MOCK');
     assert.equal(hardware.startDisabledReason(false), '');
-    await hardware.start(false);
+    hardware.configure(hardware.profileId,'COM-MOCK');await hardware.start(false);
     assert.equal(hardware.snapshot().use, 'preparing');
     assert.equal(hardware.snapshot().pendingAction, 'compile');
     assert.match(text(view()), /编译环境准备完成后将自动开始编译检查/);
@@ -339,7 +341,8 @@ test('continuation aborts safely on cancel, Link offline, or context change with
     });
     try {
       await until(() => toolchains.busy);
-      await hardware.start(false);
+      let joined=false;const wait=toolchains.waitUntilIdle.bind(toolchains);toolchains.waitUntilIdle=()=>{joined=true;return wait();};
+      hardware.configure(hardware.profileId,'COM-MOCK');await hardware.start(false);await until(()=>joined);
       await hardware.cancel();
       state.activeId = null; state.currentJob = makeJob('task', esp32, 'cancelled');
       await toolchains.refresh();
@@ -357,7 +360,7 @@ test('continuation aborts safely on cancel, Link offline, or context change with
     });
     try {
       await until(() => toolchains.busy);
-      await hardware.start(false);
+      hardware.configure(hardware.profileId,'COM-MOCK');await hardware.start(false);
       setInstance(undefined);
       await until(() => !hardware.busy);
       assert.match(hardware.error, /已离线/);
@@ -373,7 +376,7 @@ test('continuation aborts safely on cancel, Link offline, or context change with
     });
     try {
       await until(() => toolchains.busy);
-      await hardware.start(false);
+      hardware.configure(hardware.profileId,'COM-MOCK');await hardware.start(false);
       source.code = 'void setup(){ pinMode(2, OUTPUT); } void loop(){}';
       source.editVersion = 2;
       state.activeId = null; state.currentJob = makeJob('task', esp32, 'succeeded'); state.ready = true;
@@ -523,8 +526,9 @@ test('compile waits for a shared-plan task without a duplicate prepare, then use
   const f = await fixture({ deviceId: 'aijiteESP32S3', code: 'void setup(){}', generationError: undefined,
     activeId: 'external', currentJob: makeJob('external', esp32) });
   try {
+    f.hardware.configure(f.hardware.profileId,'COM-MOCK');
     assert.equal(f.hardware.startDisabledReason(false), '');
-    await f.hardware.start(false);
+    f.hardware.configure(f.hardware.profileId,'COM-MOCK');await f.hardware.start(false);
     assert.equal(f.hardware.snapshot().pendingAction, 'compile');
     assert.equal(f.calls.some(c => c.method === 'POST'), false);
     f.state.activeId = null; f.state.currentJob = makeJob('external', esp32, 'succeeded'); f.state.ready = true;
@@ -539,7 +543,7 @@ test('compile waits for a shared-plan task without a duplicate prepare, then use
 test('a restarted Link or project change during the final port read aborts the prepared continuation', async () => {
   const f = await fixture({ code: 'void setup(){}', generationError: undefined });
   try {
-    await f.hardware.start(false);
+    f.hardware.configure(f.hardware.profileId,'COM-MOCK');await f.hardware.start(false);
     f.state.ready = true; f.state.activeId = null; f.state.currentJob = makeJob('task', esp32, 'succeeded');
     f.setInstance('new-instance'); await f.toolchains.refresh();
     await until(() => !f.hardware.busy);

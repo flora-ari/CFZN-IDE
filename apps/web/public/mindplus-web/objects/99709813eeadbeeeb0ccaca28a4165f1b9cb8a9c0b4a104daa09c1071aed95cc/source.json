@@ -1,0 +1,39 @@
+{
+  "id": "cloudvariable",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "云变量",
+    "en": "Cloud Variable"
+  },
+  "description": {
+    "zh-cn": "通过网络对云端的变量进行读写操作",
+    "en": "Cloud Variable"
+  },
+  "cover": "_images/cloudvariable.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_Iot@1.0.0",
+    "DFRobot_Mindplus_HTTPClient@1.0.0",
+    "DFRobot_User_Cloud_Variable@1.0.0"
+  ],
+  "compatibilityId": "liliang-cloudvariable-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

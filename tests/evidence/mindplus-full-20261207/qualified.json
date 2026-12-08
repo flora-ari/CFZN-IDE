@@ -1,0 +1,63 @@
+{
+  "result": "PASS structural partition and scoped identity",
+  "getInfos": 307,
+  "literalIdentities": 289,
+  "dynamicIdentities": 18,
+  "qualified": 2505,
+  "uniqueNamespaceOpcode": 2502,
+  "unqualified": 1251,
+  "ambiguous": 0,
+  "duplicateKeys": [
+    {
+      "key": "boson.displayText",
+      "locations": [
+        {
+          "unitId": "5eb9ad6e0d31b2e62ff4",
+          "sourcePath": "dist/chunks/2b042a42bd54e9d89d68.chunk.js",
+          "offset": 26283
+        },
+        {
+          "unitId": "5eb9ad6e0d31b2e62ff4",
+          "sourcePath": "dist/chunks/2b042a42bd54e9d89d68.chunk.js",
+          "offset": 27831
+        }
+      ]
+    },
+    {
+      "key": "boson.displayRect",
+      "locations": [
+        {
+          "unitId": "5eb9ad6e0d31b2e62ff4",
+          "sourcePath": "dist/chunks/2b042a42bd54e9d89d68.chunk.js",
+          "offset": 36606
+        },
+        {
+          "unitId": "5eb9ad6e0d31b2e62ff4",
+          "sourcePath": "dist/chunks/2b042a42bd54e9d89d68.chunk.js",
+          "offset": 38307
+        }
+      ]
+    },
+    {
+      "key": "boson.displayCircle",
+      "locations": [
+        {
+          "unitId": "5eb9ad6e0d31b2e62ff4",
+          "sourcePath": "dist/chunks/2b042a42bd54e9d89d68.chunk.js",
+          "offset": 40286
+        },
+        {
+          "unitId": "5eb9ad6e0d31b2e62ff4",
+          "sourcePath": "dist/chunks/2b042a42bd54e9d89d68.chunk.js",
+          "offset": 41777
+        }
+      ]
+    }
+  ],
+  "boundary": "Identity scope/partition audit, not runtime registration, language/version join or active palette",
+  "astIdentityObjectsVerified": 307,
+  "objectParentKinds": {
+    "ReturnStatement": 307
+  },
+  "nonReturnObjects": []
+}

@@ -1,0 +1,34 @@
+{
+  "id": "MBT0021-EN",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "麦昆Plus V2/V3",
+    "en": "Maqueen Plus V2/V3"
+  },
+  "description": {
+    "zh-cn": "支持micro:bit的新版麦昆plus款教育机器人",
+    "en": "An entry-level minicar based on the control version"
+  },
+  "cover": "_images/MBT0021-EN.png",
+  "author": "DFRobot",
+  "supportDevices": {
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_MaqueenPlusV2@1.0.1",
+    "DFRobot_Mindplus_matrixLidarDistanceSensor@1.0.0"
+  ],
+  "isDevice": false,
+  "isSupportStage": false,
+  "compatibilityId": "maqueenPlusV2",
+  "sku": "MBT0021-EN|MBT0050",
+  "feature": [
+    "shield"
+  ],
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

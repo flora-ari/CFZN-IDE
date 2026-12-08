@@ -1,0 +1,18 @@
+{
+  "result": "PASS revision2 late edit confirmed and rejected",
+  "appSha256": "2d2f005d224ecae049bd6019eb91b7137a23f9d14cc7e4d00ff50b66e36ff1a4",
+  "events": [
+    "GET_PROJECT_JSON",
+    "GET_PROJECT_JSON",
+    "confirm"
+  ],
+  "confirmAt": {
+    "dirty": true,
+    "editVersion": 2
+  },
+  "stateAfterRejection": {
+    "dirty": true,
+    "editVersion": 2
+  },
+  "boundary": "Actual App function + real Uno archive normalization, fake bridge only; no browser or product edits"
+}

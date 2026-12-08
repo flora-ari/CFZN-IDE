@@ -1,0 +1,38 @@
+{
+  "id": "HCHO",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "HCHO 甲醛传感器",
+    "en": "HCHO Sensor"
+  },
+  "description": {
+    "zh-cn": "可方便的确测量空气中甲醛气体的浓度",
+    "en": "It can be used to measure HCHO in air. Through it, you can know the air quality."
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1"
+  },
+  "compatibilityId": "铁熊-hcho-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

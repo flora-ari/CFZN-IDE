@@ -1,0 +1,263 @@
+{
+    "category": { 
+        "name": "Category",
+        "order": 1, 
+        "checkbox": false, 
+
+        "items": [       
+            {
+                "label": "Sensor", 
+                "value": "sensor", 
+                "order": 1
+            },
+            {
+                "label": "Actuator", 
+                "value": "actuator", 
+                "order": 2
+            },
+            {
+                "label": "Communication", 
+                "value": "communication", 
+                "order": 3
+            },
+            {
+                "label": "Display", 
+                "value": "display", 
+                "order": 4
+            },
+            {
+                "label": "Functional", 
+                "value": "function", 
+                "order": 5
+            },
+            {
+                "label": "Network", 
+                "value": "network", 
+                "order": 6
+            },
+            {
+                "label": "Extension Board", 
+                "value": "shield", 
+                "order": 7
+            }
+
+        ]
+    },
+    "brand": {
+        "name": "Brand",
+        "order": 2, 
+        "checkbox": true, 
+        "items": [
+            {
+                "label": "DFRobot", 
+                "value": "dfrobot", 
+                "order": 1
+            },
+            {
+                "label": "Arduino",
+                "value": "arduino", 
+                "order": 2
+            },
+            {
+                "label": "UNIHIKER",
+                "value": "unihiker", 
+                "order": 3
+            },
+            {
+                "label": "Firebeetle",
+                "value": "firebeetle", 
+                "order": 4
+            },
+            {
+                "label": "micro:bit",
+                "value": "microbit", 
+                "order": 5
+            },
+            {
+                "label": "RaspberryPi",
+                "value": "raspberrypi", 
+                "order": 6
+            },
+            {
+                "label": "ESP",
+                "value": "esp", 
+                "order": 7
+            }
+        ]
+    },
+    "sensorTypes": {
+        "name": "Sensor Types",
+        "order": 4, 
+        "checkbox": true,
+        "items": [
+            {
+                "label": "Switch", 
+                "value": "switches", 
+                "order": 1
+            },
+            {
+                "label": "Temperature & Humidity", 
+                "value": "temperatureHumidity", 
+                "order": 2
+            },
+            {
+                "label": "Liquid", 
+                "value": "liquid", 
+                "order": 3
+            },
+            {
+                "label": "Distance", 
+                "value": "distance", 
+                "order": 4
+            },
+            {
+                "label": "IMU", 
+                "value": "IMU", 
+                "order": 5
+            },
+            {
+                "label": "Sound", 
+                "value": "sound", 
+                "order": 6
+            },
+            {
+                "label": "Electricity", 
+                "value": "electricity", 
+                "order": 7
+            },
+            {
+                "label": "Light and Image", 
+                "value": "lightImage", 
+                "order": 8
+            },
+            {
+                "label": "Weight", 
+                "value": "weight", 
+                "order": 9
+            }
+        ]
+
+    },
+    "actuatorTypes": {
+        "name": "Actuator Types",
+        "order": 5, 
+        "checkbox": true,        
+        "items": [
+            {
+                "label": "Servo", 
+                "value": "servo", 
+                "order": 1
+            },
+            {
+                "label": "Motor", 
+                "value": "motor", 
+                "order": 2
+            },
+            {
+                "label": "Stepper Motor", 
+                "value": "steppingMotor", 
+                "order": 3
+            },
+            {
+                "label": "Pump", 
+                "value": "pump", 
+                "order": 4
+            },
+            {
+                "label": "Relay", 
+                "value": "relay", 
+                "order": 5
+            },
+            {
+                "label": "Audio Player", 
+                "value": "player", 
+                "order": 6
+            },
+            {
+                "label": "Screen", 
+                "value": "screen", 
+                "order": 7
+            },
+            {
+                "label": "Light", 
+                "value": "led", 
+                "order": 8
+            }
+        ]
+    },
+    "displayTypes": {
+        "name": "Display Types",
+        "order": 6, 
+        "checkbox": true,        
+        "items": [
+            {
+                "label": "LED", 
+                "value": "led", 
+                "order": 1
+            },
+            {
+                "label": "LCD Screen", 
+                "value": "lcd", 
+                "order": 2
+            },
+            {
+                "label": "OLED Screen", 
+                "value": "oled", 
+                "order": 3
+            },
+            {
+                "label": "Matrix Screen", 
+                "value": "matrix", 
+                "order": 4
+            },
+            {
+                "label": "Digital Tube", 
+                "value": "digitalTube", 
+                "order": 5
+            },
+            {
+                "label": "E-ink Screen", 
+                "value": "eink", 
+                "order": 6
+            }
+        ]
+    },
+    "communicationTypes": {
+        "name": "Communication Types",
+        "order": 7, 
+        "checkbox": true,        
+        "items": [
+            {
+                "label": "Infrared", 
+                "value": "ir", 
+                "order": 1
+            },
+            {
+                "label": "Wi-Fi", 
+                "value": "wifi", 
+                "order": 2
+            },
+            {
+                "label": "Bluetooth", 
+                "value": "bluetooth", 
+                "order": 3
+            },
+            {
+                "label": "GPS", 
+                "value": "gps", 
+                "order": 4
+            },
+            {
+                "label": "GSM", 
+                "value": "gsm", 
+                "order": 5
+            },
+            {
+                "label": "RFID", 
+                "value": "rfid", 
+                "order": 6
+            }
+        ]
+    }
+
+}

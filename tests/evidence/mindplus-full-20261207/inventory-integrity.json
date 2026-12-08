@@ -1,0 +1,156 @@
+{
+  "result": "PASS scoped integrity, enumeration incomplete by declared design",
+  "entryHeaders": 3518,
+  "withSyntheticRoot": 3519,
+  "sourceHashesVerified": 1161,
+  "units": 685,
+  "declarations": 3756,
+  "uniqueUnqualified": 2787,
+  "generators": 3434,
+  "unknownReasons": {
+    "parse-diagnostics": 78,
+    "dynamic-opcode": 19,
+    "dynamic-blockly-definition": 1
+  },
+  "duplicateEntryPaths": [],
+  "duplicateUnits": [],
+  "duplicateDeclarationLocations": [],
+  "duplicateGeneratorLocations": [],
+  "crossUnitOpcodeCollisions": 653,
+  "topCollisions": [
+    {
+      "opcode": "init",
+      "units": 33
+    },
+    {
+      "opcode": "clear",
+      "units": 14
+    },
+    {
+      "opcode": "displayInLine",
+      "units": 7
+    },
+    {
+      "opcode": "displayInXY",
+      "units": 7
+    },
+    {
+      "opcode": "motorStop",
+      "units": 7
+    },
+    {
+      "opcode": "microbit.microbit_specialWirelessReceiveData_string_eventHeadInner_",
+      "units": 7
+    },
+    {
+      "opcode": "getTime",
+      "units": 6
+    },
+    {
+      "opcode": "readDistance",
+      "units": 6
+    },
+    {
+      "opcode": "readAmbientLight",
+      "units": 6
+    },
+    {
+      "opcode": "read",
+      "units": 6
+    },
+    {
+      "opcode": "rgbColor",
+      "units": 6
+    },
+    {
+      "opcode": "stopAnimation",
+      "units": 5
+    },
+    {
+      "opcode": "getLightness",
+      "units": 5
+    },
+    {
+      "opcode": "timer",
+      "units": 5
+    },
+    {
+      "opcode": "begin",
+      "units": 5
+    },
+    {
+      "opcode": "getData",
+      "units": 5
+    },
+    {
+      "opcode": "rgbOff",
+      "units": 5
+    },
+    {
+      "opcode": "allLedsShowColorFromWith",
+      "units": 5
+    },
+    {
+      "opcode": "rotatePixelsToShow",
+      "units": 5
+    },
+    {
+      "opcode": "whenReceivedData",
+      "units": 4
+    }
+  ],
+  "noncandidateSuspects": [
+    {
+      "path": "iot-view/static/js/main.0796c2cd.js",
+      "pattern": "getInfo\\s*\\(",
+      "offset": 3023978,
+      "snippet": "tRanges=function(e,t,n){xD(e,(function(e){var r=this.findTargetInfo(e,t);r&&!0!==r&&xD(r.coordSyses,(function(r){var i=Ahe[e.brushType](1,r,e.range,!0);n(e,i.va"
+    },
+    {
+      "path": "iot-view/static/js/main.18f7ab58.js",
+      "pattern": "getInfo\\s*\\(",
+      "offset": 3023978,
+      "snippet": "tRanges=function(e,t,n){xD(e,(function(e){var r=this.findTargetInfo(e,t);r&&!0!==r&&xD(r.coordSyses,(function(r){var i=Ahe[e.brushType](1,r,e.range,!0);n(e,i.va"
+    },
+    {
+      "path": "iot-view/static/js/main.280ebccc.js",
+      "pattern": "getInfo\\s*\\(",
+      "offset": 3022451,
+      "snippet": "tRanges=function(e,t,n){xF(e,(function(e){var r=this.findTargetInfo(e,t);r&&!0!==r&&xF(r.coordSyses,(function(r){var i=Ahe[e.brushType](1,r,e.range,!0);n(e,i.va"
+    },
+    {
+      "path": "iot-view/static/js/main.2ccabc37.js",
+      "pattern": "getInfo\\s*\\(",
+      "offset": 3023978,
+      "snippet": "tRanges=function(e,t,n){xD(e,(function(e){var r=this.findTargetInfo(e,t);r&&!0!==r&&xD(r.coordSyses,(function(r){var i=Ahe[e.brushType](1,r,e.range,!0);n(e,i.va"
+    },
+    {
+      "path": "iot-view/static/js/main.2d686209.js",
+      "pattern": "getInfo\\s*\\(",
+      "offset": 3023978,
+      "snippet": "tRanges=function(e,t,n){xD(e,(function(e){var r=this.findTargetInfo(e,t);r&&!0!==r&&xD(r.coordSyses,(function(r){var i=Ahe[e.brushType](1,r,e.range,!0);n(e,i.va"
+    },
+    {
+      "path": "iot-view/static/js/main.5d59ccc4.js",
+      "pattern": "getInfo\\s*\\(",
+      "offset": 3023978,
+      "snippet": "tRanges=function(e,t,n){xD(e,(function(e){var r=this.findTargetInfo(e,t);r&&!0!==r&&xD(r.coordSyses,(function(r){var i=Ahe[e.brushType](1,r,e.range,!0);n(e,i.va"
+    },
+    {
+      "path": "iot-view/static/js/main.be421fbf.js",
+      "pattern": "getInfo\\s*\\(",
+      "offset": 3023978,
+      "snippet": "tRanges=function(e,t,n){xD(e,(function(e){var r=this.findTargetInfo(e,t);r&&!0!==r&&xD(r.coordSyses,(function(r){var i=Ahe[e.brushType](1,r,e.range,!0);n(e,i.va"
+    },
+    {
+      "path": "iot-view/static/js/main.e4b970da.js",
+      "pattern": "getInfo\\s*\\(",
+      "offset": 3023978,
+      "snippet": "tRanges=function(e,t,n){xD(e,(function(e){var r=this.findTargetInfo(e,t);r&&!0!==r&&xD(r.coordSyses,(function(r){var i=Ahe[e.brushType](1,r,e.range,!0);n(e,i.va"
+    }
+  ],
+  "boundary": "Independent ASAR header and packed JS hashes; heuristic suspect search only, not complete AST semantic enumeration or active palette proof",
+  "headerPackedJs": 1161,
+  "packedJsNotInSources": [],
+  "suspectReview": "getInfo substring probes hit findTargetInfo in chart code, not confirmed missing block definitions; no omission concluded from these matches"
+}

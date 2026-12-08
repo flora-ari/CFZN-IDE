@@ -1,0 +1,37 @@
+{
+  "id": "I2CWeight",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "I2C重量传感器",
+    "en": "I2C weight sensor"
+  },
+  "description": {
+    "zh-cn": "可测量物体重量，量程1Kg内",
+    "en": "The weight of the object can be measured, the range is 1Kg"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1"
+  },
+  "compatibilityId": "nick-dfrobot_hx711_i2c-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

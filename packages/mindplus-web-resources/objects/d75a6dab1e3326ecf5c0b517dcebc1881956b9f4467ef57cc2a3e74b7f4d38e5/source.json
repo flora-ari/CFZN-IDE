@@ -1,0 +1,46 @@
+{
+  "id": "DFR0522",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "8×16 RGB LED点阵表情板",
+    "en": "8x16 RGB LED Matrix Panel"
+  },
+  "description": {
+    "zh-cn": "可用作机器人表情面板、彩色频谱仪等",
+    "en": "Display images,numbers...\nsupport scroll display and user-defined setting"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    "display"
+  ],
+  "isDevice": false,
+  "compatibilityId": "rgbEmotion8_16",
+  "libraryConfig": [
+    "DFRobot_Mindplus_RGBPanel@1.0.0"
+  ],
+  "sku": "DFR0522",
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

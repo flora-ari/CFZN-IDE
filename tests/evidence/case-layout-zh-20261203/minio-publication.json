@@ -1,0 +1,14 @@
+{
+  "observer": "root actual server dry-run and publication",
+  "mode": "publish",
+  "sourceVersion": "38835ef447056b82a013c884790c57abb4ff1a744e81fd5572535b88e985b463",
+  "version": "ecf7d0ff7410647fad1c2324e714996a7a867377e2d21bda95f97cee056d9587",
+  "mappingSha256": "2c6d91564ee63d870fcdf46e68e9d0191860c027e25f318984ceb591455b7678",
+  "caseCount": 192,
+  "updatedDescriptions": 101,
+  "variantCount": 298,
+  "assetsChanged": 0,
+  "catalogBytes": 240827,
+  "configured": true,
+  "backupDirectory": "/home/wwwroot/cfzn-ide/backups/case-descriptions-20261203/ecf7d0ff7410647fad1c2324e714996a7a867377e2d21bda95f97cee056d9587"
+}

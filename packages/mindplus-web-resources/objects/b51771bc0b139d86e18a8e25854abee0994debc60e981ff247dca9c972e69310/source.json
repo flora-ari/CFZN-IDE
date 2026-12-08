@@ -1,0 +1,32 @@
+{
+  "id": "TFT18Display",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "1.8寸TFT液晶显示屏",
+    "en": "1.8inch SPI TFT display"
+  },
+  "description": {
+    "zh-cn": "1.8寸TFT液晶LCD彩色显示屏模块",
+    "en": "1.8inch SPI TFT display"
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1"
+  },
+  "compatibilityId": "kimi-tft18_display-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

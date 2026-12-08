@@ -1,0 +1,409 @@
+{
+  "nativeBaseline": {
+    "width": 300,
+    "margin": 8,
+    "height": "auto",
+    "imageHeight": "intrinsic"
+  },
+  "catalogVersion": "ecf7d0ff7410647fad1c2324e714996a7a867377e2d21bda95f97cee056d9587",
+  "layouts": [
+    {
+      "name": "desktop-real-1280",
+      "viewport": [
+        1280,
+        720
+      ],
+      "cards": 192,
+      "columns": 4,
+      "card": {
+        "x": 16,
+        "y": 138,
+        "width": 300,
+        "height": 336,
+        "right": 316,
+        "bottom": 474
+      },
+      "cover": {
+        "x": 18,
+        "y": 140,
+        "width": 296,
+        "height": 168,
+        "right": 314,
+        "bottom": 308
+      },
+      "footer": {
+        "x": 18,
+        "y": 408,
+        "width": 296,
+        "height": 64,
+        "right": 314,
+        "bottom": 472
+      },
+      "imageFixtures": "real collected covers",
+      "allCardsSameSize": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "name": "desktop-real-1920",
+      "viewport": [
+        1920,
+        910
+      ],
+      "cards": 192,
+      "columns": 6,
+      "card": {
+        "x": 16,
+        "y": 138,
+        "width": 300,
+        "height": 336,
+        "right": 316,
+        "bottom": 474
+      },
+      "cover": {
+        "x": 18,
+        "y": 140,
+        "width": 296,
+        "height": 168,
+        "right": 314,
+        "bottom": 308
+      },
+      "footer": {
+        "x": 18,
+        "y": 408,
+        "width": 296,
+        "height": 64,
+        "right": 314,
+        "bottom": 472
+      },
+      "imageFixtures": "real collected covers",
+      "allCardsSameSize": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "name": "narrow-real-375",
+      "viewport": [
+        375,
+        720
+      ],
+      "cards": 192,
+      "columns": 1,
+      "card": {
+        "x": 16,
+        "y": 138,
+        "width": 300,
+        "height": 336,
+        "right": 316,
+        "bottom": 474
+      },
+      "cover": {
+        "x": 18,
+        "y": 140,
+        "width": 296,
+        "height": 168,
+        "right": 314,
+        "bottom": 308
+      },
+      "footer": {
+        "x": 18,
+        "y": 408,
+        "width": 296,
+        "height": 64,
+        "right": 314,
+        "bottom": 472
+      },
+      "imageFixtures": "real collected covers",
+      "allCardsSameSize": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "name": "narrow-real-320",
+      "viewport": [
+        320,
+        640
+      ],
+      "cards": 192,
+      "columns": 1,
+      "card": {
+        "x": 16,
+        "y": 138,
+        "width": 288,
+        "height": 336,
+        "right": 304,
+        "bottom": 474
+      },
+      "cover": {
+        "x": 18,
+        "y": 140,
+        "width": 284,
+        "height": 168,
+        "right": 302,
+        "bottom": 308
+      },
+      "footer": {
+        "x": 18,
+        "y": 408,
+        "width": 284,
+        "height": 64,
+        "right": 302,
+        "bottom": 472
+      },
+      "imageFixtures": "real collected covers",
+      "allCardsSameSize": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "name": "desktop-math-real-1280",
+      "viewport": [
+        1280,
+        720
+      ],
+      "cards": 10,
+      "columns": 4,
+      "card": {
+        "x": 16,
+        "y": 138,
+        "width": 300,
+        "height": 336,
+        "right": 316,
+        "bottom": 474
+      },
+      "cover": {
+        "x": 18,
+        "y": 140,
+        "width": 296,
+        "height": 168,
+        "right": 314,
+        "bottom": 308
+      },
+      "footer": {
+        "x": 18,
+        "y": 408,
+        "width": 296,
+        "height": 64,
+        "right": 314,
+        "bottom": 472
+      },
+      "imageFixtures": "real collected covers",
+      "allCardsSameSize": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "name": "narrow-math-real-375",
+      "viewport": [
+        375,
+        720
+      ],
+      "cards": 10,
+      "columns": 1,
+      "card": {
+        "x": 16,
+        "y": 138,
+        "width": 300,
+        "height": 336,
+        "right": 316,
+        "bottom": 474
+      },
+      "cover": {
+        "x": 18,
+        "y": 140,
+        "width": 296,
+        "height": 168,
+        "right": 314,
+        "bottom": 308
+      },
+      "footer": {
+        "x": 18,
+        "y": 408,
+        "width": 296,
+        "height": 64,
+        "right": 314,
+        "bottom": 472
+      },
+      "imageFixtures": "real collected covers",
+      "allCardsSameSize": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "name": "narrow-math-real-375-tall",
+      "viewport": [
+        375,
+        910
+      ],
+      "cards": 10,
+      "columns": 1,
+      "card": {
+        "x": 16,
+        "y": 138,
+        "width": 300,
+        "height": 336,
+        "right": 316,
+        "bottom": 474
+      },
+      "cover": {
+        "x": 18,
+        "y": 140,
+        "width": 296,
+        "height": 168,
+        "right": 314,
+        "bottom": 308
+      },
+      "footer": {
+        "x": 18,
+        "y": 408,
+        "width": 296,
+        "height": 64,
+        "right": 314,
+        "bottom": 472
+      },
+      "imageFixtures": "real collected covers",
+      "allCardsSameSize": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "name": "desktop-shapes-chinese-1280",
+      "viewport": [
+        1280,
+        720
+      ],
+      "cards": 192,
+      "columns": 4,
+      "card": {
+        "x": 16,
+        "y": 138,
+        "width": 300,
+        "height": 336,
+        "right": 316,
+        "bottom": 474
+      },
+      "cover": {
+        "x": 18,
+        "y": 140,
+        "width": 296,
+        "height": 168,
+        "right": 314,
+        "bottom": 308
+      },
+      "footer": {
+        "x": 18,
+        "y": 408,
+        "width": 296,
+        "height": 64,
+        "right": 314,
+        "bottom": 472
+      },
+      "imageFixtures": [
+        [
+          600,
+          300
+        ],
+        [
+          240,
+          480
+        ],
+        [
+          360,
+          360
+        ]
+      ],
+      "allCardsSameSize": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "name": "narrow-shapes-chinese-375",
+      "viewport": [
+        375,
+        720
+      ],
+      "cards": 192,
+      "columns": 1,
+      "card": {
+        "x": 16,
+        "y": 138,
+        "width": 300,
+        "height": 336,
+        "right": 316,
+        "bottom": 474
+      },
+      "cover": {
+        "x": 18,
+        "y": 140,
+        "width": 296,
+        "height": 168,
+        "right": 314,
+        "bottom": 308
+      },
+      "footer": {
+        "x": 18,
+        "y": 408,
+        "width": 296,
+        "height": 64,
+        "right": 314,
+        "bottom": 472
+      },
+      "imageFixtures": [
+        [
+          600,
+          300
+        ],
+        [
+          240,
+          480
+        ],
+        [
+          360,
+          360
+        ]
+      ],
+      "allCardsSameSize": true,
+      "noHorizontalOverflow": true
+    }
+  ],
+  "detailPanel": {
+    "rect": {
+      "x": 974,
+      "y": 343,
+      "width": 280,
+      "height": 240,
+      "top": 343,
+      "right": 1254,
+      "bottom": 583,
+      "left": 974
+    },
+    "scrollHeight": 238,
+    "clientHeight": 238,
+    "overflow": "auto"
+  },
+  "boundary": "Isolated headless Edge, pinned GUI/React16.14, real 192 catalog and collected covers; three shape/Chinese fixtures are validation only; project-open callback is a substitute, no case execution.",
+  "result": "PASS",
+  "runtime": {
+    "version": "16.14.0",
+    "sameReact": true,
+    "errors": [],
+    "opens": [
+      {
+        "caseId": "book-1-1-1",
+        "variantId": "normal",
+        "version": "ecf7d0ff7410647fad1c2324e714996a7a867377e2d21bda95f97cee056d9587"
+      },
+      {
+        "caseId": "book-1-1-1",
+        "variantId": "answer",
+        "version": "ecf7d0ff7410647fad1c2324e714996a7a867377e2d21bda95f97cee056d9587"
+      },
+      {
+        "caseId": "github-bouncing-ball",
+        "variantId": "main",
+        "version": "ecf7d0ff7410647fad1c2324e714996a7a867377e2d21bda95f97cee056d9587"
+      }
+    ],
+    "actions": [
+      "scratch-gui/modals/CLOSE_MODAL",
+      "scratch-gui/modals/OPEN_MODAL"
+    ],
+    "reads": 3,
+    "hookCalls": 2,
+    "nextOutcome": {
+      "outcome": "opened"
+    }
+  }
+}

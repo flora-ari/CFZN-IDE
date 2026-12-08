@@ -1,0 +1,38 @@
+{
+	"id": "YFRobotFPMV5",
+	"version": "0.0.5",
+	"name": {
+		"zh-cn": "指纹识别模块V5",
+		"en": "Fingerprint Identification ModuleV5"
+	},
+	"description": {
+		"zh-cn": "V0.0.5 - YFROBOT 指纹识别模块",
+		"en": "V0.0.5 - YFROBOT Fingerprint Identification Module "
+	},
+	"cover": "cover.png",
+	"author": "DFRobot",
+	"compatibilityId": "yfrobot-fingerprint_recognition-thirdex",
+	"feature": [
+		"function"
+	],
+	"isDevice": false,
+	"sku": "",
+	"main": "main.js",
+	"libraryConfig": [],
+	"supportDevices": {
+		"dev-DFRobot-microbitV2": "^0.0.1",
+		"dev-DFRobot-handpyEsp32": "^0.0.1",
+		"dev-DFRobot-firebeetleEsp32": "^0.0.1",
+		"dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+		"dev-DFRobot-telloEsp32": "^0.0.1",
+		"dev-DFRobot-arduinoUno": "^0.0.1",
+		"dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+		"dev-DFRobot-arduinoNano": "^0.0.1",
+		"dev-DFRobot-arduinoMega2560": "^0.0.1",
+		"dev-DFRobot-arduinoLeonardo": "^0.0.1"
+	},
+	"mode": "upload",
+	"meta": {
+		"extVersion": "0.1"
+	}
+}

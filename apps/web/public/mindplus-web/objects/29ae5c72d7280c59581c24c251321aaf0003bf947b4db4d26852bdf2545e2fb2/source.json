@@ -1,0 +1,34 @@
+{
+  "id": "OzoneSensor",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "臭氧传感器",
+    "en": "OzoneSensor"
+  },
+  "description": {
+    "zh-cn": "测量环境中臭氧的浓度",
+    "en": "Measurement of ozone concentration in the environment"
+  },
+  "cover": "_images/OzoneSensor.png",
+  "author": "DFRobot",
+  "isDevice": false,
+  "compatibilityId": "jeffzhang-ozonesensor-thirdex",
+  "sku": "",
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

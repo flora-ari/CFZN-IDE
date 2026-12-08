@@ -1,0 +1,40 @@
+{
+  "id": "7x71RGB",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "7x71 RGB柔性屏",
+    "en": "7x71_RGB "
+  },
+  "description": {
+    "zh-cn": "采用柔性PCB，体积轻盈可应用在可穿戴、广告墙、显示屏、节日装饰等",
+    "en": "7x71_RGB "
+  },
+  "cover": "_images/7x71RGB.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_User_SerialScreen771@1.0.0"
+  ],
+  "compatibilityId": "nick-7x71_rgb-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

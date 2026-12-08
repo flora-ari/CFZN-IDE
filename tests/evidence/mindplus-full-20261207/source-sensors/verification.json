@@ -1,0 +1,12 @@
+{
+  "result": "PASS source-level",
+  "files": 28,
+  "dependencies": 4,
+  "targeted": 3,
+  "typecheck": true,
+  "definitionRecipes": true,
+  "old10PagesSourceUnchanged": true,
+  "old11HistoricalSha": "48a49b4b738e4922610e3cd4172fab4ef19437e77cc912fb3e28f3dcd07d25dc",
+  "gui": "pending developer final bundle",
+  "nativeCompile": "pending root"
+}

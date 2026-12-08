@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "status": "static-source-frozen",
+  "catalogVersion": "4d6f8c0fb6243081eb77369334b2e80a0a13e0fcb8c68b387f83f4f736e00b52",
+  "sourceLockSha256": "49d01df76c78993fb0eb3b73d6eed44dbbee7822b697ec670bb1ff3284cb8bc7",
+  "sourceFreezeSha256": "0518be2b897a02bf622c5655493b40673d328033f8427b5da48fb38fa78c684d",
+  "files": 962,
+  "coverage": {
+    "versions": 1059,
+    "codePinned": 464,
+    "descriptorOnly": 595,
+    "objectReferences": 954,
+    "uniqueObjects": 951,
+    "totalBytes": 36656041,
+    "indexBytes": 718257
+  },
+  "checks": [
+    {
+      "command": "node packages/mindplus-web-resources/build.mjs",
+      "result": "PASS"
+    },
+    {
+      "command": "node --test packages/mindplus-web-resources/test/catalog.test.mjs",
+      "result": "PASS",
+      "tests": 8,
+      "failures": 0
+    },
+    {
+      "command": "node packages/mindplus-web-resources/verify.mjs",
+      "result": "PASS",
+      "orphanObjects": 0
+    }
+  ],
+  "limits": {
+    "indexMiB": 8,
+    "objectMiB": 8,
+    "sourceSetMiB": 96
+  },
+  "notVerified": [
+    "ABI execution",
+    "SDK/native dependency availability",
+    "real hardware",
+    "web publication"
+  ]
+}

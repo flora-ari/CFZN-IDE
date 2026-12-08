@@ -1,0 +1,41 @@
+{
+  "id": "SEN0170",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "风速传感器",
+    "en": "Anemometer"
+  },
+  "description": {
+    "zh-cn": "测量风速",
+    "en": "Measure wind speed level and output voltage signal"
+  },
+  "cover": "_images/SEN0170.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_SEN0170@1.0.0"
+  ],
+  "compatibilityId": "sen0170",
+  "isDevice": false,
+  "sku": "SEN0170",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

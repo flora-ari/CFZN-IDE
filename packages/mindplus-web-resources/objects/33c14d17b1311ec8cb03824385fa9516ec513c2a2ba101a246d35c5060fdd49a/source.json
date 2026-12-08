@@ -1,0 +1,28 @@
+{
+    "id": "mfrc522",
+    "version": "0.0.1",
+    "name": {
+        "zh-cn": "RFID-RC522模块",
+        "en": "RFID-RC522 Module"
+    },
+    "description": {
+        "zh-cn": "读取S50复旦卡UID并核对的RFID-RC522模块",
+        "en": "Read S50 fudan UID and verify of RFID card - RC522 module"
+    },
+    "author": "Sonia",
+    "cover": "cover.png",
+    "main": "main.js",
+    "mode": "upload",
+    "isDevice": false,
+    "compatibilityId": "sonia-mfrc522-thirdex",
+    "sku": "",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-arduinoMega2560": "^0.0.1",
+        "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+        "dev-DFRobot-telloEsp32": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32E": "^0.0.1"
+    }
+}

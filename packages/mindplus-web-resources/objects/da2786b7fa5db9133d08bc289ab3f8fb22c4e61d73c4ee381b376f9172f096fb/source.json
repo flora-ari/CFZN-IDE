@@ -1,0 +1,26 @@
+{
+  "id": "k10camera2base64",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "K10摄像头图传",
+    "en": "K10 Camera Transmission"
+  },
+  "description": {
+    "zh-cn": "将行空板K10摄像头画面传输到可视化面板",
+    "en": "Transmit UNIHIKER K10 camera frames to the Mind+ dashboard"
+  },
+  "author": "liliang",
+  "compatibilityId": "liliang-k10camera2base64-thirdex",
+  "cover": "cover.png",
+  "isDevice": false,
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportDevices": {
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "libraryConfig": [],
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  }
+}

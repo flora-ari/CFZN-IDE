@@ -1,0 +1,69 @@
+{
+  "result": "PASS",
+  "origin": "Root fifth authenticated production IAB actual chooser/edit/export; independent offline validation only",
+  "results": [
+    {
+      "kind": "fields",
+      "file": "C:/Users/flora/Downloads/derived-uno-fields-v2 (1).ob",
+      "sha256": "8c4046db80043bacda208cb46d8ee2e2bea493e70921a8278cc47eca8f7b5a18",
+      "bytes": 27715,
+      "rawEntries": 3,
+      "manifestFiles": 8,
+      "packages": [
+        {
+          "sourceId": "dev-DFRobot-arduinoUno@0.0.7",
+          "version": "0.0.7",
+          "origin": "reference"
+        },
+        {
+          "sourceId": "dev-DFRobot-arduinoUno@0.0.7",
+          "version": "0.0.7",
+          "origin": "embedded"
+        },
+        {
+          "sourceId": "arduinoUno",
+          "version": null,
+          "origin": "reference"
+        },
+        {
+          "sourceId": "C5b2275706c6f6164222c226465762d4446526f626f742d61726475696e6f556e6f40302e302e37222c2239613464333634343361653735643932396638643965333064636435366133386231376134386366626438353434323838373735336462353234663238336236222c305d",
+          "version": null,
+          "origin": "reference"
+        }
+      ],
+      "allRawAndMembersExact": true
+    },
+    {
+      "kind": "gas",
+      "file": "C:/Users/flora/Downloads/模拟气体传感器.ob",
+      "sha256": "7f6b54727351f873d10abbf2d8ff47ca349dc80712663e096f852226db02cc9d",
+      "bytes": 200319,
+      "rawEntries": 28,
+      "manifestFiles": 25,
+      "packages": [
+        {
+          "sourceId": "fireBeetleEsp32E",
+          "version": null,
+          "origin": "reference"
+        },
+        {
+          "sourceId": "cfzn-insensor-thirdex",
+          "version": "0.0.1",
+          "origin": "embedded"
+        },
+        {
+          "sourceId": "mindplusCompat",
+          "version": null,
+          "origin": "reference"
+        },
+        {
+          "sourceId": "firebeetleEsp32E",
+          "version": null,
+          "origin": "reference"
+        }
+      ],
+      "allRawAndMembersExact": true
+    }
+  ],
+  "boundary": "API/local+fake-accountstore and bytes checks, not own GUI or hardware execution"
+}

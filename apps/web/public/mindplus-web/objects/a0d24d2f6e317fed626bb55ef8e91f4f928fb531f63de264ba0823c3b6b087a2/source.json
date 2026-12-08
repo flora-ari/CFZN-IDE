@@ -1,0 +1,22 @@
+{
+  "id": "VoiceSnapLive",
+  "author": "wyh",
+  "version": "2.0.0",
+  "name": {
+    "zh-cn": "语音识别 (VoiceSnap)",
+    "en": "VoiceSnap Speech Recognition"
+  },
+  "description": {
+    "zh-cn": "通过HTTP接口调用本机VoiceSnap服务，实现录音与语音识别。",
+    "en": "Record and recognize speech through a local VoiceSnap HTTP service."
+  },
+  "cover": "cover.png",
+  "isDevice": false,
+  "main": "main.js",
+  "mode": "realtime",
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  },
+  "isSupportStage": true,
+  "compatibilityId": "wyh-voicesnap-live-thirdex"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "radio",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "无线广播",
+    "en": "Wireless Broadcast"
+  },
+  "description": {
+    "zh-cn": "多个主板之间进行无线广播通讯",
+    "en": "Wireless Broadcast communication between multiple control boards"
+  },
+  "cover": "_images/ESP32radio.png",
+  "author": "DFRobot",
+  "feature": [
+    "communication"
+  ],
+  "isDevice": false,
+  "compatibilityId": "radio",
+  "sku": "",
+  "libraryConfig": [
+    "DFRobot_ESP32_Radio@1.0.1"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-telloEsp32": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

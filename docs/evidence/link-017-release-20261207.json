@@ -1,0 +1,94 @@
+{
+  "result": "PASS",
+  "release": "20261207T081610Z-653a6b31",
+  "baseCertifiedRelease": "20261207T073659Z-653a6b31",
+  "verifiedAt": "2026-12-07T08:19:47.900Z",
+  "url": "https://ide.xiaodaiyang.top/downloads/CCraft-Link-Setup.exe",
+  "toolchainMode": "on-demand",
+  "version": "0.1.7",
+  "sha256": "4aacd60ca99b269dfe6ab3ddcccfd0356d5e0dd17721bce349241e160a1fc3e5",
+  "file": "CCraft-Link-Setup.exe",
+  "sizeBytes": 54240781,
+  "downloadedBytes": 54240781,
+  "downloadedSha256": "4aacd60ca99b269dfe6ab3ddcccfd0356d5e0dd17721bce349241e160a1fc3e5",
+  "elapsedMs": 77813,
+  "cacheControl": "no-cache",
+  "etag": "\"6b166b4b-33ba60d\"",
+  "rangeStatus": 206,
+  "conditionalStatus": 304,
+  "assets": [
+    {
+      "path": "/assets/app-D8qJ5T-5.js",
+      "bytes": 46779,
+      "sha256": "f24279039b9dda141ad865981af70445bd8ddb5188167b571360ce54198d0427"
+    },
+    {
+      "path": "/assets/cpp-program-ydi4pXT3.js",
+      "bytes": 113009,
+      "sha256": "1c72259c1aeed60c77ab7674ea8678b7beeafe459064c273dc1de3612afa0e9e"
+    },
+    {
+      "path": "/assets/editor-DVjmfuH-.css",
+      "bytes": 45212,
+      "sha256": "5786a283e0b02e46a31ee2bd99df5eb0218db342df85675171dc67e2c17db690"
+    },
+    {
+      "path": "/assets/editor-wPrQzM0S.js",
+      "bytes": 371058,
+      "sha256": "8451d5e7130b9c88b263fe706b65ea2521e0c1fc4400c52c9ff42d9bb750ec92"
+    },
+    {
+      "path": "/assets/ide-config-DcIXnYWW.js",
+      "bytes": 1468,
+      "sha256": "28add005c6d0efd8859710a2d442bdb60f516f12973aaf2bf5c4109add9cef85"
+    },
+    {
+      "path": "/assets/ide-login-BFSycsRR.css",
+      "bytes": 962,
+      "sha256": "3f73acec838cc2407e4ace0d46ddf9ec0abd1b76c35dbdc40f5e537bafe1bcd2"
+    },
+    {
+      "path": "/assets/index-DOC_gBAK.js",
+      "bytes": 66,
+      "sha256": "a22b2e3d923ad92e8e48057655452b14e9267cabebdd96249b3752c90c4d2908"
+    },
+    {
+      "path": "/assets/login-CsFUw00o.js",
+      "bytes": 1722,
+      "sha256": "af9be3990016a09f410bcfdc912a1042816564e6388264f237b407082fea9936"
+    },
+    {
+      "path": "/assets/project-batch-export-DQmGMkx8.js",
+      "bytes": 1247,
+      "sha256": "50c853ff2b0afef1f0fc6fbcb3afb0cf7953cda95b221773cf472a6381284094"
+    },
+    {
+      "path": "/assets/session-DcTpFG84.js",
+      "bytes": 145562,
+      "sha256": "b68edff507e26a63f024aa7662b2ee601738d0a68d4e6f361ba0c0fbeebcc7e3"
+    },
+    {
+      "path": "/assets/sso-DhSWHVaU.js",
+      "bytes": 1020,
+      "sha256": "4a689d8bf6e1b90fceeaa428d6b8b0565c11e88926b2b9c7df832c5221ef788f"
+    },
+    {
+      "path": "/assets/style-CnH3oCfA.css",
+      "bytes": 6715,
+      "sha256": "7f3c3a3e26d9581435486dcf4bbd7e582123f1d845b675027a91ccc8d6e3b436"
+    },
+    {
+      "path": "/assets/style-o7rEQdN5.js",
+      "bytes": 194885,
+      "sha256": "cb4b3498970c6a3e66641961e1b1ac22000f14cee35f3adb90e14911acbfa04e"
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "storage": "minio",
+    "auth": "maker"
+  },
+  "caseCount": 223,
+  "caseVersion": "f255ffb69982b1d541a1ddcdef9fbf8c5d83c269a8faed770e1ce311ea09ade0",
+  "boundary": "Download-only package release; all App/editor assets retain certified C3 bytes. Link installer served and hashed, not installed or launched on user computer. Next three-sensor frontend integration remains in development."
+}

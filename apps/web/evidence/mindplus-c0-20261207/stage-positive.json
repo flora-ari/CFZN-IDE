@@ -1,0 +1,4039 @@
+{
+  "capturedAssets": [
+    {
+      "name": "/assets/app-Bi9LC_tT.js",
+      "sha256": "3c34f8ee74101d29b99d20f64c25e1e7478fe7f356ccc5536854f04646c3c91b"
+    },
+    {
+      "name": "/assets/editor-B881AQp9.js",
+      "sha256": "30b5286f01b0be47f8e552a8af8e18a9c57c873bca1e456458d412c81578215c"
+    },
+    {
+      "name": "/assets/project-import-C5pzVJbD.js",
+      "sha256": "ae1af440348e365798f862aa7add28d4e742183e1e1f8fe12c7d60a26aaeb746"
+    }
+  ],
+  "chooserInputs": [
+    {
+      "accept": ".ob,.sb3,.mp,.mpcode",
+      "testid": "project-file-input"
+    },
+    {
+      "accept": ".ob,.sb3,.mp,.mpcode",
+      "testid": "project-file-input"
+    }
+  ],
+  "imported": {
+    "project": {
+      "targets": [
+        {
+          "isStage": true,
+          "name": "Stage",
+          "variables": {
+            "`jEk@4|i[#Fk?(8x)AV.-my variable": [
+              "my variable",
+              0
+            ],
+            "c0-touch-count": [
+              "触碰次数",
+              0
+            ]
+          },
+          "lists": {},
+          "broadcasts": {},
+          "blocks": {},
+          "comments": {},
+          "currentCostume": 0,
+          "costumes": [
+            {
+              "assetId": "f82f50d42833251e922d2fe26fbf1772",
+              "name": "backdrop1",
+              "bitmapResolution": 1,
+              "md5ext": "f82f50d42833251e922d2fe26fbf1772.svg",
+              "dataFormat": "svg",
+              "rotationCenterX": 240,
+              "rotationCenterY": 180
+            }
+          ],
+          "sounds": [
+            {
+              "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+              "name": "pop",
+              "dataFormat": "wav",
+              "format": "",
+              "rate": 48000,
+              "sampleCount": 1123,
+              "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+            }
+          ],
+          "volume": 100,
+          "layerOrder": 0,
+          "tempo": 60,
+          "videoTransparency": 0,
+          "videoState": "off",
+          "textToSpeechLanguage": "zh-cn"
+        },
+        {
+          "isStage": false,
+          "name": "Mind+",
+          "variables": {},
+          "lists": {},
+          "broadcasts": {},
+          "blocks": {
+            "c0-native-0": {
+              "opcode": "music_playDrumForBeats",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "DRUM": [
+                  1,
+                  "c0-native-10"
+                ],
+                "BEATS": [
+                  1,
+                  [
+                    4,
+                    "0.25"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 64
+            },
+            "c0-native-1": {
+              "opcode": "music_midiPlayDrumForBeats",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "DRUM": [
+                  1,
+                  [
+                    4,
+                    "1"
+                  ]
+                ],
+                "BEATS": [
+                  1,
+                  [
+                    4,
+                    "0.25"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 444,
+              "y": 64
+            },
+            "c0-native-2": {
+              "opcode": "music_restForBeats",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "BEATS": [
+                  1,
+                  [
+                    4,
+                    "0.25"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 824,
+              "y": 64
+            },
+            "c0-native-3": {
+              "opcode": "music_playNoteForBeats",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "NOTE": [
+                  1,
+                  [
+                    4,
+                    "60"
+                  ]
+                ],
+                "BEATS": [
+                  1,
+                  [
+                    4,
+                    "0.25"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 1204,
+              "y": 64
+            },
+            "c0-native-4": {
+              "opcode": "music_setInstrument",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "INSTRUMENT": [
+                  1,
+                  "c0-native-9"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 164
+            },
+            "c0-native-5": {
+              "opcode": "music_midiSetInstrument",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "INSTRUMENT": [
+                  1,
+                  [
+                    4,
+                    "1"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 444,
+              "y": 164
+            },
+            "c0-native-6": {
+              "opcode": "music_setTempo",
+              "next": "c0-move",
+              "parent": "c0-native-13",
+              "inputs": {
+                "TEMPO": [
+                  1,
+                  [
+                    4,
+                    "120"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": false
+            },
+            "c0-native-7": {
+              "opcode": "music_changeTempo",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "TEMPO": [
+                  1,
+                  [
+                    4,
+                    "120"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 1204,
+              "y": 164
+            },
+            "c0-native-8": {
+              "opcode": "music_getTempo",
+              "next": null,
+              "parent": null,
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 264
+            },
+            "c0-native-9": {
+              "opcode": "music_menu_INSTRUMENT",
+              "next": null,
+              "parent": "c0-native-4",
+              "inputs": {},
+              "fields": {
+                "INSTRUMENT": [
+                  "1",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-10": {
+              "opcode": "music_menu_DRUM",
+              "next": null,
+              "parent": "c0-native-0",
+              "inputs": {},
+              "fields": {
+                "DRUM": [
+                  "1",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-11": {
+              "opcode": "pen_clear",
+              "next": "c0-color-field",
+              "parent": "c0-flag",
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": false
+            },
+            "c0-native-12": {
+              "opcode": "pen_stamp",
+              "next": null,
+              "parent": null,
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 364
+            },
+            "c0-native-13": {
+              "opcode": "pen_penDown",
+              "next": "c0-native-6",
+              "parent": "c0-native-19",
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": false
+            },
+            "c0-native-14": {
+              "opcode": "pen_penUp",
+              "next": null,
+              "parent": null,
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 824,
+              "y": 364
+            },
+            "c0-native-15": {
+              "opcode": "pen_setPenColorToColor",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "COLOR": [
+                  1,
+                  [
+                    9,
+                    "#12ab34"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 1204,
+              "y": 364
+            },
+            "c0-native-16": {
+              "opcode": "pen_changePenColorParamBy",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "COLOR_PARAM": [
+                  1,
+                  "c0-native-24"
+                ],
+                "VALUE": [
+                  1,
+                  [
+                    4,
+                    "30"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 464
+            },
+            "c0-native-17": {
+              "opcode": "pen_setPenColorParamTo",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "COLOR_PARAM": [
+                  1,
+                  [
+                    10,
+                    "color"
+                  ]
+                ],
+                "VALUE": [
+                  1,
+                  [
+                    4,
+                    "30"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 444,
+              "y": 464
+            },
+            "c0-native-18": {
+              "opcode": "pen_changePenSizeBy",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "SIZE": [
+                  1,
+                  [
+                    4,
+                    "5"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 824,
+              "y": 464
+            },
+            "c0-native-19": {
+              "opcode": "pen_setPenSizeTo",
+              "next": "c0-native-13",
+              "parent": "c0-color-field",
+              "inputs": {
+                "SIZE": [
+                  1,
+                  [
+                    4,
+                    "5"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": false
+            },
+            "c0-native-20": {
+              "opcode": "pen_setPenShadeToNumber",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "SHADE": [
+                  1,
+                  [
+                    4,
+                    "50"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 564
+            },
+            "c0-native-21": {
+              "opcode": "pen_changePenShadeBy",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "SHADE": [
+                  1,
+                  [
+                    4,
+                    "50"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 444,
+              "y": 564
+            },
+            "c0-native-22": {
+              "opcode": "pen_setPenHueToNumber",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "HUE": [
+                  1,
+                  [
+                    4,
+                    "50"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 824,
+              "y": 564
+            },
+            "c0-native-23": {
+              "opcode": "pen_changePenHueBy",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "HUE": [
+                  1,
+                  [
+                    4,
+                    "50"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 1204,
+              "y": 564
+            },
+            "c0-native-24": {
+              "opcode": "pen_menu_colorParam",
+              "next": null,
+              "parent": "c0-native-16",
+              "inputs": {},
+              "fields": {
+                "colorParam": [
+                  "color",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-25": {
+              "opcode": "videoSensing_whenMotionGreaterThan",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "REFERENCE": [
+                  1,
+                  [
+                    4,
+                    "10"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 444,
+              "y": 664
+            },
+            "c0-native-26": {
+              "opcode": "videoSensing_videoOn",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "ATTRIBUTE": [
+                  1,
+                  "c0-native-29"
+                ],
+                "SUBJECT": [
+                  1,
+                  "c0-native-30"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 824,
+              "y": 664
+            },
+            "c0-native-27": {
+              "opcode": "videoSensing_videoToggle",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "VIDEO_STATE": [
+                  1,
+                  "c0-native-31"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 1204,
+              "y": 664
+            },
+            "c0-native-28": {
+              "opcode": "videoSensing_setVideoTransparency",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "TRANSPARENCY": [
+                  1,
+                  [
+                    4,
+                    "50"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 764
+            },
+            "c0-native-29": {
+              "opcode": "videoSensing_menu_ATTRIBUTE",
+              "next": null,
+              "parent": "c0-native-26",
+              "inputs": {},
+              "fields": {
+                "ATTRIBUTE": [
+                  "motion",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-30": {
+              "opcode": "videoSensing_menu_SUBJECT",
+              "next": null,
+              "parent": "c0-native-26",
+              "inputs": {},
+              "fields": {
+                "SUBJECT": [
+                  "Stage",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-31": {
+              "opcode": "videoSensing_menu_VIDEO_STATE",
+              "next": null,
+              "parent": "c0-native-27",
+              "inputs": {},
+              "fields": {
+                "VIDEO_STATE": [
+                  "off",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-32": {
+              "opcode": "translate_getTranslate",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "WORDS": [
+                  1,
+                  [
+                    10,
+                    "C0 fixture"
+                  ]
+                ],
+                "LANGUAGE": [
+                  1,
+                  "c0-native-34"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 864
+            },
+            "c0-native-33": {
+              "opcode": "translate_getViewerLanguage",
+              "next": null,
+              "parent": null,
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 444,
+              "y": 864
+            },
+            "c0-native-34": {
+              "opcode": "translate_menu_languages",
+              "next": null,
+              "parent": "c0-native-32",
+              "inputs": {},
+              "fields": {
+                "languages": [
+                  "am",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-35": {
+              "opcode": "text2speech_speakAndWait",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "WORDS": [
+                  1,
+                  [
+                    10,
+                    "C0 fixture"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 1204,
+              "y": 864
+            },
+            "c0-native-36": {
+              "opcode": "text2speech_setVoice",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "VOICE": [
+                  1,
+                  "c0-native-38"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 964
+            },
+            "c0-native-37": {
+              "opcode": "text2speech_setLanguage",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "LANGUAGE": [
+                  1,
+                  "c0-native-39"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 444,
+              "y": 964
+            },
+            "c0-native-38": {
+              "opcode": "text2speech_menu_voices",
+              "next": null,
+              "parent": "c0-native-36",
+              "inputs": {},
+              "fields": {
+                "voices": [
+                  "ALTO",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-39": {
+              "opcode": "text2speech_menu_languages",
+              "next": null,
+              "parent": "c0-native-37",
+              "inputs": {},
+              "fields": {
+                "languages": [
+                  "ar",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-voice-field": {
+              "opcode": "text2speech_setVoice",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "VOICE": [
+                  1,
+                  "ccraft-stage-menu-0"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 64
+            },
+            "c0-language-field": {
+              "opcode": "text2speech_setLanguage",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "LANGUAGE": [
+                  1,
+                  "ccraft-stage-menu-1"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 64
+            },
+            "c0-color-field": {
+              "opcode": "pen_setPenColorToColor",
+              "next": "c0-native-19",
+              "parent": "c0-native-11",
+              "inputs": {
+                "COLOR": [
+                  1,
+                  [
+                    9,
+                    "#12ab34"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": false
+            },
+            "c0-flag": {
+              "opcode": "event_whenflagclicked",
+              "next": "c0-native-11",
+              "parent": null,
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 64
+            },
+            "c0-move": {
+              "opcode": "motion_gotoxy",
+              "next": null,
+              "parent": "c0-native-6",
+              "inputs": {
+                "X": [
+                  1,
+                  [
+                    4,
+                    "100"
+                  ]
+                ],
+                "Y": [
+                  1,
+                  [
+                    4,
+                    "0"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": false
+            },
+            "c0-touch-hat": {
+              "opcode": "event_whentouchingobject",
+              "next": "c0-increment",
+              "parent": null,
+              "inputs": {
+                "TOUCHINGOBJECTMENU": [
+                  1,
+                  "c0-touch-menu"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 900
+            },
+            "c0-touch-menu": {
+              "opcode": "event_touchingobjectmenu",
+              "next": null,
+              "parent": "c0-touch-hat",
+              "inputs": {},
+              "fields": {
+                "TOUCHINGOBJECTMENU": [
+                  "_edge_",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-increment": {
+              "opcode": "data_changevariableby",
+              "next": null,
+              "parent": "c0-touch-hat",
+              "inputs": {
+                "VALUE": [
+                  1,
+                  [
+                    4,
+                    "1"
+                  ]
+                ]
+              },
+              "fields": {
+                "VARIABLE": [
+                  "触碰次数",
+                  "c0-touch-count"
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "ccraft-stage-menu-0": {
+              "opcode": "text2speech_menu_voices",
+              "next": null,
+              "parent": "c0-voice-field",
+              "inputs": {},
+              "fields": {
+                "voices": [
+                  "TENOR",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "ccraft-stage-menu-1": {
+              "opcode": "text2speech_menu_languages",
+              "next": null,
+              "parent": "c0-language-field",
+              "inputs": {},
+              "fields": {
+                "languages": [
+                  "zh-cn",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            }
+          },
+          "comments": {},
+          "currentCostume": 0,
+          "costumes": [
+            {
+              "assetId": "883726cafbc2997008ba711c3d348c19",
+              "name": "Mind+1",
+              "bitmapResolution": 1,
+              "md5ext": "883726cafbc2997008ba711c3d348c19.svg",
+              "dataFormat": "svg",
+              "rotationCenterX": 47,
+              "rotationCenterY": 55
+            },
+            {
+              "assetId": "35b56db213a27ab0e0fd69390e857c04",
+              "name": "Mind+2",
+              "bitmapResolution": 1,
+              "md5ext": "35b56db213a27ab0e0fd69390e857c04.svg",
+              "dataFormat": "svg",
+              "rotationCenterX": 47,
+              "rotationCenterY": 55
+            },
+            {
+              "assetId": "f6169fc1ab935eed85bd0d42bd06861a",
+              "name": "Mind+3",
+              "bitmapResolution": 1,
+              "md5ext": "f6169fc1ab935eed85bd0d42bd06861a.svg",
+              "dataFormat": "svg",
+              "rotationCenterX": 47,
+              "rotationCenterY": 55
+            },
+            {
+              "assetId": "58bc6fffb0f51613b7e3a6a32bc3ea0d",
+              "name": "Mind+4",
+              "bitmapResolution": 1,
+              "md5ext": "58bc6fffb0f51613b7e3a6a32bc3ea0d.svg",
+              "dataFormat": "svg",
+              "rotationCenterX": 47,
+              "rotationCenterY": 55
+            }
+          ],
+          "sounds": [
+            {
+              "assetId": "83c36d806dc92327b9e7049a565c6bff",
+              "name": "Meow",
+              "dataFormat": "wav",
+              "format": "",
+              "rate": 48000,
+              "sampleCount": 40681,
+              "md5ext": "83c36d806dc92327b9e7049a565c6bff.wav"
+            }
+          ],
+          "volume": 100,
+          "layerOrder": 1,
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "size": 100,
+          "direction": 90,
+          "draggable": false,
+          "rotationStyle": "all around"
+        }
+      ],
+      "monitors": [
+        {
+          "id": "music_getTempo",
+          "mode": "default",
+          "opcode": "music_getTempo",
+          "params": {},
+          "spriteName": null,
+          "value": 60,
+          "width": 0,
+          "height": 0,
+          "x": 8,
+          "y": 8,
+          "visible": true,
+          "sliderMin": 0,
+          "sliderMax": 100,
+          "isDiscrete": true
+        }
+      ],
+      "device": {
+        "deviceId": null,
+        "type": null,
+        "pnpIdList": []
+      },
+      "programMode": "realtime",
+      "extensions": [
+        "music",
+        "pen",
+        "text2speech",
+        "translate",
+        "videoSensing"
+      ],
+      "deviceExtensions": [],
+      "meta": {
+        "semver": "3.0.0",
+        "vm": "0.2.0-prerelease.20250609145235",
+        "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+      }
+    },
+    "realtime": true,
+    "blocks": [
+      {
+        "id": "c0-native-0",
+        "type": "music_playDrumForBeats"
+      },
+      {
+        "id": "c0-native-1",
+        "type": "music_midiPlayDrumForBeats"
+      },
+      {
+        "id": "c0-native-2",
+        "type": "music_restForBeats"
+      },
+      {
+        "id": "c0-native-3",
+        "type": "music_playNoteForBeats"
+      },
+      {
+        "id": "c0-native-4",
+        "type": "music_setInstrument"
+      },
+      {
+        "id": "c0-native-5",
+        "type": "music_midiSetInstrument"
+      },
+      {
+        "id": "c0-native-7",
+        "type": "music_changeTempo"
+      },
+      {
+        "id": "c0-native-8",
+        "type": "music_getTempo"
+      },
+      {
+        "id": "c0-native-12",
+        "type": "pen_stamp"
+      },
+      {
+        "id": "c0-native-14",
+        "type": "pen_penUp"
+      },
+      {
+        "id": "c0-native-15",
+        "type": "pen_setPenColorToColor"
+      },
+      {
+        "id": "c0-native-16",
+        "type": "pen_changePenColorParamBy"
+      },
+      {
+        "id": "c0-native-17",
+        "type": "pen_setPenColorParamTo"
+      },
+      {
+        "id": "c0-native-18",
+        "type": "pen_changePenSizeBy"
+      },
+      {
+        "id": "c0-native-20",
+        "type": "pen_setPenShadeToNumber"
+      },
+      {
+        "id": "c0-native-21",
+        "type": "pen_changePenShadeBy"
+      },
+      {
+        "id": "c0-native-22",
+        "type": "pen_setPenHueToNumber"
+      },
+      {
+        "id": "c0-native-23",
+        "type": "pen_changePenHueBy"
+      },
+      {
+        "id": "c0-native-25",
+        "type": "videoSensing_whenMotionGreaterThan"
+      },
+      {
+        "id": "c0-native-26",
+        "type": "videoSensing_videoOn"
+      },
+      {
+        "id": "c0-native-27",
+        "type": "videoSensing_videoToggle"
+      },
+      {
+        "id": "c0-native-28",
+        "type": "videoSensing_setVideoTransparency"
+      },
+      {
+        "id": "c0-native-32",
+        "type": "translate_getTranslate"
+      },
+      {
+        "id": "c0-native-33",
+        "type": "translate_getViewerLanguage"
+      },
+      {
+        "id": "c0-native-35",
+        "type": "text2speech_speakAndWait"
+      },
+      {
+        "id": "c0-native-36",
+        "type": "text2speech_setVoice"
+      },
+      {
+        "id": "c0-native-37",
+        "type": "text2speech_setLanguage"
+      },
+      {
+        "id": "c0-voice-field",
+        "type": "text2speech_setVoice"
+      },
+      {
+        "id": "c0-language-field",
+        "type": "text2speech_setLanguage"
+      },
+      {
+        "id": "c0-flag",
+        "type": "event_whenflagclicked"
+      },
+      {
+        "id": "c0-touch-hat",
+        "type": "event_whentouchingobject"
+      },
+      {
+        "id": "c0-native-10",
+        "type": "music_menu_DRUM"
+      },
+      {
+        "id": "qPAJjFUXUomR5u[7gH4X",
+        "type": "math_number"
+      },
+      {
+        "id": "Q2M+o;t#X#sN:1-Ga|iV",
+        "type": "math_number"
+      },
+      {
+        "id": "mP?/IrflNdEg#)~E!Qp4",
+        "type": "math_number"
+      },
+      {
+        "id": "`H9u6b^Y{KyxiG![H`SL",
+        "type": "math_number"
+      },
+      {
+        "id": "e?1#TOmneA6YK:2~8Zm]",
+        "type": "math_number"
+      },
+      {
+        "id": "W*vBO)}+W*!v:`E*cf-_",
+        "type": "math_number"
+      },
+      {
+        "id": "c0-native-9",
+        "type": "music_menu_INSTRUMENT"
+      },
+      {
+        "id": "K_e+iNR}.~8SGf/q3`R?",
+        "type": "math_number"
+      },
+      {
+        "id": "L;i~k#vMDlMf@4|xe{tL",
+        "type": "math_number"
+      },
+      {
+        "id": "8rNg~(7+v}J+Di]~Suse",
+        "type": "colour_picker"
+      },
+      {
+        "id": "c0-native-24",
+        "type": "pen_menu_colorParam"
+      },
+      {
+        "id": "y`Vm+KP[^C|4L|^+K`[!",
+        "type": "math_number"
+      },
+      {
+        "id": "#(EEIJ6Bn9U)cz_XC-?P",
+        "type": "text"
+      },
+      {
+        "id": ":glneICKp)z8:I(.oq*H",
+        "type": "math_number"
+      },
+      {
+        "id": "*rKNw{BMuzPdGj=)skx/",
+        "type": "math_number"
+      },
+      {
+        "id": "!W]2=U4O`ujahAGj|2Nr",
+        "type": "math_number"
+      },
+      {
+        "id": "s*~iwR/.LL.)yOBp;Avu",
+        "type": "math_number"
+      },
+      {
+        "id": "HDziW7-%ahv!KVsQzS+U",
+        "type": "math_number"
+      },
+      {
+        "id": "i3YElpi}Uh.7~#hYiZLI",
+        "type": "math_number"
+      },
+      {
+        "id": "erdjh*BCt6h%L!C+U*%~",
+        "type": "math_number"
+      },
+      {
+        "id": "c0-native-29",
+        "type": "videoSensing_menu_ATTRIBUTE"
+      },
+      {
+        "id": "c0-native-30",
+        "type": "videoSensing_menu_SUBJECT"
+      },
+      {
+        "id": "c0-native-31",
+        "type": "videoSensing_menu_VIDEO_STATE"
+      },
+      {
+        "id": "7s?)^i3Vsi(F1cN8xovt",
+        "type": "math_number"
+      },
+      {
+        "id": "HgF2OJlu^E,5re8AF7oY",
+        "type": "text"
+      },
+      {
+        "id": "c0-native-34",
+        "type": "translate_menu_languages"
+      },
+      {
+        "id": "]P)t8y(zeH@fy++y`DD8",
+        "type": "text"
+      },
+      {
+        "id": "c0-native-38",
+        "type": "text2speech_menu_voices"
+      },
+      {
+        "id": "c0-native-39",
+        "type": "text2speech_menu_languages"
+      },
+      {
+        "id": "ccraft-stage-menu-0",
+        "type": "text2speech_menu_voices"
+      },
+      {
+        "id": "ccraft-stage-menu-1",
+        "type": "text2speech_menu_languages"
+      },
+      {
+        "id": "c0-native-11",
+        "type": "pen_clear"
+      },
+      {
+        "id": "c0-touch-menu",
+        "type": "event_touchingobjectmenu"
+      },
+      {
+        "id": "c0-increment",
+        "type": "data_changevariableby"
+      },
+      {
+        "id": "c0-color-field",
+        "type": "pen_setPenColorToColor"
+      },
+      {
+        "id": "!dDh#9}I(3~1b2oMR/jp",
+        "type": "math_number"
+      },
+      {
+        "id": "ccraft-stage-menu-2",
+        "type": "colour_picker"
+      },
+      {
+        "id": "c0-native-19",
+        "type": "pen_setPenSizeTo"
+      },
+      {
+        "id": "L]Zsl+t[-KWJF{]|Hw=8",
+        "type": "math_number"
+      },
+      {
+        "id": "c0-native-13",
+        "type": "pen_penDown"
+      },
+      {
+        "id": "c0-native-6",
+        "type": "music_setTempo"
+      },
+      {
+        "id": "TO!O@pwPi5ZANY,%{|;-",
+        "type": "math_number"
+      },
+      {
+        "id": "c0-move",
+        "type": "motion_gotoxy"
+      },
+      {
+        "id": "@.V6^E|Gd0N4QRCvpB[9",
+        "type": "math_number"
+      },
+      {
+        "id": "{y)sd1e~L%dV]R=5iOA,",
+        "type": "math_number"
+      }
+    ],
+    "mediaRequestsMocked": 0
+  },
+  "execution": {
+    "x": 100,
+    "tempo": 120,
+    "pen": {
+      "penDown": true,
+      "color": 37.03703703703704,
+      "saturation": 89.47368421052632,
+      "brightness": 67.05882352941175,
+      "transparency": 0,
+      "_shade": 33.52941176470588,
+      "penAttributes": {
+        "color4f": [
+          0.06666666666666667,
+          0.6666666666666666,
+          0.20392156862745098,
+          1
+        ],
+        "diameter": 5
+      }
+    }
+  },
+  "retained": {
+    "project": {
+      "targets": [
+        {
+          "isStage": true,
+          "name": "Stage",
+          "variables": {
+            "`jEk@4|i[#Fk?(8x)AV.-my variable": [
+              "my variable",
+              0
+            ],
+            "c0-touch-count": [
+              "触碰次数",
+              2
+            ]
+          },
+          "lists": {},
+          "broadcasts": {},
+          "blocks": {},
+          "comments": {},
+          "currentCostume": 0,
+          "costumes": [
+            {
+              "assetId": "f82f50d42833251e922d2fe26fbf1772",
+              "name": "backdrop1",
+              "bitmapResolution": 1,
+              "md5ext": "f82f50d42833251e922d2fe26fbf1772.svg",
+              "dataFormat": "svg",
+              "rotationCenterX": 240,
+              "rotationCenterY": 180
+            }
+          ],
+          "sounds": [
+            {
+              "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+              "name": "pop",
+              "dataFormat": "wav",
+              "format": "",
+              "rate": 48000,
+              "sampleCount": 1123,
+              "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+            }
+          ],
+          "volume": 100,
+          "layerOrder": 0,
+          "tempo": 120,
+          "videoTransparency": 0,
+          "videoState": "off",
+          "textToSpeechLanguage": "zh-cn"
+        },
+        {
+          "isStage": false,
+          "name": "Mind+",
+          "variables": {},
+          "lists": {},
+          "broadcasts": {},
+          "blocks": {
+            "c0-native-0": {
+              "opcode": "music_playDrumForBeats",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "DRUM": [
+                  1,
+                  "c0-native-10"
+                ],
+                "BEATS": [
+                  1,
+                  [
+                    4,
+                    "0.25"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 64
+            },
+            "c0-native-1": {
+              "opcode": "music_midiPlayDrumForBeats",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "DRUM": [
+                  1,
+                  [
+                    4,
+                    "1"
+                  ]
+                ],
+                "BEATS": [
+                  1,
+                  [
+                    4,
+                    "0.25"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 444,
+              "y": 64
+            },
+            "c0-native-2": {
+              "opcode": "music_restForBeats",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "BEATS": [
+                  1,
+                  [
+                    4,
+                    "0.25"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 824,
+              "y": 64
+            },
+            "c0-native-3": {
+              "opcode": "music_playNoteForBeats",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "NOTE": [
+                  1,
+                  [
+                    4,
+                    "60"
+                  ]
+                ],
+                "BEATS": [
+                  1,
+                  [
+                    4,
+                    "0.25"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 1204,
+              "y": 64
+            },
+            "c0-native-4": {
+              "opcode": "music_setInstrument",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "INSTRUMENT": [
+                  1,
+                  "c0-native-9"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 164
+            },
+            "c0-native-5": {
+              "opcode": "music_midiSetInstrument",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "INSTRUMENT": [
+                  1,
+                  [
+                    4,
+                    "1"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 444,
+              "y": 164
+            },
+            "c0-native-6": {
+              "opcode": "music_setTempo",
+              "next": "c0-move",
+              "parent": "c0-native-13",
+              "inputs": {
+                "TEMPO": [
+                  1,
+                  [
+                    4,
+                    "120"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": false
+            },
+            "c0-native-7": {
+              "opcode": "music_changeTempo",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "TEMPO": [
+                  1,
+                  [
+                    4,
+                    "120"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 1204,
+              "y": 164
+            },
+            "c0-native-8": {
+              "opcode": "music_getTempo",
+              "next": null,
+              "parent": null,
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 264
+            },
+            "c0-native-9": {
+              "opcode": "music_menu_INSTRUMENT",
+              "next": null,
+              "parent": "c0-native-4",
+              "inputs": {},
+              "fields": {
+                "INSTRUMENT": [
+                  "1",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-10": {
+              "opcode": "music_menu_DRUM",
+              "next": null,
+              "parent": "c0-native-0",
+              "inputs": {},
+              "fields": {
+                "DRUM": [
+                  "1",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-11": {
+              "opcode": "pen_clear",
+              "next": "c0-color-field",
+              "parent": "c0-flag",
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": false
+            },
+            "c0-native-12": {
+              "opcode": "pen_stamp",
+              "next": null,
+              "parent": null,
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 364
+            },
+            "c0-native-13": {
+              "opcode": "pen_penDown",
+              "next": "c0-native-6",
+              "parent": "c0-native-19",
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": false
+            },
+            "c0-native-14": {
+              "opcode": "pen_penUp",
+              "next": null,
+              "parent": null,
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 824,
+              "y": 364
+            },
+            "c0-native-15": {
+              "opcode": "pen_setPenColorToColor",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "COLOR": [
+                  1,
+                  [
+                    9,
+                    "#12ab34"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 1204,
+              "y": 364
+            },
+            "c0-native-16": {
+              "opcode": "pen_changePenColorParamBy",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "COLOR_PARAM": [
+                  1,
+                  "c0-native-24"
+                ],
+                "VALUE": [
+                  1,
+                  [
+                    4,
+                    "30"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 464
+            },
+            "c0-native-17": {
+              "opcode": "pen_setPenColorParamTo",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "COLOR_PARAM": [
+                  1,
+                  [
+                    10,
+                    "color"
+                  ]
+                ],
+                "VALUE": [
+                  1,
+                  [
+                    4,
+                    "30"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 444,
+              "y": 464
+            },
+            "c0-native-18": {
+              "opcode": "pen_changePenSizeBy",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "SIZE": [
+                  1,
+                  [
+                    4,
+                    "5"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 824,
+              "y": 464
+            },
+            "c0-native-19": {
+              "opcode": "pen_setPenSizeTo",
+              "next": "c0-native-13",
+              "parent": "c0-color-field",
+              "inputs": {
+                "SIZE": [
+                  1,
+                  [
+                    4,
+                    "5"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": false
+            },
+            "c0-native-20": {
+              "opcode": "pen_setPenShadeToNumber",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "SHADE": [
+                  1,
+                  [
+                    4,
+                    "50"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 564
+            },
+            "c0-native-21": {
+              "opcode": "pen_changePenShadeBy",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "SHADE": [
+                  1,
+                  [
+                    4,
+                    "50"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 444,
+              "y": 564
+            },
+            "c0-native-22": {
+              "opcode": "pen_setPenHueToNumber",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "HUE": [
+                  1,
+                  [
+                    4,
+                    "50"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 824,
+              "y": 564
+            },
+            "c0-native-23": {
+              "opcode": "pen_changePenHueBy",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "HUE": [
+                  1,
+                  [
+                    4,
+                    "50"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 1204,
+              "y": 564
+            },
+            "c0-native-24": {
+              "opcode": "pen_menu_colorParam",
+              "next": null,
+              "parent": "c0-native-16",
+              "inputs": {},
+              "fields": {
+                "colorParam": [
+                  "color",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-25": {
+              "opcode": "videoSensing_whenMotionGreaterThan",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "REFERENCE": [
+                  1,
+                  [
+                    4,
+                    "10"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 444,
+              "y": 664
+            },
+            "c0-native-26": {
+              "opcode": "videoSensing_videoOn",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "ATTRIBUTE": [
+                  1,
+                  "c0-native-29"
+                ],
+                "SUBJECT": [
+                  1,
+                  "c0-native-30"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 824,
+              "y": 664
+            },
+            "c0-native-27": {
+              "opcode": "videoSensing_videoToggle",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "VIDEO_STATE": [
+                  1,
+                  "c0-native-31"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 1204,
+              "y": 664
+            },
+            "c0-native-28": {
+              "opcode": "videoSensing_setVideoTransparency",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "TRANSPARENCY": [
+                  1,
+                  [
+                    4,
+                    "50"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 764
+            },
+            "c0-native-29": {
+              "opcode": "videoSensing_menu_ATTRIBUTE",
+              "next": null,
+              "parent": "c0-native-26",
+              "inputs": {},
+              "fields": {
+                "ATTRIBUTE": [
+                  "motion",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-30": {
+              "opcode": "videoSensing_menu_SUBJECT",
+              "next": null,
+              "parent": "c0-native-26",
+              "inputs": {},
+              "fields": {
+                "SUBJECT": [
+                  "Stage",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-31": {
+              "opcode": "videoSensing_menu_VIDEO_STATE",
+              "next": null,
+              "parent": "c0-native-27",
+              "inputs": {},
+              "fields": {
+                "VIDEO_STATE": [
+                  "off",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-32": {
+              "opcode": "translate_getTranslate",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "WORDS": [
+                  1,
+                  [
+                    10,
+                    "C0 fixture"
+                  ]
+                ],
+                "LANGUAGE": [
+                  1,
+                  "c0-native-34"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 864
+            },
+            "c0-native-33": {
+              "opcode": "translate_getViewerLanguage",
+              "next": null,
+              "parent": null,
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 444,
+              "y": 864
+            },
+            "c0-native-34": {
+              "opcode": "translate_menu_languages",
+              "next": null,
+              "parent": "c0-native-32",
+              "inputs": {},
+              "fields": {
+                "languages": [
+                  "am",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-35": {
+              "opcode": "text2speech_speakAndWait",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "WORDS": [
+                  1,
+                  [
+                    10,
+                    "C0 fixture"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 1204,
+              "y": 864
+            },
+            "c0-native-36": {
+              "opcode": "text2speech_setVoice",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "VOICE": [
+                  1,
+                  "c0-native-38"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 964
+            },
+            "c0-native-37": {
+              "opcode": "text2speech_setLanguage",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "LANGUAGE": [
+                  1,
+                  "c0-native-39"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 444,
+              "y": 964
+            },
+            "c0-native-38": {
+              "opcode": "text2speech_menu_voices",
+              "next": null,
+              "parent": "c0-native-36",
+              "inputs": {},
+              "fields": {
+                "voices": [
+                  "ALTO",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-39": {
+              "opcode": "text2speech_menu_languages",
+              "next": null,
+              "parent": "c0-native-37",
+              "inputs": {},
+              "fields": {
+                "languages": [
+                  "ar",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-voice-field": {
+              "opcode": "text2speech_setVoice",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "VOICE": [
+                  1,
+                  "ccraft-stage-menu-0"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 64
+            },
+            "c0-language-field": {
+              "opcode": "text2speech_setLanguage",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "LANGUAGE": [
+                  1,
+                  "ccraft-stage-menu-1"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 64
+            },
+            "c0-color-field": {
+              "opcode": "pen_setPenColorToColor",
+              "next": "c0-native-19",
+              "parent": "c0-native-11",
+              "inputs": {
+                "COLOR": [
+                  1,
+                  [
+                    9,
+                    "#12ab34"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": false
+            },
+            "c0-flag": {
+              "opcode": "event_whenflagclicked",
+              "next": "c0-native-11",
+              "parent": null,
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 64
+            },
+            "c0-move": {
+              "opcode": "motion_gotoxy",
+              "next": null,
+              "parent": "c0-native-6",
+              "inputs": {
+                "X": [
+                  1,
+                  [
+                    4,
+                    "100"
+                  ]
+                ],
+                "Y": [
+                  1,
+                  [
+                    4,
+                    "0"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": false
+            },
+            "c0-touch-hat": {
+              "opcode": "event_whentouchingobject",
+              "next": "c0-increment",
+              "parent": null,
+              "inputs": {
+                "TOUCHINGOBJECTMENU": [
+                  1,
+                  "c0-touch-menu"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 900
+            },
+            "c0-touch-menu": {
+              "opcode": "event_touchingobjectmenu",
+              "next": null,
+              "parent": "c0-touch-hat",
+              "inputs": {},
+              "fields": {
+                "TOUCHINGOBJECTMENU": [
+                  "_edge_",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-increment": {
+              "opcode": "data_changevariableby",
+              "next": null,
+              "parent": "c0-touch-hat",
+              "inputs": {
+                "VALUE": [
+                  1,
+                  [
+                    4,
+                    "1"
+                  ]
+                ]
+              },
+              "fields": {
+                "VARIABLE": [
+                  "触碰次数",
+                  "c0-touch-count"
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "ccraft-stage-menu-0": {
+              "opcode": "text2speech_menu_voices",
+              "next": null,
+              "parent": "c0-voice-field",
+              "inputs": {},
+              "fields": {
+                "voices": [
+                  "TENOR",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "ccraft-stage-menu-1": {
+              "opcode": "text2speech_menu_languages",
+              "next": null,
+              "parent": "c0-language-field",
+              "inputs": {},
+              "fields": {
+                "languages": [
+                  "zh-cn",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            }
+          },
+          "comments": {},
+          "currentCostume": 0,
+          "costumes": [
+            {
+              "assetId": "883726cafbc2997008ba711c3d348c19",
+              "name": "Mind+1",
+              "bitmapResolution": 1,
+              "md5ext": "883726cafbc2997008ba711c3d348c19.svg",
+              "dataFormat": "svg",
+              "rotationCenterX": 47,
+              "rotationCenterY": 55
+            },
+            {
+              "assetId": "35b56db213a27ab0e0fd69390e857c04",
+              "name": "Mind+2",
+              "bitmapResolution": 1,
+              "md5ext": "35b56db213a27ab0e0fd69390e857c04.svg",
+              "dataFormat": "svg",
+              "rotationCenterX": 47,
+              "rotationCenterY": 55
+            },
+            {
+              "assetId": "f6169fc1ab935eed85bd0d42bd06861a",
+              "name": "Mind+3",
+              "bitmapResolution": 1,
+              "md5ext": "f6169fc1ab935eed85bd0d42bd06861a.svg",
+              "dataFormat": "svg",
+              "rotationCenterX": 47,
+              "rotationCenterY": 55
+            },
+            {
+              "assetId": "58bc6fffb0f51613b7e3a6a32bc3ea0d",
+              "name": "Mind+4",
+              "bitmapResolution": 1,
+              "md5ext": "58bc6fffb0f51613b7e3a6a32bc3ea0d.svg",
+              "dataFormat": "svg",
+              "rotationCenterX": 47,
+              "rotationCenterY": 55
+            }
+          ],
+          "sounds": [
+            {
+              "assetId": "83c36d806dc92327b9e7049a565c6bff",
+              "name": "Meow",
+              "dataFormat": "wav",
+              "format": "",
+              "rate": 48000,
+              "sampleCount": 40681,
+              "md5ext": "83c36d806dc92327b9e7049a565c6bff.wav"
+            }
+          ],
+          "volume": 100,
+          "layerOrder": 1,
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "size": 100,
+          "direction": 90,
+          "draggable": false,
+          "rotationStyle": "all around"
+        }
+      ],
+      "monitors": [
+        {
+          "id": "music_getTempo",
+          "mode": "default",
+          "opcode": "music_getTempo",
+          "params": {},
+          "spriteName": null,
+          "value": 120,
+          "width": 0,
+          "height": 0,
+          "x": 8,
+          "y": 8,
+          "visible": true,
+          "sliderMin": 0,
+          "sliderMax": 100,
+          "isDiscrete": true
+        }
+      ],
+      "device": {
+        "deviceId": null,
+        "type": null,
+        "pnpIdList": []
+      },
+      "programMode": "realtime",
+      "extensions": [
+        "music",
+        "pen",
+        "text2speech",
+        "translate",
+        "videoSensing"
+      ],
+      "deviceExtensions": [],
+      "meta": {
+        "semver": "3.0.0",
+        "vm": "0.2.0-prerelease.20250609145235",
+        "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+      }
+    },
+    "realtime": true,
+    "blocks": [
+      {
+        "id": "c0-native-0",
+        "type": "music_playDrumForBeats"
+      },
+      {
+        "id": "c0-native-1",
+        "type": "music_midiPlayDrumForBeats"
+      },
+      {
+        "id": "c0-native-2",
+        "type": "music_restForBeats"
+      },
+      {
+        "id": "c0-native-3",
+        "type": "music_playNoteForBeats"
+      },
+      {
+        "id": "c0-native-4",
+        "type": "music_setInstrument"
+      },
+      {
+        "id": "c0-native-5",
+        "type": "music_midiSetInstrument"
+      },
+      {
+        "id": "c0-native-7",
+        "type": "music_changeTempo"
+      },
+      {
+        "id": "c0-native-8",
+        "type": "music_getTempo"
+      },
+      {
+        "id": "c0-native-12",
+        "type": "pen_stamp"
+      },
+      {
+        "id": "c0-native-14",
+        "type": "pen_penUp"
+      },
+      {
+        "id": "c0-native-15",
+        "type": "pen_setPenColorToColor"
+      },
+      {
+        "id": "c0-native-16",
+        "type": "pen_changePenColorParamBy"
+      },
+      {
+        "id": "c0-native-17",
+        "type": "pen_setPenColorParamTo"
+      },
+      {
+        "id": "c0-native-18",
+        "type": "pen_changePenSizeBy"
+      },
+      {
+        "id": "c0-native-20",
+        "type": "pen_setPenShadeToNumber"
+      },
+      {
+        "id": "c0-native-21",
+        "type": "pen_changePenShadeBy"
+      },
+      {
+        "id": "c0-native-22",
+        "type": "pen_setPenHueToNumber"
+      },
+      {
+        "id": "c0-native-23",
+        "type": "pen_changePenHueBy"
+      },
+      {
+        "id": "c0-native-25",
+        "type": "videoSensing_whenMotionGreaterThan"
+      },
+      {
+        "id": "c0-native-26",
+        "type": "videoSensing_videoOn"
+      },
+      {
+        "id": "c0-native-27",
+        "type": "videoSensing_videoToggle"
+      },
+      {
+        "id": "c0-native-28",
+        "type": "videoSensing_setVideoTransparency"
+      },
+      {
+        "id": "c0-native-32",
+        "type": "translate_getTranslate"
+      },
+      {
+        "id": "c0-native-33",
+        "type": "translate_getViewerLanguage"
+      },
+      {
+        "id": "c0-native-35",
+        "type": "text2speech_speakAndWait"
+      },
+      {
+        "id": "c0-native-36",
+        "type": "text2speech_setVoice"
+      },
+      {
+        "id": "c0-native-37",
+        "type": "text2speech_setLanguage"
+      },
+      {
+        "id": "c0-voice-field",
+        "type": "text2speech_setVoice"
+      },
+      {
+        "id": "c0-language-field",
+        "type": "text2speech_setLanguage"
+      },
+      {
+        "id": "c0-flag",
+        "type": "event_whenflagclicked"
+      },
+      {
+        "id": "c0-touch-hat",
+        "type": "event_whentouchingobject"
+      },
+      {
+        "id": "c0-native-10",
+        "type": "music_menu_DRUM"
+      },
+      {
+        "id": "qPAJjFUXUomR5u[7gH4X",
+        "type": "math_number"
+      },
+      {
+        "id": "Q2M+o;t#X#sN:1-Ga|iV",
+        "type": "math_number"
+      },
+      {
+        "id": "mP?/IrflNdEg#)~E!Qp4",
+        "type": "math_number"
+      },
+      {
+        "id": "`H9u6b^Y{KyxiG![H`SL",
+        "type": "math_number"
+      },
+      {
+        "id": "e?1#TOmneA6YK:2~8Zm]",
+        "type": "math_number"
+      },
+      {
+        "id": "W*vBO)}+W*!v:`E*cf-_",
+        "type": "math_number"
+      },
+      {
+        "id": "c0-native-9",
+        "type": "music_menu_INSTRUMENT"
+      },
+      {
+        "id": "K_e+iNR}.~8SGf/q3`R?",
+        "type": "math_number"
+      },
+      {
+        "id": "L;i~k#vMDlMf@4|xe{tL",
+        "type": "math_number"
+      },
+      {
+        "id": "8rNg~(7+v}J+Di]~Suse",
+        "type": "colour_picker"
+      },
+      {
+        "id": "c0-native-24",
+        "type": "pen_menu_colorParam"
+      },
+      {
+        "id": "y`Vm+KP[^C|4L|^+K`[!",
+        "type": "math_number"
+      },
+      {
+        "id": "#(EEIJ6Bn9U)cz_XC-?P",
+        "type": "text"
+      },
+      {
+        "id": ":glneICKp)z8:I(.oq*H",
+        "type": "math_number"
+      },
+      {
+        "id": "*rKNw{BMuzPdGj=)skx/",
+        "type": "math_number"
+      },
+      {
+        "id": "!W]2=U4O`ujahAGj|2Nr",
+        "type": "math_number"
+      },
+      {
+        "id": "s*~iwR/.LL.)yOBp;Avu",
+        "type": "math_number"
+      },
+      {
+        "id": "HDziW7-%ahv!KVsQzS+U",
+        "type": "math_number"
+      },
+      {
+        "id": "i3YElpi}Uh.7~#hYiZLI",
+        "type": "math_number"
+      },
+      {
+        "id": "erdjh*BCt6h%L!C+U*%~",
+        "type": "math_number"
+      },
+      {
+        "id": "c0-native-29",
+        "type": "videoSensing_menu_ATTRIBUTE"
+      },
+      {
+        "id": "c0-native-30",
+        "type": "videoSensing_menu_SUBJECT"
+      },
+      {
+        "id": "c0-native-31",
+        "type": "videoSensing_menu_VIDEO_STATE"
+      },
+      {
+        "id": "7s?)^i3Vsi(F1cN8xovt",
+        "type": "math_number"
+      },
+      {
+        "id": "HgF2OJlu^E,5re8AF7oY",
+        "type": "text"
+      },
+      {
+        "id": "c0-native-34",
+        "type": "translate_menu_languages"
+      },
+      {
+        "id": "]P)t8y(zeH@fy++y`DD8",
+        "type": "text"
+      },
+      {
+        "id": "c0-native-38",
+        "type": "text2speech_menu_voices"
+      },
+      {
+        "id": "c0-native-39",
+        "type": "text2speech_menu_languages"
+      },
+      {
+        "id": "ccraft-stage-menu-0",
+        "type": "text2speech_menu_voices"
+      },
+      {
+        "id": "ccraft-stage-menu-1",
+        "type": "text2speech_menu_languages"
+      },
+      {
+        "id": "c0-native-11",
+        "type": "pen_clear"
+      },
+      {
+        "id": "c0-touch-menu",
+        "type": "event_touchingobjectmenu"
+      },
+      {
+        "id": "c0-increment",
+        "type": "data_changevariableby"
+      },
+      {
+        "id": "c0-color-field",
+        "type": "pen_setPenColorToColor"
+      },
+      {
+        "id": "!dDh#9}I(3~1b2oMR/jp",
+        "type": "math_number"
+      },
+      {
+        "id": "ccraft-stage-menu-2",
+        "type": "colour_picker"
+      },
+      {
+        "id": "c0-native-19",
+        "type": "pen_setPenSizeTo"
+      },
+      {
+        "id": "L]Zsl+t[-KWJF{]|Hw=8",
+        "type": "math_number"
+      },
+      {
+        "id": "c0-native-13",
+        "type": "pen_penDown"
+      },
+      {
+        "id": "c0-native-6",
+        "type": "music_setTempo"
+      },
+      {
+        "id": "TO!O@pwPi5ZANY,%{|;-",
+        "type": "math_number"
+      },
+      {
+        "id": "c0-move",
+        "type": "motion_gotoxy"
+      },
+      {
+        "id": "@.V6^E|Gd0N4QRCvpB[9",
+        "type": "math_number"
+      },
+      {
+        "id": "{y)sd1e~L%dV]R=5iOA,",
+        "type": "math_number"
+      }
+    ],
+    "mediaRequestsMocked": 0
+  },
+  "reopened": {
+    "project": {
+      "targets": [
+        {
+          "isStage": true,
+          "name": "Stage",
+          "variables": {
+            "`jEk@4|i[#Fk?(8x)AV.-my variable": [
+              "my variable",
+              0
+            ],
+            "c0-touch-count": [
+              "触碰次数",
+              2
+            ]
+          },
+          "lists": {},
+          "broadcasts": {},
+          "blocks": {},
+          "comments": {},
+          "currentCostume": 0,
+          "costumes": [
+            {
+              "assetId": "f82f50d42833251e922d2fe26fbf1772",
+              "name": "backdrop1",
+              "bitmapResolution": 1,
+              "md5ext": "f82f50d42833251e922d2fe26fbf1772.svg",
+              "dataFormat": "svg",
+              "rotationCenterX": 240,
+              "rotationCenterY": 180
+            }
+          ],
+          "sounds": [
+            {
+              "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+              "name": "pop",
+              "dataFormat": "wav",
+              "format": "",
+              "rate": 48000,
+              "sampleCount": 1123,
+              "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+            }
+          ],
+          "volume": 100,
+          "layerOrder": 0,
+          "tempo": 120,
+          "videoTransparency": 0,
+          "videoState": "off",
+          "textToSpeechLanguage": "zh-cn"
+        },
+        {
+          "isStage": false,
+          "name": "Mind+",
+          "variables": {},
+          "lists": {},
+          "broadcasts": {},
+          "blocks": {
+            "c0-native-0": {
+              "opcode": "music_playDrumForBeats",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "DRUM": [
+                  1,
+                  "c0-native-10"
+                ],
+                "BEATS": [
+                  1,
+                  [
+                    4,
+                    "0.25"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 64
+            },
+            "c0-native-10": {
+              "opcode": "music_menu_DRUM",
+              "next": null,
+              "parent": "c0-native-0",
+              "inputs": {},
+              "fields": {
+                "DRUM": [
+                  "1",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-1": {
+              "opcode": "music_midiPlayDrumForBeats",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "DRUM": [
+                  1,
+                  [
+                    4,
+                    "1"
+                  ]
+                ],
+                "BEATS": [
+                  1,
+                  [
+                    4,
+                    "0.25"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 444,
+              "y": 64
+            },
+            "c0-native-2": {
+              "opcode": "music_restForBeats",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "BEATS": [
+                  1,
+                  [
+                    4,
+                    "0.25"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 824,
+              "y": 64
+            },
+            "c0-native-3": {
+              "opcode": "music_playNoteForBeats",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "NOTE": [
+                  1,
+                  [
+                    4,
+                    "60"
+                  ]
+                ],
+                "BEATS": [
+                  1,
+                  [
+                    4,
+                    "0.25"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 1204,
+              "y": 64
+            },
+            "c0-native-4": {
+              "opcode": "music_setInstrument",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "INSTRUMENT": [
+                  1,
+                  "c0-native-9"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 164
+            },
+            "c0-native-9": {
+              "opcode": "music_menu_INSTRUMENT",
+              "next": null,
+              "parent": "c0-native-4",
+              "inputs": {},
+              "fields": {
+                "INSTRUMENT": [
+                  "1",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-5": {
+              "opcode": "music_midiSetInstrument",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "INSTRUMENT": [
+                  1,
+                  [
+                    4,
+                    "1"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 444,
+              "y": 164
+            },
+            "c0-native-7": {
+              "opcode": "music_changeTempo",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "TEMPO": [
+                  1,
+                  [
+                    4,
+                    "120"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 1204,
+              "y": 164
+            },
+            "c0-native-8": {
+              "opcode": "music_getTempo",
+              "next": null,
+              "parent": null,
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 264
+            },
+            "c0-native-12": {
+              "opcode": "pen_stamp",
+              "next": null,
+              "parent": null,
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 364
+            },
+            "c0-native-14": {
+              "opcode": "pen_penUp",
+              "next": null,
+              "parent": null,
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 824,
+              "y": 364
+            },
+            "c0-native-15": {
+              "opcode": "pen_setPenColorToColor",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "COLOR": [
+                  1,
+                  [
+                    9,
+                    "#12ab34"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 1204,
+              "y": 364
+            },
+            "c0-native-16": {
+              "opcode": "pen_changePenColorParamBy",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "COLOR_PARAM": [
+                  1,
+                  "c0-native-24"
+                ],
+                "VALUE": [
+                  1,
+                  [
+                    4,
+                    "30"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 464
+            },
+            "c0-native-24": {
+              "opcode": "pen_menu_colorParam",
+              "next": null,
+              "parent": "c0-native-16",
+              "inputs": {},
+              "fields": {
+                "colorParam": [
+                  "color",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-17": {
+              "opcode": "pen_setPenColorParamTo",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "COLOR_PARAM": [
+                  1,
+                  [
+                    10,
+                    "color"
+                  ]
+                ],
+                "VALUE": [
+                  1,
+                  [
+                    4,
+                    "30"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 444,
+              "y": 464
+            },
+            "c0-native-18": {
+              "opcode": "pen_changePenSizeBy",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "SIZE": [
+                  1,
+                  [
+                    4,
+                    "5"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 824,
+              "y": 464
+            },
+            "c0-native-20": {
+              "opcode": "pen_setPenShadeToNumber",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "SHADE": [
+                  1,
+                  [
+                    4,
+                    "50"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 564
+            },
+            "c0-native-21": {
+              "opcode": "pen_changePenShadeBy",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "SHADE": [
+                  1,
+                  [
+                    4,
+                    "50"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 444,
+              "y": 564
+            },
+            "c0-native-22": {
+              "opcode": "pen_setPenHueToNumber",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "HUE": [
+                  1,
+                  [
+                    4,
+                    "50"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 824,
+              "y": 564
+            },
+            "c0-native-23": {
+              "opcode": "pen_changePenHueBy",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "HUE": [
+                  1,
+                  [
+                    4,
+                    "50"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 1204,
+              "y": 564
+            },
+            "c0-native-25": {
+              "opcode": "videoSensing_whenMotionGreaterThan",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "REFERENCE": [
+                  1,
+                  [
+                    4,
+                    "10"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 444,
+              "y": 664
+            },
+            "c0-native-26": {
+              "opcode": "videoSensing_videoOn",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "SUBJECT": [
+                  1,
+                  "c0-native-30"
+                ],
+                "ATTRIBUTE": [
+                  1,
+                  "c0-native-29"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 824,
+              "y": 664
+            },
+            "c0-native-30": {
+              "opcode": "videoSensing_menu_SUBJECT",
+              "next": null,
+              "parent": "c0-native-26",
+              "inputs": {},
+              "fields": {
+                "SUBJECT": [
+                  "Stage",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-29": {
+              "opcode": "videoSensing_menu_ATTRIBUTE",
+              "next": null,
+              "parent": "c0-native-26",
+              "inputs": {},
+              "fields": {
+                "ATTRIBUTE": [
+                  "motion",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-27": {
+              "opcode": "videoSensing_videoToggle",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "VIDEO_STATE": [
+                  1,
+                  "c0-native-31"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 1204,
+              "y": 664
+            },
+            "c0-native-31": {
+              "opcode": "videoSensing_menu_VIDEO_STATE",
+              "next": null,
+              "parent": "c0-native-27",
+              "inputs": {},
+              "fields": {
+                "VIDEO_STATE": [
+                  "off",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-28": {
+              "opcode": "videoSensing_setVideoTransparency",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "TRANSPARENCY": [
+                  1,
+                  [
+                    4,
+                    "50"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 764
+            },
+            "c0-native-32": {
+              "opcode": "translate_getTranslate",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "WORDS": [
+                  1,
+                  [
+                    10,
+                    "C0 fixture"
+                  ]
+                ],
+                "LANGUAGE": [
+                  1,
+                  "c0-native-34"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 864
+            },
+            "c0-native-34": {
+              "opcode": "translate_menu_languages",
+              "next": null,
+              "parent": "c0-native-32",
+              "inputs": {},
+              "fields": {
+                "languages": [
+                  "am",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-33": {
+              "opcode": "translate_getViewerLanguage",
+              "next": null,
+              "parent": null,
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 444,
+              "y": 864
+            },
+            "c0-native-35": {
+              "opcode": "text2speech_speakAndWait",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "WORDS": [
+                  1,
+                  [
+                    10,
+                    "C0 fixture"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 1204,
+              "y": 864
+            },
+            "c0-native-36": {
+              "opcode": "text2speech_setVoice",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "VOICE": [
+                  1,
+                  "c0-native-38"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 964
+            },
+            "c0-native-38": {
+              "opcode": "text2speech_menu_voices",
+              "next": null,
+              "parent": "c0-native-36",
+              "inputs": {},
+              "fields": {
+                "voices": [
+                  "ALTO",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-native-37": {
+              "opcode": "text2speech_setLanguage",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "LANGUAGE": [
+                  1,
+                  "c0-native-39"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 444,
+              "y": 964
+            },
+            "c0-native-39": {
+              "opcode": "text2speech_menu_languages",
+              "next": null,
+              "parent": "c0-native-37",
+              "inputs": {},
+              "fields": {
+                "languages": [
+                  "ar",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-voice-field": {
+              "opcode": "text2speech_setVoice",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "VOICE": [
+                  1,
+                  "ccraft-stage-menu-0"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 64
+            },
+            "ccraft-stage-menu-0": {
+              "opcode": "text2speech_menu_voices",
+              "next": null,
+              "parent": "c0-voice-field",
+              "inputs": {},
+              "fields": {
+                "voices": [
+                  "TENOR",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-language-field": {
+              "opcode": "text2speech_setLanguage",
+              "next": null,
+              "parent": null,
+              "inputs": {
+                "LANGUAGE": [
+                  1,
+                  "ccraft-stage-menu-1"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 64
+            },
+            "ccraft-stage-menu-1": {
+              "opcode": "text2speech_menu_languages",
+              "next": null,
+              "parent": "c0-language-field",
+              "inputs": {},
+              "fields": {
+                "languages": [
+                  "zh-cn",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-flag": {
+              "opcode": "event_whenflagclicked",
+              "next": "c0-native-11",
+              "parent": null,
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 64
+            },
+            "c0-native-11": {
+              "opcode": "pen_clear",
+              "next": "c0-color-field",
+              "parent": "c0-flag",
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": false
+            },
+            "c0-color-field": {
+              "opcode": "pen_setPenColorToColor",
+              "next": "c0-native-19",
+              "parent": "c0-native-11",
+              "inputs": {
+                "COLOR": [
+                  1,
+                  [
+                    9,
+                    "#12ab34"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": false
+            },
+            "c0-native-19": {
+              "opcode": "pen_setPenSizeTo",
+              "next": "c0-native-13",
+              "parent": "c0-color-field",
+              "inputs": {
+                "SIZE": [
+                  1,
+                  [
+                    4,
+                    "5"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": false
+            },
+            "c0-native-13": {
+              "opcode": "pen_penDown",
+              "next": "c0-native-6",
+              "parent": "c0-native-19",
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": false
+            },
+            "c0-native-6": {
+              "opcode": "music_setTempo",
+              "next": "c0-move",
+              "parent": "c0-native-13",
+              "inputs": {
+                "TEMPO": [
+                  1,
+                  [
+                    4,
+                    "120"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": false
+            },
+            "c0-move": {
+              "opcode": "motion_gotoxy",
+              "next": null,
+              "parent": "c0-native-6",
+              "inputs": {
+                "X": [
+                  1,
+                  [
+                    4,
+                    "100"
+                  ]
+                ],
+                "Y": [
+                  1,
+                  [
+                    4,
+                    "0"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": false
+            },
+            "c0-touch-hat": {
+              "opcode": "event_whentouchingobject",
+              "next": "c0-increment",
+              "parent": null,
+              "inputs": {
+                "TOUCHINGOBJECTMENU": [
+                  1,
+                  "c0-touch-menu"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 900
+            },
+            "c0-touch-menu": {
+              "opcode": "event_touchingobjectmenu",
+              "next": null,
+              "parent": "c0-touch-hat",
+              "inputs": {},
+              "fields": {
+                "TOUCHINGOBJECTMENU": [
+                  "_edge_",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "c0-increment": {
+              "opcode": "data_changevariableby",
+              "next": null,
+              "parent": "c0-touch-hat",
+              "inputs": {
+                "VALUE": [
+                  1,
+                  [
+                    4,
+                    "1"
+                  ]
+                ]
+              },
+              "fields": {
+                "VARIABLE": [
+                  "触碰次数",
+                  "c0-touch-count"
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            }
+          },
+          "comments": {},
+          "currentCostume": 0,
+          "costumes": [
+            {
+              "assetId": "883726cafbc2997008ba711c3d348c19",
+              "name": "Mind+1",
+              "bitmapResolution": 1,
+              "md5ext": "883726cafbc2997008ba711c3d348c19.svg",
+              "dataFormat": "svg",
+              "rotationCenterX": 47,
+              "rotationCenterY": 55
+            },
+            {
+              "assetId": "35b56db213a27ab0e0fd69390e857c04",
+              "name": "Mind+2",
+              "bitmapResolution": 1,
+              "md5ext": "35b56db213a27ab0e0fd69390e857c04.svg",
+              "dataFormat": "svg",
+              "rotationCenterX": 47,
+              "rotationCenterY": 55
+            },
+            {
+              "assetId": "f6169fc1ab935eed85bd0d42bd06861a",
+              "name": "Mind+3",
+              "bitmapResolution": 1,
+              "md5ext": "f6169fc1ab935eed85bd0d42bd06861a.svg",
+              "dataFormat": "svg",
+              "rotationCenterX": 47,
+              "rotationCenterY": 55
+            },
+            {
+              "assetId": "58bc6fffb0f51613b7e3a6a32bc3ea0d",
+              "name": "Mind+4",
+              "bitmapResolution": 1,
+              "md5ext": "58bc6fffb0f51613b7e3a6a32bc3ea0d.svg",
+              "dataFormat": "svg",
+              "rotationCenterX": 47,
+              "rotationCenterY": 55
+            }
+          ],
+          "sounds": [
+            {
+              "assetId": "83c36d806dc92327b9e7049a565c6bff",
+              "name": "Meow",
+              "dataFormat": "wav",
+              "format": "",
+              "rate": 48000,
+              "sampleCount": 40681,
+              "md5ext": "83c36d806dc92327b9e7049a565c6bff.wav"
+            }
+          ],
+          "volume": 100,
+          "layerOrder": 1,
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "size": 100,
+          "direction": 90,
+          "draggable": false,
+          "rotationStyle": "all around"
+        }
+      ],
+      "monitors": [
+        {
+          "id": "music_getTempo",
+          "mode": "default",
+          "opcode": "music_getTempo",
+          "params": {},
+          "spriteName": null,
+          "value": 120,
+          "width": 0,
+          "height": 0,
+          "x": 8,
+          "y": 8,
+          "visible": true,
+          "sliderMin": 0,
+          "sliderMax": 100,
+          "isDiscrete": true
+        }
+      ],
+      "device": {
+        "deviceId": null,
+        "type": null,
+        "pnpIdList": []
+      },
+      "programMode": "realtime",
+      "extensions": [
+        "music",
+        "pen",
+        "text2speech",
+        "translate",
+        "videoSensing"
+      ],
+      "deviceExtensions": [],
+      "meta": {
+        "semver": "3.0.0",
+        "vm": "0.2.0-prerelease.20250609145235",
+        "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+      }
+    },
+    "realtime": true,
+    "blocks": [
+      {
+        "id": "c0-native-0",
+        "type": "music_playDrumForBeats"
+      },
+      {
+        "id": "c0-native-1",
+        "type": "music_midiPlayDrumForBeats"
+      },
+      {
+        "id": "c0-native-2",
+        "type": "music_restForBeats"
+      },
+      {
+        "id": "c0-native-3",
+        "type": "music_playNoteForBeats"
+      },
+      {
+        "id": "c0-native-4",
+        "type": "music_setInstrument"
+      },
+      {
+        "id": "c0-native-5",
+        "type": "music_midiSetInstrument"
+      },
+      {
+        "id": "c0-native-7",
+        "type": "music_changeTempo"
+      },
+      {
+        "id": "c0-native-8",
+        "type": "music_getTempo"
+      },
+      {
+        "id": "c0-native-12",
+        "type": "pen_stamp"
+      },
+      {
+        "id": "c0-native-14",
+        "type": "pen_penUp"
+      },
+      {
+        "id": "c0-native-15",
+        "type": "pen_setPenColorToColor"
+      },
+      {
+        "id": "c0-native-16",
+        "type": "pen_changePenColorParamBy"
+      },
+      {
+        "id": "c0-native-17",
+        "type": "pen_setPenColorParamTo"
+      },
+      {
+        "id": "c0-native-18",
+        "type": "pen_changePenSizeBy"
+      },
+      {
+        "id": "c0-native-20",
+        "type": "pen_setPenShadeToNumber"
+      },
+      {
+        "id": "c0-native-21",
+        "type": "pen_changePenShadeBy"
+      },
+      {
+        "id": "c0-native-22",
+        "type": "pen_setPenHueToNumber"
+      },
+      {
+        "id": "c0-native-23",
+        "type": "pen_changePenHueBy"
+      },
+      {
+        "id": "c0-native-25",
+        "type": "videoSensing_whenMotionGreaterThan"
+      },
+      {
+        "id": "c0-native-26",
+        "type": "videoSensing_videoOn"
+      },
+      {
+        "id": "c0-native-27",
+        "type": "videoSensing_videoToggle"
+      },
+      {
+        "id": "c0-native-28",
+        "type": "videoSensing_setVideoTransparency"
+      },
+      {
+        "id": "c0-native-32",
+        "type": "translate_getTranslate"
+      },
+      {
+        "id": "c0-native-33",
+        "type": "translate_getViewerLanguage"
+      },
+      {
+        "id": "c0-native-35",
+        "type": "text2speech_speakAndWait"
+      },
+      {
+        "id": "c0-native-36",
+        "type": "text2speech_setVoice"
+      },
+      {
+        "id": "c0-native-37",
+        "type": "text2speech_setLanguage"
+      },
+      {
+        "id": "c0-voice-field",
+        "type": "text2speech_setVoice"
+      },
+      {
+        "id": "c0-language-field",
+        "type": "text2speech_setLanguage"
+      },
+      {
+        "id": "c0-flag",
+        "type": "event_whenflagclicked"
+      },
+      {
+        "id": "c0-touch-hat",
+        "type": "event_whentouchingobject"
+      },
+      {
+        "id": "c0-native-10",
+        "type": "music_menu_DRUM"
+      },
+      {
+        "id": "0a9car;iTNhu@ONv?t]*",
+        "type": "math_number"
+      },
+      {
+        "id": "Deg#gPASnQ,Ro~-zb/Kv",
+        "type": "math_number"
+      },
+      {
+        "id": "f!?buP`K~R`H8{/V^.~U",
+        "type": "math_number"
+      },
+      {
+        "id": "#lrj7Dz|Vut^K)a*7o7:",
+        "type": "math_number"
+      },
+      {
+        "id": "k!qZ]?5ntr@O-.hwtnj~",
+        "type": "math_number"
+      },
+      {
+        "id": "D[+]hRO_cRxi5`pGWBW6",
+        "type": "math_number"
+      },
+      {
+        "id": "c0-native-9",
+        "type": "music_menu_INSTRUMENT"
+      },
+      {
+        "id": "WIlNN47G6^Jy@#s|a!/W",
+        "type": "math_number"
+      },
+      {
+        "id": "XlR1k=^y;^SmmMo2zyI%",
+        "type": "math_number"
+      },
+      {
+        "id": ";1JFyTIpuU@z556=RN1:",
+        "type": "colour_picker"
+      },
+      {
+        "id": "c0-native-24",
+        "type": "pen_menu_colorParam"
+      },
+      {
+        "id": "%YnhoCpFaVNL+8V+8m~z",
+        "type": "math_number"
+      },
+      {
+        "id": "9C@CDj/!s*m_KX@9}W.^",
+        "type": "text"
+      },
+      {
+        "id": "h^yEDup^W#^LJ*LE{0um",
+        "type": "math_number"
+      },
+      {
+        "id": "3it!qNurheXlu]mg[+X8",
+        "type": "math_number"
+      },
+      {
+        "id": "}H}g7sa[`InuOO:/R!DN",
+        "type": "math_number"
+      },
+      {
+        "id": "ixY%/,.VQ)g+pCwK+{_8",
+        "type": "math_number"
+      },
+      {
+        "id": "aAq)LrAJy1Pz4|;(]gK8",
+        "type": "math_number"
+      },
+      {
+        "id": "Yz.!Wim,#B03+KM,;?mj",
+        "type": "math_number"
+      },
+      {
+        "id": "t^rSl[xlC2Uclgh-l[Yz",
+        "type": "math_number"
+      },
+      {
+        "id": "c0-native-29",
+        "type": "videoSensing_menu_ATTRIBUTE"
+      },
+      {
+        "id": "c0-native-30",
+        "type": "videoSensing_menu_SUBJECT"
+      },
+      {
+        "id": "c0-native-31",
+        "type": "videoSensing_menu_VIDEO_STATE"
+      },
+      {
+        "id": "J;nMq:]sH+;dVm^lQ5CQ",
+        "type": "math_number"
+      },
+      {
+        "id": "2Z?5@qh9f1=AK25@?i=N",
+        "type": "text"
+      },
+      {
+        "id": "c0-native-34",
+        "type": "translate_menu_languages"
+      },
+      {
+        "id": "6!5j?p/w[Bqiluc#/v)#",
+        "type": "text"
+      },
+      {
+        "id": "c0-native-38",
+        "type": "text2speech_menu_voices"
+      },
+      {
+        "id": "c0-native-39",
+        "type": "text2speech_menu_languages"
+      },
+      {
+        "id": "ccraft-stage-menu-0",
+        "type": "text2speech_menu_voices"
+      },
+      {
+        "id": "ccraft-stage-menu-1",
+        "type": "text2speech_menu_languages"
+      },
+      {
+        "id": "c0-native-11",
+        "type": "pen_clear"
+      },
+      {
+        "id": "c0-touch-menu",
+        "type": "event_touchingobjectmenu"
+      },
+      {
+        "id": "c0-increment",
+        "type": "data_changevariableby"
+      },
+      {
+        "id": "c0-color-field",
+        "type": "pen_setPenColorToColor"
+      },
+      {
+        "id": "cwXN6vE}1IzFV?l!|w:,",
+        "type": "math_number"
+      },
+      {
+        "id": "SPp?4Hvi+#S[h:MnRF:7",
+        "type": "colour_picker"
+      },
+      {
+        "id": "c0-native-19",
+        "type": "pen_setPenSizeTo"
+      },
+      {
+        "id": "`iT0@t3}[GtD.(IY.Y.-",
+        "type": "math_number"
+      },
+      {
+        "id": "c0-native-13",
+        "type": "pen_penDown"
+      },
+      {
+        "id": "c0-native-6",
+        "type": "music_setTempo"
+      },
+      {
+        "id": "QjH6:aMr@1#PS7|,zL,[",
+        "type": "math_number"
+      },
+      {
+        "id": "c0-move",
+        "type": "motion_gotoxy"
+      },
+      {
+        "id": "KW{S;lul/ODSzQ;uqZ3M",
+        "type": "math_number"
+      },
+      {
+        "id": "O1_6?{f-Jo_vOkn.Iln=",
+        "type": "math_number"
+      }
+    ],
+    "mediaRequestsMocked": 0
+  },
+  "errors": [],
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/ports"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/hardware/serial/clients"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/serial/devices"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    }
+  ],
+  "boundary": "Actual authentication-build App in guest mode and final captured original GUI. Explicit derived descriptor fixture; native pen/music/core safe stack through VM.greenFlag, no audio note/TTS/translate execution; getUserMedia denied in isolated probe."
+}

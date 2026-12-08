@@ -1,0 +1,26 @@
+{
+  "id": "ws2812rgb",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "WS2812 RGB灯",
+    "en": "WS2812 RGB LED"
+  },
+  "description": {
+    "zh-cn": "适用于ESP32-C3的WS2812全彩灯带扩展，提供初始化、亮度、熄灭、单色/渐变显示、移动/循环移动、柱状图积木",
+    "en": "WS2812 RGB LED strip extension for ESP32-C3: init, brightness, off, solid/gradient color, shift/rotate and bar graph blocks"
+  },
+  "cover": "cover.png",
+  "author": "NekoCha",
+  "supportDevices": {
+    "dev-DFRobot-Esp32C3": "^0.0.2"
+  },
+  "libraryConfig": [],
+  "isDevice": false,
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "compatibilityId": "",
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  }
+}

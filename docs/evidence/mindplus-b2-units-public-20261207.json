@@ -1,0 +1,129 @@
+{
+  "result": "PASS",
+  "verifiedAt": "2026-12-07T07:05:08.293Z",
+  "units": 6,
+  "files": [
+    {
+      "unitId": "builder-common",
+      "role": "manifest",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/01c705a06084e943d8a685e743825ac912bf173106592a82b479065effccdae9.json",
+      "bytes": 2105,
+      "sha256": "01c705a06084e943d8a685e743825ac912bf173106592a82b479065effccdae9",
+      "elapsedMs": 146,
+      "contentType": "application/json",
+      "cacheControl": "max-age=31536000, public, immutable"
+    },
+    {
+      "unitId": "builder-common",
+      "role": "archive",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/d30c0ef26a3bdd2a064760e706cb70e179ab36c85de6b05d2ab829890c676141.zip",
+      "bytes": 1344440,
+      "sha256": "d30c0ef26a3bdd2a064760e706cb70e179ab36c85de6b05d2ab829890c676141",
+      "elapsedMs": 3992,
+      "contentType": "application/zip",
+      "cacheControl": "max-age=31536000, public, immutable"
+    },
+    {
+      "unitId": "platform-avr-shipped",
+      "role": "manifest",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/46abf23f09b9d0e2046e2d160dbdf7348df915bc8830c730a84416b0728ed82d.json",
+      "bytes": 24466,
+      "sha256": "46abf23f09b9d0e2046e2d160dbdf7348df915bc8830c730a84416b0728ed82d",
+      "elapsedMs": 149,
+      "contentType": "application/json",
+      "cacheControl": "max-age=31536000, public, immutable"
+    },
+    {
+      "unitId": "platform-avr-shipped",
+      "role": "archive",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/8b3b53f30486b5362ec5c5906a63f590988e0d12f749cfa01d68e37f6a15f235.zip",
+      "bytes": 217012,
+      "sha256": "8b3b53f30486b5362ec5c5906a63f590988e0d12f749cfa01d68e37f6a15f235",
+      "elapsedMs": 174,
+      "contentType": "application/zip",
+      "cacheControl": "max-age=31536000, public, immutable"
+    },
+    {
+      "unitId": "tool-avr-shipped",
+      "role": "manifest",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/11b558d8c08f3feb252ded9153065d6c110c67c9b4496505b109d922891540ee.json",
+      "bytes": 343043,
+      "sha256": "11b558d8c08f3feb252ded9153065d6c110c67c9b4496505b109d922891540ee",
+      "elapsedMs": 1306,
+      "contentType": "application/json",
+      "cacheControl": "max-age=31536000, public, immutable"
+    },
+    {
+      "unitId": "tool-avr-shipped",
+      "role": "archive",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/8f8185e3bc854a12f993a686ed81c8faff3fee77ab5ab44387aa8987539a019a.zip",
+      "bytes": 41971397,
+      "sha256": "8f8185e3bc854a12f993a686ed81c8faff3fee77ab5ab44387aa8987539a019a",
+      "elapsedMs": 62746,
+      "contentType": "application/zip",
+      "cacheControl": "max-age=31536000, public, immutable"
+    },
+    {
+      "unitId": "official-library-dfstring",
+      "role": "manifest",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/fc196b89a200e677ee9933eceb8d17aa19b19cc9a3f24f058e9a43d5f84f61a9.json",
+      "bytes": 2218,
+      "sha256": "fc196b89a200e677ee9933eceb8d17aa19b19cc9a3f24f058e9a43d5f84f61a9",
+      "elapsedMs": 159,
+      "contentType": "application/json",
+      "cacheControl": "max-age=31536000, public, immutable"
+    },
+    {
+      "unitId": "official-library-dfstring",
+      "role": "archive",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/8e80413513f97d805d4f62af8e7c935ab73c3805ca1794dc2b220b430cd66697.zip",
+      "bytes": 7650,
+      "sha256": "8e80413513f97d805d4f62af8e7c935ab73c3805ca1794dc2b220b430cd66697",
+      "elapsedMs": 162,
+      "contentType": "application/zip",
+      "cacheControl": "max-age=31536000, public, immutable"
+    },
+    {
+      "unitId": "official-library-simplelist",
+      "role": "manifest",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/5dbe2fba91a1aed04d4abb7ffb5bd386476e51647bcff6a8631d7d286d77f8b5.json",
+      "bytes": 2613,
+      "sha256": "5dbe2fba91a1aed04d4abb7ffb5bd386476e51647bcff6a8631d7d286d77f8b5",
+      "elapsedMs": 163,
+      "contentType": "application/json",
+      "cacheControl": "max-age=31536000, public, immutable"
+    },
+    {
+      "unitId": "official-library-simplelist",
+      "role": "archive",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/e7daec0b0b516a943481874078a74b6cc378b7581d1c5423ec4e40d6de2d8e05.zip",
+      "bytes": 3899,
+      "sha256": "e7daec0b0b516a943481874078a74b6cc378b7581d1c5423ec4e40d6de2d8e05",
+      "elapsedMs": 163,
+      "contentType": "application/zip",
+      "cacheControl": "max-age=31536000, public, immutable"
+    },
+    {
+      "unitId": "static-uno",
+      "role": "manifest",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/1c1e92bfa0b9c1998df71dc93dc18fdd28b71bb11513f368560374821f815b93.json",
+      "bytes": 1211,
+      "sha256": "1c1e92bfa0b9c1998df71dc93dc18fdd28b71bb11513f368560374821f815b93",
+      "elapsedMs": 163,
+      "contentType": "application/json",
+      "cacheControl": "max-age=31536000, public, immutable"
+    },
+    {
+      "unitId": "static-uno",
+      "role": "archive",
+      "url": "https://ide.xiaodaiyang.top/runtime-assets/mindplus/cpp/b2/win-x86/units/ce8a3c707a1da6ac3158e7ab1f0d76df6b7a55f50dea4c8a2eccccba0459ab60.zip",
+      "bytes": 265283,
+      "sha256": "ce8a3c707a1da6ac3158e7ab1f0d76df6b7a55f50dea4c8a2eccccba0459ab60",
+      "elapsedMs": 986,
+      "contentType": "application/zip",
+      "cacheControl": "max-age=31536000, public, immutable"
+    }
+  ],
+  "sourceManifestSha256": "37337ab2a6893fc76217c8004458625e21edf41de3adc5a11a96e82bbe4aee23",
+  "boundary": "Complete production HTTPS bytes for six original Uno units and manifests. Actual resource preparation/build and new v2 service publication are separate checks; no user software or hardware operated."
+}

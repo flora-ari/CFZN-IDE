@@ -1,0 +1,17 @@
+{
+  "result": "PASS SourceContext component",
+  "freezeFiles": 15,
+  "originalMethods": 38,
+  "tests": 13,
+  "sourceCheck": true,
+  "noEmit": true,
+  "priorCoreProgramModulesUnchanged": true,
+  "generationStateIsolated": true,
+  "snapshotCaptured": true,
+  "blink": {
+    "bytes": 207,
+    "sha256": "02f698f5a91bf4b313934eb6a45a57a2dba18c00cc203c3c2a081e40c7b1c01c",
+    "matchesFrozenFixture": true
+  },
+  "boundary": "Controlled actual modules/core collector driver; not canonical graph/GUI/context sink integrated or compiler/native runtime proof"
+}

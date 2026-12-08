@@ -1,0 +1,2146 @@
+{
+  "schemaVersion": 1,
+  "component": "@ccraft/mindplus-codegen-core",
+  "sourceLockSha256": "b67e7625250ea5617b9a7210893c4e17f2e025908bf61b9f86b6d7a461091312",
+  "generatorSha256": "37bec1a3a5a927deb90441cd5e6200b6a5fdf066e7814ab1dd4eca02644fc1c7",
+  "provenance": {
+    "asar": {
+      "path": "D:/Mind+/resources/app.asar",
+      "sha256": "48c783ff8b907f98728179b9abf8311b5e4d05db7a570165101147f9b0ee1f59"
+    },
+    "renderer": {
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "sha256": "8474711b476369ea3b3ceec5e51df9f40930b88b40704f48632a22d50c2cb213"
+    },
+    "realm": "app/webpackJsonp",
+    "package": {
+      "name": "MindPlus",
+      "version": "1.8.1-202506121900",
+      "license": "BSD-3-Clause",
+      "packageJsonSha256": "59a6f89a35522573cb7ec9753cf293d5925faeb1893dc25f95aa274e164e0298"
+    },
+    "notices": [
+      {
+        "sourcePath": "license_en.rtf",
+        "outputPath": "notices/mindplus-license_en.rtf",
+        "sha256": "7dd9a76074105bc81e7e4145fedabc4fa3acec087772f840f754630e23299905"
+      },
+      {
+        "sourcePath": "license_zh_CN.rtf",
+        "outputPath": "notices/mindplus-license_zh_CN.rtf",
+        "sha256": "762686be96dda8aa900d7eef07df0aebc1909a848ccf629e844a8340f32abc9d"
+      },
+      {
+        "sourcePath": "package.json",
+        "outputPath": "notices/mindplus-package.json",
+        "sha256": "59a6f89a35522573cb7ec9753cf293d5925faeb1893dc25f95aa274e164e0298"
+      }
+    ]
+  },
+  "allowedGlobals": [
+    "Array",
+    "Math",
+    "Number",
+    "Object",
+    "String",
+    "isNaN",
+    "parseInt",
+    "undefined"
+  ],
+  "classes": [
+    {
+      "family": "control",
+      "className": "Control",
+      "moduleId": 3036,
+      "realm": "app/webpackJsonp",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 42961054,
+      "factoryStartUtf16": 42961073,
+      "factoryEndUtf16": 42967559,
+      "factorySha256": "064519578cc87910dbdbc51290b6a1162eb88bf1254a603e524af1859b84c378",
+      "extractedPath": ".runtime/mindplus-full-20261207/units/cc87e3c60e663b1a7fbf.js",
+      "extractedSha256": "84f541e982cf7a1f42b84beac2ddeaa51f4368563a0c5cd977baf7cba82e0805",
+      "outputPath": "generated/control.mjs",
+      "outputSha256": "3c5c01ca3035895a5abafe70bb919d58c7e50455c32911be4e733c3287ee986c",
+      "constructorRemoval": {
+        "startUtf16": 42961465,
+        "endUtf16": 42961539,
+        "sha256": "0337d4d2769a01abd42add138fb1caa6202cdba77f65d8f2f03925b0a59760f0",
+        "proof": "Zero parameters; sole statement is Babel classCallCheck(this, originalClass)"
+      },
+      "methods": [
+        {
+          "name": "control_wait",
+          "scope": "instance",
+          "originalFunctionName": "control_wait",
+          "descriptor": {
+            "startUtf16": 42961646,
+            "endUtf16": 42962089,
+            "sha256": "508a2a66f5156aa4413f6f660ff015510ea6a1a1b7628c2571add6934e5ef91c"
+          },
+          "function": {
+            "startUtf16": 42961684,
+            "endUtf16": 42962022,
+            "sha256": "b7aa2002cf48a5302d99c0996ba39d7d5b613f0c1289c67d4012c133f1b31bd4"
+          },
+          "body": {
+            "startUtf16": 42961724,
+            "endUtf16": 42962022,
+            "sha256": "1df1826746e413b803866ca229a55748f8af0155b6c41d6ec4bc996bd1135f68"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Number"
+          ],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [],
+          "staticCalls": []
+        },
+        {
+          "name": "control_repeat",
+          "scope": "instance",
+          "originalFunctionName": "control_repeat",
+          "descriptor": {
+            "startUtf16": 42962091,
+            "endUtf16": 42962755,
+            "sha256": "f830a644c9cfd11f2188901b7b594f24a34861afd25de74c468d89c6ff0ba686"
+          },
+          "function": {
+            "startUtf16": 42962131,
+            "endUtf16": 42962687,
+            "sha256": "6f2b3db92051832474bdb7e2b8c2c0637982293fe82e0750efc66a5459fbeabc"
+          },
+          "body": {
+            "startUtf16": 42962173,
+            "endUtf16": 42962687,
+            "sha256": "855a5ea36bdc37396e2e90efc0777ef597e90496ff7ea9691b59ca06042ca34e"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Control"
+          ],
+          "contextMethods": [
+            "addCode",
+            "formatCodeInBraces"
+          ],
+          "contextProperties": [],
+          "staticCalls": [
+            "getYieldCode"
+          ]
+        },
+        {
+          "name": "control_if",
+          "scope": "instance",
+          "originalFunctionName": "control_if",
+          "descriptor": {
+            "startUtf16": 42962757,
+            "endUtf16": 42963247,
+            "sha256": "50c6da8ad7caa312fad4e4d762180943e1aa2fb87ace15609d5886b0e1ef5c8c"
+          },
+          "function": {
+            "startUtf16": 42962793,
+            "endUtf16": 42963188,
+            "sha256": "8640da0795c72e152e849476e7b4e88772baeea8b46c240469088e4f995061a7"
+          },
+          "body": {
+            "startUtf16": 42962831,
+            "endUtf16": 42963188,
+            "sha256": "abccffa8919a0d7b4fb6f592f90b5fa3be5d54c0e3936136899923b7cae36b13"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "addCode",
+            "formatCodeInBraces"
+          ],
+          "contextProperties": [],
+          "staticCalls": []
+        },
+        {
+          "name": "control_if_else",
+          "scope": "instance",
+          "originalFunctionName": "control_if_else",
+          "descriptor": {
+            "startUtf16": 42963249,
+            "endUtf16": 42963908,
+            "sha256": "705344e2d0f859b729b2a344e84c3898e885a758b3896b307a62abd823c8be57"
+          },
+          "function": {
+            "startUtf16": 42963290,
+            "endUtf16": 42963841,
+            "sha256": "d41b87d8b9a4d4da0b2c921b5de691e013af8f0bda1a2927c090211b810cc751"
+          },
+          "body": {
+            "startUtf16": 42963333,
+            "endUtf16": 42963841,
+            "sha256": "e836f7e87c07d37133bc0fa899cdc0db4f4a4bb7571b2e15f84c97dfd858aece"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "addCode",
+            "formatCodeInBraces"
+          ],
+          "contextProperties": [],
+          "staticCalls": []
+        },
+        {
+          "name": "control_if_else_special",
+          "scope": "instance",
+          "originalFunctionName": "control_if_else_special",
+          "descriptor": {
+            "startUtf16": 42963910,
+            "endUtf16": 42965688,
+            "sha256": "215401253f55cef1d087252cec3e22b6af10472b624a91b5c4cd945cc49318a0"
+          },
+          "function": {
+            "startUtf16": 42963959,
+            "endUtf16": 42965623,
+            "sha256": "3a4ddc1ec90e69423821a970281901a6d0caa82e92b507e957df3aabbaadb99d"
+          },
+          "body": {
+            "startUtf16": 42964010,
+            "endUtf16": 42965623,
+            "sha256": "af523c5c29b3bb1193ea321c198e55302ca0395fd19f6f8408356c41197e7190"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "parseInt"
+          ],
+          "contextMethods": [
+            "addCode",
+            "formatCodeInBraces"
+          ],
+          "contextProperties": [],
+          "staticCalls": []
+        },
+        {
+          "name": "control_wait_until",
+          "scope": "instance",
+          "originalFunctionName": "control_wait_until",
+          "descriptor": {
+            "startUtf16": 42965690,
+            "endUtf16": 42966085,
+            "sha256": "d6137eba0eb3621d0cdefacf6b350b78c1ab4698e2a0803f8a963106cdcdc4d2"
+          },
+          "function": {
+            "startUtf16": 42965734,
+            "endUtf16": 42966018,
+            "sha256": "de94e171b73e280c37c436188a5e5dc6044d86c7d7d08c755ba18922f1b404ab"
+          },
+          "body": {
+            "startUtf16": 42965780,
+            "endUtf16": 42966018,
+            "sha256": "5a1fdb6f6bf7ffdc116520221e9f92fc88ffbc1f94a1b6c0522c4b4a62ff0aa9"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Control"
+          ],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [],
+          "staticCalls": [
+            "getYieldCode"
+          ]
+        },
+        {
+          "name": "control_repeat_until",
+          "scope": "instance",
+          "originalFunctionName": "control_repeat_until",
+          "descriptor": {
+            "startUtf16": 42966087,
+            "endUtf16": 42966736,
+            "sha256": "474005674c920a73f669a8636c8c4e98bf3659f376386a9066733adae0cfa6f6"
+          },
+          "function": {
+            "startUtf16": 42966133,
+            "endUtf16": 42966672,
+            "sha256": "d8505a68bff536a3219486d9b868ea24508cded23eaa75686e9b3881868f5b78"
+          },
+          "body": {
+            "startUtf16": 42966181,
+            "endUtf16": 42966672,
+            "sha256": "7e6c9e5c2ec9333249a613fa247614d1fe5e8fef4ccd8765e71a76536c164d84"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Control"
+          ],
+          "contextMethods": [
+            "addCode",
+            "formatCodeInBraces"
+          ],
+          "contextProperties": [],
+          "staticCalls": [
+            "getYieldCode"
+          ]
+        },
+        {
+          "name": "control_loop",
+          "scope": "instance",
+          "originalFunctionName": "control_loop",
+          "descriptor": {
+            "startUtf16": 42966738,
+            "endUtf16": 42967190,
+            "sha256": "c96956bd62b84052e1b024d3dc0d83118905c61f65966d18a1f8ee0ad4aa1abb"
+          },
+          "function": {
+            "startUtf16": 42966776,
+            "endUtf16": 42967186,
+            "sha256": "d21822aa027542fa7f58271c448c316da57f23428f4cad9531f40dcbb32fd1a1"
+          },
+          "body": {
+            "startUtf16": 42966816,
+            "endUtf16": 42967186,
+            "sha256": "754befd74ec8357d937f214d079842784636bd81fe854a9e6c889cef3e9892da"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Control"
+          ],
+          "contextMethods": [
+            "addCode",
+            "formatCodeInBraces"
+          ],
+          "contextProperties": [],
+          "staticCalls": [
+            "getYieldCode"
+          ]
+        },
+        {
+          "name": "getYieldCode",
+          "scope": "static",
+          "originalFunctionName": "getYieldCode",
+          "descriptor": {
+            "startUtf16": 42967194,
+            "endUtf16": 42967500,
+            "sha256": "5015f0d2cc1428e126a7d2de04d64e454fe80b161b19802514d3500e794cd1e9"
+          },
+          "function": {
+            "startUtf16": 42967232,
+            "endUtf16": 42967496,
+            "sha256": "ab0daf2373a36df16e34d45b2b72bcace1c427c9d68815bf87ab3d9cca3e2bfa"
+          },
+          "body": {
+            "startUtf16": 42967260,
+            "endUtf16": 42967496,
+            "sha256": "38ebf559c79b7d0f9ce29131179b97f2b0635611fed5a33a8a83380bb6582083"
+          },
+          "parametersSha256": "06c604b332b386b6cce8355ccf27fffd3a98b7a7a5b9b3a550c039c6ebae38e4",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "getBoardSeries"
+          ],
+          "contextProperties": [
+            "board"
+          ],
+          "staticCalls": []
+        }
+      ],
+      "transformations": [
+        "Extract only descriptor value functions from the unique class call",
+        "Emit native class method header with identical parameter text and body",
+        "Discard factory/Babel constructor/import/export wrappers"
+      ]
+    },
+    {
+      "family": "operator",
+      "className": "Operator",
+      "moduleId": 3037,
+      "realm": "app/webpackJsonp",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 42967561,
+      "factoryStartUtf16": 42967580,
+      "factoryEndUtf16": 42983374,
+      "factorySha256": "e59224f1cffc687888ef462f73931f778bef6af41c906d84ef9eb6c2d73a5549",
+      "extractedPath": ".runtime/mindplus-full-20261207/units/80cb2de1fabc5075f225.js",
+      "extractedSha256": "1b9b0761394d37ca3df6e44d91a4e0ca2f909d17c19b4bc1fffa3495dc173482",
+      "outputPath": "generated/operator.mjs",
+      "outputSha256": "bbb44aa794cf4793305f157054bb07e24913f342f16949e660234990f9ff77dd",
+      "constructorRemoval": {
+        "startUtf16": 42968035,
+        "endUtf16": 42968111,
+        "sha256": "8a2b18b573dfbeb3a078b2881711253106620d30057e5efd7ae345ba90415898",
+        "proof": "Zero parameters; sole statement is Babel classCallCheck(this, originalClass)"
+      },
+      "methods": [
+        {
+          "name": "operator_add",
+          "scope": "instance",
+          "originalFunctionName": "operator_add",
+          "descriptor": {
+            "startUtf16": 42968220,
+            "endUtf16": 42968489,
+            "sha256": "aef47748d96cf2b40bbb41bbe137131acfd9d7cbeeacc51bb8b47f2d33d86919"
+          },
+          "function": {
+            "startUtf16": 42968258,
+            "endUtf16": 42968422,
+            "sha256": "99db96cf4cbd25d24ea827720d8cd1332229eff88400933568924317c7e1cf0a"
+          },
+          "body": {
+            "startUtf16": 42968298,
+            "endUtf16": 42968422,
+            "sha256": "006793981ce24177dd7ffcd247d687b119ccc865f33b371487100399eeb0da43"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_ADDITIVE"
+          ],
+          "staticCalls": []
+        },
+        {
+          "name": "operator_subtract",
+          "scope": "instance",
+          "originalFunctionName": "operator_subtract",
+          "descriptor": {
+            "startUtf16": 42968491,
+            "endUtf16": 42968775,
+            "sha256": "982b36c06ba43bdfa2d09354dd769e33ee5fcf76d54c8b64c73d18ed1702d682"
+          },
+          "function": {
+            "startUtf16": 42968534,
+            "endUtf16": 42968703,
+            "sha256": "02dcb53c8fe6487bff7bc0f5fbbed911efce89769944a9b9d912bf5229d9f8c7"
+          },
+          "body": {
+            "startUtf16": 42968579,
+            "endUtf16": 42968703,
+            "sha256": "0e9a3de66072833eb58bb29a80696b2b7f724c2823afbbd33860efaee98f7e36"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_ADDITIVE"
+          ],
+          "staticCalls": []
+        },
+        {
+          "name": "operator_multiply",
+          "scope": "instance",
+          "originalFunctionName": "operator_multiply",
+          "descriptor": {
+            "startUtf16": 42968777,
+            "endUtf16": 42969059,
+            "sha256": "dd6e98e3043ffbeb61259c4893c61d94c4fd46e5bb36cc865dc70b1fec0998f9"
+          },
+          "function": {
+            "startUtf16": 42968820,
+            "endUtf16": 42968989,
+            "sha256": "03ef8645bb16321bd5e07142027eb1b546b9906104df09d76faea5dd67789457"
+          },
+          "body": {
+            "startUtf16": 42968865,
+            "endUtf16": 42968989,
+            "sha256": "1c68e5e065bdb9b7d52e1ebceeb7c74ad5189c10b463864ea25d0882001899dc"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_ADDITIVE"
+          ],
+          "staticCalls": []
+        },
+        {
+          "name": "operator_divide",
+          "scope": "instance",
+          "originalFunctionName": "operator_divide",
+          "descriptor": {
+            "startUtf16": 42969061,
+            "endUtf16": 42969342,
+            "sha256": "9fea71fb7f7c162793308368fd772492f3a3d92d3e90dd9ebbf0c4e027f3c2d7"
+          },
+          "function": {
+            "startUtf16": 42969102,
+            "endUtf16": 42969269,
+            "sha256": "2beee46bf39329a2c5fe2e77f16795ba41de26a83e99b6c88a855fbf38251fad"
+          },
+          "body": {
+            "startUtf16": 42969145,
+            "endUtf16": 42969269,
+            "sha256": "b2305e360bdd60b41c119382a95a966e5241a5fa3a2a39901c7f96e8c635de73"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_ADDITIVE"
+          ],
+          "staticCalls": []
+        },
+        {
+          "name": "operator_random",
+          "scope": "instance",
+          "originalFunctionName": "operator_random",
+          "descriptor": {
+            "startUtf16": 42969344,
+            "endUtf16": 42969827,
+            "sha256": "80e7ab14ac621628d89fc620e04e751486bf9fe7c8b39c035426fe3f74af1e96"
+          },
+          "function": {
+            "startUtf16": 42969385,
+            "endUtf16": 42969758,
+            "sha256": "b061368d74fa07f86d881f543f2fcca0120c5295665ff158326e1fb43070332d"
+          },
+          "body": {
+            "startUtf16": 42969428,
+            "endUtf16": 42969758,
+            "sha256": "f3ddb210833c98d9c7789e99b2151053b914ab6138e46019e916f0ab48546ed1"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "addCode",
+            "addSetupMainTop"
+          ],
+          "contextProperties": [
+            "ORDER_UNARY_POSTFIX",
+            "board"
+          ],
+          "staticCalls": []
+        },
+        {
+          "name": "operator_lt",
+          "scope": "instance",
+          "originalFunctionName": "operator_lt",
+          "descriptor": {
+            "startUtf16": 42969829,
+            "endUtf16": 42970256,
+            "sha256": "765467615acae794eedface6a214ca713e86715afc463be5ed059d8e036225a8"
+          },
+          "function": {
+            "startUtf16": 42969866,
+            "endUtf16": 42970189,
+            "sha256": "ba968b17a9c2c93933accb6fa477990ac5f0067a72459ebcf43f9e05271f602c"
+          },
+          "body": {
+            "startUtf16": 42969905,
+            "endUtf16": 42970189,
+            "sha256": "864268e125e2ccc91f4b18f38e4a8082bdc3633fc80d995364ca4a81aa0e34b4"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Operator"
+          ],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_RELATIONAL"
+          ],
+          "staticCalls": [
+            "getOpParameters"
+          ]
+        },
+        {
+          "name": "operator_equals",
+          "scope": "instance",
+          "originalFunctionName": "operator_equals",
+          "descriptor": {
+            "startUtf16": 42970258,
+            "endUtf16": 42970630,
+            "sha256": "62fbe8697675f47e2714b0f116463d5465a21933858d6a6b414911f66a079e01"
+          },
+          "function": {
+            "startUtf16": 42970299,
+            "endUtf16": 42970626,
+            "sha256": "a7d8f0f333fd73ecba1c55dfd6140c8c892f448c921235e1cf63af7b93079d38"
+          },
+          "body": {
+            "startUtf16": 42970342,
+            "endUtf16": 42970626,
+            "sha256": "e6488679c623f05a982d16aa0a65b01d13691d4082741ecc73b148b40deefda7"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Operator"
+          ],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_EQUALITY"
+          ],
+          "staticCalls": [
+            "getOpParameters2"
+          ]
+        },
+        {
+          "name": "operator_lt_equals",
+          "scope": "instance",
+          "originalFunctionName": "operator_lt_equals",
+          "descriptor": {
+            "startUtf16": 42970632,
+            "endUtf16": 42971146,
+            "sha256": "aad4bd29daf96e83a785098827bc69136083ec984e497309cf40bc7182b2c45b"
+          },
+          "function": {
+            "startUtf16": 42970746,
+            "endUtf16": 42971077,
+            "sha256": "1b421ba638ffb68c7a031f01ff5cf850e68c5f0b1cea878704f319695ca957b7"
+          },
+          "body": {
+            "startUtf16": 42970792,
+            "endUtf16": 42971077,
+            "sha256": "eb7431aabcbf28916cbdc2ac1c76018f9bc094ee113a149f0d86da261c429531"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Operator"
+          ],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_RELATIONAL"
+          ],
+          "staticCalls": [
+            "getOpParameters"
+          ]
+        },
+        {
+          "name": "operator_gt",
+          "scope": "instance",
+          "originalFunctionName": "operator_gt",
+          "descriptor": {
+            "startUtf16": 42971148,
+            "endUtf16": 42971576,
+            "sha256": "64eac3bcbc8bebb5c7f9ce092d114df1b2a42686da1acc039f3cf1ca343d446c"
+          },
+          "function": {
+            "startUtf16": 42971185,
+            "endUtf16": 42971508,
+            "sha256": "d665d6eaf4ae8df55595831c6733c030ef59b9847717a595a6f0ce1fc190da1c"
+          },
+          "body": {
+            "startUtf16": 42971224,
+            "endUtf16": 42971508,
+            "sha256": "9271fa414bcb1b583c96a4b5cba9ca15915e883ae5a85c88644dd3b76c052b78"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Operator"
+          ],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_RELATIONAL"
+          ],
+          "staticCalls": [
+            "getOpParameters"
+          ]
+        },
+        {
+          "name": "operator_gt_equals",
+          "scope": "instance",
+          "originalFunctionName": "operator_gt_equals",
+          "descriptor": {
+            "startUtf16": 42971578,
+            "endUtf16": 42972020,
+            "sha256": "a4c3ac19b7222a5f79c3f0bda195e1d99c610de7c19620c8489c401e92aa7371"
+          },
+          "function": {
+            "startUtf16": 42971622,
+            "endUtf16": 42971953,
+            "sha256": "144a9197527fdf32fa9f11a87522d40ded64fbb6b51407f49c6051f6a277757f"
+          },
+          "body": {
+            "startUtf16": 42971668,
+            "endUtf16": 42971953,
+            "sha256": "421af6f6686233379e4d50f850600f24e06d08e5c20233ac5fde93c49f3d6af5"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Operator"
+          ],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_RELATIONAL"
+          ],
+          "staticCalls": [
+            "getOpParameters"
+          ]
+        },
+        {
+          "name": "operator_and",
+          "scope": "instance",
+          "originalFunctionName": "operator_and",
+          "descriptor": {
+            "startUtf16": 42972022,
+            "endUtf16": 42972301,
+            "sha256": "4ffaaacfe59a291a118750bedce16d6055efd6c6d8dbed40d2c3284cf8328da9"
+          },
+          "function": {
+            "startUtf16": 42972060,
+            "endUtf16": 42972236,
+            "sha256": "59b6a38a28170750cdde01a3cd2f40c3d47970c850d839c2d0b8d756374d9270"
+          },
+          "body": {
+            "startUtf16": 42972100,
+            "endUtf16": 42972236,
+            "sha256": "2551cc25463f22028a629a8f73703d29f748f3c695cb23ed1a0383f3c97578f2"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_LOGICAL_AND"
+          ],
+          "staticCalls": []
+        },
+        {
+          "name": "operator_or",
+          "scope": "instance",
+          "originalFunctionName": "operator_or",
+          "descriptor": {
+            "startUtf16": 42972303,
+            "endUtf16": 42972580,
+            "sha256": "03f7978bc23d8b418b198911ab1acf2a551e69a0d9b85b21880a827c63e20739"
+          },
+          "function": {
+            "startUtf16": 42972340,
+            "endUtf16": 42972514,
+            "sha256": "ee166a93baca7df428d75fbd0cbfa0d2e2b37a634b9c95c42d69e17858fa9f60"
+          },
+          "body": {
+            "startUtf16": 42972379,
+            "endUtf16": 42972514,
+            "sha256": "6d8af7dbea1404817fdecc47be962943714c38c5a0ed7fa9ae212a48681b863b"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_LOGICAL_OR"
+          ],
+          "staticCalls": []
+        },
+        {
+          "name": "operator_not",
+          "scope": "instance",
+          "originalFunctionName": "operator_not",
+          "descriptor": {
+            "startUtf16": 42972582,
+            "endUtf16": 42972839,
+            "sha256": "e670412fd20f7342bf904f53d449981cf30e1127f7498917d40b03e08e69edfb"
+          },
+          "function": {
+            "startUtf16": 42972620,
+            "endUtf16": 42972772,
+            "sha256": "f5125eef985d72960a8c3657b780d90dba24bf5858ca87a52e6bb9d8b34588fc"
+          },
+          "body": {
+            "startUtf16": 42972660,
+            "endUtf16": 42972772,
+            "sha256": "f1a46dce7d00dc1afa2c166ae454b61d7dfdc23b990cd809d5a946f14e7a7a5f"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_UNARY_PREFIX"
+          ],
+          "staticCalls": []
+        },
+        {
+          "name": "operator_join",
+          "scope": "instance",
+          "originalFunctionName": "operator_join",
+          "descriptor": {
+            "startUtf16": 42972841,
+            "endUtf16": 42973158,
+            "sha256": "2889b383781f3adcd0ba39f1ee48667801bfb5a7bc039919c2c5aa9ac85d266f"
+          },
+          "function": {
+            "startUtf16": 42972880,
+            "endUtf16": 42973092,
+            "sha256": "1ee1eb787e8de1d80feae7bf436f1034d3991459b5e2e2f346c8b8a19eb8b92e"
+          },
+          "body": {
+            "startUtf16": 42972921,
+            "endUtf16": 42973092,
+            "sha256": "e6dbfa653bca74535614e9e0cdbe79117676ca6ddb2f4c4c68b566654a9b095e"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_UNARY_POSTFIX"
+          ],
+          "staticCalls": []
+        },
+        {
+          "name": "operator_letter_of",
+          "scope": "instance",
+          "originalFunctionName": "operator_letter_of",
+          "descriptor": {
+            "startUtf16": 42973160,
+            "endUtf16": 42973494,
+            "sha256": "f2f6950794a16feab2d3e440a9f474401d3226e838e5b1132b0e30053efcf5a6"
+          },
+          "function": {
+            "startUtf16": 42973204,
+            "endUtf16": 42973427,
+            "sha256": "d479a6dcc32d96a45d8158644088e94a7622c5fb94e3ce9fc89463e204b7dc80"
+          },
+          "body": {
+            "startUtf16": 42973250,
+            "endUtf16": 42973427,
+            "sha256": "94fb2066e63760317d7f3bfc34a908e32547f78c8c2828271715b2f48c8234d0"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_UNARY_POSTFIX"
+          ],
+          "staticCalls": []
+        },
+        {
+          "name": "operator_length",
+          "scope": "instance",
+          "originalFunctionName": "operator_length",
+          "descriptor": {
+            "startUtf16": 42973496,
+            "endUtf16": 42973780,
+            "sha256": "1962bc7a1b66dd9fe00b94f0c249bd3bb5744e01a66a24016f2fce1480b2a8a9"
+          },
+          "function": {
+            "startUtf16": 42973537,
+            "endUtf16": 42973713,
+            "sha256": "0eb5186bf82e4ecfaebfc0ca8dc67d0c20a9a5be205c6a8c70c437f6ad048aab"
+          },
+          "body": {
+            "startUtf16": 42973580,
+            "endUtf16": 42973713,
+            "sha256": "e5c34a4dab96e2e7119ae858ef1ac7253f23d7dbdc9290b3ac80b57b72e76c23"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_UNARY_POSTFIX"
+          ],
+          "staticCalls": []
+        },
+        {
+          "name": "operator_contains",
+          "scope": "instance",
+          "originalFunctionName": "operator_contains",
+          "descriptor": {
+            "startUtf16": 42973782,
+            "endUtf16": 42974105,
+            "sha256": "dc364ae79e7ffdf0fb48879ebc3ae951d1173e794d5938d377e4673fb356add7"
+          },
+          "function": {
+            "startUtf16": 42973825,
+            "endUtf16": 42974056,
+            "sha256": "8ae9f7c9b010976fdbd8d542c9f6894c5a23f81fa20d16f4f321e56bc556b571"
+          },
+          "body": {
+            "startUtf16": 42973870,
+            "endUtf16": 42974056,
+            "sha256": "859fee88bd7780b99508fbe2da6dfd9f071dc9e84128ca362e1c2bfd67c46f58"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_UNARY_POSTFIX"
+          ],
+          "staticCalls": []
+        },
+        {
+          "name": "operator_textsrobotseven",
+          "scope": "instance",
+          "originalFunctionName": "operator_textsrobotseven",
+          "descriptor": {
+            "startUtf16": 42974107,
+            "endUtf16": 42975213,
+            "sha256": "6c17a68ec14fd7c8dcd6cc78f0196f33fb678de20f7d53a3cbab20c9b835cfa0"
+          },
+          "function": {
+            "startUtf16": 42974157,
+            "endUtf16": 42975162,
+            "sha256": "2e82fc4ad916eaf31875064b5b126109b3bad1564cc5df53f209bc7b58cb5cc0"
+          },
+          "body": {
+            "startUtf16": 42974209,
+            "endUtf16": 42975162,
+            "sha256": "74a8b13cf183ad9029e6c401c9a40a562b3e38420e775a688c2b7e94664554d8"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "addCode",
+            "addInclude"
+          ],
+          "contextProperties": [
+            "ORDER_UNARY_POSTFIX"
+          ],
+          "staticCalls": []
+        },
+        {
+          "name": "operator_textsrobotsevenNew",
+          "scope": "instance",
+          "originalFunctionName": "operator_textsrobotsevenNew",
+          "descriptor": {
+            "startUtf16": 42975215,
+            "endUtf16": 42976053,
+            "sha256": "30b66c3226a8766a996a3ded0db9f2794e398754e5b4721919a095fe0c2ce351"
+          },
+          "function": {
+            "startUtf16": 42975268,
+            "endUtf16": 42975987,
+            "sha256": "82eba9bed5e4952c1a483a42ae28ea8846a8e4b37c67acda1a2ec00e69836bac"
+          },
+          "body": {
+            "startUtf16": 42975323,
+            "endUtf16": 42975987,
+            "sha256": "2f9b089748aea6569a635bffe29eb1a8acb1cb40e5ad40bd88231ffcd8b2df96"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "addCode",
+            "addInclude"
+          ],
+          "contextProperties": [
+            "ORDER_UNARY_POSTFIX"
+          ],
+          "staticCalls": []
+        },
+        {
+          "name": "operator_mod",
+          "scope": "instance",
+          "originalFunctionName": "operator_mod",
+          "descriptor": {
+            "startUtf16": 42976055,
+            "endUtf16": 42976371,
+            "sha256": "53669bc17b05de774a266e95e59910c25b7c0cabcffb7d4fbaaff6c0b57ef2b8"
+          },
+          "function": {
+            "startUtf16": 42976093,
+            "endUtf16": 42976305,
+            "sha256": "db60e46ad15242b1fc421676085c4fa37daa4d479a7a621169f3d72e7f9e20b6"
+          },
+          "body": {
+            "startUtf16": 42976133,
+            "endUtf16": 42976305,
+            "sha256": "482473452ac48efec296cac71494a8a465580e3d3aa6a2eac8b48e0d4c97e9ac"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_MULTIPLICATIVE"
+          ],
+          "staticCalls": []
+        },
+        {
+          "name": "operator_round",
+          "scope": "instance",
+          "originalFunctionName": "operator_round",
+          "descriptor": {
+            "startUtf16": 42976373,
+            "endUtf16": 42976642,
+            "sha256": "7c7eb6226031a75cbd7cec30a47b049fd7955e598c1175706fe469f714b9d70e"
+          },
+          "function": {
+            "startUtf16": 42976413,
+            "endUtf16": 42976575,
+            "sha256": "4a7dd12725b5eef500127409e8c5a466f6e16e4adc19c0b7e11d7b143412f5b6"
+          },
+          "body": {
+            "startUtf16": 42976455,
+            "endUtf16": 42976575,
+            "sha256": "7a6c893cbe657d425e21db0ebb4ffc16bd01f3cf351d444cdf22760dd10b5e0c"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_UNARY_POSTFIX"
+          ],
+          "staticCalls": []
+        },
+        {
+          "name": "operator_mathop",
+          "scope": "instance",
+          "originalFunctionName": "operator_mathop",
+          "descriptor": {
+            "startUtf16": 42976644,
+            "endUtf16": 42977034,
+            "sha256": "ddd5580ecea9b2d120529e7181cef6581f9337fe1bb4d5baea902958e78cf9ad"
+          },
+          "function": {
+            "startUtf16": 42976685,
+            "endUtf16": 42976962,
+            "sha256": "ccc207f20925956a92bd02a4e9ec87628dc1c694c44b2c43bb45d0cf7581406f"
+          },
+          "body": {
+            "startUtf16": 42976728,
+            "endUtf16": 42976962,
+            "sha256": "50730d57ca842402d1bfe4adca801534791b8937c0d19639cb3dfce978866b94"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Operator"
+          ],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_MULTIPLICATIVE",
+            "ORDER_UNARY_POSTFIX"
+          ],
+          "staticCalls": [
+            "getOpCode"
+          ]
+        },
+        {
+          "name": "operator_stringToNum",
+          "scope": "instance",
+          "originalFunctionName": "operator_stringToNum",
+          "descriptor": {
+            "startUtf16": 42977036,
+            "endUtf16": 42977487,
+            "sha256": "ce0b8ed4ad0dfd04837bac83a9620a8dbd8beb14d52168ca995268afb591d4d5"
+          },
+          "function": {
+            "startUtf16": 42977082,
+            "endUtf16": 42977416,
+            "sha256": "80dfdbe75aa0b90861a9ae51ad27224ab9be01cc543de91bf93ff6c7a512e93a"
+          },
+          "body": {
+            "startUtf16": 42977130,
+            "endUtf16": 42977416,
+            "sha256": "5072ee527fc5fcda63816c714c18201a39f3077c1e48a03681714821912f3652"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_UNARY_POSTFIX"
+          ],
+          "staticCalls": []
+        },
+        {
+          "name": "operator_numToASCII",
+          "scope": "instance",
+          "originalFunctionName": "operator_numToASCII",
+          "descriptor": {
+            "startUtf16": 42977489,
+            "endUtf16": 42977782,
+            "sha256": "7e5eb5c70fdc1018b2b439dc75a38de397b4bfb674b2266c3c8e9fb5118db453"
+          },
+          "function": {
+            "startUtf16": 42977534,
+            "endUtf16": 42977708,
+            "sha256": "f2fa887558f192843a1859044edac0eda8f4e27f57a72b56d2d8fc91bf021572"
+          },
+          "body": {
+            "startUtf16": 42977581,
+            "endUtf16": 42977708,
+            "sha256": "af8e1f72204c80e3e2828e8976d63b298e27c1a8a8edfbc40e108f6491f4f930"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_UNARY_POSTFIX"
+          ],
+          "staticCalls": []
+        },
+        {
+          "name": "operator_stringToASCII",
+          "scope": "instance",
+          "originalFunctionName": "operator_stringToASCII",
+          "descriptor": {
+            "startUtf16": 42977784,
+            "endUtf16": 42978453,
+            "sha256": "c0eb520115443dd43ac51d613521e0c29bfa2b8b58f5861ff9deada5d5bca649"
+          },
+          "function": {
+            "startUtf16": 42977832,
+            "endUtf16": 42978381,
+            "sha256": "9df6ea9db23a6ac6ac7e5416581684dfaaf1abf9b387dc13f1de614108127022"
+          },
+          "body": {
+            "startUtf16": 42977882,
+            "endUtf16": 42978381,
+            "sha256": "57d0f1e8944f38007c12bf7d33e9fdaacd9fa8a1632f55cac232e94b9f730d11"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "String"
+          ],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_UNARY_POSTFIX"
+          ],
+          "staticCalls": []
+        },
+        {
+          "name": "operator_numToString",
+          "scope": "instance",
+          "originalFunctionName": "operator_numToString",
+          "descriptor": {
+            "startUtf16": 42978455,
+            "endUtf16": 42978694,
+            "sha256": "ab21bfde6df754e0ff51202d7bcc857e60ea33b2e3e9fab0b969736dce3b0439"
+          },
+          "function": {
+            "startUtf16": 42978501,
+            "endUtf16": 42978670,
+            "sha256": "0bf970fc3cd1ee85edd32b23893778035a304b47cfc9aca618d55ac1a46a1982"
+          },
+          "body": {
+            "startUtf16": 42978549,
+            "endUtf16": 42978670,
+            "sha256": "b38d114b7a51a743b454b618849fa7da4735b43486f582bb562915de951b3cd7"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_UNARY_POSTFIX"
+          ],
+          "staticCalls": []
+        },
+        {
+          "name": "operator_map",
+          "scope": "instance",
+          "originalFunctionName": "operator_map",
+          "descriptor": {
+            "startUtf16": 42978696,
+            "endUtf16": 42979207,
+            "sha256": "13ceefebfc1e3f6e532d11f3f67f10cdf422190285b73e9440a94a644b59bbcf"
+          },
+          "function": {
+            "startUtf16": 42978734,
+            "endUtf16": 42979177,
+            "sha256": "6599de6b25d50577342a6ff6272162709919bc404efd789fe63071cc105e45da"
+          },
+          "body": {
+            "startUtf16": 42978774,
+            "endUtf16": 42979177,
+            "sha256": "f498f8c45bbdab8f450e2851eafbf6b6d6032d59e50b8d05344bc93d253f2ac5"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_UNARY_POSTFIX"
+          ],
+          "staticCalls": []
+        },
+        {
+          "name": "operator_constrain",
+          "scope": "instance",
+          "originalFunctionName": "operator_constrain",
+          "descriptor": {
+            "startUtf16": 42979209,
+            "endUtf16": 42979581,
+            "sha256": "db395e57248e3cc17c2c34b7951594ee185e12e83a0e751b6d5039a428e57435"
+          },
+          "function": {
+            "startUtf16": 42979253,
+            "endUtf16": 42979558,
+            "sha256": "716d83ef1646b6f1e4a5c4920a04f5803dbb86d6b94e31a2b32c10b0101c0612"
+          },
+          "body": {
+            "startUtf16": 42979299,
+            "endUtf16": 42979558,
+            "sha256": "b74a587e0e5154ed99307fc729d80410ff0ee5f77c5995587a07f96d622bc3c7"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "addCode"
+          ],
+          "contextProperties": [
+            "ORDER_UNARY_POSTFIX"
+          ],
+          "staticCalls": []
+        },
+        {
+          "name": "getOpCode",
+          "scope": "static",
+          "originalFunctionName": "getOpCode",
+          "descriptor": {
+            "startUtf16": 42979585,
+            "endUtf16": 42981500,
+            "sha256": "a1176741503728821f4352ffcc698fc4a97f9d4c8d6f30f58184a8af44a2a1e1"
+          },
+          "function": {
+            "startUtf16": 42979620,
+            "endUtf16": 42981496,
+            "sha256": "1e21c1cd3266b1c3da72912bee2348ef381a5c0582c6539e82c3ac0158e458d2"
+          },
+          "body": {
+            "startUtf16": 42979664,
+            "endUtf16": 42981496,
+            "sha256": "3bc8b0825582f7a584ef7923125314a304523dc2aa0bc0ca9716cc117e3d3ebf"
+          },
+          "parametersSha256": "10b4362c790ef1c5fccf315da7d8850cbafdc9b1f22df606ac9c8bf790460987",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [],
+          "contextProperties": [],
+          "staticCalls": []
+        },
+        {
+          "name": "getOpParameters",
+          "scope": "static",
+          "originalFunctionName": "getOpParameters",
+          "descriptor": {
+            "startUtf16": 42981502,
+            "endUtf16": 42982398,
+            "sha256": "bbbedbed2fce8b714dd1c457d224316c6224aa35b78363b5a263bd3bb60c7018"
+          },
+          "function": {
+            "startUtf16": 42981543,
+            "endUtf16": 42982394,
+            "sha256": "7b8ea661c9427945758aa659e0a29ba8571b7e7f72af9f2c38e8c116454abafb"
+          },
+          "body": {
+            "startUtf16": 42981590,
+            "endUtf16": 42982394,
+            "sha256": "742f8b505d7414ebadca5a26adbc6728877b128a16679f8baf4bdc956b877c74"
+          },
+          "parametersSha256": "377570ffe9f3bd81b8af8e74bbf406c239549df94c068e34d36e9f09b68f40d0",
+          "allowedFreeIdentifiers": [
+            "Number",
+            "isNaN"
+          ],
+          "contextMethods": [],
+          "contextProperties": [],
+          "staticCalls": []
+        },
+        {
+          "name": "getOpParameters2",
+          "scope": "static",
+          "originalFunctionName": "getOpParameters2",
+          "descriptor": {
+            "startUtf16": 42982400,
+            "endUtf16": 42983314,
+            "sha256": "727c32b53e45213ce7b74a8ea57de22ea60f5130bb2119b6afc2f634c07fbf55"
+          },
+          "function": {
+            "startUtf16": 42982442,
+            "endUtf16": 42983310,
+            "sha256": "172d4d10a494b338202535be2a81c3a8c1bd331945ed5ee03342d1415a6c9352"
+          },
+          "body": {
+            "startUtf16": 42982490,
+            "endUtf16": 42983310,
+            "sha256": "556f1cf634bc638dea11e494f41e599a420751cb8e41754d89fc0e66d99c6363"
+          },
+          "parametersSha256": "377570ffe9f3bd81b8af8e74bbf406c239549df94c068e34d36e9f09b68f40d0",
+          "allowedFreeIdentifiers": [
+            "Number",
+            "isNaN"
+          ],
+          "contextMethods": [],
+          "contextProperties": [],
+          "staticCalls": []
+        }
+      ],
+      "transformations": [
+        "Extract only descriptor value functions from the unique class call",
+        "Emit native class method header with identical parameter text and body",
+        "Discard factory/Babel constructor/import/export wrappers",
+        "Discard util191 import only after proving the binding has no references"
+      ]
+    },
+    {
+      "family": "data",
+      "className": "Data",
+      "moduleId": 3038,
+      "realm": "app/webpackJsonp",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 42983376,
+      "factoryStartUtf16": 42983395,
+      "factoryEndUtf16": 42990903,
+      "factorySha256": "98bafae3ebb7a37b4eb1d0c8b67f4a700c48f83d6a5cb3f7a2f367b8d090ab0b",
+      "extractedPath": ".runtime/mindplus-full-20261207/units/faa51581c3d58d3bc9ad.js",
+      "extractedSha256": "426dc5d0d2c83f098d3562bc4f71963ba5333b76538360ff279e8cf9fa93a4bf",
+      "outputPath": "generated/data.mjs",
+      "outputSha256": "a7ca9ef8a361f8f2cd8c18464564abb895b7aa4aa88312a92f3f55f23d9c1f98",
+      "constructorRemoval": {
+        "startUtf16": 42983784,
+        "endUtf16": 42983852,
+        "sha256": "564f1dae04917bddce6a5e40375d6d8ae6a139bdbc69386a709d542827aa8309",
+        "proof": "Zero parameters; sole statement is Babel classCallCheck(this, originalClass)"
+      },
+      "methods": [
+        {
+          "name": "data_variable",
+          "scope": "instance",
+          "originalFunctionName": "data_variable",
+          "descriptor": {
+            "startUtf16": 42983957,
+            "endUtf16": 42984273,
+            "sha256": "37126fcf53881b95209c6c8414c77e3d0afc5315ccf3c7980d7b6c5c87b01fc7"
+          },
+          "function": {
+            "startUtf16": 42983996,
+            "endUtf16": 42984208,
+            "sha256": "65e5d7a9d75984e1ce0559450081062ec868d18483c34e186e0a9a9c195608b0"
+          },
+          "body": {
+            "startUtf16": 42984037,
+            "endUtf16": 42984208,
+            "sha256": "19cb535933edf3132cdbd49ad259e09371314e23916aa0677685ac12589d3b13"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Data"
+          ],
+          "contextMethods": [
+            "addCode",
+            "addVariable"
+          ],
+          "contextProperties": [
+            "ORDER_ATOMIC"
+          ],
+          "staticCalls": [
+            "getVariableName"
+          ]
+        },
+        {
+          "name": "data_setvariableto",
+          "scope": "instance",
+          "originalFunctionName": "data_setvariableto",
+          "descriptor": {
+            "startUtf16": 42984275,
+            "endUtf16": 42984632,
+            "sha256": "c9e1851b3ed6e55e8f8096ab825efaf363bf9604c117eabdb30ae275637e94bd"
+          },
+          "function": {
+            "startUtf16": 42984319,
+            "endUtf16": 42984567,
+            "sha256": "44f482a66e99d2196a9b815efd9e0f8257718e207a0f7c5c9c1b5235470839a9"
+          },
+          "body": {
+            "startUtf16": 42984365,
+            "endUtf16": 42984567,
+            "sha256": "c9cf84d8722a7cbc453eff70891de81af59cebf6ebbcdfc2e06c531674c904b4"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Data"
+          ],
+          "contextMethods": [
+            "addCode",
+            "addVariable"
+          ],
+          "contextProperties": [],
+          "staticCalls": [
+            "getVariableName"
+          ]
+        },
+        {
+          "name": "data_changevariableby",
+          "scope": "instance",
+          "originalFunctionName": "data_changevariableby",
+          "descriptor": {
+            "startUtf16": 42984634,
+            "endUtf16": 42985167,
+            "sha256": "8e11f6281dea54c1b7c4f30cb964d1c40dbf27c4bbf4db2f7d2d57e57086628e"
+          },
+          "function": {
+            "startUtf16": 42984681,
+            "endUtf16": 42985103,
+            "sha256": "f59ea32d56b764355fd7a043fbea2f739215971ec3b93a40c02766a59290a591"
+          },
+          "body": {
+            "startUtf16": 42984730,
+            "endUtf16": 42985103,
+            "sha256": "4c62274286e99cd8fce970e3c119909fab231a79abfb844da50eda3b971b593f"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Data",
+            "Math",
+            "Number"
+          ],
+          "contextMethods": [
+            "addCode",
+            "addVariable"
+          ],
+          "contextProperties": [],
+          "staticCalls": [
+            "getVariableName"
+          ]
+        },
+        {
+          "name": "data_string",
+          "scope": "instance",
+          "originalFunctionName": "data_string",
+          "descriptor": {
+            "startUtf16": 42985169,
+            "endUtf16": 42985479,
+            "sha256": "c99115e026e05e455cf411dff0eb5f7acb37bb23e77b0029005ab8c6052bb07b"
+          },
+          "function": {
+            "startUtf16": 42985206,
+            "endUtf16": 42985414,
+            "sha256": "1a8db78954cf5af84b2e3014768246718eee082f9017e0ead217b069efe4eda7"
+          },
+          "body": {
+            "startUtf16": 42985245,
+            "endUtf16": 42985414,
+            "sha256": "173b8ae4046cefa6667ba5128d52237e3d2b77f65d50aea77021c57452c552ef"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Data"
+          ],
+          "contextMethods": [
+            "addCode",
+            "addVariable"
+          ],
+          "contextProperties": [
+            "ORDER_ATOMIC"
+          ],
+          "staticCalls": [
+            "getVariableName"
+          ]
+        },
+        {
+          "name": "data_setStringto",
+          "scope": "instance",
+          "originalFunctionName": "data_setStringto",
+          "descriptor": {
+            "startUtf16": 42985481,
+            "endUtf16": 42985831,
+            "sha256": "3def9a76985b4dca6d2838a9319c85ca0d5664469f80c7aafa449ff7cce38a35"
+          },
+          "function": {
+            "startUtf16": 42985523,
+            "endUtf16": 42985767,
+            "sha256": "8248482d1c7c301f72487a5affaf6ce8394d793138727ebfa982d7060195dc50"
+          },
+          "body": {
+            "startUtf16": 42985567,
+            "endUtf16": 42985767,
+            "sha256": "8b6650a21bedef833ae2e7edd5849e2c6f9a14604e89edfd12901b51b8ef4b99"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Data"
+          ],
+          "contextMethods": [
+            "addCode",
+            "addVariable"
+          ],
+          "contextProperties": [],
+          "staticCalls": [
+            "getVariableName"
+          ]
+        },
+        {
+          "name": "data_stringStartWith",
+          "scope": "instance",
+          "originalFunctionName": "data_stringStartWith",
+          "descriptor": {
+            "startUtf16": 42985833,
+            "endUtf16": 42986221,
+            "sha256": "360b4248641248e918f7c257f7d8b31b769e7e6ec1e3339a56e3569bb1c8b563"
+          },
+          "function": {
+            "startUtf16": 42985879,
+            "endUtf16": 42986157,
+            "sha256": "4fd76e6fd97aafa95022f9b0f5b1c0cbe7a66fa528273aae98dd54d03f6bd89d"
+          },
+          "body": {
+            "startUtf16": 42985927,
+            "endUtf16": 42986157,
+            "sha256": "6984a21bfa4b2777c9263f5468c7ad53369dc4a2ca0cfe2d794a53f639253f97"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Data"
+          ],
+          "contextMethods": [
+            "addCode",
+            "addVariable"
+          ],
+          "contextProperties": [
+            "ORDER_ATOMIC"
+          ],
+          "staticCalls": [
+            "getVariableName"
+          ]
+        },
+        {
+          "name": "data_listcontents",
+          "scope": "instance",
+          "originalFunctionName": "data_listcontents",
+          "descriptor": {
+            "startUtf16": 42986223,
+            "endUtf16": 42986605,
+            "sha256": "44c86fca5e3df9fc826b29574e58a807a538bfff2b82ec53c78c4ee37d5bdd3e"
+          },
+          "function": {
+            "startUtf16": 42986266,
+            "endUtf16": 42986540,
+            "sha256": "27d969357c293663d591b692d570f65dfda10879eff700642d94c81f465f9f33"
+          },
+          "body": {
+            "startUtf16": 42986311,
+            "endUtf16": 42986540,
+            "sha256": "106c97b1f6442b33a8af9f1bc7aca0a02e0bf1a4378ec8ba5caa1e56e5877aef"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Data"
+          ],
+          "contextMethods": [
+            "addCode",
+            "addInclude",
+            "addVariable"
+          ],
+          "contextProperties": [
+            "ORDER_ATOMIC"
+          ],
+          "staticCalls": [
+            "getVariableName"
+          ]
+        },
+        {
+          "name": "data_addtolist",
+          "scope": "instance",
+          "originalFunctionName": "data_addtolist",
+          "descriptor": {
+            "startUtf16": 42986607,
+            "endUtf16": 42987022,
+            "sha256": "7344d8a716dce8a2c864102c7a31fe00b84d207d4a9919a4be5f1c53dd4bbe97"
+          },
+          "function": {
+            "startUtf16": 42986647,
+            "endUtf16": 42986957,
+            "sha256": "b1dd45224b8398e6e2954fc411f422b0dd07742b8b3d040dfe89c91900d89b66"
+          },
+          "body": {
+            "startUtf16": 42986689,
+            "endUtf16": 42986957,
+            "sha256": "f237895572fc756b66a2d49f97f9aa79854cb40e77c3e68c01069a3accbde53d"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Data"
+          ],
+          "contextMethods": [
+            "addCode",
+            "addInclude",
+            "addVariable"
+          ],
+          "contextProperties": [],
+          "staticCalls": [
+            "getVariableName"
+          ]
+        },
+        {
+          "name": "data_deleteoflist",
+          "scope": "instance",
+          "originalFunctionName": "data_deleteoflist",
+          "descriptor": {
+            "startUtf16": 42987024,
+            "endUtf16": 42987448,
+            "sha256": "3c78d3783a657824d1c513a928e90e5ad0e6493e1e506f9916d3e8d3d96c5d1f"
+          },
+          "function": {
+            "startUtf16": 42987067,
+            "endUtf16": 42987380,
+            "sha256": "fbf48fbf293903bd75301cb65e508a55d5c280259d24b5321ccf892dcdbf384f"
+          },
+          "body": {
+            "startUtf16": 42987112,
+            "endUtf16": 42987380,
+            "sha256": "4b8a6d3851813a4010afd959356f77c97ef61a2feb3311c58f522cd26cf04425"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Data"
+          ],
+          "contextMethods": [
+            "addCode",
+            "addInclude",
+            "addVariable"
+          ],
+          "contextProperties": [],
+          "staticCalls": [
+            "getVariableName"
+          ]
+        },
+        {
+          "name": "data_deletealloflist",
+          "scope": "instance",
+          "originalFunctionName": "data_deletealloflist",
+          "descriptor": {
+            "startUtf16": 42987450,
+            "endUtf16": 42987842,
+            "sha256": "b8ffce2d93f0950e72379d08e0a96158e09866d426c7ad7976e71473e4f13cd4"
+          },
+          "function": {
+            "startUtf16": 42987496,
+            "endUtf16": 42987776,
+            "sha256": "a7bcfc9778500b12d29644f465831ed1dc404103c5788e5b759e31cc37126287"
+          },
+          "body": {
+            "startUtf16": 42987544,
+            "endUtf16": 42987776,
+            "sha256": "87028914199395fb022cc1e30fac825ce7506d27e3a6165d7e0b78b9031ab57e"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Data"
+          ],
+          "contextMethods": [
+            "addCode",
+            "addInclude",
+            "addVariable"
+          ],
+          "contextProperties": [],
+          "staticCalls": [
+            "getVariableName"
+          ]
+        },
+        {
+          "name": "data_insertatlist",
+          "scope": "instance",
+          "originalFunctionName": "data_insertatlist",
+          "descriptor": {
+            "startUtf16": 42987844,
+            "endUtf16": 42988356,
+            "sha256": "578dbb1e08249d4ece39ed4e6ae8022c3a44b06a0ed79b9ce97629f64267f364"
+          },
+          "function": {
+            "startUtf16": 42987887,
+            "endUtf16": 42988290,
+            "sha256": "1d2f4cf28a02875b22d673ba30783fe637ed38bf2672aa30517bbfb547e3841d"
+          },
+          "body": {
+            "startUtf16": 42987932,
+            "endUtf16": 42988290,
+            "sha256": "2b91073dffe086a558a85fbdfa89b2370643261c43a25f7948a01846a3aee931"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Data"
+          ],
+          "contextMethods": [
+            "addCode",
+            "addInclude",
+            "addVariable"
+          ],
+          "contextProperties": [],
+          "staticCalls": [
+            "getVariableName"
+          ]
+        },
+        {
+          "name": "data_replaceitemoflist",
+          "scope": "instance",
+          "originalFunctionName": "data_replaceitemoflist",
+          "descriptor": {
+            "startUtf16": 42988358,
+            "endUtf16": 42988880,
+            "sha256": "604908a8bfd4379bab4ea1ff7bd79bf519b0ff5d43210c07d7b562cfcab32efc"
+          },
+          "function": {
+            "startUtf16": 42988406,
+            "endUtf16": 42988815,
+            "sha256": "3f2b0a99683de74d354db2e2d8af710ef349f8bcac2a0b674eb0c28e4bc0a883"
+          },
+          "body": {
+            "startUtf16": 42988456,
+            "endUtf16": 42988815,
+            "sha256": "8aaffea049fca8d11e1c737ee98934436f3d7649ac0c8a3581813ec919b3a48d"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Data"
+          ],
+          "contextMethods": [
+            "addCode",
+            "addInclude",
+            "addVariable"
+          ],
+          "contextProperties": [],
+          "staticCalls": [
+            "getVariableName"
+          ]
+        },
+        {
+          "name": "data_itemoflist",
+          "scope": "instance",
+          "originalFunctionName": "data_itemoflist",
+          "descriptor": {
+            "startUtf16": 42988882,
+            "endUtf16": 42989367,
+            "sha256": "33ddcce96707724586d5aeacb6455c76f565d4daff06c156a80bb336b6f02203"
+          },
+          "function": {
+            "startUtf16": 42988923,
+            "endUtf16": 42989303,
+            "sha256": "02229e401d781422cb30073e633c5b6b8e9ee78ae3df0f984d142f3a4664caf6"
+          },
+          "body": {
+            "startUtf16": 42988966,
+            "endUtf16": 42989303,
+            "sha256": "9ee5dbd049bdf8730c1ad7cb97e10fb9fef93e84e128d0750259dbfa50adbe78"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Data"
+          ],
+          "contextMethods": [
+            "addCode",
+            "addInclude",
+            "addVariable"
+          ],
+          "contextProperties": [
+            "ORDER_ATOMIC"
+          ],
+          "staticCalls": [
+            "getVariableName"
+          ]
+        },
+        {
+          "name": "data_itemnumoflist",
+          "scope": "instance",
+          "originalFunctionName": "data_itemnumoflist",
+          "descriptor": {
+            "startUtf16": 42989369,
+            "endUtf16": 42989809,
+            "sha256": "a9aa44e6d29cf69539ade4ffb67dc271c2d043fae31d69ae0a2657dad3efbd42"
+          },
+          "function": {
+            "startUtf16": 42989413,
+            "endUtf16": 42989745,
+            "sha256": "0d2af84d1a40ca8f89830be6ce68f340fb61d3bcf4205bb7600c7595558ccb4f"
+          },
+          "body": {
+            "startUtf16": 42989459,
+            "endUtf16": 42989745,
+            "sha256": "88b0954a593d862d19c7e653122ffebe29199a0297270948c31fa9d10901c8ff"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Data"
+          ],
+          "contextMethods": [
+            "addCode",
+            "addInclude",
+            "addVariable"
+          ],
+          "contextProperties": [
+            "ORDER_ATOMIC"
+          ],
+          "staticCalls": [
+            "getVariableName"
+          ]
+        },
+        {
+          "name": "data_lengthoflist",
+          "scope": "instance",
+          "originalFunctionName": "data_lengthoflist",
+          "descriptor": {
+            "startUtf16": 42989811,
+            "endUtf16": 42990214,
+            "sha256": "0c919ec5a1f693713f82302f73a8c39b2d47112c8b193a21816a05ee62e5b2db"
+          },
+          "function": {
+            "startUtf16": 42989854,
+            "endUtf16": 42990150,
+            "sha256": "4649f3698bf512ceb4758a753effb67af012eb3a41e83b6e6aac71d602e8dadd"
+          },
+          "body": {
+            "startUtf16": 42989899,
+            "endUtf16": 42990150,
+            "sha256": "b97cc108ec6848a1587fd4e0dd8acb26f48a870a9c4743e174ca4d3214f43ddd"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Data"
+          ],
+          "contextMethods": [
+            "addCode",
+            "addInclude",
+            "addVariable"
+          ],
+          "contextProperties": [
+            "ORDER_ATOMIC"
+          ],
+          "staticCalls": [
+            "getVariableName"
+          ]
+        },
+        {
+          "name": "data_listcontainsitem",
+          "scope": "instance",
+          "originalFunctionName": "data_listcontainsitem",
+          "descriptor": {
+            "startUtf16": 42990216,
+            "endUtf16": 42990661,
+            "sha256": "0f833f6710c9b8616e5145b185790f4348b2b174145d1073f14f15c64f216fad"
+          },
+          "function": {
+            "startUtf16": 42990263,
+            "endUtf16": 42990599,
+            "sha256": "98b3f86309e15830f66ffea9410976f906d6d4543dbda979733342921062ba5c"
+          },
+          "body": {
+            "startUtf16": 42990312,
+            "endUtf16": 42990599,
+            "sha256": "dbdaf39f714c06f8d88fbfb6a4990363104fb3313da7d430b03ed7de8deac89b"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Data"
+          ],
+          "contextMethods": [
+            "addCode",
+            "addInclude",
+            "addVariable"
+          ],
+          "contextProperties": [
+            "ORDER_ATOMIC"
+          ],
+          "staticCalls": [
+            "getVariableName"
+          ]
+        },
+        {
+          "name": "getVariableName",
+          "scope": "static",
+          "originalFunctionName": "getVariableName",
+          "descriptor": {
+            "startUtf16": 42990665,
+            "endUtf16": 42990847,
+            "sha256": "3534b2a6e38e45fdd43fad7f699b970c0e91bc0aded0b3a135572e072c5b4667"
+          },
+          "function": {
+            "startUtf16": 42990706,
+            "endUtf16": 42990843,
+            "sha256": "9762cc97d2c9943e91cd3c1e95c5a4306386b610e4698f73cae11475020d6fa0"
+          },
+          "body": {
+            "startUtf16": 42990750,
+            "endUtf16": 42990843,
+            "sha256": "7ea8bb64fabdf0fbda10e86113bf9f6da6d0762be53ecf53a629183b0cc927b9"
+          },
+          "parametersSha256": "4b885aa6db89d21618cfce2664c3c14a662ab334c0ce89e91b0ec3499563a7a5",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [
+            "transTextForVar"
+          ],
+          "contextProperties": [],
+          "staticCalls": []
+        }
+      ],
+      "transformations": [
+        "Extract only descriptor value functions from the unique class call",
+        "Emit native class method header with identical parameter text and body",
+        "Discard factory/Babel constructor/import/export wrappers"
+      ]
+    },
+    {
+      "family": "procedures",
+      "className": "Procedures",
+      "moduleId": 3039,
+      "realm": "app/webpackJsonp",
+      "sourcePath": "dist/chunks/d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 42990905,
+      "factoryStartUtf16": 42990924,
+      "factoryEndUtf16": 42997118,
+      "factorySha256": "ccf113eff16a4a1c7b4fb245f3986eb68da540e1489d18243edf8ea7531e5ee2",
+      "extractedPath": ".runtime/mindplus-full-20261207/units/4c77dde0ef65feb96780.js",
+      "extractedSha256": "99f8e671330dc54a33a2a43529a4ef1c490efbf8b0c3b845f09f896794379f57",
+      "outputPath": "generated/procedures.mjs",
+      "outputSha256": "d91b4068d344af9e4867805ffea10fd86d1111f409197d31500649c4a458c537",
+      "constructorRemoval": {
+        "startUtf16": 42991381,
+        "endUtf16": 42991461,
+        "sha256": "791921d0dfce428afd87f4e075fdc985cd291b867a490b0ab5bf1b752eba08c0",
+        "proof": "Zero parameters; sole statement is Babel classCallCheck(this, originalClass)"
+      },
+      "methods": [
+        {
+          "name": "procedures_definition",
+          "scope": "instance",
+          "originalFunctionName": "procedures_definition",
+          "descriptor": {
+            "startUtf16": 42991578,
+            "endUtf16": 42992124,
+            "sha256": "0209080194a4f095861b0ef9d05b30f5212e2d2884412a2885032922724bca3f"
+          },
+          "function": {
+            "startUtf16": 42991625,
+            "endUtf16": 42992057,
+            "sha256": "a93653088537e96ccfcfa77ac22e742745d79495a02978705ed83a5e0d8b83cd"
+          },
+          "body": {
+            "startUtf16": 42991674,
+            "endUtf16": 42992057,
+            "sha256": "48b3ad80e1c74e0c6fdaa3462f80470e5c2550995f954b5135f32229d989e1ca"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Procedures"
+          ],
+          "contextMethods": [
+            "addCode",
+            "addUserCustomFunction",
+            "getUserCustomFunction"
+          ],
+          "contextProperties": [
+            "currentHeader"
+          ],
+          "staticCalls": [
+            "getFuncInfo"
+          ]
+        },
+        {
+          "name": "procedures_call",
+          "scope": "instance",
+          "originalFunctionName": "procedures_call",
+          "descriptor": {
+            "startUtf16": 42992126,
+            "endUtf16": 42994561,
+            "sha256": "c29e5a0d6aaf9c553ef6c5e9be5869eea02cc82d32c495eeabf4a1fec70d0a3c"
+          },
+          "function": {
+            "startUtf16": 42992167,
+            "endUtf16": 42994557,
+            "sha256": "0443128ef80853a45d6e07159c8040b229d6d277117af115009bffe9e4a9714e"
+          },
+          "body": {
+            "startUtf16": 42992210,
+            "endUtf16": 42994557,
+            "sha256": "1bcb28aa7648a9f03ae6c911b4634543ab6f05925698363e32a741f5c9d8f8ec"
+          },
+          "parametersSha256": "0b7d53006fd1605fdad9b7af3a642620d6f05e704861c2fde82de4eea736a8ac",
+          "allowedFreeIdentifiers": [
+            "Object"
+          ],
+          "contextMethods": [
+            "addCode",
+            "addUserCustomFunction",
+            "getUserCustomFunction",
+            "transTextForVar"
+          ],
+          "contextProperties": [],
+          "staticCalls": []
+        },
+        {
+          "name": "typeJudgment",
+          "scope": "static",
+          "originalFunctionName": "typeJudgment",
+          "descriptor": {
+            "startUtf16": 42994565,
+            "endUtf16": 42995000,
+            "sha256": "2ffea90ec0bb7a9f45f48ac223c9267e00e3a83f787b5728f4840a0b48ddfc19"
+          },
+          "function": {
+            "startUtf16": 42994603,
+            "endUtf16": 42994971,
+            "sha256": "0667186f6872a7000942914565ab5bb99376e9c6734d0704271e51bd344ddf73"
+          },
+          "body": {
+            "startUtf16": 42994636,
+            "endUtf16": 42994971,
+            "sha256": "54748b32f59f651e35e5d0c1bfff76c894c6855df4893e61b98e870bc419e4ea"
+          },
+          "parametersSha256": "07e4b4829866506c8da2867552076ca49ec9d7af389be38ddb4ad88bc30234c5",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [],
+          "contextProperties": [],
+          "staticCalls": []
+        },
+        {
+          "name": "getFuncInfo",
+          "scope": "static",
+          "originalFunctionName": "getFuncInfo",
+          "descriptor": {
+            "startUtf16": 42995002,
+            "endUtf16": 42996064,
+            "sha256": "b9707f67b102fdfc82af2a5bf1f64866574efc90039609bc697740add9887a1c"
+          },
+          "function": {
+            "startUtf16": 42995039,
+            "endUtf16": 42996030,
+            "sha256": "4e6ba0b1d6f5cfe846f40129500a0b017cf746bfdcf0f61bcd955a1ba5a6256e"
+          },
+          "body": {
+            "startUtf16": 42995073,
+            "endUtf16": 42996030,
+            "sha256": "8d80196f406e838aaf7fbd24d369d0d91ab645994cc89a0016c34040131fb2f3"
+          },
+          "parametersSha256": "c85f72c33a70ed8a2d73298053b089e17b57be501fa3204ab4c7fa980744fe7b",
+          "allowedFreeIdentifiers": [
+            "Object",
+            "Procedures"
+          ],
+          "contextMethods": [
+            "transTextForVar"
+          ],
+          "contextProperties": [],
+          "staticCalls": [
+            "getFuncArgsTypeArray",
+            "getVariablePrefix"
+          ]
+        },
+        {
+          "name": "getFuncArgsTypeArray",
+          "scope": "static",
+          "originalFunctionName": "getFuncArgsTypeArray",
+          "descriptor": {
+            "startUtf16": 42996066,
+            "endUtf16": 42996602,
+            "sha256": "a2e09de39e951f8dfa664f154ed2fa9705169e8735d7539fc51f77784a50995a"
+          },
+          "function": {
+            "startUtf16": 42996112,
+            "endUtf16": 42996598,
+            "sha256": "cab74c048217a8a8687714b2ba557f9c00721122af6e06397ac7b2bf7de5b8e0"
+          },
+          "body": {
+            "startUtf16": 42996153,
+            "endUtf16": 42996598,
+            "sha256": "3d451fcfb71113d10306a30a46f6de4d860c3c9b7ee5aea9995b1c572e190a9f"
+          },
+          "parametersSha256": "5eea24a61f0eef38ba226463834e8752bee503321e022c439aa9b553050ebe0a",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [],
+          "contextProperties": [],
+          "staticCalls": []
+        },
+        {
+          "name": "getVariablePrefix",
+          "scope": "static",
+          "originalFunctionName": "getVariablePrefix",
+          "descriptor": {
+            "startUtf16": 42996604,
+            "endUtf16": 42997056,
+            "sha256": "94b7b666a25ce45ee2160d5d69034d30e62244d44f0c32258f76bc168741ac18"
+          },
+          "function": {
+            "startUtf16": 42996647,
+            "endUtf16": 42997052,
+            "sha256": "9574330ad51422aaf2926b202d1546c0f920136a47846d85276d599adf94c9c8"
+          },
+          "body": {
+            "startUtf16": 42996680,
+            "endUtf16": 42997052,
+            "sha256": "b366c5ca58a38c4203d8fda92db10305bb2df302ff9a61b104933d76c9e7d4ce"
+          },
+          "parametersSha256": "1303c06b0b014d0ce7b988ab173a13f31227d417058ff4bbe6f8c222b4ad913c",
+          "allowedFreeIdentifiers": [],
+          "contextMethods": [],
+          "contextProperties": [],
+          "staticCalls": []
+        }
+      ],
+      "transformations": [
+        "Extract only descriptor value functions from the unique class call",
+        "Emit native class method header with identical parameter text and body",
+        "Discard factory/Babel constructor/import/export wrappers",
+        "Discard util191 import only after proving the binding has no references"
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "path": "generated/control.mjs",
+      "sizeBytes": 5153,
+      "sha256": "3c5c01ca3035895a5abafe70bb919d58c7e50455c32911be4e733c3287ee986c"
+    },
+    {
+      "path": "generated/operator.mjs",
+      "sizeBytes": 11960,
+      "sha256": "bbb44aa794cf4793305f157054bb07e24913f342f16949e660234990f9ff77dd"
+    },
+    {
+      "path": "generated/data.mjs",
+      "sizeBytes": 5157,
+      "sha256": "a7ca9ef8a361f8f2cd8c18464564abb895b7aa4aa88312a92f3f55f23d9c1f98"
+    },
+    {
+      "path": "generated/procedures.mjs",
+      "sizeBytes": 5251,
+      "sha256": "d91b4068d344af9e4867805ffea10fd86d1111f409197d31500649c4a458c537"
+    },
+    {
+      "path": "generated/catalog.mjs",
+      "sizeBytes": 10965,
+      "sha256": "a765451e3b3f133e1fada84c07efb73c53eadb164f9c7521a194fa2d8210389d"
+    },
+    {
+      "path": "notices/mindplus-license_en.rtf",
+      "sizeBytes": 68849,
+      "sha256": "7dd9a76074105bc81e7e4145fedabc4fa3acec087772f840f754630e23299905"
+    },
+    {
+      "path": "notices/mindplus-license_zh_CN.rtf",
+      "sizeBytes": 73260,
+      "sha256": "762686be96dda8aa900d7eef07df0aebc1909a848ccf629e844a8340f32abc9d"
+    },
+    {
+      "path": "notices/mindplus-package.json",
+      "sizeBytes": 710,
+      "sha256": "59a6f89a35522573cb7ec9753cf293d5925faeb1893dc25f95aa274e164e0298"
+    }
+  ],
+  "limits": "Local method generation only; no GUI, full program context, compiler or hardware certification."
+}

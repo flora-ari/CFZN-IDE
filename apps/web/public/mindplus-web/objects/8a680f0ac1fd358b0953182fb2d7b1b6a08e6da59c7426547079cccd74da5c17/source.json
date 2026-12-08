@@ -1,0 +1,35 @@
+{
+  "id": "DFRobotI2CGNSS",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "GNSS 北斗授时&定位模块",
+    "en": "GNSS Position And Timing Module"
+  },
+  "description": {
+    "zh-cn": "提供精准的经度、纬度、时间、高度等数据",
+    "en": "提供精准的经度、纬度、时间、高度等数据"
+  },
+  "cover": "_images/i2c_gnss.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "compatibilityId": "nick-dfrobot_i2c_gnss-thirdex",
+  "sku": "",
+  "supportDevices": {
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

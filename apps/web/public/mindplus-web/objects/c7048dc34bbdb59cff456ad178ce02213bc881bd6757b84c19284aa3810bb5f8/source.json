@@ -1,0 +1,31 @@
+{
+	"id": "milliSmicros",
+	"version": "0.0.1",
+	"name": {
+		"zh-cn": "毫秒微秒",
+		"en": "Milli/Micro seconds"
+	},
+	"description": {
+		"zh-cn": "毫秒微秒扩展millionSecond,microSecond",
+		"en": "Milli/Micro seconds extension"
+	},
+	"cover": "cover.png",
+	"author": "DFRobot",
+	"compatibilityId": "deng-millismicros-thirdex",
+	"feature": [
+		"function"
+	],
+	"isDevice": false,
+	"sku": "",
+	"main": "main.js",
+	"libraryConfig": [],
+	"supportDevices": {
+		"dev-DFRobot-arduinoUno": "^0.0.1",
+		"dev-DFRobot-handpyEsp32": "^0.0.1",
+		"dev-DFRobot-microbitV2": "^0.0.1"
+	},
+	"mode": "upload",
+	"meta": {
+		"extVersion": "0.1"
+	}
+}

@@ -1,0 +1,107 @@
+{
+  "adapterId": "ccraft-mindplus-web-import",
+  "adapterVersion": "1.0.0",
+  "definitionSetSha256": "3654610d17a0535fc2b9f6eb8e24cceb0e1dca8e3fa649781f5ed86de697766b",
+  "sources": [
+    {
+      "path": "apps/web/src/editor-protocol.ts",
+      "sha256": "4e03bd5ed09f785cb73f89abaea3986fed7b452b6c07bf00530e0f4b3a5e9533"
+    },
+    {
+      "path": "apps/web/src/extensions/adapter.ts",
+      "sha256": "9128a273c99dfc761ca40bfa3ac08815904071aa539063571ee636d55090415c"
+    },
+    {
+      "path": "apps/web/src/extensions/library.ts",
+      "sha256": "7858dbcad2b937c68020f99831340a6106df7c6f238d8b99aded76ecd1bd67b2"
+    },
+    {
+      "path": "apps/web/src/extensions/mindplus-web/abi-module.d.ts",
+      "sha256": "d425eb4971175baa2f833ab9b08a7a3d88c322ce409cdcb828bdef2499f9fda5"
+    },
+    {
+      "path": "apps/web/src/extensions/mindplus-web/catalog-source.ts",
+      "sha256": "127423adc3754bce1c145d71681c3e9bc2fac5e8ab382e69dd020deb616688a6"
+    },
+    {
+      "path": "apps/web/src/extensions/mindplus-web/definition-projection.ts",
+      "sha256": "618168c6457f550dcaddd58b985a3f9e878588b59fa0cc93bdb5ae2d15058aec"
+    },
+    {
+      "path": "apps/web/src/extensions/mindplus-web/fields.ts",
+      "sha256": "c9d1433c6b9cfbc88ffe70d7f75fb4fc7d5fe633f0afc65b028d569e0e574fb5"
+    },
+    {
+      "path": "apps/web/src/extensions/mindplus-web/implementation-registry.ts",
+      "sha256": "94873c0b5c1b8998bb67bf0fb0739d32e6dec6f395f98371e7fd1165812b0e35"
+    },
+    {
+      "path": "apps/web/src/extensions/mindplus-web/native-registration.ts",
+      "sha256": "f515ce454e5c8674f31be7559d480f6473f0be09b5643641b3a7c1abd1e28dce"
+    },
+    {
+      "path": "apps/web/src/extensions/mindplus-web/project-bindings.ts",
+      "sha256": "b84d06f0f42f32b217d8dc3036888b9424aeb3ed128a5df5af8afb263e0e1dac"
+    },
+    {
+      "path": "apps/web/src/extensions/mindplus-web/project-host.ts",
+      "sha256": "5932fd61b4ecd6eca3e7d376c1c63d09504f0f6e87ec0c8d5665c32c259424d2"
+    },
+    {
+      "path": "apps/web/src/extensions/mindplus-web/projection.ts",
+      "sha256": "a6c615f3b841d8b43b6970c6559e5b04564bb8c3e88a9443a349162aee6b0e7e"
+    },
+    {
+      "path": "apps/web/src/extensions/mindplus-web/runtime-ports.ts",
+      "sha256": "a301767df5a0a11deb16b2ffe5a52f94433b3b48211c34e1176b2e798c42c2be"
+    },
+    {
+      "path": "apps/web/src/extensions/mindplus-web/selector.ts",
+      "sha256": "1c432d54f5d6c1b520e428d2277ddb70dd592b69d0dce79ab871de9ccae1723e"
+    },
+    {
+      "path": "apps/web/src/extensions/mindplus-web/types.ts",
+      "sha256": "22d9fafadb043a3f15ee816535cdfb3b31f0bd6a2219b8b2ace1a72b7d6dcb7a"
+    },
+    {
+      "path": "apps/web/src/extensions/mindplus-web/web-generator.ts",
+      "sha256": "806eac996db744a377d8c720a0e15cc6c3da641f3ee132759482822c58b19eff"
+    },
+    {
+      "path": "apps/web/src/extensions/toolbox-presentation.ts",
+      "sha256": "a7a21d3c8a1d06c60d683e8ac3ae37896216b363ec4b2efaf959b6cc7ae5a438"
+    },
+    {
+      "path": "apps/web/src/mindplus-document/archive.ts",
+      "sha256": "27978c15c39ebb374324c39a47401fbafe4107072334f34975641239f69f19ef"
+    },
+    {
+      "path": "apps/web/src/mindplus-document/schema.ts",
+      "sha256": "7f07b24519f40f265e5baaea04c4344000f9e68ecd863834debb359da944e3d6"
+    },
+    {
+      "path": "apps/web/src/mindplus-document/session.ts",
+      "sha256": "3aa6d28e3b3700441fdb080826a0fb931c55e9a8e457128ff29bdfb31b8990b6"
+    },
+    {
+      "path": "apps/web/src/mindplus-document/types.ts",
+      "sha256": "e84e5f4babd257b93437c3b9a25bf1c5d05bc96558cfcd475948502f39fb6cd4"
+    },
+    {
+      "path": "apps/web/src/openblock.ts",
+      "sha256": "bd35befb9bafebb7474711605defa43ffba6ec8780d763b13de1ad935cb3843f"
+    },
+    {
+      "path": "apps/web/src/project-import.ts",
+      "sha256": "e10fbfbcc8a1df115272abdc21bfc04766795d570e7823b73bce9b5f050d71bf"
+    },
+    {
+      "path": "packages/mindplus-web-abi/source-freeze.json",
+      "sha256": "e146d1b1d1d75c1265b3a88292e1018e16a0adbfefe3d374e2e812df2dc870ad"
+    },
+    {
+      "path": "packages/mindplus-web-toolchain/tree-ledger.json",
+      "sha256": "237bc8ab6f6ba89e96cf6807572463054480f57d43e6f312043caf2e8659fbae"
+    }
+  ]
+}

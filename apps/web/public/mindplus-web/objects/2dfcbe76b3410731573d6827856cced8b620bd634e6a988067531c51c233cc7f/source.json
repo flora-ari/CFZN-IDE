@@ -1,0 +1,40 @@
+{
+	"id": "YFRobotRFIDV9",
+	"version": "0.0.9",
+	"name": {
+		"zh-cn": "RFID/NFC射频-V9",
+		"en": "RFID-V9"
+	},
+	"description": {
+		"zh-cn": "YFROBOT RFID/NFC射频模块，支持读卡UID，读写数据块，钱包读取、充值、消费等。",
+		"en": "YFROBOT RFID/NFC radio frequency module, supports reading card UID, reading and writing data blocks, wallet reading, recharge, consumption, etc. "
+	},
+	"cover": "cover.png",
+	"author": "DFRobot",
+	"compatibilityId": "yfrobot-yfrobot_rfid-thirdex",
+	"feature": [
+		"function"
+	],
+	"isDevice": false,
+	"sku": "",
+	"main": "main.js",
+	"libraryConfig": [],
+	"supportDevices": {
+		"dev-DFRobot-arduinoUno": "^0.0.1",
+		"dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+		"dev-DFRobot-arduinoNano": "^0.0.1",
+		"dev-DFRobot-arduinoLeonardo": "^0.0.1",
+		"dev-DFRobot-arduinoMega2560": "^0.0.1",
+		"dev-DFRobot-handpyEsp32": "^0.0.1",
+		"dev-DFRobot-microbitV2": "^0.0.1",
+		"dev-DFRobot-firebeetleEsp32": "^0.0.1",
+		"dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+		"dev-DFRobot-piPico": "^0.0.1",
+		"dev-DFRobot-firebeetleEsp8266": "^0.0.1",
+		"dev-DFRobot-unihikerK10": "^0.0.1"
+	},
+	"mode": "upload",
+	"meta": {
+		"extVersion": "0.1"
+	}
+}

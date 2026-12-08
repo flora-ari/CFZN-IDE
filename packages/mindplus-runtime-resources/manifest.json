@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "sourceProduct": "Mind+ Win 1.8.1 installed Arduino libraries",
+  "libraries": [
+    {
+      "id": "SimpleList",
+      "sourceVersion": null,
+      "kind": "library",
+      "rootPath": "libraries/SimpleList",
+      "treeSha256": "47e9fb597b635ee33d57914fe2dc09821a9746c41109018ba78f30c2278d0071",
+      "files": [
+        {
+          "path": "SimpleList.h",
+          "sizeBytes": 7952,
+          "sha256": "1fd2a5fd28ee56c069d48c2d14568d847d34cef4f183d05e1abfb31d5aebae6d",
+          "utf8": true,
+          "sourcePath": "Arduino/libraries/SimpleList/SimpleList.h"
+        },
+        {
+          "path": "config.json",
+          "sizeBytes": 325,
+          "sha256": "b3914d53148196e8c1568affc93a3da5f33793f0791e0d0c7ed14788e9508404",
+          "utf8": true,
+          "sourcePath": "Arduino/libraries/SimpleList/config.json"
+        }
+      ]
+    },
+    {
+      "id": "DFString",
+      "sourceVersion": null,
+      "kind": "library",
+      "rootPath": "libraries/DFString",
+      "treeSha256": "d3f44c4d66c3d9bc6b9a77e320faf38d39cadd08430ad5a3101d1e11e3f74457",
+      "files": [
+        {
+          "path": "DFString.cpp",
+          "sizeBytes": 1351,
+          "sha256": "59537157b28ac32d88004e88e7e05c5e05a7f65129c1d16523ee0773886b00e6",
+          "utf8": true,
+          "sourcePath": "Arduino/libraries/DFString/DFString.cpp"
+        },
+        {
+          "path": "DFString.h",
+          "sizeBytes": 392,
+          "sha256": "1914e8acf89019b784df893b42d3dc670dc5d9cacd41dc8bda66ffb683eb4e02",
+          "utf8": true,
+          "sourcePath": "Arduino/libraries/DFString/DFString.h"
+        },
+        {
+          "path": "config.json",
+          "sizeBytes": 302,
+          "sha256": "886068b76331eb1c25c70c7d1320bcc35aa37b877c32b52c04d66cd442c7f36b",
+          "utf8": true,
+          "sourcePath": "Arduino/libraries/DFString/config.json"
+        }
+      ]
+    }
+  ],
+  "boundary": "Original library/config bytes only. Per-file digest binds these unpacked resources independently of app.asar. config.json records original board availability; it is not an installation hook. No compile or runtime PASS is inferred from capture."
+}

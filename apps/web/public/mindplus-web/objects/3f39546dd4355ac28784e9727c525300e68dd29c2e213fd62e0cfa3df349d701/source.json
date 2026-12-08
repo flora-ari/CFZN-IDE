@@ -1,0 +1,49 @@
+{
+  "id": "DFR0699",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "音频录放EDU",
+    "en": "Audio recording and playback EDU"
+  },
+  "description": {
+    "zh-cn": "单片机控制录放音、可以储存10段100s时长视频",
+    "en": "Audio recording and playback EDU"
+  },
+  "cover": "_images/DFR0699.png",
+  "author": "DFRobot",
+  "feature": [
+    "actuator"
+  ],
+  "compatibilityId": "dfr0699",
+  "sku": "DFR0699",
+  "isDevice": false,
+  "libraryConfig": [
+    "DFRobot_Mindplus_VoiceRecorder@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-handpyESP32S3": "^0.0.1",
+    "dev-DFRobot-Esp32": "^0.0.1",
+    "dev-DFRobot-Esp32C3": "^0.0.1",
+    "dev-DFRobot-Esp32S3": "^0.0.1"
+  },
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

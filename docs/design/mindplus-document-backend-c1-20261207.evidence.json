@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "status": "backend-c1-frozen-candidate",
+  "scope": "Source-only API C1; no build, dist, real storage, service or hardware operation.",
+  "files": [
+    {
+      "path": "apps/api/src/projects/mindplus-document.schema.json",
+      "sizeBytes": 18754,
+      "sha256": "3ebb31b6928c640a99c38b027f7a8489513cedd1ad196bfb3988c8c5cbdc096e"
+    },
+    {
+      "path": "apps/api/src/projects/mindplus-document.validator.ts",
+      "sizeBytes": 23068,
+      "sha256": "ad80615c0d16bf30b5087829dfc2e9210ac98ac11501503f0a48d18ec1842b10"
+    },
+    {
+      "path": "apps/api/src/projects/project-archive.validator.ts",
+      "sizeBytes": 7736,
+      "sha256": "f9d12df1a33ede2724dc8d89826a3d8f1456c137eb7e671c8cb2b27aa5f10ece"
+    },
+    {
+      "path": "apps/api/src/projects/local-project.store.ts",
+      "sizeBytes": 9018,
+      "sha256": "3eb6a65be0c293d4575edd78c473a6fa00a7b7f2614f7ba5ac8d432af0b29d81"
+    },
+    {
+      "path": "apps/api/src/ide/projects.ts",
+      "sizeBytes": 7965,
+      "sha256": "6e5bc4baa69fe998ebf48ebefd435bfde00bfd8caf11fe8d3edceae3746d841d"
+    },
+    {
+      "path": "apps/api/test/mindplus-document.test.cjs",
+      "sizeBytes": 15214,
+      "sha256": "951263ec390a709a66512b73aed9dd700f8fe4cce88eceb196121eccb6f75783"
+    },
+    {
+      "path": "docs/design/mindplus-document-v1.schema.json",
+      "sizeBytes": 18754,
+      "sha256": "3ebb31b6928c640a99c38b027f7a8489513cedd1ad196bfb3988c8c5cbdc096e"
+    },
+    {
+      "path": "docs/design/mindplus-document-v1.types.ts",
+      "sizeBytes": 4183,
+      "sha256": "6dd1ef07fb44a8ba70b4a1d8133e348e776945911220a719fb5fc29004bb6527"
+    }
+  ],
+  "checks": [
+    {
+      "cwd": "apps/api",
+      "command": "node --test test/mindplus-document.test.cjs",
+      "exitCode": 0,
+      "tests": 23,
+      "passed": 23,
+      "failed": 0
+    },
+    {
+      "cwd": "apps/api",
+      "command": "npm run typecheck",
+      "exitCode": 0
+    }
+  ],
+  "coverage": [
+    "three-page complete manifest and opaque raw Python page",
+    "mpcode config/root and source-mode pointers",
+    "physical/file digest and full file table/root projection",
+    "raw page pointer/set, raw-only state, package hash/declarations",
+    "UTF-8 duplicate-key JSON without added depth limit",
+    "editor metadata existing acceptance rules and source byte budget",
+    "10001 logical bindings sharing one content record",
+    "variable anchors, source values and UTF-8 IDs above 256 B",
+    "anonymous/account downgrade guard within existing revision/owner lock",
+    "wrong owner and stale revision before prior-content reads",
+    "rejected save preserves original archive; concurrent revision winner only",
+    "ordinary OB replace behavior"
+  ],
+  "notes": [
+    "Source immutable identity compares canonical-key encoding of Source; each referenced source payload digest is validated.",
+    "Account replacement reads and verifies prior stored object inside existing owner queue; adds an old-object read per content replacement.",
+    "Adapter/definition-set identities are structural provenance only, not a current semantic whitelist.",
+    "Tests use synthetic ZIPs, temp anonymous files, temp SQLite, in-memory object store; do not execute a user archive.",
+    "Independent tester should cover public HTTP auth/If-Match/error envelopes and real frontend-produced C1 archive."
+  ]
+}

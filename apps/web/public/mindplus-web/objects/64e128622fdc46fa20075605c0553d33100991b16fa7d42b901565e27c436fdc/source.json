@@ -1,0 +1,38 @@
+{
+  "id": "handpyESP32S3",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "掌控板 V3",
+    "zh-tw": "掌控板 V3",
+    "en": "handpy V3"
+  },
+  "description": {
+    "zh-cn": "基于ESP32-S3的主控板",
+    "zh-tw": "基於ESP32-S3的主控板",
+    "en": "Main board based on ESP32-S3"
+  },
+  "author": "DFRobot",
+  "cover": "./_images/handpy3.png",
+  "main": "main.js",
+  "supportPlatforms": [
+    "win",
+    "web",
+    "macos-x64",
+    "macos-arm64",
+    "linux-x64",
+    "linux-arm64"
+  ],
+  "boardConfig": {
+    "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json",
+    "board": "mpython:esp32:labplus_mpython_v3",
+    "fqbn": "mpython:esp32:labplus_mpython_v3:UploadSpeed=921600,USBMode=hwcdc,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,CPUFreq=240,FlashMode=qio,FlashSize=16M,PartitionScheme=mpython_16MiB,DebugLevel=none,PSRAM=enabled,LoopCore=1,EventsCore=1,EraseFlash=none,JTAGAdapter=default,ZigbeeMode=default",
+    "version": "3.0.0-df"
+  },
+  "libraryConfig": [],
+  "isDevice": true,
+  "sku": "",
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

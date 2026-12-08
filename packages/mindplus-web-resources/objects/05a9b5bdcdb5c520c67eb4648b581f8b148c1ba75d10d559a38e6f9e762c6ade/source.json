@@ -1,0 +1,38 @@
+{
+    "id": "firebeetleEsp32E",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "FireBeetle ESP32-E",
+        "en": "FireBeetle ESP32-E"
+    },
+    "description": {
+        "zh-cn": "FireBeetle ESP32-E 主控板控制的设备",
+        "en": "Device controlled by FireBeetle ESP32."
+    },
+    "author": "DFRobot",
+    "cover": "./images/esp32-e.png",
+    "main": "main.js",
+    "boardConfig": {
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json",
+        "board": "mindplus:esp32:fireBeetleEsp32E",
+        "version": "0.0.2"
+    },
+    "firmware": {
+        "online": "./firmware/firmata.bin"
+    },
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64"
+    ],
+    "isDevice": true,
+    "compatibilityId": "fireBeetleEsp32E",
+    "sku": "DFR0654",
+    "feature": [
+        "board"
+    ],
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

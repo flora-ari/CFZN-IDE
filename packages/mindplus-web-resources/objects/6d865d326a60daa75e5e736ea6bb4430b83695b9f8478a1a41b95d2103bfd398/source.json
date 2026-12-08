@@ -1,0 +1,34 @@
+{
+	"id": "URM09Trig",
+	"version": "0.0.3",
+	"name": {
+		"zh-cn": "URM09-Trig超声波测距",
+		"en": "URM09-Trig ultrasonic distance measurement"
+	},
+	"description": {
+		"zh-cn": "测试平整墙面的有效测距范围为2 – 500cm，分辨率为1cm",
+		"en": "Test the effective distance measurement range of a flat wall from 2 to 500cm with a resolution of 1cm"
+	},
+	"cover": "cover.png",
+	"author": "DFRobot",
+	"compatibilityId": "nick-urm09_trig-thirdex",
+	"feature": [
+		"function"
+	],
+	"isDevice": false,
+	"sku": "",
+	"main": "main.js",
+	"libraryConfig": [
+		"DFRobot_Mindplus_Multiplexer@1.0.0"
+	],
+	"supportDevices": {
+		"dev-DFRobot-unihikerK10": "^0.0.1",
+		"dev-DFRobot-arduinoUno": "^0.0.1",
+		"dev-DFRobot-handpyEsp32": "^0.0.1",
+		"dev-DFRobot-microbitV2": "^0.0.1"
+	},
+	"mode": "upload",
+	"meta": {
+		"extVersion": "0.1"
+	}
+}

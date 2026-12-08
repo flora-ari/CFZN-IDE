@@ -1,0 +1,23 @@
+{
+    "id": "lzulsaigamepad",
+    "version": "1.0.1",
+    "name": {
+        "zh-cn": "LZU-LS AI 手柄",
+        "en": "LZU-LS AI Gamepad"
+    },
+    "description": {
+        "zh-cn": "兰州大学逻思智造教学专用：支持 UNIHIKER K10 方向键与 AB 按键检测",
+        "en": "For LZU AI Education: Detects directional and AB buttons on UNIHIKER K10"
+    },
+    "author": "lzulsai",
+    "cover": "cover.png",
+    "isDevice": false,
+    "compatibilityId": "兰大逻思ai联合课程组-lzu_ls_ai_gamepad-thirdex",
+    "sku": "",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-unihikerK10": "^0.0.1"
+    },
+    "main": "main.js",
+    "mode": "upload"
+}

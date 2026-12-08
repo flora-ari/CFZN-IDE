@@ -1,0 +1,43 @@
+{
+  "id": "yfrobotinput",
+  "version": "0.2.0",
+  "name": {
+    "zh-cn": "传感器",
+    "en": "Sensor"
+  },
+  "description": {
+    "zh-cn": "V0.2.0, YFROBOT传感器：按键/按键(带灯，点动/锁存)、碰撞、磁感应、倾角、红外感应、震动、热释电、触摸、单/双路巡线、旋转编码器、温度/温湿度、超声波、MQ气体、数字/模拟灰度、水分、火焰、压力、液位、4X4矩阵触摸键盘、光照强度、MPU6050、MPU6050欧拉角(偏航角为短时相对角度)等传感器",
+    "en": "V0.2.0, YFROBOT Sensor: Button/Button(LED, Momentary/Latching), Collision, Magnetic Induction, Inclination, Infrared Sensor, Vibration, Pyroelectric, Touch, Single/Dual Line Patrol, Rotary Encoder, Temperature/Humidity, Ultrasonic, MQ Gas, D/A Gray, Moisture, Flame, Pressure, Liquid Level, 4X4 Matrix Touch Keyboard, Light Intensity Sensor, MPU6050, MPU6050 Euler angle (Yaw for short-term relative angle)"
+  },
+  "author": "YFROBOT",
+  "compatibilityId": "yfrobot-yfrobot_input-thirdex",
+  "cover": "cover.png",
+  "isDevice": false,
+  "sku": "YFROBOT",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [
+    "DFRobot_Mindplus_DHT@1.0.1",
+    "DFRobot_Mindplus_URM10@1.0.1"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.3",
+    "dev-DFRobot-arduinoNano": "^0.0.3",
+    "dev-DFRobot-arduinoMega2560": "^0.0.3",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.3",
+    "dev-DFRobot-microbitV2": "^0.0.4",
+    "dev-DFRobot-piPico": "^0.0.3",
+    "dev-DFRobot-handpyEsp32": "^0.0.3",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.3",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.3",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.3",
+    "dev-DFRobot-unihikerK10": "^0.0.7",
+    "dev-DFRobot-Esp32": "^0.0.2",
+    "dev-DFRobot-Esp32C3": "^0.0.2",
+    "dev-DFRobot-Esp32S3": "^0.0.2",
+    "dev-DFRobot-handpyESP32S3": "^0.0.2"
+  },
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "BMP58X",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "BMP58X 气压传感器",
+    "en": "BMP58X Barometric Pressure Sensor"
+  },
+  "description": {
+    "zh-cn": "兼容BMP581/BMP585,高精度气压温度传感器,可同步直接输出大气压、温度及计算出的海拔高度数据",
+    "en": "BMP581/BMP585 compatible High-precision barometric pressure and temperature sensor, which can directly output atmospheric pressure, temperature, and calculated altitude data synchronously."
+  },
+  "cover": "cover.png",
+  "author": "Hinar",
+  "supportArch": [
+    "all"
+  ],
+  "libraryConfig": [
+
+  ],
+  "compatibilityId": "hinar-dfbmp58x-thirdex",
+  "isDevice": false,
+  "sku": "SEN0664|SEN0665",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

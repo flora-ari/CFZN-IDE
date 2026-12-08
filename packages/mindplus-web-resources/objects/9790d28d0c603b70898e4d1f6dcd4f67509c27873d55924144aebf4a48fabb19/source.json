@@ -1,0 +1,217 @@
+{
+  "dev-DFRobot-arduinoLeonardo": {
+    "brand": [
+      "dfrobot",
+      "arduino"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 90
+  },
+  "dev-DFRobot-arduinoMega2560": {
+    "brand": [
+      "dfrobot",
+      "arduino"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 90
+  },
+  "dev-DFRobot-arduinoNano": {
+    "brand": [
+      "dfrobot",
+      "arduino"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 94
+  },
+  "dev-DFRobot-arduinoUno": {
+    "brand": [
+      "dfrobot",
+      "arduino"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 95
+  },
+  "dev-DFRobot-dfrobotKitEdu0047": {
+    "brand": [
+      "dfrobot",
+      "arduino"
+    ],
+    "category": [
+      "kit"
+    ],
+    "weights": 40
+  },
+  "dev-DFRobot-dfrobotKitRob0116": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "kit"
+    ],
+    "weights": 40
+  },
+  "dev-DFRobot-dfrobotKitRob0135": {
+    "brand": [
+      "dfrobot",
+      "arduino"
+    ],
+    "category": [
+      "kit"
+    ],
+    "weights": 40
+  },
+  "dev-DFRobot-dfrobotKitRob0147": {
+    "brand": [
+      "dfrobot",
+      "microbit"
+    ],
+    "category": [
+      "kit"
+    ],
+    "weights": 40
+  },
+  "dev-DFRobot-dfrobotKitRob0148": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "kit"
+    ],
+    "weights": 40
+  },
+  "dev-DFRobot-dfrobotKitRobt0137": {
+    "brand": [
+      "dfrobot"
+    ],
+    "category": [
+      "kit"
+    ],
+    "weights": 40
+  },
+  "dev-DFRobot-Esp32": {
+    "brand": [
+      "esp"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 80
+  },
+  "dev-DFRobot-Esp32C3": {
+    "brand": [
+      "esp"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 80
+  },
+  "dev-DFRobot-Esp32S3": {
+    "brand": [
+      "esp"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 80
+  },
+  "dev-DFRobot-firebeetleEsp32": {
+    "brand": [
+      "dfrobot",
+      "esp",
+      "firebeetle"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 80
+  },
+  "dev-DFRobot-firebeetleEsp32E": {
+    "brand": [
+      "dfrobot",
+      "esp",
+      "firebeetle"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 80
+  },
+  "dev-DFRobot-firebeetleEsp8266": {
+    "brand": [
+      "dfrobot",
+      "esp",
+      "firebeetle"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 80
+  },
+  "dev-DFRobot-handpyEsp32": {
+    "brand": [
+      "dfrobot",
+      "esp"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 90
+  },
+  "dev-DFRobot-handpyESP32S3": {
+    "brand": [
+      "dfrobot",
+      "esp"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 90
+  },
+  "dev-DFRobot-microbitV2": {
+    "brand": [
+      "microbit"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 99
+  },
+  "dev-DFRobot-piPico": {
+    "brand": [
+      "raspberrypi"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 80
+  },
+  "dev-DFRobot-telloEsp32": {
+    "brand": [
+      "dfrobot",
+      "esp"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 40
+  },
+  "dev-DFRobot-unihikerK10": {
+    "brand": [
+      "dfrobot",
+      "unihiker"
+    ],
+    "category": [
+      "board"
+    ],
+    "weights": 100
+  }
+}

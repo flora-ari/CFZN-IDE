@@ -1,0 +1,38 @@
+{
+  "id": "Sensor9in1",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "9合1多功能扩展板",
+    "en": "9-in-1 Multifunctional Expansion Board"
+  },
+  "description": {
+    "zh-cn": "LED、RGB、旋钮、光线、温湿度、红外、按钮 用户库 By:DouDad",
+    "en": " Compatible with uno R3, mega2560 R3, 9-in-1 sensor, 2 digital interfaces, 1 analog interface, 1 I2C interface and 1 TTL serial port ."
+  },
+  "author": "DFRobot",
+  "cover": "./_images/featured.png",
+  "feature": [
+    "shield"
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_User_IRremote@1.0.0",
+    "DFRobot_Mindplus_DHT@1.0.0",
+    "DFRobot_Mindplus_Libraries@1.0.0"
+  ],
+  "compatibilityId": "doudad-sensor9in1-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

@@ -1,7 +1,7 @@
 export interface BuiltinFunctions {
   toolbox: () => string;
   translations: (Blockly: any) => any;
-  generator: (Blockly: any) => any;
+  generator?: (Blockly: any) => any;
   blocks: (Blockly: any) => any;
 }
 interface BuiltinHelper { loadBuiltin(id: string, version: string, attempt: number): Promise<BuiltinFunctions> }

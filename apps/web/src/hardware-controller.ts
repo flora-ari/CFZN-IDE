@@ -4,11 +4,18 @@ import type { DeviceId, HardwareCapabilities, HardwareJob, HardwareLog, Hardware
 import type { ArduinoLibraryReference } from './extensions/custom-module-definition';
 import type { LinkGuard } from './ccraft-link.ts';
 import { ToolchainPreparation } from './toolchain-preparation.ts';
+import type{CppCompilation}from'./engine/cpp-compilation.ts';
+import { validateLegacyCpp, captureLegacyCpp, matchesLegacyCpp, legacyCppFingerprint } from './legacy-cpp-submission.ts';
+import {WebHardwareStrategy,sameWebInput,type WebHardwareDependencies,type WebHardwareView} from './web-hardware-strategy.ts';
+import type {SourceSnapshot,SelectedPortSnapshot,SessionAdapter} from '../../../packages/mindplus-web-toolchain/index.mjs';
 
 export interface HardwareSource {
   deviceId: string | null; code: string; documentId: number; editVersion: number;
   moduleIds: string[]; libraries?: ArduinoLibraryReference[];
   realtime: boolean; programming?: boolean; generationError?: string;
+  cppProgram?:CppCompilation;
+  webProgram?:SourceSnapshot;
+  webSource?:{resourceId:string};
 }
 const terminal = (job: HardwareJob) => ['succeeded', 'failed', 'cancelled'].includes(job.state);
 
@@ -35,7 +42,7 @@ export class HardwareController {
   profiles: HardwareCapabilities['profiles'] = [];
   ports: HardwarePort[] = [];
   profileId = '';
-  portId = ''; // Explicit OS choice. Never inferred from browser USB IDs.
+  portId = ''; // Explicit OS choice or the confirmed local connection's OS path.
   busy = false;
   use: HardwareSnapshot['use'] = 'idle';
   job: HardwareJob | null = null;
@@ -48,6 +55,7 @@ export class HardwareController {
   private cursor = 0;
   private pendingSubmission: 'build' | 'upload' | null = null;
   private mutationGuard: () => string = () => '';
+  private selectionPrompt: (message: string) => void = () => {};
   private link?: LinkGuard;
   private localService: LocalServiceState;
   private portError = '';
@@ -56,9 +64,17 @@ export class HardwareController {
   private portGeneration = 0;
   private serviceCheck?: AbortController;
   private portCheck?: AbortController;
+  private uploadConnection: string | null = null;
+  private manualUploadPort = false;
   private autoPrepared = new Set<string>();
   private lastLinkInstanceId?: string;
   private pendingAction: 'compile' | 'upload' | null = null;
+  private webStrategy?:WebHardwareStrategy;
+  private webView?:WebHardwareView;
+  private selectionRevision=0;
+  private webBinding?:{source:HardwareSource;port:SelectedPortSnapshot};
+  private webOptions?:{create(session:SessionAdapter):WebHardwareDependencies};
+  private restoringWebLease=false;
 
   readonly session: HardwareSession;
   readonly toolchains: ToolchainPreparation;
@@ -69,7 +85,9 @@ export class HardwareController {
   private pause: () => Promise<void>;
   constructor(session: HardwareSession, source: () => HardwareSource, base: string,
     stopHardware: () => void, request: typeof fetch = fetch,
-    pause: () => Promise<void> = () => new Promise(resolve => setTimeout(resolve, 500))) {
+    pause: () => Promise<void> = () => new Promise(resolve => setTimeout(resolve, 500)),
+    webOptions?:{create(session:SessionAdapter):WebHardwareDependencies}) {
+    this.webOptions=webOptions;
     this.session = session; this.source = source; this.base = base; this.stopHardware = stopHardware; this.request = request.bind(globalThis); this.pause = pause;
     this.localService = { status: 'unknown', baseUrl: base, message: '尚未检查本机编译服务。' };
     this.toolchains = new ToolchainPreparation(base, this.request, () => { this.publish(); queueMicrotask(() => this.maybeAutoPrepare()); }, async (instanceId, epoch, force) => {
@@ -87,7 +105,21 @@ export class HardwareController {
     });
     session.setWriteGuard(() => this.toolchainBusyReason ||
       (this.busy ? '硬件作业仍在进行，请等待完成后发送。' : this.linkDisabledReason));
-    session.subscribe(() => this.publish());
+    session.subscribe(() => { this.synchronizeUploadPort(); this.publish(); });
+    this.synchronizeUploadPort();
+  }
+  private synchronizeUploadPort() {
+    const session = this.session;
+    if (session.status !== 'open' || !session.sessionId || (session.operation && session.operation !== 'restoring')) return;
+    if (this.uploadConnection !== session.sessionId) {
+      this.uploadConnection = session.sessionId;if(!this.restoringWebLease)this.selectionRevision++;
+      // Upload and failed connection switches may restore a session with a new ID.
+      if (!this.busy && session.operation !== 'restoring') this.manualUploadPort = false;
+    }
+    if (this.busy || session.operation || this.manualUploadPort) return;
+    const connected = session.ports.find(port => port.id === session.portId);
+    if (connected?.source === 'local' && connected.confirmed && connected.portId &&
+      this.ports.some(port => port.portId === connected.portId)&&this.portId!==connected.portId) {this.portId = connected.portId;this.selectionRevision++;}
   }
   subscribe(fn: () => void) { this.listeners.add(fn); return () => { this.listeners.delete(fn); }; }
   private publish = () => this.listeners.forEach(fn => fn());
@@ -96,7 +128,8 @@ export class HardwareController {
     return { deviceId: source.deviceId, sessionId: this.session.sessionId, connection: this.session.status,
       use: this.busy ? this.use : this.session.status === 'open' ? source.realtime ? 'protocol' : 'terminal' : 'idle',
       options: { ...this.session.options }, browserPorts: this.session.ports, browserPortId: this.session.portId,
-      profiles: this.profiles, ports: this.ports, profileId: this.profileId, portId: this.portId,
+      profiles: source.webSource?[]:this.profiles, ports: this.ports, profileId: source.webSource?'':this.profileId, portId: this.portId,
+      ...(source.webSource?{web:{resourceId:source.webSource.resourceId,phase:'complete' as const,state:'idle' as const,...this.webView}}:{}),
       busy: this.busy, job: this.job, logs: this.logs, message: this.session.message,
       error: this.error, restoreError: this.restoreError, serialOperation: this.session.operation,
       pendingBrowserPortId: this.session.pendingPortId, serialError: this.session.serialError,
@@ -104,6 +137,7 @@ export class HardwareController {
       localService: { ...this.localService }, portError: this.portError, toolchain: this.toolchains.snapshot(), pendingAction: this.pendingAction };
   }
   changed() {
+    if(this.source().webSource){this.publish();return;}
     const id = this.source().deviceId;
     if (id === this.knownDevice) return;
     this.knownDevice = id;
@@ -114,7 +148,24 @@ export class HardwareController {
       void this.refresh(false);
     } else queueMicrotask(() => this.maybeAutoPrepare());
   }
+  sourceChanged(){this.changed();this.publish();}
   setMutationGuard(guard: () => string) { this.mutationGuard = guard; }
+  setSelectionPrompt(prompt: (message: string) => void) { this.selectionPrompt = prompt; }
+  private selectedUploadPort() {
+    if (this.portId) return this.portId;
+    const connected = this.session.ports.find(port => port.id === this.session.portId);
+    return connected?.source === 'local' && connected.confirmed ? connected.portId || '' : '';
+  }
+  selectionIssue(upload: boolean) {
+    const issues: string[] = [];
+    if (!this.source().deviceId) issues.push('主板未选择');
+    if (upload && !this.selectedUploadPort()) issues.push('串口未选择');
+    return issues.join('；');
+  }
+  requireSelection(upload: boolean) {
+    const issue = this.selectionIssue(upload);
+    if (issue) { this.selectionPrompt(issue); throw new Error(issue); }
+  }
   setLinkGuard(link: LinkGuard) {
     this.link = link;
     const update = () => {
@@ -231,7 +282,7 @@ export class HardwareController {
     try {
       const ports = uploadPorts(await this.diagnosticJson('/ports', check));
       if (generation !== this.portGeneration) return;
-      this.ports = ports; this.portError = '';
+      this.ports = ports; this.portError = ''; this.synchronizeUploadPort();
     } catch (e) {
       if (generation !== this.portGeneration) return;
       this.portError = `无法读取本机烧录端口：${describeError(e)}`;
@@ -286,6 +337,7 @@ export class HardwareController {
     await this.prepareBoardToolchain(this.source().deviceId!, this.profileId);
   }
   private maybeAutoPrepare() {
+    if(this.source().webSource)return;
     if (!this.link || this.linkDisabledReason || this.localService.status !== 'online') return;
     if (!this.boardToolchainEvidenceCurrent) return;
     if (this.busy || this.toolchains.busy || this.session.portId || this.session.sessionId || this.session.operation || this.mutationGuard()) return;
@@ -305,29 +357,34 @@ export class HardwareController {
     const entry = tc.profiles.find(item => item.profileId === profile.id);
     return !!entry && entry.installable && (entry.state === 'missing' || entry.state === 'preparing' || entry.state === 'failed');
   }
-  configure(profileId: string, portId: string) {
+  configure(profileId: string, portId?: string) {
     this.assertDocumentIdle();
+    if(this.source().webSource){if(profileId)throw new Error('网页包编译配置不使用本机旧 Profile。');if(portId!==undefined){if(portId&&!this.ports.some(port=>port.portId===portId))throw new Error('所选 OS 端口已消失，请刷新后重新选择。');this.portId=portId;this.manualUploadPort=true;this.selectionRevision++;}this.publish();return;}
     if (!this.profiles.some(p => p.id === profileId && p.deviceId === this.source().deviceId)) throw new Error('请选择当前主控的 profile。');
     if (portId && !this.ports.some(p => p.portId === portId)) throw new Error('所选 OS 端口已消失，请刷新后重新选择。');
     const changedProfile = this.profileId !== profileId;
-    this.profileId = profileId; this.portId = portId; this.publish();
+    this.profileId = profileId;
+    if (portId !== undefined) { this.portId = portId; this.manualUploadPort = true; this.selectionRevision++; }
+    this.publish();
     if (changedProfile) { this.autoPrepared.delete(`${this.link?.instanceId ?? ''}:${profileId}`); queueMicrotask(() => this.maybeAutoPrepare()); }
   }
   startDisabledReason(upload: boolean) {
+    if(this.source().webSource){try{this.validateWebStart(upload);return '';}catch(error){return describeError(error);}}
     try { this.validateStart(upload); return ''; }
     catch (e) { return describeError(e); }
   }
   private validateStart(upload: boolean, capturedCode?: string) {
     this.assertDocumentIdle();
+    const selectionIssue = this.selectionIssue(true);
+    if (selectionIssue) throw new Error(selectionIssue);
     if (this.linkDisabledReason) throw new Error(this.linkDisabledReason);
     if (this.session.portId && this.session.status !== 'open') throw new Error('当前串口仍被持有，请先重试断开。');
     if (['requesting', 'opening', 'closing'].includes(this.session.status)) throw new Error('请先完成当前串口操作。');
     const rawSource = this.source();
-    const source: HardwareSource = { ...rawSource, moduleIds: [...rawSource.moduleIds], ...(rawSource.libraries ? { libraries: [...rawSource.libraries] } : {}) };
-    if (source.programming || source.realtime) throw new Error('请先切换到上传模式。');
+    const source: HardwareSource = { ...rawSource, moduleIds: [...rawSource.moduleIds], ...(rawSource.libraries ? { libraries: [...rawSource.libraries] } : {}),...(rawSource.cppProgram?{cppProgram:structuredClone(rawSource.cppProgram)}:{}) };
+    if (upload && (source.programming || source.realtime)) throw new Error('请先切换到上传模式。');
     const serviceReason = localServiceUnavailableReason(this.localService);
     if (serviceReason) throw new Error(serviceReason);
-    if (!source.deviceId) throw new Error('请先从主控扩展选择主控。');
     if (!this.profiles.some(p => p.deviceId === source.deviceId)) throw new Error('本机服务没有当前主控的 Profile，请检查本机服务配置后重新检测。');
     if (!this.profileId) throw new Error('请先选择当前主控的 Profile。');
     const profile = this.profiles.find(p => p.id === this.profileId && p.deviceId === source.deviceId);
@@ -341,22 +398,70 @@ export class HardwareController {
     }
     if (capturedCode !== undefined && capturedCode !== source.code) throw new Error('上传捕获的代码已变化，请重新使用当前代码编辑器内容。');
     if (source.generationError) throw new Error(source.generationError);
+    validateLegacyCpp(source, profile);
     if (!source.code.trim()) throw new Error('当前代码为空。');
     if (new TextEncoder().encode(source.code).length > 1024 * 1024) throw new Error('当前源码超过 1 MiB。');
     if (upload && this.portError) throw new Error(`${this.portError}。请刷新烧录端口后重试。`);
-    if (upload && !this.portId) throw new Error('请先明确选择本机烧录端口。');
-    if (upload && !this.ports.some(p => p.portId === this.portId)) throw new Error('所选本机烧录端口已失效，请刷新后重新选择。');
-    return { source, profile, needsPrepare };
+    const portId = this.selectedUploadPort();
+    if (upload && !this.ports.some(p => p.portId === portId)) throw new Error('所选本机烧录端口已失效，请刷新后重新选择。');
+    return { source, profile, needsPrepare, portId };
   }
   start(upload: boolean, capturedCode?: string) {
+    this.assertDocumentIdle();
+    this.requireSelection(true);
+    if(this.source().webSource)return this.beginWebStart(upload,capturedCode);
     if (this.link) return this.ensureLinkReady().then(() => this.beginStart(upload, capturedCode));
     return this.beginStart(upload, capturedCode);
   }
+  private validateWebStart(upload:boolean,capturedCode?:string){
+    this.assertDocumentIdle();const issue=this.selectionIssue(true);if(issue)throw new Error(issue);
+    const source=this.source();if(source.generationError)throw new Error(source.generationError);
+    if(!source.webProgram||!source.webSource||source.webProgram.mode!=='upload'||source.programming||source.realtime)throw new Error('当前网页工程没有可编译的完整上传输入。');
+    if(source.webProgram.documentId!==String(source.documentId)||source.webProgram.editVersion!==source.editVersion||source.webProgram.board.resourceId!==source.webSource.resourceId)throw new Error('网页工程完整输入已过期，请等待重新捕获。');
+    const entry=source.webProgram.files.find(file=>file.path===source.webProgram!.entryPath);
+    if(!entry||!sameWebInput(entry.bytes,new TextEncoder().encode(source.code))||capturedCode!==undefined&&capturedCode!==source.code)throw new Error('当前源码与网页完整输入不一致。');
+    if(!source.code.trim())throw new Error('当前代码为空。');
+    if(this.session.portId&&this.session.status!=='open'||this.session.operation)throw new Error('请先完成当前串口操作或释放仍持有的串口。');
+    const portId=this.selectedUploadPort();
+    if(!this.ports.some(port=>port.portId===portId)&&!this.session.ports.some(port=>port.id===this.session.portId&&port.source==='local'&&port.confirmed&&port.portId===portId))throw new Error('所选 OS 端口已失效，请刷新后重新选择。');
+    return{source:structuredClone(source),portId};
+  }
+  private beginWebStart(upload:boolean,capturedCode?:string){
+    const {source,portId}=this.validateWebStart(upload,capturedCode),selectionVersion=this.selectionRevision,instanceId=this.link?.instanceId;
+    this.busy=true;this.cancelled=false;this.use='preparing';this.job=null;this.logs=[];this.error='';this.restoreError='';this.pendingAction=upload?'upload':'compile';this.publish();
+    void(async()=>{
+      try{
+        await this.ensureLinkReady();
+        if(this.cancelled)throw new DOMException('用户取消作业','AbortError');
+        if(!this.link?.instanceId||instanceId&&instanceId!==this.link.instanceId||this.selectionRevision!==selectionVersion||this.selectedUploadPort()!==portId||!sameWebInput(source,this.source()))throw new Error('开始编译前工程、串口选择或 Link 实例已变化。');
+        const port={portId,instanceId:this.link.instanceId,selectionVersion};this.webBinding={source,port};
+        this.webStrategy??=this.createWebStrategy();await this.webStrategy.run(source.webProgram!,upload,port);
+      }catch(error){this.error=describeError(error);this.log(this.error+'\n');}
+      finally{this.webBinding=undefined;this.pendingAction=null;this.busy=false;this.use='idle';this.publish();}
+    })();
+    return this.snapshot();
+  }
+  private webCurrent(source:SourceSnapshot,port:SelectedPortSnapshot){const binding=this.webBinding,current=this.source();return !!binding&&this.link?.instanceId===port.instanceId&&this.selectionRevision===port.selectionVersion&&this.selectedUploadPort()===port.portId&&sameWebInput(source,current.webProgram)&&sameWebInput(binding.source,current);}
+  private createWebStrategy(){
+    let lease:{browserPortId:string;options:SerialSettings['options']}|undefined;
+    const session:SessionAdapter={releaseForUpload:async port=>{
+      if(!this.webBinding||!this.webCurrent(this.webBinding.source.webProgram!,port))throw new Error('上传前串口或完整来源已变化。');
+      if(this.session.status!=='open'||!this.session.portId)return null;
+      const token={browserPortId:this.session.portId,options:{...this.session.options}};this.use='releasing';this.publish();this.stopHardware();await this.session.close();lease=token;return token;
+    },restoreAfterUpload:async(token,port)=>{
+      if(token!==lease||!lease||!this.webBinding||!this.webCurrent(this.webBinding.source.webProgram!,port)||this.session.portId||this.session.sessionId||this.session.status==='error')return;
+      this.use='restoring';this.publish();this.restoringWebLease=true;try{await this.session.open(lease.browserPortId,lease.options);}catch(error){this.restoreError='作业结果已保留；恢复原串口失败：'+describeError(error);}finally{this.restoringWebLease=false;lease=undefined;}
+    }};
+    return new WebHardwareStrategy({base:this.base,session,current:(source,port)=>this.webCurrent(source,port),pause:this.pause,create:this.webOptions?.create,
+      update:view=>{this.webView=view;this.use=view.phase==='complete'?'build':view.phase;this.publish();},
+      log:(stream,text)=>{this.logs=[...this.logs,{index:this.logs.length,stream,text}].slice(-1000);this.publish();}});
+  }
   private beginStart(upload: boolean, capturedCode?: string) {
-    const { source, profile, needsPrepare } = this.validateStart(upload, capturedCode);
+    const { source, profile, needsPrepare, portId } = this.validateStart(upload, capturedCode);
+    if (upload) this.portId = portId;
     this.busy = true; this.cancelled = false; this.use = needsPrepare ? 'preparing' : 'build'; this.pendingAction = needsPrepare ? (upload ? 'upload' : 'compile') : null; this.job = null; this.logs = [];
     this.error = ''; this.restoreError = ''; this.publish();
-    void this.run(source, profile.id, upload, this.portId, needsPrepare);
+    void this.run(source, profile.id, upload, portId, needsPrepare);
     return this.snapshot();
   }
   private log(text: string) {
@@ -396,6 +501,26 @@ export class HardwareController {
     const restoreOptions = { ...this.session.options };
     let uncertain = false;
     try {
+      const profile = this.profiles.find(item => item.id === profileId && item.deviceId === source.deviceId);
+      if (!profile) throw new Error('所选主控 Profile 已失效，请重新检测。');
+      const cppTicket = await captureLegacyCpp(source, profile, prepareInstanceId);
+      if(this.linkDisabledReason)throw new Error('CCraft Link 已离线，已中止自动续接：'+this.linkDisabledReason);
+      if(this.link?.instanceId!==prepareInstanceId)throw new Error('CCraft Link 实例已变化，已中止自动续接，请重新发起操作。');
+      const matchesCurrent = async () => {
+        if (!cppTicket) return true;
+        try {
+          const current = this.source(), binding = this.profiles.find(item => item.id === profileId && item.deviceId === current.deviceId);
+          if (!binding || this.profileId !== profileId || (upload && this.selectedUploadPort() !== portId)) return false;
+          const before = legacyCppFingerprint(current, binding, this.link?.instanceId);
+          if (!await matchesLegacyCpp(cppTicket, current, binding, this.link?.instanceId)) return false;
+          const fresh = this.source(), freshBinding = this.profiles.find(item => item.id === profileId && item.deviceId === fresh.deviceId);
+          return !!freshBinding && this.profileId === profileId && this.link?.instanceId === prepareInstanceId && (!upload || this.selectedUploadPort() === portId) &&
+            legacyCppFingerprint(fresh, freshBinding, this.link?.instanceId) === before;
+        } catch { return false; }
+      };
+      if (this.cancelled) return;
+      if (!await matchesCurrent()) throw new Error('编译前工程或完整输入已变化，请重新编译。');
+      if (this.cancelled) return;
       if (needsPrepare) {
         if (this.session.status === 'open' || this.session.portId) {
           this.use = 'releasing'; this.log('释放当前串口，准备安装主控编译环境。\n');
@@ -431,7 +556,7 @@ export class HardwareController {
           throw new Error(tc.error || tc.job?.error?.message || (refreshed ? profileUnavailableReason(refreshed, upload, false) : '编译环境准备未就绪，请重试。'));
         }
         const afterPrep = this.source();
-        if (afterPrep.programming || afterPrep.realtime) throw new Error('准备编译环境期间已切换出上传模式，已中止自动续接。');
+        if (afterPrep.programming !== source.programming || afterPrep.realtime !== source.realtime) throw new Error('准备编译环境期间模式已变化，已中止自动续接。');
         if (afterPrep.deviceId !== source.deviceId || afterPrep.code !== source.code || afterPrep.documentId !== source.documentId ||
           afterPrep.editVersion !== source.editVersion || this.profileId !== profileId ||
           JSON.stringify(afterPrep.libraries ?? []) !== JSON.stringify(source.libraries ?? [])) {
@@ -448,22 +573,29 @@ export class HardwareController {
         if (this.cancelled) return;
         if (this.linkDisabledReason || this.link?.instanceId !== prepareInstanceId) throw new Error('CCraft Link 状态已变化，已中止自动续接，请重新发起操作。');
         const current = this.source();
-        if (current.programming || current.realtime || current.deviceId !== source.deviceId || current.documentId !== source.documentId ||
+        if (current.programming !== source.programming || current.realtime !== source.realtime || current.deviceId !== source.deviceId || current.documentId !== source.documentId ||
           current.editVersion !== source.editVersion || current.code !== source.code || this.profileId !== profileId || (upload && this.portId !== portId) ||
           JSON.stringify(current.libraries ?? []) !== JSON.stringify(source.libraries ?? [])) throw new Error('准备编译环境期间项目或配置已变化，请重新发起操作。');
         this.pendingAction = null; this.use = 'build'; this.publish();
       }
       this.log('编译当前代码编辑器内容。\n');
+      if (!await matchesCurrent()) throw new Error('编译前工程或完整输入已变化，请重新编译。');
+      if (this.cancelled) return;
       const build = await this.poll(await this.submit('/builds', {
         deviceId: source.deviceId as DeviceId, profileId, code: source.code, moduleIds: source.moduleIds,
         ...(source.libraries?.length ? { libraries: source.libraries } : {}),
       }, 'build'));
-      if (build.state !== 'succeeded' || this.cancelled || !upload) return;
+      if (build.state !== 'succeeded' || this.cancelled) return;
+      if (cppTicket && (build.kind !== 'build' || build.deviceId !== source.deviceId || build.profileId !== profileId || build.sourceHash !== cppTicket.sourceHash)) throw new Error('构建结果与完整捕获的源码或主控不一致。');
+      if (!upload) return;
       const now = this.source();
       if (now.deviceId !== source.deviceId || now.code !== source.code || now.documentId !== source.documentId ||
         now.editVersion !== source.editVersion || this.profileId !== profileId ||
         JSON.stringify(now.libraries ?? []) !== JSON.stringify(source.libraries ?? [])) {
         throw new Error('构建期间项目、主控或代码已变化，请重新上传当前代码。');
+      }
+      if(cppTicket){
+        if (!await matchesCurrent()) throw new Error('构建后工程或完整输入已变化，请重新编译。');
       }
       const portGeneration = ++this.portGeneration;
       this.portCheck?.abort(); this.portCheck = undefined;
@@ -477,13 +609,16 @@ export class HardwareController {
         this.stopHardware(); await this.session.close();
       }
       if (this.cancelled) return;
+      if (!await matchesCurrent()) throw new Error('上传前工程、完整输入或端口已变化，请重新编译。');
+      if (this.cancelled) return;
       this.use = 'upload'; this.log(`上传到明确选择的 OS 端口 ${portId}。\n`);
       await this.poll(await this.submit('/uploads', { buildId: build.id, portId }, 'upload'));
     } catch (e) {
       uncertain = e instanceof SubmissionUnknown;
-      this.error = describeError(e); this.log(`${this.error}\n`);
+      this.error = !uncertain&&this.linkDisabledReason?'CCraft Link 已离线，已中止自动续接：'+this.linkDisabledReason:
+        !uncertain&&this.link?.instanceId!==prepareInstanceId?'CCraft Link 实例已变化，已中止自动续接，请重新发起操作。':describeError(e); this.log(`${this.error}\n`);
     } finally {
-      if (restoreId && !uncertain && this.session.status !== 'error') {
+      if (restoreId && !uncertain && this.session.status !== 'error' && this.link?.instanceId===prepareInstanceId && this.selectedUploadPort()===portId && this.source().deviceId===source.deviceId) {
         this.use = 'restoring'; this.publish();
         try { await this.session.open(restoreId, restoreOptions); }
         catch (e) { this.restoreError = `作业结果已保留；恢复原串口失败：${describeError(e)}`; }
@@ -496,6 +631,7 @@ export class HardwareController {
   async cancel() {
     if (!this.busy) return this.snapshot();
     this.cancelled = true;
+    if(this.webBinding){await this.webStrategy?.cancel();this.publish();return this.snapshot();}
     if (this.use === 'preparing' && this.toolchains.busy) {
       await this.toolchains.cancel();
     } else if (this.job && !terminal(this.job)) {

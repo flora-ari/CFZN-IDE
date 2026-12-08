@@ -1,0 +1,45 @@
+{
+  "id": "DFR0151",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "实时时钟DS1307",
+    "en": "Real Time Clock DS1307"
+  },
+  "description": {
+    "zh-cn": "输出,年、月、日、星期、时、分、秒",
+    "en": "the time error is only about 1 second in 24 hours"
+  },
+  "cover": "_images/DFR0151.png",
+  "author": "DFRobot",
+  "feature": [
+    "function"
+  ],
+  "isDevice": false,
+  "compatibilityId": "dfr0151",
+  "sku": "DFR0151",
+  "libraryConfig": [
+    "DFRobot_Mindplus_DS1307@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

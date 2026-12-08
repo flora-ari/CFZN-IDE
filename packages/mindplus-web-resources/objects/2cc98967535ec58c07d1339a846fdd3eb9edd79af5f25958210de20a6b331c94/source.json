@@ -1,0 +1,24 @@
+{
+  "id": "bmpProcessor",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "BMP 图像处理",
+    "en": "BMP Image Processor"
+  },
+  "description": {
+    "zh-cn": "读取BMP并计算ROI区域颜色平均值",
+    "en": "Read BMP and compute ROI average colors"
+  },
+  "author": "Nick",
+  "cover": "cover.png",
+  
+  "isDevice": false,
+  "compatibilityId": "bmp_processor",
+  "sku": "",
+  "libraryConfig": [],
+  "supportDevices": {
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload"
+}

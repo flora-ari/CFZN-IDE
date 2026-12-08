@@ -1,0 +1,41 @@
+{
+  "id": "dfrobotKitRobt0137",
+  "version": "0.0.6",
+  "name": {
+    "zh-cn": "MAX小车",
+    "en": "MAX"
+  },
+  "description": {
+    "zh-cn": "基于Arduino平台机器人小车",
+    "en": "MAX（ROB0137）robot based on Arduino"
+  },
+  "author": "DFRobot",
+  "cover": "./_images/max.png",
+  "main": "main.js",
+  "boardConfig": {
+    "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json",
+    "board": "mindplus:avr:uno",
+    "fqbn": "",
+    "version": "0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_MAX@1.0.1",
+    "DFRobot_Mindplus_DFString@1.0.0",
+    "DFRobot_Mindplus_SimpleList@1.0.0"
+  ],
+  "supportPlatforms": [
+    "win",
+    "web",
+    "macos-x64",
+    "macos-arm64",
+    "linux-x64",
+    "linux-arm64"
+  ],
+  "isDevice": true,
+  "compatibilityId": "max",
+  "sku": "ROB0137",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

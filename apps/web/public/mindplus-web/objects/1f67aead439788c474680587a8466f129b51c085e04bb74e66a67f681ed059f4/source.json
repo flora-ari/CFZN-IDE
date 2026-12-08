@@ -1,0 +1,43 @@
+{
+  "id": "DFR0028",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "数字钢球倾角传感器",
+    "en": "Digital Tilt Sensor"
+  },
+  "description": {
+    "zh-cn": "可作为数字开关，不能测量倾斜角度",
+    "en": "Based on the number of mercury switches, it can be used as a simple tilt sensor"
+  },
+  "cover": "_images/DFR0028.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1"
+  },
+  "compatibilityId": "dfr0028",
+  "isDevice": false,
+  "sku": "DFR0028",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

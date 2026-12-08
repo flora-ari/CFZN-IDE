@@ -1,0 +1,36 @@
+{
+    "id": "BOS0013",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "运动传感器",
+        "en": "Motion Sensor"
+    },
+    "description": {
+        "zh-cn": "检测运动的人或动物身上发出的红外线",
+        "en": "Detect infrared rays emitted by moving people or animals"
+    },
+    "cover": "images/BOS0013.jpg",
+    "author": "DFRobot",
+    "feature": [
+        "sensor"
+    ],
+    "supportDevices": {
+        "dev-DFRobot-calliopeMini": "^0.0.1",
+        "dev-DFRobot-calliopeMini3": "^0.0.1"
+    },
+    "isSupportStage": false,
+    "compatibilityId": "bos0013",
+    "sku": "BOS0013",
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64",
+        "macos-arm64"
+    ],
+    "isDevice": false,
+    "main": "main.js",
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

@@ -1,0 +1,93 @@
+{
+  "schemaSha256": "98a4f4391a3dbd7715801ab647e3321e56ec4c3d5265d3400f2b2c6f6c2166c3",
+  "objectAudit": [
+    {
+      "path": "",
+      "closed": true,
+      "missingRequired": []
+    },
+    {
+      "path": "/$defs/Binding",
+      "closed": true,
+      "missingRequired": []
+    },
+    {
+      "path": "/$defs/FileRecord",
+      "closed": true,
+      "missingRequired": []
+    },
+    {
+      "path": "/$defs/Source",
+      "closed": true,
+      "missingRequired": []
+    },
+    {
+      "path": "/$defs/Mode",
+      "closed": true,
+      "missingRequired": []
+    },
+    {
+      "path": "/$defs/VariableType",
+      "closed": true,
+      "missingRequired": []
+    },
+    {
+      "path": "/$defs/VariableType/properties/source/anyOf/0",
+      "closed": true,
+      "missingRequired": []
+    },
+    {
+      "path": "/$defs/VariableType/properties/canonical/anyOf/0",
+      "closed": true,
+      "missingRequired": []
+    },
+    {
+      "path": "/$defs/Canonical",
+      "closed": true,
+      "missingRequired": []
+    },
+    {
+      "path": "/$defs/Migration",
+      "closed": true,
+      "missingRequired": []
+    },
+    {
+      "path": "/$defs/Page",
+      "closed": true,
+      "missingRequired": []
+    },
+    {
+      "path": "/$defs/Page/properties/raw",
+      "closed": true,
+      "missingRequired": []
+    },
+    {
+      "path": "/$defs/Package",
+      "closed": true,
+      "missingRequired": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "binding-count",
+      "severity": "clarify",
+      "text": "Source.entries maxItems10000 and Canonical.bindings maxItems10000 introduce binding-count ceilings not stated in A3; A3 allows20000 physical entries/10000 content IDs. 10001 distinct source paths sharing payloads may satisfy contract but schema reject."
+    },
+    {
+      "id": "variable-id",
+      "severity": "clarify",
+      "text": "VariableType variableId permits1024 UTF8 bytes while A3 says all ID/step/version <=256B. Clarify original raw variable IDs exception or align."
+    },
+    {
+      "id": "annotation-only",
+      "severity": "implementation-required",
+      "text": "x-maxUtf8Bytes and x-invariants are annotations, not standard JSON Schema checks. Required relationships/digest/path/source immutability/locks need explicit validator and storage checks."
+    },
+    {
+      "id": "raw-only-invariants",
+      "severity": "document",
+      "text": "Schema structurally allows raw-only with canonical non-null/nonzero revision/non-null adapter and source-current definition identity; x-invariants should explicitly enumerate raw-only null/steps/revision constraints and do not compare adapter identity against current semantic SHA at storage layer."
+    }
+  ],
+  "boundary": "Static schema/contract review only; no C1 implementation tests or schema validation runtime"
+}

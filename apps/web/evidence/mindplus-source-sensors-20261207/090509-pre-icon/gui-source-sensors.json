@@ -1,0 +1,5216 @@
+{
+  "result": "PASS",
+  "bundle": "D:\\CFZN\\CFZN-IDE\\build\\deploy\\20261207T090509Z-653a6b31\\bundle\\web",
+  "capturedAssets": [
+    {
+      "name": "/assets/app-Cl0tdqyo.js",
+      "sha256": "d0c99b377325bc06e0540544bde639b467f5a6e0cbd7f4a37c6fcd69d691c10a"
+    },
+    {
+      "name": "/assets/cpp-program-rRYYdQGB.js",
+      "sha256": "29ac28240e54ac56bf2860f7d7af8d120a43171228569618d0cd111966da5a44"
+    },
+    {
+      "name": "/assets/editor-CC7HsChq.js",
+      "sha256": "87dce8961fdece1ef1f056d26fee85440553d5671856f3458d2c69a069f6e2f5"
+    }
+  ],
+  "freeze": {
+    "apps/web/public/cfzn-extensions/module-loader.js": "e68cc7bb1c6cb966991e147f1add8701886135a58d53f7e2045ffa73f7b31e3a",
+    "apps/web/scripts/cpp-definition-set.mjs": "65141f32cb640ea260e20bf05f5f80d93d4ee317a3c2cb715bc37b8ee2240e1e",
+    "apps/web/scripts/prepare-openblock.mjs": "d17a98f739cde43fbb74a87ad7a3cdbc8575e7a86a719e8efbbbb0fed456d662",
+    "apps/web/src/compat/cpp/graph-to-ir.ts": "f275408f173bee2849a9b9cd69d33ca8e9a0c0d6b487f586e392e25dd3ee40ba",
+    "apps/web/src/compat/cpp/sensor-bindings.ts": "205775c82fcd47619f08f16587166ddf34ad68db50f7b7256ee47916ade5822b",
+    "apps/web/src/extensions/catalog.ts": "6cd9ca8d4ea1e23b8baab6bc59fb2d1fb39792be145f189da391a2405e8ce1c9",
+    "apps/web/src/mindplus-document/session.ts": "1d1d925aab52ea19cb99fc93b94976330d92a2068d7c0f321e68b352b075aba6",
+    "apps/web/src/mindplus-project.ts": "5706597394067190eed411db1fc1f9be88287694e3cd67837bae44d4b39b76b6",
+    "apps/web/src/workers/cpp-program.ts": "81a2cddc7ac59018f4b150955f37d27c285445b645d6f83bd27eec6be4c333ba",
+    "apps/web/vendor/SOURCES.md": "214721b9b3401192622bb35396f837ae182c5ecbd1e77a2322bec513024f8f48",
+    "apps/web/vendor/extensions/dfr0022/assets/block.svg": "3977a16bcdf27b3e4c4b6027b44ea1c98e05cd6cc05ccdf1ac007abb18e9c450",
+    "apps/web/vendor/extensions/dfr0022/assets/menu.svg": "1072a785387051c0db31185a799f959a980d73429f5115b3fa564460329b0273",
+    "apps/web/vendor/extensions/dfr0022/blocks.js": "32d0be0617adc23f7074dd160ed54e55ed9f1cd95f0eb2231c422ca820ddd8dc",
+    "apps/web/vendor/extensions/dfr0022/toolbox.js": "ca400fde80babc8cdfc0bccb50df40ce7200c7be95f0f7583f21768e34f9526c",
+    "apps/web/vendor/extensions/dfr0022/translations.js": "82ff06676e648b3fdb1841c0c6b32c3c73bf5ebdea4bc463283097111075b004",
+    "apps/web/vendor/extensions/dfr0076/assets/block.svg": "3977a16bcdf27b3e4c4b6027b44ea1c98e05cd6cc05ccdf1ac007abb18e9c450",
+    "apps/web/vendor/extensions/dfr0076/assets/menu.svg": "1072a785387051c0db31185a799f959a980d73429f5115b3fa564460329b0273",
+    "apps/web/vendor/extensions/dfr0076/blocks.js": "852316a55dce01f1f0af68d57ce05e41eb3c4b3abf9dae0cf2d467fa00facffc",
+    "apps/web/vendor/extensions/dfr0076/toolbox.js": "2f176f123aba8b6dd89900ca6db3d1fd0608a2b837483afce258d956e1dd4c4e",
+    "apps/web/vendor/extensions/dfr0076/translations.js": "899555e8169882393636872ed905a004d92e0b8317f592576ce91189605cc437",
+    "apps/web/vendor/extensions/sen0114/assets/block.svg": "e61beaba9035dab66d5082675caac87ffd6847c3a4bc407ff79d487963123cad",
+    "apps/web/vendor/extensions/sen0114/assets/menu.svg": "1072a785387051c0db31185a799f959a980d73429f5115b3fa564460329b0273",
+    "apps/web/vendor/extensions/sen0114/blocks.js": "b93072894cdd535c4860bd31f49ac4d20710d4857b70be0357162955eb99a554",
+    "apps/web/vendor/extensions/sen0114/toolbox.js": "4017e44c34ca33a633629d738f4de1e23bb6f00fad9a30a06dd70ddd41e8705b",
+    "apps/web/vendor/extensions/sen0114/translations.js": "841fdc4124304ac4e65078f442e0bd5efeebe3169698ab27cef3f13030561cca",
+    "apps/web/vendor/mindplus/cpp-definition-set.json": "82329d8de6f5874a4ed91f2a487f5c47bd32235c199022588dfcc5a5a221b855",
+    "apps/web/vendor/mindplus/import-v1.2-definition-set.json": "fad3fddc7741701cd992d6228d240165faa45f128898ff26014fd29f1dab714e",
+    "apps/web/vendor/mindplus/source-sensors.json": "8e847841e35303df25383f96093fd6555325db2eb5e465c264c372481b8fca7c"
+  },
+  "chooserInputs": [
+    ".ob,.sb3,.mp,.mpcode",
+    ".ob,.sb3,.mp,.mpcode",
+    ".ob,.sb3,.mp,.mpcode"
+  ],
+  "cards": [
+    {
+      "id": "dfr0022",
+      "pressed": "true"
+    },
+    {
+      "id": "sen0114",
+      "pressed": "true"
+    },
+    {
+      "id": "dfr0076",
+      "pressed": "true"
+    }
+  ],
+  "dragged": [
+    {
+      "id": "NyKPN$^N_wMN8XV??T]G",
+      "method": "readGrayscale",
+      "name": "模拟灰度传感器 DFR0022",
+      "category": "模拟灰度传感器",
+      "pin": "A0",
+      "options": [
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "id": "X3}E#jCWfPm?HyF31Sm7",
+      "method": "readMoisture",
+      "name": "土壤湿度传感器 SEN0114",
+      "category": "土壤湿度传感器",
+      "pin": "A0",
+      "options": [
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "id": "#rK]mvSrRMxh;6r*/z+K",
+      "method": "readFlameSensor",
+      "name": "火焰传感器 DFR0076",
+      "category": "火焰传感器",
+      "pin": "A0",
+      "options": [
+        "A0",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    }
+  ],
+  "editing": {
+    "copies": [
+      "copied-NyKPN$^N_wMN8XV??T]G",
+      "copied-X3}E#jCWfPm?HyF31Sm7",
+      "copied-#rK]mvSrRMxh;6r*/z+K"
+    ],
+    "originals": [
+      "NyKPN$^N_wMN8XV??T]G",
+      "X3}E#jCWfPm?HyF31Sm7",
+      "#rK]mvSrRMxh;6r*/z+K"
+    ]
+  },
+  "imported": {
+    "title": "derived-uno-sensor-shell",
+    "dirty": true,
+    "running": false,
+    "documentId": 1,
+    "editVersion": 1,
+    "document": {
+      "schemaVersion": 1,
+      "activePageId": "page1",
+      "pages": [
+        {
+          "id": "page0",
+          "mode": "realtime",
+          "editorKind": "blocks",
+          "state": "raw-only"
+        },
+        {
+          "id": "page1",
+          "mode": "cpp",
+          "editorKind": "blocks",
+          "state": "canonical"
+        },
+        {
+          "id": "page2",
+          "mode": "python",
+          "editorKind": "blocks",
+          "state": "raw-only"
+        }
+      ]
+    }
+  },
+  "edited": {
+    "state": {
+      "title": "derived-uno-sensor-shell",
+      "dirty": true,
+      "running": false,
+      "documentId": 1,
+      "editVersion": 259,
+      "document": {
+        "schemaVersion": 1,
+        "activePageId": "page1",
+        "pages": [
+          {
+            "id": "page0",
+            "mode": "realtime",
+            "editorKind": "blocks",
+            "state": "raw-only"
+          },
+          {
+            "id": "page1",
+            "mode": "cpp",
+            "editorKind": "blocks",
+            "state": "canonical"
+          },
+          {
+            "id": "page2",
+            "mode": "python",
+            "editorKind": "blocks",
+            "state": "raw-only"
+          }
+        ]
+      }
+    },
+    "project": {
+      "targets": [
+        {
+          "isStage": true,
+          "name": "Stage",
+          "variables": {
+            "`jEk@4|i[#Fk?(8x)AV.-my variable": [
+              "my variable",
+              0
+            ],
+            "6uDiw7^l/C*S6T#}3[=H": [
+              "a",
+              0
+            ],
+            "sensor-text": [
+              "消息",
+              "saved text must not initialize C++"
+            ]
+          },
+          "lists": {
+            "sensor-list": [
+              "记录",
+              [
+                "saved list must not initialize C++"
+              ]
+            ]
+          },
+          "broadcasts": {},
+          "blocks": {},
+          "comments": {},
+          "currentCostume": 0,
+          "costumes": [
+            {
+              "assetId": "f82f50d42833251e922d2fe26fbf1772",
+              "name": "backdrop1",
+              "bitmapResolution": 1,
+              "md5ext": "f82f50d42833251e922d2fe26fbf1772.svg",
+              "dataFormat": "svg",
+              "rotationCenterX": 240,
+              "rotationCenterY": 180
+            }
+          ],
+          "sounds": [
+            {
+              "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+              "name": "pop",
+              "dataFormat": "wav",
+              "format": "",
+              "rate": 48000,
+              "sampleCount": 1123,
+              "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+            }
+          ],
+          "volume": 100,
+          "layerOrder": 0,
+          "tempo": 60,
+          "videoTransparency": 50,
+          "videoState": "off",
+          "textToSpeechLanguage": null
+        },
+        {
+          "isStage": false,
+          "name": "Mind+",
+          "variables": {},
+          "lists": {},
+          "broadcasts": {},
+          "blocks": {
+            "sensor-hat": {
+              "opcode": "event_whenarduinobegin",
+              "next": "ccraft-import-0",
+              "parent": null,
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 64
+            },
+            "ccraft-import-0": {
+              "opcode": "arduino_serial_serialBegin",
+              "next": "sensor-set",
+              "parent": "sensor-hat",
+              "inputs": {},
+              "fields": {
+                "VALUE": [
+                  "9600",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "sensor-set": {
+              "opcode": "data_setStringto",
+              "next": "sensor-add",
+              "parent": "ccraft-import-0",
+              "inputs": {
+                "VALUE": [
+                  3,
+                  "sensor-substring",
+                  [
+                    10,
+                    ""
+                  ]
+                ]
+              },
+              "fields": {
+                "STRING": [
+                  "消息",
+                  "sensor-text"
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "sensor-substring": {
+              "opcode": "operator_textsrobotseven",
+              "next": null,
+              "parent": "sensor-set",
+              "inputs": {
+                "STRING1": [
+                  1,
+                  [
+                    10,
+                    "hello"
+                  ]
+                ],
+                "STRING2": [
+                  1,
+                  [
+                    4,
+                    "1"
+                  ]
+                ],
+                "STRING3": [
+                  1,
+                  [
+                    4,
+                    "3"
+                  ]
+                ]
+              },
+              "fields": {
+                "LIST1": [
+                  "first",
+                  null
+                ],
+                "LIST2": [
+                  "first",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "sensor-add": {
+              "opcode": "data_addtolist",
+              "next": "sensor-call",
+              "parent": "sensor-set",
+              "inputs": {
+                "ITEM": [
+                  3,
+                  "sensor-value",
+                  [
+                    10,
+                    ""
+                  ]
+                ]
+              },
+              "fields": {
+                "LIST": [
+                  "记录",
+                  "sensor-list"
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "sensor-value": {
+              "opcode": "data_string",
+              "next": null,
+              "parent": "sensor-add",
+              "inputs": {},
+              "fields": {
+                "STRING": [
+                  "消息",
+                  "sensor-text"
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "sensor-call": {
+              "opcode": "procedures_call",
+              "next": "print0",
+              "parent": "sensor-add",
+              "inputs": {
+                "sensor-arg": [
+                  1,
+                  [
+                    10,
+                    "中文"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": false,
+              "mutation": {
+                "tagName": "mutation",
+                "children": [],
+                "proccode": "输出 %s",
+                "argumentids": "[\"sensor-arg\"]",
+                "warp": "false"
+              }
+            },
+            "print0": {
+              "opcode": "arduino_serial_serialPrint",
+              "next": "print1",
+              "parent": "sensor-call",
+              "inputs": {
+                "VALUE": [
+                  3,
+                  "NyKPN$^N_wMN8XV??T]G",
+                  [
+                    10,
+                    "0"
+                  ]
+                ]
+              },
+              "fields": {
+                "EOL": [
+                  "warp",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "print1": {
+              "opcode": "arduino_serial_serialPrint",
+              "next": "print2",
+              "parent": "print0",
+              "inputs": {
+                "VALUE": [
+                  3,
+                  "X3}E#jCWfPm?HyF31Sm7",
+                  [
+                    10,
+                    "0"
+                  ]
+                ]
+              },
+              "fields": {
+                "EOL": [
+                  "warp",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "print2": {
+              "opcode": "arduino_serial_serialPrint",
+              "next": "print3",
+              "parent": "print1",
+              "inputs": {
+                "VALUE": [
+                  3,
+                  "#rK]mvSrRMxh;6r*/z+K",
+                  [
+                    10,
+                    "0"
+                  ]
+                ]
+              },
+              "fields": {
+                "EOL": [
+                  "warp",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "print3": {
+              "opcode": "arduino_serial_serialPrint",
+              "next": "print4",
+              "parent": "print2",
+              "inputs": {
+                "VALUE": [
+                  3,
+                  "copied-NyKPN$^N_wMN8XV??T]G",
+                  [
+                    10,
+                    "0"
+                  ]
+                ]
+              },
+              "fields": {
+                "EOL": [
+                  "warp",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "print4": {
+              "opcode": "arduino_serial_serialPrint",
+              "next": "print5",
+              "parent": "print3",
+              "inputs": {
+                "VALUE": [
+                  3,
+                  "copied-X3}E#jCWfPm?HyF31Sm7",
+                  [
+                    10,
+                    "0"
+                  ]
+                ]
+              },
+              "fields": {
+                "EOL": [
+                  "warp",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "print5": {
+              "opcode": "arduino_serial_serialPrint",
+              "next": null,
+              "parent": "print4",
+              "inputs": {
+                "VALUE": [
+                  3,
+                  "copied-#rK]mvSrRMxh;6r*/z+K",
+                  [
+                    10,
+                    "0"
+                  ]
+                ]
+              },
+              "fields": {
+                "EOL": [
+                  "warp",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "sensor-definition": {
+              "opcode": "procedures_definition",
+              "next": "sensor-proc-print",
+              "parent": null,
+              "inputs": {
+                "custom_block": [
+                  1,
+                  "sensor-prototype"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 450,
+              "y": 400
+            },
+            "sensor-prototype": {
+              "opcode": "procedures_prototype",
+              "next": null,
+              "parent": "sensor-definition",
+              "inputs": {
+                "sensor-arg": [
+                  1,
+                  "sensor-arg-shadow"
+                ]
+              },
+              "fields": {},
+              "shadow": true,
+              "topLevel": false,
+              "mutation": {
+                "tagName": "mutation",
+                "children": [],
+                "proccode": "输出 %s",
+                "argumentids": "[\"sensor-arg\"]",
+                "argumentnames": "[\"内容\"]",
+                "argumentdefaults": "[\"\"]",
+                "warp": "false"
+              }
+            },
+            "sensor-arg-shadow": {
+              "opcode": "argument_reporter_string_number",
+              "next": null,
+              "parent": "sensor-prototype",
+              "inputs": {},
+              "fields": {
+                "VALUE": [
+                  "内容",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "sensor-proc-print": {
+              "opcode": "arduino_serial_serialPrint",
+              "next": null,
+              "parent": "sensor-definition",
+              "inputs": {
+                "VALUE": [
+                  3,
+                  "sensor-proc-arg",
+                  [
+                    10,
+                    ""
+                  ]
+                ]
+              },
+              "fields": {
+                "EOL": [
+                  "warp",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "sensor-proc-arg": {
+              "opcode": "argument_reporter_string_number",
+              "next": null,
+              "parent": "sensor-proc-print",
+              "inputs": {},
+              "fields": {
+                "VALUE": [
+                  "内容",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "NyKPN$^N_wMN8XV??T]G": {
+              "opcode": "dfr0022_readGrayscale",
+              "next": null,
+              "parent": "print0",
+              "inputs": {},
+              "fields": {
+                "PIN": [
+                  "A1",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "X3}E#jCWfPm?HyF31Sm7": {
+              "opcode": "sen0114_readMoisture",
+              "next": null,
+              "parent": "print1",
+              "inputs": {},
+              "fields": {
+                "PIN": [
+                  "A2",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "#rK]mvSrRMxh;6r*/z+K": {
+              "opcode": "dfr0076_readFlameSensor",
+              "next": null,
+              "parent": "print2",
+              "inputs": {},
+              "fields": {
+                "PIN": [
+                  "A3",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "copied-NyKPN$^N_wMN8XV??T]G": {
+              "opcode": "dfr0022_readGrayscale",
+              "next": null,
+              "parent": "print3",
+              "inputs": {},
+              "fields": {
+                "PIN": [
+                  "A1",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "copied-X3}E#jCWfPm?HyF31Sm7": {
+              "opcode": "sen0114_readMoisture",
+              "next": null,
+              "parent": "print4",
+              "inputs": {},
+              "fields": {
+                "PIN": [
+                  "A2",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "copied-#rK]mvSrRMxh;6r*/z+K": {
+              "opcode": "dfr0076_readFlameSensor",
+              "next": null,
+              "parent": "print5",
+              "inputs": {},
+              "fields": {
+                "PIN": [
+                  "A3",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            }
+          },
+          "comments": {
+            "j_%WHR4cRcDU+|OKR!GG": {
+              "blockId": "(fgTt1PRfMbzexKueihd",
+              "x": 879.3982049447519,
+              "y": 275.48148148148147,
+              "width": 200,
+              "height": 200,
+              "minimized": false,
+              "text": "按下按钮，风扇开始转动"
+            },
+            ")WvDH4aasJ.?~QBY[T{/": {
+              "blockId": ":G-drC(XM+iaUR/B%B1;",
+              "x": 778.6574642040111,
+              "y": 637.5555555555555,
+              "width": 200,
+              "height": 200,
+              "minimized": false,
+              "text": "松开按钮，风扇停止转动"
+            },
+            "M`AJ_s]DVDsh/2IT[|HM": {
+              "blockId": "x=f8W[(V.dV.ACbDByDi",
+              "x": 1290.0333379109702,
+              "y": 304.962962962963,
+              "width": 200,
+              "height": 200,
+              "minimized": false,
+              "text": "利用200作为阈值"
+            },
+            "_*3nI[[Vse}64;[jd3{S": {
+              "blockId": "?p89-UN6sAxp-.-W9fz4",
+              "x": 1230.509316055863,
+              "y": 553.7037037037037,
+              "width": 200,
+              "height": 200,
+              "minimized": false,
+              "text": "对着麦克风吹气，LED灯熄灭，等待1秒后重新点亮LED"
+            },
+            "6MPlVK8VMe{.D.tyRfuw": {
+              "blockId": "ec9F@f2[eXPLMteeQxNP",
+              "x": 1984.790029172544,
+              "y": -52.666666666666615,
+              "width": 611.8515625,
+              "height": 143.70364379882812,
+              "minimized": false,
+              "text": "当读取旋钮值低于150时，2-7号灯熄灭，1号灯逐渐变色"
+            },
+            "2MI{wVty)F$k`3:LUO7%": {
+              "blockId": "ImMOk#0N.,xdMeUM*wx%",
+              "x": 1981.1218844166497,
+              "y": 201.1111111111112,
+              "width": 617.185302734375,
+              "height": 147.370361328125,
+              "minimized": false,
+              "text": "当读取旋钮值在150-300之间时，3-7号灯熄灭，1-2号灯逐渐变色"
+            },
+            ",L~D60+%@l3AB^(Br7B9": {
+              "blockId": "G-Sbgk]gSq{5y}yP3@1C",
+              "x": 1985.9345449518273,
+              "y": 472.5185185185186,
+              "width": 576.2962646484375,
+              "height": 142.22222900390625,
+              "minimized": false,
+              "text": "当读取旋钮值在300-450之间时，4-7号灯熄灭，1-3号灯逐渐变色"
+            },
+            "3xQq$J^2kim0!gQ+QvVT": {
+              "blockId": "ga~-6AoQ@=L59*lzV3=O",
+              "x": 1982.9715819888647,
+              "y": 748.9629629629629,
+              "width": 589.6295166015625,
+              "height": 122.96295166015625,
+              "minimized": false,
+              "text": "当读取旋钮值在450-600之间时，5-7号灯熄灭，1-4号灯逐渐变色"
+            },
+            "RnMb7CM?0y[$+0?BO;,,": {
+              "blockId": "%rnG_@,UxHj`Z2p0PPWN",
+              "x": 1980.0086190259017,
+              "y": 1016.5185185185186,
+              "width": 597.0369873046875,
+              "height": 122.96295166015625,
+              "minimized": false,
+              "text": "当读取旋钮值在600-750之间时，6-7号灯熄灭，1-5号灯逐渐变色"
+            },
+            "gS@PnJlSCtf*n)PSk]WR": {
+              "blockId": "I?l6HN6w2,|OXR7e!S7D",
+              "x": 1984.453063470346,
+              "y": 1291.4814814814815,
+              "width": 583.70361328125,
+              "height": 130.370361328125,
+              "minimized": false,
+              "text": "当读取旋钮值在750-900之间时，7号灯熄灭，1-6号灯逐渐变色"
+            },
+            "ZZ9SdTnzXk#`,HG^x@KZ": {
+              "blockId": "$*%?8@N3$P@hlVJ-0:YA",
+              "x": 1985.4037082813404,
+              "y": 1599.4814814814815,
+              "width": 571.851806640625,
+              "height": 133.33331298828125,
+              "minimized": false,
+              "text": "当读取旋钮值高于900是，全部灯渐变色"
+            },
+            "fW^@]|)U(!yd2Du:JK/~": {
+              "blockId": "UoYuRhO++$xtW?lF%ktY",
+              "x": 1469.9444554646811,
+              "y": -471.4814814814814,
+              "width": 299.2591552734375,
+              "height": 133.33334350585938,
+              "minimized": false,
+              "text": "设置等待参数，共7个灯，灯亮度255"
+            },
+            ".B04#WNyx#Es/t/mgsB5": {
+              "blockId": "5S9bOkiR6[-byU_^(8`2",
+              "x": 1564.5369603192364,
+              "y": -162.14814814814815,
+              "width": 186.666748046875,
+              "height": 127.40740966796875,
+              "minimized": false,
+              "text": "设置0-7灯显示渐变色从1-360"
+            },
+            "1G`y]*9VcU)-=:9d05/_": {
+              "blockId": "ZrF5,sa7{P[zZBz*F]o%",
+              "x": 1119.9528753492568,
+              "y": -41.85185185185182,
+              "width": 205.9259033203125,
+              "height": 122.96295166015625,
+              "minimized": false,
+              "text": "所有小灯移动一格"
+            },
+            "uqv}Y$XX2v|#C$%90CAZ": {
+              "blockId": "n]d,8/Lskn%D_B!viw}b",
+              "x": 982.5093007970738,
+              "y": -722.7407407407405,
+              "width": 228.14813232421875,
+              "height": 96.29638671875,
+              "minimized": false,
+              "text": "检测按钮是否被按下"
+            },
+            "jTQXb+NDGV*N$boxY1pp": {
+              "blockId": ":(MsukKhYTL!n6FFiO}+",
+              "x": 1481.2844554759838,
+              "y": -665.2592592592591,
+              "width": 201.4814453125,
+              "height": 127.40740966796875,
+              "minimized": false,
+              "text": "显示文字“SQUARE”"
+            },
+            "N0A-8Z:Y1gi9e{.76(yO": {
+              "blockId": "x_}3hpVdV6QjI{j1oW-t",
+              "x": 1144.6824208012333,
+              "y": -492.22222222222206,
+              "width": 161.4815673828125,
+              "height": 94.8148193359375,
+              "minimized": false,
+              "text": "舵机旋转90度"
+            },
+            "dlu@#|?C?6wytFQTC_X*": {
+              "blockId": "v8]0tRQ02h(tO]Iobcqz",
+              "x": 1131.8426589259395,
+              "y": -341.7037037037035,
+              "width": 194.0740966796875,
+              "height": 106.66668701171875,
+              "minimized": false,
+              "text": "舵机旋转0度"
+            },
+            "Fi,z~_SZS/,AfPc2-^%u": {
+              "blockId": "_/4EW}0wAwTv@h[@7+!%",
+              "x": 174.1847510161224,
+              "y": -399.185185185185,
+              "width": 207.40740966796875,
+              "height": 108.148193359375,
+              "minimized": false,
+              "text": "显示文字“NO”"
+            },
+            "}/o[C(rVwquq;thzJEzy": {
+              "blockId": "r*oKD+(Pk-q~(`6nNAQi",
+              "x": 1416.5163642388802,
+              "y": -739.3333333333331,
+              "width": 275.5555419921875,
+              "height": 87.40744018554688,
+              "minimized": false,
+              "text": "判断‘A’是否被按下"
+            },
+            "+gX:MyrOPBx|hoRJ%{/G": {
+              "blockId": "u|@J0i=BwqOC[FmL+0=*",
+              "x": 1417.1763042167381,
+              "y": -632.9629629629627,
+              "width": 274.0740966796875,
+              "height": 87.40740966796875,
+              "minimized": false,
+              "text": "向iot平台发送消息"
+            },
+            "Ev@(Su}m$Rmc#su~;yxj": {
+              "blockId": "HU308SJn`uwRNVb(.#]p",
+              "x": 1420.7665136831777,
+              "y": -530.1481481481479,
+              "width": 260.74072265625,
+              "height": 90.370361328125,
+              "minimized": false,
+              "text": "判断‘B’是否被按下"
+            },
+            "3ce.cGgpX(SK`ZOSQdL,": {
+              "blockId": "QmOnu9RtH2c;$bx*`.B]",
+              "x": 1425.8966991283276,
+              "y": -414.2962962962961,
+              "width": 272.5926513671875,
+              "height": 125.92584228515625,
+              "minimized": false,
+              "text": "判断'A'和'B'是否同时被按下"
+            },
+            "GzArTb.dgfW0ZV;gp;nm": {
+              "blockId": "tM|@-c__qlr*78ym`$pd",
+              "x": 1137.0399384321984,
+              "y": -245.70370370370512,
+              "width": 306.6666259765625,
+              "height": 102.22222900390625,
+              "minimized": false,
+              "text": "当Topic_x收到消息时运行"
+            },
+            "0RPTT]LPrNt]t`wYYwUl": {
+              "blockId": "h?y^R5B:Sxus4%m7^HHn",
+              "x": 543.8405592176648,
+              "y": -1147.185185185185,
+              "width": 459.25933837890625,
+              "height": 228.14813232421875,
+              "minimized": false,
+              "text": "                程序头部\n实验效果：\n 展示microbit无线功能，按下按键'A',无线发送一个\"A\",按下按键'B',无线发送一个\"B\",屏幕显示发送的内容"
+            },
+            "-CffzqLVVfY!a?_uZvY^": {
+              "blockId": "dMS;W;`PUr-lnC48fkH@",
+              "x": 1453.828429787247,
+              "y": -1021.2592592592623,
+              "width": 306.6666259765625,
+              "height": 137.77777099609375,
+              "minimized": false,
+              "text": "判断接收的无线数据值是否等于“button_A”"
+            },
+            "]Xob#pJ-O,_SsqOey:Qd": {
+              "blockId": "H2xqR9wv}/3A|#HG_8pD",
+              "x": 1432.8933892779878,
+              "y": -650.2962962962993,
+              "width": 328.888916015625,
+              "height": 131.851806640625,
+              "minimized": false,
+              "text": "判断接收的无线数据值是否等于“button_B”"
+            },
+            "G902fYChW^~YJ8BWp5(G": {
+              "blockId": "M5oYYTFj~RW%O!BHP,N3",
+              "x": 1469.1346858342486,
+              "y": -337.1111111111141,
+              "width": 354.073974609375,
+              "height": 128.88885498046875,
+              "minimized": false,
+              "text": "判断接收的无线数据值是否等于“button_A+B”"
+            },
+            "OXtxlaNX|l=cSL{}w!80": {
+              "blockId": "W-Jwn6=ezrmx)V4ag-.}",
+              "x": 466.8035221806279,
+              "y": -615.3333333333333,
+              "width": 539.2594604492188,
+              "height": 226.66671752929688,
+              "minimized": false,
+              "text": "这是主程序头部，主程序头部下面的模块序列，开机自动执行\nP0 接喇叭\n效果：\n通过接收不同无线数据，显示不同的文字"
+            },
+            "z[;Y~`!`^w5^Ogq5;mQi": {
+              "blockId": "%V1S,f~blN$1/t$S/[AP",
+              "x": 995.546334019414,
+              "y": -307.92592592592587,
+              "width": 417.77783203125,
+              "height": 121.4814453125,
+              "minimized": false,
+              "text": "一只手触摸GND，一只手触摸P0，这个条件将被触发5*5点阵显示头骨"
+            },
+            "2Vim_H/~dr;TJj|Xo$7u": {
+              "blockId": "L#}W/{?5wZecE.Jy[-oc",
+              "x": 994.0648525379324,
+              "y": -135.77777777777771,
+              "width": 422.2222900390625,
+              "height": 122.9630126953125,
+              "minimized": false,
+              "text": "一只手触摸GND，一只手触摸P1，这个条件将被触发5*5点阵显示头骨"
+            },
+            "*2%PXObzV`gqR[FV1yHT": {
+              "blockId": "slHrA{pj`3`i_n+6,vlR",
+              "x": 999.9907784638583,
+              "y": 23.037037037037095,
+              "width": 414.8148193359375,
+              "height": 115.55560302734375,
+              "minimized": false,
+              "text": "一只手触摸GND，一只手触摸P2，这个条件将被触发5*5点阵显示头骨"
+            },
+            "`*R4GnwaaT*d_nO;e7uC": {
+              "blockId": "t;=4p.VX|)$ovUD}mLs=",
+              "x": 1141.6204271669753,
+              "y": -138.74074074074076,
+              "width": 240,
+              "height": 106.66665649414062,
+              "minimized": false,
+              "text": "点亮P1引脚的LED灯"
+            },
+            "yJYJiV:_ON_08HgOV60.": {
+              "blockId": "l4R?8$ao+ww!F|NN$hIV",
+              "x": 900.4352419817891,
+              "y": -171.3333333333333,
+              "width": 244.4444580078125,
+              "height": 93.3333740234375,
+              "minimized": false,
+              "text": "熄灭P1引脚的LED灯"
+            },
+            "B28CvB=ztb%vHC+}pZlU": {
+              "blockId": "m^ixWJ33A/nr+QMi=.(r",
+              "x": 677.0740340197528,
+              "y": -6.740740740740691,
+              "width": 112.592529296875,
+              "height": 100.74072265625,
+              "minimized": false,
+              "text": "等待1秒"
+            },
+            "*$ETH:o|bqCh@A7}2bd3": {
+              "blockId": "{{CuyS?}e[oiXsne^J:_",
+              "x": 1159.1229799058701,
+              "y": -259.4814814814814,
+              "width": 280,
+              "height": 93.33334350585938,
+              "minimized": false,
+              "text": "判断按钮模块是否被按下"
+            },
+            "/nGdb/E21b7TN_Lq(q{M": {
+              "blockId": "t.+S5B}T(#Vqqz(}R=XO",
+              "x": 932.1668832567002,
+              "y": -72.37037037037032,
+              "width": 262.2222900390625,
+              "height": 99.25927734375,
+              "minimized": false,
+              "text": "P1输出P0读取的模拟值"
+            },
+            "?L|.C0;mRMZ8UaKI3ZpV": {
+              "blockId": "Hpo+V2=1_H[Desx=Kp)W",
+              "x": 1305.4566958392109,
+              "y": -315.7777777777777,
+              "width": 300.74072265625,
+              "height": 136.2962646484375,
+              "minimized": false,
+              "text": "用200作为阈值，判断是否吹气；数值可以自定义"
+            },
+            "9W,.0JHI={7?*aMUt!;7": {
+              "blockId": "w{O^$at{$%(BqOgDL@rk",
+              "x": 1205.324130870678,
+              "y": -62.59259259259251,
+              "width": 248.888916015625,
+              "height": 99.25927734375,
+              "minimized": false,
+              "text": "熄灭3秒后打开LED灯"
+            },
+            "#2+^~qe/9OH%x7J1Xqbg": {
+              "blockId": "(BlSb7wAzdmiF)3MC.jC",
+              "x": 1211.5674243503147,
+              "y": -197.25925925925918,
+              "width": 349.629638671875,
+              "height": 102.22222900390625,
+              "minimized": false,
+              "text": "检测P1引脚上的按钮是否被按下"
+            },
+            "97pz^+oND*8S-BWB!Ztf": {
+              "blockId": ";,%NSSk3olb/8g(}PerX",
+              "x": 1251.0719197944359,
+              "y": 15.629629629629704,
+              "width": 234.0740966796875,
+              "height": 96.29629516601562,
+              "minimized": false,
+              "text": "判断A是否被按下"
+            },
+            "@0gWajrD/Z30r(6II[|D": {
+              "blockId": "R49uxf12YgXpl[{|v#/8",
+              "x": 1239.555502149794,
+              "y": 117.55555555555563,
+              "width": 234.0740966796875,
+              "height": 100.74072265625,
+              "minimized": false,
+              "text": "5*5点阵屏显示文字A"
+            },
+            "{KD9yG)aj(G)f^0[*BX*": {
+              "blockId": "$t1GiCXer^Vylm]@061P",
+              "x": 1352.0688140304,
+              "y": 260.96296296296305,
+              "width": 188.1480712890625,
+              "height": 130.370361328125,
+              "minimized": false,
+              "text": "无线发送数据据“button_A”"
+            },
+            "v(xu=ds;|sBGjunp^-tK": {
+              "blockId": "z:Uzz?0xWArQ)I/TR:u-",
+              "x": 1367.9146618313262,
+              "y": 473.4074074074075,
+              "width": 226.666748046875,
+              "height": 102.22222900390625,
+              "minimized": false,
+              "text": "判断B是否被按下"
+            },
+            "!ulV[`Ayce$eQl8@qtIT": {
+              "blockId": "4M.LChUnoK(heezwyl!F",
+              "x": 302.25920585349763,
+              "y": -79.48148148148135,
+              "width": 237.03704833984375,
+              "height": 93.3333740234375,
+              "minimized": false,
+              "text": "5*5点阵屏显示文字B"
+            },
+            "t@2?#(=s+U^baMAX~73,": {
+              "blockId": "AUx=wAXg^{lXMTL:Hpdw",
+              "x": 312.3559957433632,
+              "y": 204.66666666666677,
+              "width": 197.03704833984375,
+              "height": 133.33331298828125,
+              "minimized": false,
+              "text": "无线发送数据据“button_B”"
+            },
+            "Mbic!rM8[MUyPd)uMIM9": {
+              "blockId": "Wj7,`M2:Xid7.XJ*WdJ`",
+              "x": 1358.230032461661,
+              "y": 697.1111111111112,
+              "width": 229.629638671875,
+              "height": 96.29638671875,
+              "minimized": false,
+              "text": "判断A+B是否被按下"
+            },
+            "5ki{`-hrZ=hg7D%X*~_M": {
+              "blockId": "b(1SV-(|{2?4J1pya:P0",
+              "x": 320.37828742133263,
+              "y": 410.888888888889,
+              "width": 220.74072265625,
+              "height": 134.81475830078125,
+              "minimized": false,
+              "text": "5*5点阵屏显示文字A+B"
+            },
+            "*;[?{Ig/HP*UH9}O8fwh": {
+              "blockId": "`+%(uR0TKdq@|j0U:;EJ",
+              "x": 379.11581081814256,
+              "y": 712.8148148148149,
+              "width": 220.74072265625,
+              "height": 130.3702392578125,
+              "minimized": false,
+              "text": "无线发送数据据“button_A+B”"
+            },
+            "w,fe:VAK~*.xurRyA;Ct": {
+              "blockId": "Y|j#8q.KP9U82Z_k9kvu",
+              "x": 651.6789837943184,
+              "y": -428.29629629629625,
+              "width": 238.5184326171875,
+              "height": 111.111083984375,
+              "minimized": false,
+              "text": "判断按钮是否被按下"
+            }
+          },
+          "currentCostume": 0,
+          "costumes": [
+            {
+              "assetId": "883726cafbc2997008ba711c3d348c19",
+              "name": "Mind+1",
+              "bitmapResolution": 1,
+              "md5ext": "883726cafbc2997008ba711c3d348c19.svg",
+              "dataFormat": "svg",
+              "rotationCenterX": 47,
+              "rotationCenterY": 55
+            },
+            {
+              "assetId": "35b56db213a27ab0e0fd69390e857c04",
+              "name": "Mind+2",
+              "bitmapResolution": 1,
+              "md5ext": "35b56db213a27ab0e0fd69390e857c04.svg",
+              "dataFormat": "svg",
+              "rotationCenterX": 47,
+              "rotationCenterY": 55
+            },
+            {
+              "assetId": "f6169fc1ab935eed85bd0d42bd06861a",
+              "name": "Mind+3",
+              "bitmapResolution": 1,
+              "md5ext": "f6169fc1ab935eed85bd0d42bd06861a.svg",
+              "dataFormat": "svg",
+              "rotationCenterX": 47,
+              "rotationCenterY": 55
+            }
+          ],
+          "sounds": [
+            {
+              "assetId": "83c36d806dc92327b9e7049a565c6bff",
+              "name": "Meow",
+              "dataFormat": "wav",
+              "format": "",
+              "rate": 48000,
+              "sampleCount": 40681,
+              "md5ext": "83c36d806dc92327b9e7049a565c6bff.wav"
+            }
+          ],
+          "volume": 100,
+          "layerOrder": 1,
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "size": 100,
+          "direction": 90,
+          "draggable": false,
+          "rotationStyle": "all around"
+        }
+      ],
+      "monitors": [],
+      "device": {
+        "deviceId": "arduinoUno",
+        "type": "arduino"
+      },
+      "programMode": "upload",
+      "extensions": [],
+      "deviceExtensions": [
+        "dfr0022",
+        "dfr0076",
+        "mindplusCppCore",
+        "sen0114"
+      ],
+      "meta": {
+        "semver": "3.0.0",
+        "vm": "0.2.0-prerelease.20250609145235",
+        "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+      }
+    }
+  },
+  "reimported": {
+    "title": "sensor-complete",
+    "dirty": true,
+    "running": false,
+    "documentId": 3,
+    "editVersion": 261,
+    "document": {
+      "schemaVersion": 1,
+      "activePageId": "page1",
+      "pages": [
+        {
+          "id": "page0",
+          "mode": "realtime",
+          "editorKind": "blocks",
+          "state": "raw-only"
+        },
+        {
+          "id": "page1",
+          "mode": "cpp",
+          "editorKind": "blocks",
+          "state": "canonical"
+        },
+        {
+          "id": "page2",
+          "mode": "python",
+          "editorKind": "blocks",
+          "state": "raw-only"
+        }
+      ]
+    }
+  },
+  "reopened": {
+    "state": {
+      "title": "sensor-complete",
+      "dirty": true,
+      "running": false,
+      "documentId": 3,
+      "editVersion": 261,
+      "document": {
+        "schemaVersion": 1,
+        "activePageId": "page1",
+        "pages": [
+          {
+            "id": "page0",
+            "mode": "realtime",
+            "editorKind": "blocks",
+            "state": "raw-only"
+          },
+          {
+            "id": "page1",
+            "mode": "cpp",
+            "editorKind": "blocks",
+            "state": "canonical"
+          },
+          {
+            "id": "page2",
+            "mode": "python",
+            "editorKind": "blocks",
+            "state": "raw-only"
+          }
+        ]
+      }
+    },
+    "project": {
+      "targets": [
+        {
+          "isStage": true,
+          "name": "Stage",
+          "variables": {
+            "`jEk@4|i[#Fk?(8x)AV.-my variable": [
+              "my variable",
+              0
+            ],
+            "6uDiw7^l/C*S6T#}3[=H": [
+              "a",
+              0
+            ],
+            "sensor-text": [
+              "消息",
+              "saved text must not initialize C++"
+            ]
+          },
+          "lists": {
+            "sensor-list": [
+              "记录",
+              [
+                "saved list must not initialize C++"
+              ]
+            ]
+          },
+          "broadcasts": {},
+          "blocks": {},
+          "comments": {},
+          "currentCostume": 0,
+          "costumes": [
+            {
+              "assetId": "f82f50d42833251e922d2fe26fbf1772",
+              "name": "backdrop1",
+              "bitmapResolution": 1,
+              "md5ext": "f82f50d42833251e922d2fe26fbf1772.svg",
+              "dataFormat": "svg",
+              "rotationCenterX": 240,
+              "rotationCenterY": 180
+            }
+          ],
+          "sounds": [
+            {
+              "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+              "name": "pop",
+              "dataFormat": "wav",
+              "format": "",
+              "rate": 48000,
+              "sampleCount": 1123,
+              "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+            }
+          ],
+          "volume": 100,
+          "layerOrder": 0,
+          "tempo": 60,
+          "videoTransparency": 50,
+          "videoState": "off",
+          "textToSpeechLanguage": null
+        },
+        {
+          "isStage": false,
+          "name": "Mind+",
+          "variables": {},
+          "lists": {},
+          "broadcasts": {},
+          "blocks": {
+            "sensor-hat": {
+              "opcode": "event_whenarduinobegin",
+              "next": "ccraft-import-0",
+              "parent": null,
+              "inputs": {},
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 64,
+              "y": 64
+            },
+            "ccraft-import-0": {
+              "opcode": "arduino_serial_serialBegin",
+              "next": "sensor-set",
+              "parent": "sensor-hat",
+              "inputs": {},
+              "fields": {
+                "VALUE": [
+                  "9600",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "sensor-set": {
+              "opcode": "data_setStringto",
+              "next": "sensor-add",
+              "parent": "ccraft-import-0",
+              "inputs": {
+                "VALUE": [
+                  3,
+                  "sensor-substring",
+                  [
+                    10,
+                    ""
+                  ]
+                ]
+              },
+              "fields": {
+                "STRING": [
+                  "消息",
+                  "sensor-text"
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "sensor-substring": {
+              "opcode": "operator_textsrobotseven",
+              "next": null,
+              "parent": "sensor-set",
+              "inputs": {
+                "STRING1": [
+                  1,
+                  [
+                    10,
+                    "hello"
+                  ]
+                ],
+                "STRING2": [
+                  1,
+                  [
+                    4,
+                    "1"
+                  ]
+                ],
+                "STRING3": [
+                  1,
+                  [
+                    4,
+                    "3"
+                  ]
+                ]
+              },
+              "fields": {
+                "LIST1": [
+                  "first",
+                  null
+                ],
+                "LIST2": [
+                  "first",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "sensor-add": {
+              "opcode": "data_addtolist",
+              "next": "sensor-call",
+              "parent": "sensor-set",
+              "inputs": {
+                "ITEM": [
+                  3,
+                  "sensor-value",
+                  [
+                    10,
+                    ""
+                  ]
+                ]
+              },
+              "fields": {
+                "LIST": [
+                  "记录",
+                  "sensor-list"
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "sensor-value": {
+              "opcode": "data_string",
+              "next": null,
+              "parent": "sensor-add",
+              "inputs": {},
+              "fields": {
+                "STRING": [
+                  "消息",
+                  "sensor-text"
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "sensor-call": {
+              "opcode": "procedures_call",
+              "next": "print0",
+              "parent": "sensor-add",
+              "inputs": {
+                "sensor-arg": [
+                  1,
+                  [
+                    10,
+                    "中文"
+                  ]
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": false,
+              "mutation": {
+                "tagName": "mutation",
+                "children": [],
+                "proccode": "输出 %s",
+                "argumentids": "[\"sensor-arg\"]",
+                "warp": "false"
+              }
+            },
+            "print0": {
+              "opcode": "arduino_serial_serialPrint",
+              "next": "print1",
+              "parent": "sensor-call",
+              "inputs": {
+                "VALUE": [
+                  3,
+                  "NyKPN$^N_wMN8XV??T]G",
+                  [
+                    10,
+                    "0"
+                  ]
+                ]
+              },
+              "fields": {
+                "EOL": [
+                  "warp",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "NyKPN$^N_wMN8XV??T]G": {
+              "opcode": "dfr0022_readGrayscale",
+              "next": null,
+              "parent": "print0",
+              "inputs": {},
+              "fields": {
+                "PIN": [
+                  "A1",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "print1": {
+              "opcode": "arduino_serial_serialPrint",
+              "next": "print2",
+              "parent": "print0",
+              "inputs": {
+                "VALUE": [
+                  3,
+                  "X3}E#jCWfPm?HyF31Sm7",
+                  [
+                    10,
+                    "0"
+                  ]
+                ]
+              },
+              "fields": {
+                "EOL": [
+                  "warp",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "X3}E#jCWfPm?HyF31Sm7": {
+              "opcode": "sen0114_readMoisture",
+              "next": null,
+              "parent": "print1",
+              "inputs": {},
+              "fields": {
+                "PIN": [
+                  "A2",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "print2": {
+              "opcode": "arduino_serial_serialPrint",
+              "next": "print3",
+              "parent": "print1",
+              "inputs": {
+                "VALUE": [
+                  3,
+                  "#rK]mvSrRMxh;6r*/z+K",
+                  [
+                    10,
+                    "0"
+                  ]
+                ]
+              },
+              "fields": {
+                "EOL": [
+                  "warp",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "#rK]mvSrRMxh;6r*/z+K": {
+              "opcode": "dfr0076_readFlameSensor",
+              "next": null,
+              "parent": "print2",
+              "inputs": {},
+              "fields": {
+                "PIN": [
+                  "A3",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "print3": {
+              "opcode": "arduino_serial_serialPrint",
+              "next": "print4",
+              "parent": "print2",
+              "inputs": {
+                "VALUE": [
+                  3,
+                  "copied-NyKPN$^N_wMN8XV??T]G",
+                  [
+                    10,
+                    "0"
+                  ]
+                ]
+              },
+              "fields": {
+                "EOL": [
+                  "warp",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "copied-NyKPN$^N_wMN8XV??T]G": {
+              "opcode": "dfr0022_readGrayscale",
+              "next": null,
+              "parent": "print3",
+              "inputs": {},
+              "fields": {
+                "PIN": [
+                  "A1",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "print4": {
+              "opcode": "arduino_serial_serialPrint",
+              "next": "print5",
+              "parent": "print3",
+              "inputs": {
+                "VALUE": [
+                  3,
+                  "copied-X3}E#jCWfPm?HyF31Sm7",
+                  [
+                    10,
+                    "0"
+                  ]
+                ]
+              },
+              "fields": {
+                "EOL": [
+                  "warp",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "copied-X3}E#jCWfPm?HyF31Sm7": {
+              "opcode": "sen0114_readMoisture",
+              "next": null,
+              "parent": "print4",
+              "inputs": {},
+              "fields": {
+                "PIN": [
+                  "A2",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "print5": {
+              "opcode": "arduino_serial_serialPrint",
+              "next": null,
+              "parent": "print4",
+              "inputs": {
+                "VALUE": [
+                  3,
+                  "copied-#rK]mvSrRMxh;6r*/z+K",
+                  [
+                    10,
+                    "0"
+                  ]
+                ]
+              },
+              "fields": {
+                "EOL": [
+                  "warp",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "copied-#rK]mvSrRMxh;6r*/z+K": {
+              "opcode": "dfr0076_readFlameSensor",
+              "next": null,
+              "parent": "print5",
+              "inputs": {},
+              "fields": {
+                "PIN": [
+                  "A3",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "sensor-definition": {
+              "opcode": "procedures_definition",
+              "next": "sensor-proc-print",
+              "parent": null,
+              "inputs": {
+                "custom_block": [
+                  1,
+                  "sensor-prototype"
+                ]
+              },
+              "fields": {},
+              "shadow": false,
+              "topLevel": true,
+              "x": 450,
+              "y": 400
+            },
+            "sensor-prototype": {
+              "opcode": "procedures_prototype",
+              "next": null,
+              "parent": "sensor-definition",
+              "inputs": {
+                "sensor-arg": [
+                  1,
+                  "sensor-arg-shadow"
+                ]
+              },
+              "fields": {},
+              "shadow": true,
+              "topLevel": false,
+              "mutation": {
+                "tagName": "mutation",
+                "children": [],
+                "proccode": "输出 %s",
+                "argumentids": "[\"sensor-arg\"]",
+                "argumentnames": "[\"内容\"]",
+                "argumentdefaults": "[\"\"]",
+                "warp": "false"
+              }
+            },
+            "sensor-arg-shadow": {
+              "opcode": "argument_reporter_string_number",
+              "next": null,
+              "parent": "sensor-prototype",
+              "inputs": {},
+              "fields": {
+                "VALUE": [
+                  "内容",
+                  null
+                ]
+              },
+              "shadow": true,
+              "topLevel": false
+            },
+            "sensor-proc-print": {
+              "opcode": "arduino_serial_serialPrint",
+              "next": null,
+              "parent": "sensor-definition",
+              "inputs": {
+                "VALUE": [
+                  3,
+                  "sensor-proc-arg",
+                  [
+                    10,
+                    ""
+                  ]
+                ]
+              },
+              "fields": {
+                "EOL": [
+                  "warp",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            },
+            "sensor-proc-arg": {
+              "opcode": "argument_reporter_string_number",
+              "next": null,
+              "parent": "sensor-proc-print",
+              "inputs": {},
+              "fields": {
+                "VALUE": [
+                  "内容",
+                  null
+                ]
+              },
+              "shadow": false,
+              "topLevel": false
+            }
+          },
+          "comments": {
+            "j_%WHR4cRcDU+|OKR!GG": {
+              "blockId": "(fgTt1PRfMbzexKueihd",
+              "x": 879.3982049447519,
+              "y": 275.48148148148147,
+              "width": 200,
+              "height": 200,
+              "minimized": false,
+              "text": "按下按钮，风扇开始转动"
+            },
+            ")WvDH4aasJ.?~QBY[T{/": {
+              "blockId": ":G-drC(XM+iaUR/B%B1;",
+              "x": 778.6574642040111,
+              "y": 637.5555555555555,
+              "width": 200,
+              "height": 200,
+              "minimized": false,
+              "text": "松开按钮，风扇停止转动"
+            },
+            "M`AJ_s]DVDsh/2IT[|HM": {
+              "blockId": "x=f8W[(V.dV.ACbDByDi",
+              "x": 1290.0333379109702,
+              "y": 304.962962962963,
+              "width": 200,
+              "height": 200,
+              "minimized": false,
+              "text": "利用200作为阈值"
+            },
+            "_*3nI[[Vse}64;[jd3{S": {
+              "blockId": "?p89-UN6sAxp-.-W9fz4",
+              "x": 1230.509316055863,
+              "y": 553.7037037037037,
+              "width": 200,
+              "height": 200,
+              "minimized": false,
+              "text": "对着麦克风吹气，LED灯熄灭，等待1秒后重新点亮LED"
+            },
+            "6MPlVK8VMe{.D.tyRfuw": {
+              "blockId": "ec9F@f2[eXPLMteeQxNP",
+              "x": 1984.790029172544,
+              "y": -52.666666666666615,
+              "width": 611.8515625,
+              "height": 143.70364379882812,
+              "minimized": false,
+              "text": "当读取旋钮值低于150时，2-7号灯熄灭，1号灯逐渐变色"
+            },
+            "2MI{wVty)F$k`3:LUO7%": {
+              "blockId": "ImMOk#0N.,xdMeUM*wx%",
+              "x": 1981.1218844166497,
+              "y": 201.1111111111112,
+              "width": 617.185302734375,
+              "height": 147.370361328125,
+              "minimized": false,
+              "text": "当读取旋钮值在150-300之间时，3-7号灯熄灭，1-2号灯逐渐变色"
+            },
+            ",L~D60+%@l3AB^(Br7B9": {
+              "blockId": "G-Sbgk]gSq{5y}yP3@1C",
+              "x": 1985.9345449518273,
+              "y": 472.5185185185186,
+              "width": 576.2962646484375,
+              "height": 142.22222900390625,
+              "minimized": false,
+              "text": "当读取旋钮值在300-450之间时，4-7号灯熄灭，1-3号灯逐渐变色"
+            },
+            "3xQq$J^2kim0!gQ+QvVT": {
+              "blockId": "ga~-6AoQ@=L59*lzV3=O",
+              "x": 1982.9715819888647,
+              "y": 748.9629629629629,
+              "width": 589.6295166015625,
+              "height": 122.96295166015625,
+              "minimized": false,
+              "text": "当读取旋钮值在450-600之间时，5-7号灯熄灭，1-4号灯逐渐变色"
+            },
+            "RnMb7CM?0y[$+0?BO;,,": {
+              "blockId": "%rnG_@,UxHj`Z2p0PPWN",
+              "x": 1980.0086190259017,
+              "y": 1016.5185185185186,
+              "width": 597.0369873046875,
+              "height": 122.96295166015625,
+              "minimized": false,
+              "text": "当读取旋钮值在600-750之间时，6-7号灯熄灭，1-5号灯逐渐变色"
+            },
+            "gS@PnJlSCtf*n)PSk]WR": {
+              "blockId": "I?l6HN6w2,|OXR7e!S7D",
+              "x": 1984.453063470346,
+              "y": 1291.4814814814815,
+              "width": 583.70361328125,
+              "height": 130.370361328125,
+              "minimized": false,
+              "text": "当读取旋钮值在750-900之间时，7号灯熄灭，1-6号灯逐渐变色"
+            },
+            "ZZ9SdTnzXk#`,HG^x@KZ": {
+              "blockId": "$*%?8@N3$P@hlVJ-0:YA",
+              "x": 1985.4037082813404,
+              "y": 1599.4814814814815,
+              "width": 571.851806640625,
+              "height": 133.33331298828125,
+              "minimized": false,
+              "text": "当读取旋钮值高于900是，全部灯渐变色"
+            },
+            "fW^@]|)U(!yd2Du:JK/~": {
+              "blockId": "UoYuRhO++$xtW?lF%ktY",
+              "x": 1469.9444554646811,
+              "y": -471.4814814814814,
+              "width": 299.2591552734375,
+              "height": 133.33334350585938,
+              "minimized": false,
+              "text": "设置等待参数，共7个灯，灯亮度255"
+            },
+            ".B04#WNyx#Es/t/mgsB5": {
+              "blockId": "5S9bOkiR6[-byU_^(8`2",
+              "x": 1564.5369603192364,
+              "y": -162.14814814814815,
+              "width": 186.666748046875,
+              "height": 127.40740966796875,
+              "minimized": false,
+              "text": "设置0-7灯显示渐变色从1-360"
+            },
+            "1G`y]*9VcU)-=:9d05/_": {
+              "blockId": "ZrF5,sa7{P[zZBz*F]o%",
+              "x": 1119.9528753492568,
+              "y": -41.85185185185182,
+              "width": 205.9259033203125,
+              "height": 122.96295166015625,
+              "minimized": false,
+              "text": "所有小灯移动一格"
+            },
+            "uqv}Y$XX2v|#C$%90CAZ": {
+              "blockId": "n]d,8/Lskn%D_B!viw}b",
+              "x": 982.5093007970738,
+              "y": -722.7407407407405,
+              "width": 228.14813232421875,
+              "height": 96.29638671875,
+              "minimized": false,
+              "text": "检测按钮是否被按下"
+            },
+            "jTQXb+NDGV*N$boxY1pp": {
+              "blockId": ":(MsukKhYTL!n6FFiO}+",
+              "x": 1481.2844554759838,
+              "y": -665.2592592592591,
+              "width": 201.4814453125,
+              "height": 127.40740966796875,
+              "minimized": false,
+              "text": "显示文字“SQUARE”"
+            },
+            "N0A-8Z:Y1gi9e{.76(yO": {
+              "blockId": "x_}3hpVdV6QjI{j1oW-t",
+              "x": 1144.6824208012333,
+              "y": -492.22222222222206,
+              "width": 161.4815673828125,
+              "height": 94.8148193359375,
+              "minimized": false,
+              "text": "舵机旋转90度"
+            },
+            "dlu@#|?C?6wytFQTC_X*": {
+              "blockId": "v8]0tRQ02h(tO]Iobcqz",
+              "x": 1131.8426589259395,
+              "y": -341.7037037037035,
+              "width": 194.0740966796875,
+              "height": 106.66668701171875,
+              "minimized": false,
+              "text": "舵机旋转0度"
+            },
+            "Fi,z~_SZS/,AfPc2-^%u": {
+              "blockId": "_/4EW}0wAwTv@h[@7+!%",
+              "x": 174.1847510161224,
+              "y": -399.185185185185,
+              "width": 207.40740966796875,
+              "height": 108.148193359375,
+              "minimized": false,
+              "text": "显示文字“NO”"
+            },
+            "}/o[C(rVwquq;thzJEzy": {
+              "blockId": "r*oKD+(Pk-q~(`6nNAQi",
+              "x": 1416.5163642388802,
+              "y": -739.3333333333331,
+              "width": 275.5555419921875,
+              "height": 87.40744018554688,
+              "minimized": false,
+              "text": "判断‘A’是否被按下"
+            },
+            "+gX:MyrOPBx|hoRJ%{/G": {
+              "blockId": "u|@J0i=BwqOC[FmL+0=*",
+              "x": 1417.1763042167381,
+              "y": -632.9629629629627,
+              "width": 274.0740966796875,
+              "height": 87.40740966796875,
+              "minimized": false,
+              "text": "向iot平台发送消息"
+            },
+            "Ev@(Su}m$Rmc#su~;yxj": {
+              "blockId": "HU308SJn`uwRNVb(.#]p",
+              "x": 1420.7665136831777,
+              "y": -530.1481481481479,
+              "width": 260.74072265625,
+              "height": 90.370361328125,
+              "minimized": false,
+              "text": "判断‘B’是否被按下"
+            },
+            "3ce.cGgpX(SK`ZOSQdL,": {
+              "blockId": "QmOnu9RtH2c;$bx*`.B]",
+              "x": 1425.8966991283276,
+              "y": -414.2962962962961,
+              "width": 272.5926513671875,
+              "height": 125.92584228515625,
+              "minimized": false,
+              "text": "判断'A'和'B'是否同时被按下"
+            },
+            "GzArTb.dgfW0ZV;gp;nm": {
+              "blockId": "tM|@-c__qlr*78ym`$pd",
+              "x": 1137.0399384321984,
+              "y": -245.70370370370512,
+              "width": 306.6666259765625,
+              "height": 102.22222900390625,
+              "minimized": false,
+              "text": "当Topic_x收到消息时运行"
+            },
+            "0RPTT]LPrNt]t`wYYwUl": {
+              "blockId": "h?y^R5B:Sxus4%m7^HHn",
+              "x": 543.8405592176648,
+              "y": -1147.185185185185,
+              "width": 459.25933837890625,
+              "height": 228.14813232421875,
+              "minimized": false,
+              "text": "                程序头部\n实验效果：\n 展示microbit无线功能，按下按键'A',无线发送一个\"A\",按下按键'B',无线发送一个\"B\",屏幕显示发送的内容"
+            },
+            "-CffzqLVVfY!a?_uZvY^": {
+              "blockId": "dMS;W;`PUr-lnC48fkH@",
+              "x": 1453.828429787247,
+              "y": -1021.2592592592623,
+              "width": 306.6666259765625,
+              "height": 137.77777099609375,
+              "minimized": false,
+              "text": "判断接收的无线数据值是否等于“button_A”"
+            },
+            "]Xob#pJ-O,_SsqOey:Qd": {
+              "blockId": "H2xqR9wv}/3A|#HG_8pD",
+              "x": 1432.8933892779878,
+              "y": -650.2962962962993,
+              "width": 328.888916015625,
+              "height": 131.851806640625,
+              "minimized": false,
+              "text": "判断接收的无线数据值是否等于“button_B”"
+            },
+            "G902fYChW^~YJ8BWp5(G": {
+              "blockId": "M5oYYTFj~RW%O!BHP,N3",
+              "x": 1469.1346858342486,
+              "y": -337.1111111111141,
+              "width": 354.073974609375,
+              "height": 128.88885498046875,
+              "minimized": false,
+              "text": "判断接收的无线数据值是否等于“button_A+B”"
+            },
+            "OXtxlaNX|l=cSL{}w!80": {
+              "blockId": "W-Jwn6=ezrmx)V4ag-.}",
+              "x": 466.8035221806279,
+              "y": -615.3333333333333,
+              "width": 539.2594604492188,
+              "height": 226.66671752929688,
+              "minimized": false,
+              "text": "这是主程序头部，主程序头部下面的模块序列，开机自动执行\nP0 接喇叭\n效果：\n通过接收不同无线数据，显示不同的文字"
+            },
+            "z[;Y~`!`^w5^Ogq5;mQi": {
+              "blockId": "%V1S,f~blN$1/t$S/[AP",
+              "x": 995.546334019414,
+              "y": -307.92592592592587,
+              "width": 417.77783203125,
+              "height": 121.4814453125,
+              "minimized": false,
+              "text": "一只手触摸GND，一只手触摸P0，这个条件将被触发5*5点阵显示头骨"
+            },
+            "2Vim_H/~dr;TJj|Xo$7u": {
+              "blockId": "L#}W/{?5wZecE.Jy[-oc",
+              "x": 994.0648525379324,
+              "y": -135.77777777777771,
+              "width": 422.2222900390625,
+              "height": 122.9630126953125,
+              "minimized": false,
+              "text": "一只手触摸GND，一只手触摸P1，这个条件将被触发5*5点阵显示头骨"
+            },
+            "*2%PXObzV`gqR[FV1yHT": {
+              "blockId": "slHrA{pj`3`i_n+6,vlR",
+              "x": 999.9907784638583,
+              "y": 23.037037037037095,
+              "width": 414.8148193359375,
+              "height": 115.55560302734375,
+              "minimized": false,
+              "text": "一只手触摸GND，一只手触摸P2，这个条件将被触发5*5点阵显示头骨"
+            },
+            "`*R4GnwaaT*d_nO;e7uC": {
+              "blockId": "t;=4p.VX|)$ovUD}mLs=",
+              "x": 1141.6204271669753,
+              "y": -138.74074074074076,
+              "width": 240,
+              "height": 106.66665649414062,
+              "minimized": false,
+              "text": "点亮P1引脚的LED灯"
+            },
+            "yJYJiV:_ON_08HgOV60.": {
+              "blockId": "l4R?8$ao+ww!F|NN$hIV",
+              "x": 900.4352419817891,
+              "y": -171.3333333333333,
+              "width": 244.4444580078125,
+              "height": 93.3333740234375,
+              "minimized": false,
+              "text": "熄灭P1引脚的LED灯"
+            },
+            "B28CvB=ztb%vHC+}pZlU": {
+              "blockId": "m^ixWJ33A/nr+QMi=.(r",
+              "x": 677.0740340197528,
+              "y": -6.740740740740691,
+              "width": 112.592529296875,
+              "height": 100.74072265625,
+              "minimized": false,
+              "text": "等待1秒"
+            },
+            "*$ETH:o|bqCh@A7}2bd3": {
+              "blockId": "{{CuyS?}e[oiXsne^J:_",
+              "x": 1159.1229799058701,
+              "y": -259.4814814814814,
+              "width": 280,
+              "height": 93.33334350585938,
+              "minimized": false,
+              "text": "判断按钮模块是否被按下"
+            },
+            "/nGdb/E21b7TN_Lq(q{M": {
+              "blockId": "t.+S5B}T(#Vqqz(}R=XO",
+              "x": 932.1668832567002,
+              "y": -72.37037037037032,
+              "width": 262.2222900390625,
+              "height": 99.25927734375,
+              "minimized": false,
+              "text": "P1输出P0读取的模拟值"
+            },
+            "?L|.C0;mRMZ8UaKI3ZpV": {
+              "blockId": "Hpo+V2=1_H[Desx=Kp)W",
+              "x": 1305.4566958392109,
+              "y": -315.7777777777777,
+              "width": 300.74072265625,
+              "height": 136.2962646484375,
+              "minimized": false,
+              "text": "用200作为阈值，判断是否吹气；数值可以自定义"
+            },
+            "9W,.0JHI={7?*aMUt!;7": {
+              "blockId": "w{O^$at{$%(BqOgDL@rk",
+              "x": 1205.324130870678,
+              "y": -62.59259259259251,
+              "width": 248.888916015625,
+              "height": 99.25927734375,
+              "minimized": false,
+              "text": "熄灭3秒后打开LED灯"
+            },
+            "#2+^~qe/9OH%x7J1Xqbg": {
+              "blockId": "(BlSb7wAzdmiF)3MC.jC",
+              "x": 1211.5674243503147,
+              "y": -197.25925925925918,
+              "width": 349.629638671875,
+              "height": 102.22222900390625,
+              "minimized": false,
+              "text": "检测P1引脚上的按钮是否被按下"
+            },
+            "97pz^+oND*8S-BWB!Ztf": {
+              "blockId": ";,%NSSk3olb/8g(}PerX",
+              "x": 1251.0719197944359,
+              "y": 15.629629629629704,
+              "width": 234.0740966796875,
+              "height": 96.29629516601562,
+              "minimized": false,
+              "text": "判断A是否被按下"
+            },
+            "@0gWajrD/Z30r(6II[|D": {
+              "blockId": "R49uxf12YgXpl[{|v#/8",
+              "x": 1239.555502149794,
+              "y": 117.55555555555563,
+              "width": 234.0740966796875,
+              "height": 100.74072265625,
+              "minimized": false,
+              "text": "5*5点阵屏显示文字A"
+            },
+            "{KD9yG)aj(G)f^0[*BX*": {
+              "blockId": "$t1GiCXer^Vylm]@061P",
+              "x": 1352.0688140304,
+              "y": 260.96296296296305,
+              "width": 188.1480712890625,
+              "height": 130.370361328125,
+              "minimized": false,
+              "text": "无线发送数据据“button_A”"
+            },
+            "v(xu=ds;|sBGjunp^-tK": {
+              "blockId": "z:Uzz?0xWArQ)I/TR:u-",
+              "x": 1367.9146618313262,
+              "y": 473.4074074074075,
+              "width": 226.666748046875,
+              "height": 102.22222900390625,
+              "minimized": false,
+              "text": "判断B是否被按下"
+            },
+            "!ulV[`Ayce$eQl8@qtIT": {
+              "blockId": "4M.LChUnoK(heezwyl!F",
+              "x": 302.25920585349763,
+              "y": -79.48148148148135,
+              "width": 237.03704833984375,
+              "height": 93.3333740234375,
+              "minimized": false,
+              "text": "5*5点阵屏显示文字B"
+            },
+            "t@2?#(=s+U^baMAX~73,": {
+              "blockId": "AUx=wAXg^{lXMTL:Hpdw",
+              "x": 312.3559957433632,
+              "y": 204.66666666666677,
+              "width": 197.03704833984375,
+              "height": 133.33331298828125,
+              "minimized": false,
+              "text": "无线发送数据据“button_B”"
+            },
+            "Mbic!rM8[MUyPd)uMIM9": {
+              "blockId": "Wj7,`M2:Xid7.XJ*WdJ`",
+              "x": 1358.230032461661,
+              "y": 697.1111111111112,
+              "width": 229.629638671875,
+              "height": 96.29638671875,
+              "minimized": false,
+              "text": "判断A+B是否被按下"
+            },
+            "5ki{`-hrZ=hg7D%X*~_M": {
+              "blockId": "b(1SV-(|{2?4J1pya:P0",
+              "x": 320.37828742133263,
+              "y": 410.888888888889,
+              "width": 220.74072265625,
+              "height": 134.81475830078125,
+              "minimized": false,
+              "text": "5*5点阵屏显示文字A+B"
+            },
+            "*;[?{Ig/HP*UH9}O8fwh": {
+              "blockId": "`+%(uR0TKdq@|j0U:;EJ",
+              "x": 379.11581081814256,
+              "y": 712.8148148148149,
+              "width": 220.74072265625,
+              "height": 130.3702392578125,
+              "minimized": false,
+              "text": "无线发送数据据“button_A+B”"
+            },
+            "w,fe:VAK~*.xurRyA;Ct": {
+              "blockId": "Y|j#8q.KP9U82Z_k9kvu",
+              "x": 651.6789837943184,
+              "y": -428.29629629629625,
+              "width": 238.5184326171875,
+              "height": 111.111083984375,
+              "minimized": false,
+              "text": "判断按钮是否被按下"
+            }
+          },
+          "currentCostume": 0,
+          "costumes": [
+            {
+              "assetId": "883726cafbc2997008ba711c3d348c19",
+              "name": "Mind+1",
+              "bitmapResolution": 1,
+              "md5ext": "883726cafbc2997008ba711c3d348c19.svg",
+              "dataFormat": "svg",
+              "rotationCenterX": 47,
+              "rotationCenterY": 55
+            },
+            {
+              "assetId": "35b56db213a27ab0e0fd69390e857c04",
+              "name": "Mind+2",
+              "bitmapResolution": 1,
+              "md5ext": "35b56db213a27ab0e0fd69390e857c04.svg",
+              "dataFormat": "svg",
+              "rotationCenterX": 47,
+              "rotationCenterY": 55
+            },
+            {
+              "assetId": "f6169fc1ab935eed85bd0d42bd06861a",
+              "name": "Mind+3",
+              "bitmapResolution": 1,
+              "md5ext": "f6169fc1ab935eed85bd0d42bd06861a.svg",
+              "dataFormat": "svg",
+              "rotationCenterX": 47,
+              "rotationCenterY": 55
+            }
+          ],
+          "sounds": [
+            {
+              "assetId": "83c36d806dc92327b9e7049a565c6bff",
+              "name": "Meow",
+              "dataFormat": "wav",
+              "format": "",
+              "rate": 48000,
+              "sampleCount": 40681,
+              "md5ext": "83c36d806dc92327b9e7049a565c6bff.wav"
+            }
+          ],
+          "volume": 100,
+          "layerOrder": 1,
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "size": 100,
+          "direction": 90,
+          "draggable": false,
+          "rotationStyle": "all around"
+        }
+      ],
+      "monitors": [],
+      "device": {
+        "deviceId": "arduinoUno",
+        "type": "arduino"
+      },
+      "programMode": "upload",
+      "extensions": [],
+      "deviceExtensions": [
+        "mindplusCppCore",
+        "dfr0022",
+        "sen0114",
+        "dfr0076"
+      ],
+      "meta": {
+        "semver": "3.0.0",
+        "vm": "0.2.0-prerelease.20250609145235",
+        "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+      }
+    }
+  },
+  "observed": {
+    "capture": {
+      "source": {
+        "documentId": 3,
+        "editVersion": 261,
+        "pageId": "page1",
+        "pageEditRevision": 3,
+        "adapterId": "ccraft-mindplus-cpp-canonical",
+        "definitionSetSha256": "4fef413e76eabb8036c25bf3682610e228888346f6ad3cb99e08014cdfe30466"
+      },
+      "project": {
+        "targets": [
+          {
+            "isStage": true,
+            "name": "Stage",
+            "variables": {
+              "`jEk@4|i[#Fk?(8x)AV.-my variable": [
+                "my variable",
+                0
+              ],
+              "6uDiw7^l/C*S6T#}3[=H": [
+                "a",
+                0
+              ],
+              "sensor-text": [
+                "消息",
+                "saved text must not initialize C++"
+              ]
+            },
+            "lists": {
+              "sensor-list": [
+                "记录",
+                [
+                  "saved list must not initialize C++"
+                ]
+              ]
+            },
+            "broadcasts": {},
+            "blocks": {},
+            "comments": {},
+            "currentCostume": 0,
+            "costumes": [
+              {
+                "assetId": "f82f50d42833251e922d2fe26fbf1772",
+                "name": "backdrop1",
+                "bitmapResolution": 1,
+                "md5ext": "f82f50d42833251e922d2fe26fbf1772.svg",
+                "dataFormat": "svg",
+                "rotationCenterX": 240,
+                "rotationCenterY": 180
+              }
+            ],
+            "sounds": [
+              {
+                "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+                "name": "pop",
+                "dataFormat": "wav",
+                "format": "",
+                "rate": 48000,
+                "sampleCount": 1123,
+                "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+              }
+            ],
+            "volume": 100,
+            "layerOrder": 0,
+            "tempo": 60,
+            "videoTransparency": 50,
+            "videoState": "off",
+            "textToSpeechLanguage": null
+          },
+          {
+            "isStage": false,
+            "name": "Mind+",
+            "variables": {},
+            "lists": {},
+            "broadcasts": {},
+            "blocks": {
+              "sensor-hat": {
+                "opcode": "event_whenarduinobegin",
+                "next": "ccraft-import-0",
+                "parent": null,
+                "inputs": {},
+                "fields": {},
+                "shadow": false,
+                "topLevel": true,
+                "x": 64,
+                "y": 64
+              },
+              "ccraft-import-0": {
+                "opcode": "arduino_serial_serialBegin",
+                "next": "sensor-set",
+                "parent": "sensor-hat",
+                "inputs": {},
+                "fields": {
+                  "VALUE": [
+                    "9600",
+                    null
+                  ]
+                },
+                "shadow": false,
+                "topLevel": false
+              },
+              "sensor-set": {
+                "opcode": "data_setStringto",
+                "next": "sensor-add",
+                "parent": "ccraft-import-0",
+                "inputs": {
+                  "VALUE": [
+                    3,
+                    "sensor-substring",
+                    [
+                      10,
+                      ""
+                    ]
+                  ]
+                },
+                "fields": {
+                  "STRING": [
+                    "消息",
+                    "sensor-text"
+                  ]
+                },
+                "shadow": false,
+                "topLevel": false
+              },
+              "sensor-substring": {
+                "opcode": "operator_textsrobotseven",
+                "next": null,
+                "parent": "sensor-set",
+                "inputs": {
+                  "STRING1": [
+                    1,
+                    [
+                      10,
+                      "hello"
+                    ]
+                  ],
+                  "STRING2": [
+                    1,
+                    [
+                      4,
+                      "1"
+                    ]
+                  ],
+                  "STRING3": [
+                    1,
+                    [
+                      4,
+                      "3"
+                    ]
+                  ]
+                },
+                "fields": {
+                  "LIST1": [
+                    "first",
+                    null
+                  ],
+                  "LIST2": [
+                    "first",
+                    null
+                  ]
+                },
+                "shadow": false,
+                "topLevel": false
+              },
+              "sensor-add": {
+                "opcode": "data_addtolist",
+                "next": "sensor-call",
+                "parent": "sensor-set",
+                "inputs": {
+                  "ITEM": [
+                    3,
+                    "sensor-value",
+                    [
+                      10,
+                      ""
+                    ]
+                  ]
+                },
+                "fields": {
+                  "LIST": [
+                    "记录",
+                    "sensor-list"
+                  ]
+                },
+                "shadow": false,
+                "topLevel": false
+              },
+              "sensor-value": {
+                "opcode": "data_string",
+                "next": null,
+                "parent": "sensor-add",
+                "inputs": {},
+                "fields": {
+                  "STRING": [
+                    "消息",
+                    "sensor-text"
+                  ]
+                },
+                "shadow": false,
+                "topLevel": false
+              },
+              "sensor-call": {
+                "opcode": "procedures_call",
+                "next": "print0",
+                "parent": "sensor-add",
+                "inputs": {
+                  "sensor-arg": [
+                    1,
+                    [
+                      10,
+                      "中文"
+                    ]
+                  ]
+                },
+                "fields": {},
+                "shadow": false,
+                "topLevel": false,
+                "mutation": {
+                  "tagName": "mutation",
+                  "children": [],
+                  "proccode": "输出 %s",
+                  "argumentids": "[\"sensor-arg\"]",
+                  "warp": "false"
+                }
+              },
+              "print0": {
+                "opcode": "arduino_serial_serialPrint",
+                "next": "print1",
+                "parent": "sensor-call",
+                "inputs": {
+                  "VALUE": [
+                    3,
+                    "NyKPN$^N_wMN8XV??T]G",
+                    [
+                      10,
+                      "0"
+                    ]
+                  ]
+                },
+                "fields": {
+                  "EOL": [
+                    "warp",
+                    null
+                  ]
+                },
+                "shadow": false,
+                "topLevel": false
+              },
+              "NyKPN$^N_wMN8XV??T]G": {
+                "opcode": "dfr0022_readGrayscale",
+                "next": null,
+                "parent": "print0",
+                "inputs": {},
+                "fields": {
+                  "PIN": [
+                    "A1",
+                    null
+                  ]
+                },
+                "shadow": false,
+                "topLevel": false
+              },
+              "print1": {
+                "opcode": "arduino_serial_serialPrint",
+                "next": "print2",
+                "parent": "print0",
+                "inputs": {
+                  "VALUE": [
+                    3,
+                    "X3}E#jCWfPm?HyF31Sm7",
+                    [
+                      10,
+                      "0"
+                    ]
+                  ]
+                },
+                "fields": {
+                  "EOL": [
+                    "warp",
+                    null
+                  ]
+                },
+                "shadow": false,
+                "topLevel": false
+              },
+              "X3}E#jCWfPm?HyF31Sm7": {
+                "opcode": "sen0114_readMoisture",
+                "next": null,
+                "parent": "print1",
+                "inputs": {},
+                "fields": {
+                  "PIN": [
+                    "A2",
+                    null
+                  ]
+                },
+                "shadow": false,
+                "topLevel": false
+              },
+              "print2": {
+                "opcode": "arduino_serial_serialPrint",
+                "next": "print3",
+                "parent": "print1",
+                "inputs": {
+                  "VALUE": [
+                    3,
+                    "#rK]mvSrRMxh;6r*/z+K",
+                    [
+                      10,
+                      "0"
+                    ]
+                  ]
+                },
+                "fields": {
+                  "EOL": [
+                    "warp",
+                    null
+                  ]
+                },
+                "shadow": false,
+                "topLevel": false
+              },
+              "#rK]mvSrRMxh;6r*/z+K": {
+                "opcode": "dfr0076_readFlameSensor",
+                "next": null,
+                "parent": "print2",
+                "inputs": {},
+                "fields": {
+                  "PIN": [
+                    "A3",
+                    null
+                  ]
+                },
+                "shadow": false,
+                "topLevel": false
+              },
+              "print3": {
+                "opcode": "arduino_serial_serialPrint",
+                "next": "print4",
+                "parent": "print2",
+                "inputs": {
+                  "VALUE": [
+                    3,
+                    "copied-NyKPN$^N_wMN8XV??T]G",
+                    [
+                      10,
+                      "0"
+                    ]
+                  ]
+                },
+                "fields": {
+                  "EOL": [
+                    "warp",
+                    null
+                  ]
+                },
+                "shadow": false,
+                "topLevel": false
+              },
+              "copied-NyKPN$^N_wMN8XV??T]G": {
+                "opcode": "dfr0022_readGrayscale",
+                "next": null,
+                "parent": "print3",
+                "inputs": {},
+                "fields": {
+                  "PIN": [
+                    "A1",
+                    null
+                  ]
+                },
+                "shadow": false,
+                "topLevel": false
+              },
+              "print4": {
+                "opcode": "arduino_serial_serialPrint",
+                "next": "print5",
+                "parent": "print3",
+                "inputs": {
+                  "VALUE": [
+                    3,
+                    "copied-X3}E#jCWfPm?HyF31Sm7",
+                    [
+                      10,
+                      "0"
+                    ]
+                  ]
+                },
+                "fields": {
+                  "EOL": [
+                    "warp",
+                    null
+                  ]
+                },
+                "shadow": false,
+                "topLevel": false
+              },
+              "copied-X3}E#jCWfPm?HyF31Sm7": {
+                "opcode": "sen0114_readMoisture",
+                "next": null,
+                "parent": "print4",
+                "inputs": {},
+                "fields": {
+                  "PIN": [
+                    "A2",
+                    null
+                  ]
+                },
+                "shadow": false,
+                "topLevel": false
+              },
+              "print5": {
+                "opcode": "arduino_serial_serialPrint",
+                "next": null,
+                "parent": "print4",
+                "inputs": {
+                  "VALUE": [
+                    3,
+                    "copied-#rK]mvSrRMxh;6r*/z+K",
+                    [
+                      10,
+                      "0"
+                    ]
+                  ]
+                },
+                "fields": {
+                  "EOL": [
+                    "warp",
+                    null
+                  ]
+                },
+                "shadow": false,
+                "topLevel": false
+              },
+              "copied-#rK]mvSrRMxh;6r*/z+K": {
+                "opcode": "dfr0076_readFlameSensor",
+                "next": null,
+                "parent": "print5",
+                "inputs": {},
+                "fields": {
+                  "PIN": [
+                    "A3",
+                    null
+                  ]
+                },
+                "shadow": false,
+                "topLevel": false
+              },
+              "sensor-definition": {
+                "opcode": "procedures_definition",
+                "next": "sensor-proc-print",
+                "parent": null,
+                "inputs": {
+                  "custom_block": [
+                    1,
+                    "sensor-prototype"
+                  ]
+                },
+                "fields": {},
+                "shadow": false,
+                "topLevel": true,
+                "x": 450,
+                "y": 400
+              },
+              "sensor-prototype": {
+                "opcode": "procedures_prototype",
+                "next": null,
+                "parent": "sensor-definition",
+                "inputs": {
+                  "sensor-arg": [
+                    1,
+                    "sensor-arg-shadow"
+                  ]
+                },
+                "fields": {},
+                "shadow": true,
+                "topLevel": false,
+                "mutation": {
+                  "tagName": "mutation",
+                  "children": [],
+                  "proccode": "输出 %s",
+                  "argumentids": "[\"sensor-arg\"]",
+                  "argumentnames": "[\"内容\"]",
+                  "argumentdefaults": "[\"\"]",
+                  "warp": "false"
+                }
+              },
+              "sensor-arg-shadow": {
+                "opcode": "argument_reporter_string_number",
+                "next": null,
+                "parent": "sensor-prototype",
+                "inputs": {},
+                "fields": {
+                  "VALUE": [
+                    "内容",
+                    null
+                  ]
+                },
+                "shadow": true,
+                "topLevel": false
+              },
+              "sensor-proc-print": {
+                "opcode": "arduino_serial_serialPrint",
+                "next": null,
+                "parent": "sensor-definition",
+                "inputs": {
+                  "VALUE": [
+                    3,
+                    "sensor-proc-arg",
+                    [
+                      10,
+                      ""
+                    ]
+                  ]
+                },
+                "fields": {
+                  "EOL": [
+                    "warp",
+                    null
+                  ]
+                },
+                "shadow": false,
+                "topLevel": false
+              },
+              "sensor-proc-arg": {
+                "opcode": "argument_reporter_string_number",
+                "next": null,
+                "parent": "sensor-proc-print",
+                "inputs": {},
+                "fields": {
+                  "VALUE": [
+                    "内容",
+                    null
+                  ]
+                },
+                "shadow": false,
+                "topLevel": false
+              }
+            },
+            "comments": {
+              "j_%WHR4cRcDU+|OKR!GG": {
+                "blockId": "(fgTt1PRfMbzexKueihd",
+                "x": 879.3982049447519,
+                "y": 275.48148148148147,
+                "width": 200,
+                "height": 200,
+                "minimized": false,
+                "text": "按下按钮，风扇开始转动"
+              },
+              ")WvDH4aasJ.?~QBY[T{/": {
+                "blockId": ":G-drC(XM+iaUR/B%B1;",
+                "x": 778.6574642040111,
+                "y": 637.5555555555555,
+                "width": 200,
+                "height": 200,
+                "minimized": false,
+                "text": "松开按钮，风扇停止转动"
+              },
+              "M`AJ_s]DVDsh/2IT[|HM": {
+                "blockId": "x=f8W[(V.dV.ACbDByDi",
+                "x": 1290.0333379109702,
+                "y": 304.962962962963,
+                "width": 200,
+                "height": 200,
+                "minimized": false,
+                "text": "利用200作为阈值"
+              },
+              "_*3nI[[Vse}64;[jd3{S": {
+                "blockId": "?p89-UN6sAxp-.-W9fz4",
+                "x": 1230.509316055863,
+                "y": 553.7037037037037,
+                "width": 200,
+                "height": 200,
+                "minimized": false,
+                "text": "对着麦克风吹气，LED灯熄灭，等待1秒后重新点亮LED"
+              },
+              "6MPlVK8VMe{.D.tyRfuw": {
+                "blockId": "ec9F@f2[eXPLMteeQxNP",
+                "x": 1984.790029172544,
+                "y": -52.666666666666615,
+                "width": 611.8515625,
+                "height": 143.70364379882812,
+                "minimized": false,
+                "text": "当读取旋钮值低于150时，2-7号灯熄灭，1号灯逐渐变色"
+              },
+              "2MI{wVty)F$k`3:LUO7%": {
+                "blockId": "ImMOk#0N.,xdMeUM*wx%",
+                "x": 1981.1218844166497,
+                "y": 201.1111111111112,
+                "width": 617.185302734375,
+                "height": 147.370361328125,
+                "minimized": false,
+                "text": "当读取旋钮值在150-300之间时，3-7号灯熄灭，1-2号灯逐渐变色"
+              },
+              ",L~D60+%@l3AB^(Br7B9": {
+                "blockId": "G-Sbgk]gSq{5y}yP3@1C",
+                "x": 1985.9345449518273,
+                "y": 472.5185185185186,
+                "width": 576.2962646484375,
+                "height": 142.22222900390625,
+                "minimized": false,
+                "text": "当读取旋钮值在300-450之间时，4-7号灯熄灭，1-3号灯逐渐变色"
+              },
+              "3xQq$J^2kim0!gQ+QvVT": {
+                "blockId": "ga~-6AoQ@=L59*lzV3=O",
+                "x": 1982.9715819888647,
+                "y": 748.9629629629629,
+                "width": 589.6295166015625,
+                "height": 122.96295166015625,
+                "minimized": false,
+                "text": "当读取旋钮值在450-600之间时，5-7号灯熄灭，1-4号灯逐渐变色"
+              },
+              "RnMb7CM?0y[$+0?BO;,,": {
+                "blockId": "%rnG_@,UxHj`Z2p0PPWN",
+                "x": 1980.0086190259017,
+                "y": 1016.5185185185186,
+                "width": 597.0369873046875,
+                "height": 122.96295166015625,
+                "minimized": false,
+                "text": "当读取旋钮值在600-750之间时，6-7号灯熄灭，1-5号灯逐渐变色"
+              },
+              "gS@PnJlSCtf*n)PSk]WR": {
+                "blockId": "I?l6HN6w2,|OXR7e!S7D",
+                "x": 1984.453063470346,
+                "y": 1291.4814814814815,
+                "width": 583.70361328125,
+                "height": 130.370361328125,
+                "minimized": false,
+                "text": "当读取旋钮值在750-900之间时，7号灯熄灭，1-6号灯逐渐变色"
+              },
+              "ZZ9SdTnzXk#`,HG^x@KZ": {
+                "blockId": "$*%?8@N3$P@hlVJ-0:YA",
+                "x": 1985.4037082813404,
+                "y": 1599.4814814814815,
+                "width": 571.851806640625,
+                "height": 133.33331298828125,
+                "minimized": false,
+                "text": "当读取旋钮值高于900是，全部灯渐变色"
+              },
+              "fW^@]|)U(!yd2Du:JK/~": {
+                "blockId": "UoYuRhO++$xtW?lF%ktY",
+                "x": 1469.9444554646811,
+                "y": -471.4814814814814,
+                "width": 299.2591552734375,
+                "height": 133.33334350585938,
+                "minimized": false,
+                "text": "设置等待参数，共7个灯，灯亮度255"
+              },
+              ".B04#WNyx#Es/t/mgsB5": {
+                "blockId": "5S9bOkiR6[-byU_^(8`2",
+                "x": 1564.5369603192364,
+                "y": -162.14814814814815,
+                "width": 186.666748046875,
+                "height": 127.40740966796875,
+                "minimized": false,
+                "text": "设置0-7灯显示渐变色从1-360"
+              },
+              "1G`y]*9VcU)-=:9d05/_": {
+                "blockId": "ZrF5,sa7{P[zZBz*F]o%",
+                "x": 1119.9528753492568,
+                "y": -41.85185185185182,
+                "width": 205.9259033203125,
+                "height": 122.96295166015625,
+                "minimized": false,
+                "text": "所有小灯移动一格"
+              },
+              "uqv}Y$XX2v|#C$%90CAZ": {
+                "blockId": "n]d,8/Lskn%D_B!viw}b",
+                "x": 982.5093007970738,
+                "y": -722.7407407407405,
+                "width": 228.14813232421875,
+                "height": 96.29638671875,
+                "minimized": false,
+                "text": "检测按钮是否被按下"
+              },
+              "jTQXb+NDGV*N$boxY1pp": {
+                "blockId": ":(MsukKhYTL!n6FFiO}+",
+                "x": 1481.2844554759838,
+                "y": -665.2592592592591,
+                "width": 201.4814453125,
+                "height": 127.40740966796875,
+                "minimized": false,
+                "text": "显示文字“SQUARE”"
+              },
+              "N0A-8Z:Y1gi9e{.76(yO": {
+                "blockId": "x_}3hpVdV6QjI{j1oW-t",
+                "x": 1144.6824208012333,
+                "y": -492.22222222222206,
+                "width": 161.4815673828125,
+                "height": 94.8148193359375,
+                "minimized": false,
+                "text": "舵机旋转90度"
+              },
+              "dlu@#|?C?6wytFQTC_X*": {
+                "blockId": "v8]0tRQ02h(tO]Iobcqz",
+                "x": 1131.8426589259395,
+                "y": -341.7037037037035,
+                "width": 194.0740966796875,
+                "height": 106.66668701171875,
+                "minimized": false,
+                "text": "舵机旋转0度"
+              },
+              "Fi,z~_SZS/,AfPc2-^%u": {
+                "blockId": "_/4EW}0wAwTv@h[@7+!%",
+                "x": 174.1847510161224,
+                "y": -399.185185185185,
+                "width": 207.40740966796875,
+                "height": 108.148193359375,
+                "minimized": false,
+                "text": "显示文字“NO”"
+              },
+              "}/o[C(rVwquq;thzJEzy": {
+                "blockId": "r*oKD+(Pk-q~(`6nNAQi",
+                "x": 1416.5163642388802,
+                "y": -739.3333333333331,
+                "width": 275.5555419921875,
+                "height": 87.40744018554688,
+                "minimized": false,
+                "text": "判断‘A’是否被按下"
+              },
+              "+gX:MyrOPBx|hoRJ%{/G": {
+                "blockId": "u|@J0i=BwqOC[FmL+0=*",
+                "x": 1417.1763042167381,
+                "y": -632.9629629629627,
+                "width": 274.0740966796875,
+                "height": 87.40740966796875,
+                "minimized": false,
+                "text": "向iot平台发送消息"
+              },
+              "Ev@(Su}m$Rmc#su~;yxj": {
+                "blockId": "HU308SJn`uwRNVb(.#]p",
+                "x": 1420.7665136831777,
+                "y": -530.1481481481479,
+                "width": 260.74072265625,
+                "height": 90.370361328125,
+                "minimized": false,
+                "text": "判断‘B’是否被按下"
+              },
+              "3ce.cGgpX(SK`ZOSQdL,": {
+                "blockId": "QmOnu9RtH2c;$bx*`.B]",
+                "x": 1425.8966991283276,
+                "y": -414.2962962962961,
+                "width": 272.5926513671875,
+                "height": 125.92584228515625,
+                "minimized": false,
+                "text": "判断'A'和'B'是否同时被按下"
+              },
+              "GzArTb.dgfW0ZV;gp;nm": {
+                "blockId": "tM|@-c__qlr*78ym`$pd",
+                "x": 1137.0399384321984,
+                "y": -245.70370370370512,
+                "width": 306.6666259765625,
+                "height": 102.22222900390625,
+                "minimized": false,
+                "text": "当Topic_x收到消息时运行"
+              },
+              "0RPTT]LPrNt]t`wYYwUl": {
+                "blockId": "h?y^R5B:Sxus4%m7^HHn",
+                "x": 543.8405592176648,
+                "y": -1147.185185185185,
+                "width": 459.25933837890625,
+                "height": 228.14813232421875,
+                "minimized": false,
+                "text": "                程序头部\n实验效果：\n 展示microbit无线功能，按下按键'A',无线发送一个\"A\",按下按键'B',无线发送一个\"B\",屏幕显示发送的内容"
+              },
+              "-CffzqLVVfY!a?_uZvY^": {
+                "blockId": "dMS;W;`PUr-lnC48fkH@",
+                "x": 1453.828429787247,
+                "y": -1021.2592592592623,
+                "width": 306.6666259765625,
+                "height": 137.77777099609375,
+                "minimized": false,
+                "text": "判断接收的无线数据值是否等于“button_A”"
+              },
+              "]Xob#pJ-O,_SsqOey:Qd": {
+                "blockId": "H2xqR9wv}/3A|#HG_8pD",
+                "x": 1432.8933892779878,
+                "y": -650.2962962962993,
+                "width": 328.888916015625,
+                "height": 131.851806640625,
+                "minimized": false,
+                "text": "判断接收的无线数据值是否等于“button_B”"
+              },
+              "G902fYChW^~YJ8BWp5(G": {
+                "blockId": "M5oYYTFj~RW%O!BHP,N3",
+                "x": 1469.1346858342486,
+                "y": -337.1111111111141,
+                "width": 354.073974609375,
+                "height": 128.88885498046875,
+                "minimized": false,
+                "text": "判断接收的无线数据值是否等于“button_A+B”"
+              },
+              "OXtxlaNX|l=cSL{}w!80": {
+                "blockId": "W-Jwn6=ezrmx)V4ag-.}",
+                "x": 466.8035221806279,
+                "y": -615.3333333333333,
+                "width": 539.2594604492188,
+                "height": 226.66671752929688,
+                "minimized": false,
+                "text": "这是主程序头部，主程序头部下面的模块序列，开机自动执行\nP0 接喇叭\n效果：\n通过接收不同无线数据，显示不同的文字"
+              },
+              "z[;Y~`!`^w5^Ogq5;mQi": {
+                "blockId": "%V1S,f~blN$1/t$S/[AP",
+                "x": 995.546334019414,
+                "y": -307.92592592592587,
+                "width": 417.77783203125,
+                "height": 121.4814453125,
+                "minimized": false,
+                "text": "一只手触摸GND，一只手触摸P0，这个条件将被触发5*5点阵显示头骨"
+              },
+              "2Vim_H/~dr;TJj|Xo$7u": {
+                "blockId": "L#}W/{?5wZecE.Jy[-oc",
+                "x": 994.0648525379324,
+                "y": -135.77777777777771,
+                "width": 422.2222900390625,
+                "height": 122.9630126953125,
+                "minimized": false,
+                "text": "一只手触摸GND，一只手触摸P1，这个条件将被触发5*5点阵显示头骨"
+              },
+              "*2%PXObzV`gqR[FV1yHT": {
+                "blockId": "slHrA{pj`3`i_n+6,vlR",
+                "x": 999.9907784638583,
+                "y": 23.037037037037095,
+                "width": 414.8148193359375,
+                "height": 115.55560302734375,
+                "minimized": false,
+                "text": "一只手触摸GND，一只手触摸P2，这个条件将被触发5*5点阵显示头骨"
+              },
+              "`*R4GnwaaT*d_nO;e7uC": {
+                "blockId": "t;=4p.VX|)$ovUD}mLs=",
+                "x": 1141.6204271669753,
+                "y": -138.74074074074076,
+                "width": 240,
+                "height": 106.66665649414062,
+                "minimized": false,
+                "text": "点亮P1引脚的LED灯"
+              },
+              "yJYJiV:_ON_08HgOV60.": {
+                "blockId": "l4R?8$ao+ww!F|NN$hIV",
+                "x": 900.4352419817891,
+                "y": -171.3333333333333,
+                "width": 244.4444580078125,
+                "height": 93.3333740234375,
+                "minimized": false,
+                "text": "熄灭P1引脚的LED灯"
+              },
+              "B28CvB=ztb%vHC+}pZlU": {
+                "blockId": "m^ixWJ33A/nr+QMi=.(r",
+                "x": 677.0740340197528,
+                "y": -6.740740740740691,
+                "width": 112.592529296875,
+                "height": 100.74072265625,
+                "minimized": false,
+                "text": "等待1秒"
+              },
+              "*$ETH:o|bqCh@A7}2bd3": {
+                "blockId": "{{CuyS?}e[oiXsne^J:_",
+                "x": 1159.1229799058701,
+                "y": -259.4814814814814,
+                "width": 280,
+                "height": 93.33334350585938,
+                "minimized": false,
+                "text": "判断按钮模块是否被按下"
+              },
+              "/nGdb/E21b7TN_Lq(q{M": {
+                "blockId": "t.+S5B}T(#Vqqz(}R=XO",
+                "x": 932.1668832567002,
+                "y": -72.37037037037032,
+                "width": 262.2222900390625,
+                "height": 99.25927734375,
+                "minimized": false,
+                "text": "P1输出P0读取的模拟值"
+              },
+              "?L|.C0;mRMZ8UaKI3ZpV": {
+                "blockId": "Hpo+V2=1_H[Desx=Kp)W",
+                "x": 1305.4566958392109,
+                "y": -315.7777777777777,
+                "width": 300.74072265625,
+                "height": 136.2962646484375,
+                "minimized": false,
+                "text": "用200作为阈值，判断是否吹气；数值可以自定义"
+              },
+              "9W,.0JHI={7?*aMUt!;7": {
+                "blockId": "w{O^$at{$%(BqOgDL@rk",
+                "x": 1205.324130870678,
+                "y": -62.59259259259251,
+                "width": 248.888916015625,
+                "height": 99.25927734375,
+                "minimized": false,
+                "text": "熄灭3秒后打开LED灯"
+              },
+              "#2+^~qe/9OH%x7J1Xqbg": {
+                "blockId": "(BlSb7wAzdmiF)3MC.jC",
+                "x": 1211.5674243503147,
+                "y": -197.25925925925918,
+                "width": 349.629638671875,
+                "height": 102.22222900390625,
+                "minimized": false,
+                "text": "检测P1引脚上的按钮是否被按下"
+              },
+              "97pz^+oND*8S-BWB!Ztf": {
+                "blockId": ";,%NSSk3olb/8g(}PerX",
+                "x": 1251.0719197944359,
+                "y": 15.629629629629704,
+                "width": 234.0740966796875,
+                "height": 96.29629516601562,
+                "minimized": false,
+                "text": "判断A是否被按下"
+              },
+              "@0gWajrD/Z30r(6II[|D": {
+                "blockId": "R49uxf12YgXpl[{|v#/8",
+                "x": 1239.555502149794,
+                "y": 117.55555555555563,
+                "width": 234.0740966796875,
+                "height": 100.74072265625,
+                "minimized": false,
+                "text": "5*5点阵屏显示文字A"
+              },
+              "{KD9yG)aj(G)f^0[*BX*": {
+                "blockId": "$t1GiCXer^Vylm]@061P",
+                "x": 1352.0688140304,
+                "y": 260.96296296296305,
+                "width": 188.1480712890625,
+                "height": 130.370361328125,
+                "minimized": false,
+                "text": "无线发送数据据“button_A”"
+              },
+              "v(xu=ds;|sBGjunp^-tK": {
+                "blockId": "z:Uzz?0xWArQ)I/TR:u-",
+                "x": 1367.9146618313262,
+                "y": 473.4074074074075,
+                "width": 226.666748046875,
+                "height": 102.22222900390625,
+                "minimized": false,
+                "text": "判断B是否被按下"
+              },
+              "!ulV[`Ayce$eQl8@qtIT": {
+                "blockId": "4M.LChUnoK(heezwyl!F",
+                "x": 302.25920585349763,
+                "y": -79.48148148148135,
+                "width": 237.03704833984375,
+                "height": 93.3333740234375,
+                "minimized": false,
+                "text": "5*5点阵屏显示文字B"
+              },
+              "t@2?#(=s+U^baMAX~73,": {
+                "blockId": "AUx=wAXg^{lXMTL:Hpdw",
+                "x": 312.3559957433632,
+                "y": 204.66666666666677,
+                "width": 197.03704833984375,
+                "height": 133.33331298828125,
+                "minimized": false,
+                "text": "无线发送数据据“button_B”"
+              },
+              "Mbic!rM8[MUyPd)uMIM9": {
+                "blockId": "Wj7,`M2:Xid7.XJ*WdJ`",
+                "x": 1358.230032461661,
+                "y": 697.1111111111112,
+                "width": 229.629638671875,
+                "height": 96.29638671875,
+                "minimized": false,
+                "text": "判断A+B是否被按下"
+              },
+              "5ki{`-hrZ=hg7D%X*~_M": {
+                "blockId": "b(1SV-(|{2?4J1pya:P0",
+                "x": 320.37828742133263,
+                "y": 410.888888888889,
+                "width": 220.74072265625,
+                "height": 134.81475830078125,
+                "minimized": false,
+                "text": "5*5点阵屏显示文字A+B"
+              },
+              "*;[?{Ig/HP*UH9}O8fwh": {
+                "blockId": "`+%(uR0TKdq@|j0U:;EJ",
+                "x": 379.11581081814256,
+                "y": 712.8148148148149,
+                "width": 220.74072265625,
+                "height": 130.3702392578125,
+                "minimized": false,
+                "text": "无线发送数据据“button_A+B”"
+              },
+              "w,fe:VAK~*.xurRyA;Ct": {
+                "blockId": "Y|j#8q.KP9U82Z_k9kvu",
+                "x": 651.6789837943184,
+                "y": -428.29629629629625,
+                "width": 238.5184326171875,
+                "height": 111.111083984375,
+                "minimized": false,
+                "text": "判断按钮是否被按下"
+              }
+            },
+            "currentCostume": 0,
+            "costumes": [
+              {
+                "assetId": "883726cafbc2997008ba711c3d348c19",
+                "name": "Mind+1",
+                "bitmapResolution": 1,
+                "md5ext": "883726cafbc2997008ba711c3d348c19.svg",
+                "dataFormat": "svg",
+                "rotationCenterX": 47,
+                "rotationCenterY": 55
+              },
+              {
+                "assetId": "35b56db213a27ab0e0fd69390e857c04",
+                "name": "Mind+2",
+                "bitmapResolution": 1,
+                "md5ext": "35b56db213a27ab0e0fd69390e857c04.svg",
+                "dataFormat": "svg",
+                "rotationCenterX": 47,
+                "rotationCenterY": 55
+              },
+              {
+                "assetId": "f6169fc1ab935eed85bd0d42bd06861a",
+                "name": "Mind+3",
+                "bitmapResolution": 1,
+                "md5ext": "f6169fc1ab935eed85bd0d42bd06861a.svg",
+                "dataFormat": "svg",
+                "rotationCenterX": 47,
+                "rotationCenterY": 55
+              }
+            ],
+            "sounds": [
+              {
+                "assetId": "83c36d806dc92327b9e7049a565c6bff",
+                "name": "Meow",
+                "dataFormat": "wav",
+                "format": "",
+                "rate": 48000,
+                "sampleCount": 40681,
+                "md5ext": "83c36d806dc92327b9e7049a565c6bff.wav"
+              }
+            ],
+            "volume": 100,
+            "layerOrder": 1,
+            "visible": true,
+            "x": 0,
+            "y": 0,
+            "size": 100,
+            "direction": 90,
+            "draggable": false,
+            "rotationStyle": "all around"
+          }
+        ],
+        "monitors": [],
+        "device": {
+          "deviceId": "arduinoUno",
+          "type": "arduino"
+        },
+        "programMode": "upload",
+        "extensions": [],
+        "deviceExtensions": [
+          "mindplusCppCore",
+          "dfr0022",
+          "sen0114",
+          "dfr0076"
+        ],
+        "meta": {
+          "semver": "3.0.0",
+          "vm": "0.2.0-prerelease.20250609145235",
+          "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+        }
+      },
+      "variableTypes": [
+        {
+          "source": {
+            "targetIndex": 0,
+            "variableId": "`jEk@4|i[#Fk?(8x)AV.-my variable",
+            "table": "variables",
+            "declaredType": null,
+            "valueKind": "number"
+          },
+          "canonical": {
+            "targetIndex": 0,
+            "variableId": "`jEk@4|i[#Fk?(8x)AV.-my variable",
+            "kind": "scalar",
+            "typeId": null
+          }
+        },
+        {
+          "source": {
+            "targetIndex": 0,
+            "variableId": "6uDiw7^l/C*S6T#}3[=H",
+            "table": "variables",
+            "declaredType": null,
+            "valueKind": "number"
+          },
+          "canonical": {
+            "targetIndex": 0,
+            "variableId": "6uDiw7^l/C*S6T#}3[=H",
+            "kind": "scalar",
+            "typeId": null
+          }
+        },
+        {
+          "source": {
+            "targetIndex": 0,
+            "variableId": "sensor-text",
+            "table": "strings",
+            "declaredType": null,
+            "valueKind": "string"
+          },
+          "canonical": {
+            "targetIndex": 0,
+            "variableId": "sensor-text",
+            "kind": "scalar",
+            "typeId": null
+          }
+        },
+        {
+          "source": {
+            "targetIndex": 0,
+            "variableId": "sensor-list",
+            "table": "lists",
+            "declaredType": null,
+            "valueKind": "list"
+          },
+          "canonical": {
+            "targetIndex": 0,
+            "variableId": "sensor-list",
+            "kind": "list",
+            "typeId": null
+          }
+        }
+      ],
+      "packages": [
+        {
+          "id": "pkg-5f2231beb4bd06caf7738f4d3c0a7d75a4902d382245752f8db27dd78ad8789d",
+          "kind": "device",
+          "origin": "reference",
+          "sourceId": "arduino",
+          "version": null,
+          "language": "cpp",
+          "files": [],
+          "contentSha256": null
+        },
+        {
+          "id": "pkg-55837deb84c653eecdab92ca79870f99ac804593bf24cd8c89e65d0d224b85c3",
+          "kind": "extension",
+          "origin": "reference",
+          "sourceId": "mindplusCppCore",
+          "version": null,
+          "language": "cpp",
+          "files": [],
+          "contentSha256": null
+        },
+        {
+          "id": "pkg-869adc4a726f0885e40abf93ab5b5e3b8a443520cc55de320ea2d43ff50c6b3e",
+          "kind": "device",
+          "origin": "reference",
+          "sourceId": "arduinoUno",
+          "version": null,
+          "language": "cpp",
+          "files": [],
+          "contentSha256": null
+        },
+        {
+          "id": "pkg-46b0fadcf5ca56653635795e88f4b014b44290f04d478c890e626a8475be410e",
+          "kind": "extension",
+          "origin": "reference",
+          "sourceId": "dfr0022",
+          "version": null,
+          "language": "cpp",
+          "files": [],
+          "contentSha256": null
+        },
+        {
+          "id": "pkg-55092347c36e2d367fd6c9c9c9a5ce9854cf9c413a3c35b6956477151913b161",
+          "kind": "extension",
+          "origin": "reference",
+          "sourceId": "sen0114",
+          "version": null,
+          "language": "cpp",
+          "files": [],
+          "contentSha256": null
+        },
+        {
+          "id": "pkg-a4a58c42df95dd424b804b74d3ae3ef487967a454bf7a702559b0e987fc12cf8",
+          "kind": "extension",
+          "origin": "reference",
+          "sourceId": "dfr0076",
+          "version": null,
+          "language": "cpp",
+          "files": [],
+          "contentSha256": null
+        }
+      ],
+      "sourcePackageIds": [
+        "pkg-5f2231beb4bd06caf7738f4d3c0a7d75a4902d382245752f8db27dd78ad8789d"
+      ],
+      "profileId": "uno-avr"
+    },
+    "graph": {
+      "ok": true,
+      "ir": {
+        "schemaVersion": 1,
+        "source": {
+          "documentId": 3,
+          "editVersion": 261,
+          "pageId": "page1",
+          "pageEditRevision": 3,
+          "adapterId": "ccraft-mindplus-cpp-canonical",
+          "definitionSetSha256": "4fef413e76eabb8036c25bf3682610e228888346f6ad3cb99e08014cdfe30466"
+        },
+        "board": {
+          "sourceId": "arduino",
+          "profileId": "uno-avr",
+          "registryVersion": "mindplus-app585-c3-v1"
+        },
+        "scopes": [
+          {
+            "id": "global",
+            "parentId": null,
+            "ownerTargetId": null
+          },
+          {
+            "id": "target:0",
+            "parentId": "global",
+            "ownerTargetId": "target:0"
+          },
+          {
+            "id": "target:1",
+            "parentId": "global",
+            "ownerTargetId": "target:1"
+          },
+          {
+            "id": "procedure:p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea",
+            "parentId": "target:1",
+            "ownerTargetId": "target:1"
+          }
+        ],
+        "symbols": [
+          {
+            "key": "s:3ff19fa61f1adb530d51ba0eeb854f0ee60324ade2ddc49ee892309607cb3b59",
+            "scopeId": "global",
+            "sourceVariableId": "sensor-text",
+            "sourceTable": "strings",
+            "displayName": "消息",
+            "type": {
+              "id": "string"
+            },
+            "initialValue": {
+              "kind": "string",
+              "value": ""
+            }
+          },
+          {
+            "key": "s:4ddaf4eae91b25443d4786f7d022e1616d24743ac43ef4d88b8c316a6b8124d7",
+            "scopeId": "global",
+            "sourceVariableId": "sensor-list",
+            "sourceTable": "lists",
+            "displayName": "记录",
+            "type": {
+              "id": "list-string"
+            },
+            "initialValue": {
+              "kind": "list",
+              "items": []
+            }
+          },
+          {
+            "key": "a:05223f148c62a36bd16d8a95f6f49b689b703ab951ae917dda8160359d1dc977",
+            "scopeId": "procedure:p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea",
+            "sourceVariableId": "sensor-arg",
+            "sourceTable": "derived",
+            "displayName": "内容",
+            "type": {
+              "id": "string"
+            },
+            "initialValue": null
+          }
+        ],
+        "nodes": {
+          "n:036616b326271d2d6611e823c4ba7ddca3239043fcd2e884965e1028e7cf7572": {
+            "id": "n:036616b326271d2d6611e823c4ba7ddca3239043fcd2e884965e1028e7cf7572",
+            "sourceOpcode": "text",
+            "reviewedRuleId": "c3:text:v1",
+            "fields": {
+              "TEXT": {
+                "value": "hello",
+                "sourceType": "text"
+              }
+            },
+            "inputs": {},
+            "nextId": null,
+            "scopeId": "target:1"
+          },
+          "n:b2e1dc37c231d4dd3e549176dd2d39c483e1c7aa41888241afd96ee5480fae09": {
+            "id": "n:b2e1dc37c231d4dd3e549176dd2d39c483e1c7aa41888241afd96ee5480fae09",
+            "sourceOpcode": "math_number",
+            "reviewedRuleId": "c3:math_number:v1",
+            "fields": {
+              "NUM": {
+                "value": "1",
+                "sourceType": "math_number"
+              }
+            },
+            "inputs": {},
+            "nextId": null,
+            "scopeId": "target:1"
+          },
+          "n:c84202b6b0284d5193d1729f1bd57a77fe97e713aae90e51a1d4bcc037712f2b": {
+            "id": "n:c84202b6b0284d5193d1729f1bd57a77fe97e713aae90e51a1d4bcc037712f2b",
+            "sourceOpcode": "math_number",
+            "reviewedRuleId": "c3:math_number:v1",
+            "fields": {
+              "NUM": {
+                "value": "3",
+                "sourceType": "math_number"
+              }
+            },
+            "inputs": {},
+            "nextId": null,
+            "scopeId": "target:1"
+          },
+          "n:95b6bb887c6856b00d6cddb6e66fa1354c0015c657b8fa3469d9f70c90051fb0": {
+            "id": "n:95b6bb887c6856b00d6cddb6e66fa1354c0015c657b8fa3469d9f70c90051fb0",
+            "sourceOpcode": "operator_textsrobotseven",
+            "reviewedRuleId": "c3:operator_textsrobotseven:v1",
+            "fields": {
+              "LIST1": {
+                "value": "first",
+                "sourceType": "string"
+              },
+              "LIST2": {
+                "value": "first",
+                "sourceType": "string"
+              }
+            },
+            "inputs": {
+              "STRING1": {
+                "valueId": null,
+                "shadowId": "n:036616b326271d2d6611e823c4ba7ddca3239043fcd2e884965e1028e7cf7572",
+                "kind": "value",
+                "expectedTypeIds": [
+                  "string"
+                ]
+              },
+              "STRING2": {
+                "valueId": null,
+                "shadowId": "n:b2e1dc37c231d4dd3e549176dd2d39c483e1c7aa41888241afd96ee5480fae09",
+                "kind": "value",
+                "expectedTypeIds": [
+                  "number",
+                  "boolean"
+                ]
+              },
+              "STRING3": {
+                "valueId": null,
+                "shadowId": "n:c84202b6b0284d5193d1729f1bd57a77fe97e713aae90e51a1d4bcc037712f2b",
+                "kind": "value",
+                "expectedTypeIds": [
+                  "number",
+                  "boolean"
+                ]
+              }
+            },
+            "nextId": null,
+            "scopeId": "target:1"
+          },
+          "n:9983568789fdcc3bdca0a6fe874771a40f5f4179511a03ce1521f1d62b9f628d": {
+            "id": "n:9983568789fdcc3bdca0a6fe874771a40f5f4179511a03ce1521f1d62b9f628d",
+            "sourceOpcode": "text",
+            "reviewedRuleId": "c3:text:v1",
+            "fields": {
+              "TEXT": {
+                "value": "",
+                "sourceType": "text"
+              }
+            },
+            "inputs": {},
+            "nextId": null,
+            "scopeId": "target:1"
+          },
+          "n:deb77feb0252b520f7861b5140bb4c40c4fe6e70ec80c45cf69c795b4f0a8e16": {
+            "id": "n:deb77feb0252b520f7861b5140bb4c40c4fe6e70ec80c45cf69c795b4f0a8e16",
+            "sourceOpcode": "data_string",
+            "reviewedRuleId": "c3:data_string:v1",
+            "fields": {},
+            "inputs": {},
+            "nextId": null,
+            "scopeId": "target:1",
+            "symbolKey": "s:3ff19fa61f1adb530d51ba0eeb854f0ee60324ade2ddc49ee892309607cb3b59"
+          },
+          "n:238a8c8cd6f84a91df594d222fe9b85271a8f656ca7e6599fefadb56caab4250": {
+            "id": "n:238a8c8cd6f84a91df594d222fe9b85271a8f656ca7e6599fefadb56caab4250",
+            "sourceOpcode": "text",
+            "reviewedRuleId": "c3:text:v1",
+            "fields": {
+              "TEXT": {
+                "value": "",
+                "sourceType": "text"
+              }
+            },
+            "inputs": {},
+            "nextId": null,
+            "scopeId": "target:1"
+          },
+          "n:5a93a7a1c82a0b28fd0b829aefc98ce8a85b73048ba4edbcc80d054fd8a3d20c": {
+            "id": "n:5a93a7a1c82a0b28fd0b829aefc98ce8a85b73048ba4edbcc80d054fd8a3d20c",
+            "sourceOpcode": "text",
+            "reviewedRuleId": "c3:text:v1",
+            "fields": {
+              "TEXT": {
+                "value": "中文",
+                "sourceType": "text"
+              }
+            },
+            "inputs": {},
+            "nextId": null,
+            "scopeId": "target:1"
+          },
+          "n:fea2dc108c3bfbdf21aea283544897a88bbff0ebaa19d00cba6e37984505ca6c": {
+            "id": "n:fea2dc108c3bfbdf21aea283544897a88bbff0ebaa19d00cba6e37984505ca6c",
+            "sourceOpcode": "dfr0022_readGrayscale",
+            "reviewedRuleId": "c3:dfr0022_readGrayscale:v1",
+            "fields": {
+              "PIN": {
+                "value": "A1",
+                "sourceType": "string"
+              }
+            },
+            "inputs": {},
+            "nextId": null,
+            "scopeId": "target:1"
+          },
+          "n:3fb75fc389a01c4bafa2dbfd0e4b4617ecc047117ae49b889b3dbc156131b7b6": {
+            "id": "n:3fb75fc389a01c4bafa2dbfd0e4b4617ecc047117ae49b889b3dbc156131b7b6",
+            "sourceOpcode": "text",
+            "reviewedRuleId": "c3:text:v1",
+            "fields": {
+              "TEXT": {
+                "value": "0",
+                "sourceType": "text"
+              }
+            },
+            "inputs": {},
+            "nextId": null,
+            "scopeId": "target:1"
+          },
+          "n:a31651108c4dac4f3b5b864850a76cf25a64af339da6e36b430e9b614d41360f": {
+            "id": "n:a31651108c4dac4f3b5b864850a76cf25a64af339da6e36b430e9b614d41360f",
+            "sourceOpcode": "sen0114_readMoisture",
+            "reviewedRuleId": "c3:sen0114_readMoisture:v1",
+            "fields": {
+              "PIN": {
+                "value": "A2",
+                "sourceType": "string"
+              }
+            },
+            "inputs": {},
+            "nextId": null,
+            "scopeId": "target:1"
+          },
+          "n:deab9294a92ce05a037b77abd2aa9b4b9effe0ae03f3e495626ec26cb6293624": {
+            "id": "n:deab9294a92ce05a037b77abd2aa9b4b9effe0ae03f3e495626ec26cb6293624",
+            "sourceOpcode": "text",
+            "reviewedRuleId": "c3:text:v1",
+            "fields": {
+              "TEXT": {
+                "value": "0",
+                "sourceType": "text"
+              }
+            },
+            "inputs": {},
+            "nextId": null,
+            "scopeId": "target:1"
+          },
+          "n:74ff1c01f931c2cf13442f4507bcde81e1e5c2a810b5f751f5458b03f68599ab": {
+            "id": "n:74ff1c01f931c2cf13442f4507bcde81e1e5c2a810b5f751f5458b03f68599ab",
+            "sourceOpcode": "dfr0076_readFlameSensor",
+            "reviewedRuleId": "c3:dfr0076_readFlameSensor:v1",
+            "fields": {
+              "PIN": {
+                "value": "A3",
+                "sourceType": "string"
+              }
+            },
+            "inputs": {},
+            "nextId": null,
+            "scopeId": "target:1"
+          },
+          "n:ba64d587317624f4f2d98242533163d31b47a8aa5619b7624aa8e673093479c7": {
+            "id": "n:ba64d587317624f4f2d98242533163d31b47a8aa5619b7624aa8e673093479c7",
+            "sourceOpcode": "text",
+            "reviewedRuleId": "c3:text:v1",
+            "fields": {
+              "TEXT": {
+                "value": "0",
+                "sourceType": "text"
+              }
+            },
+            "inputs": {},
+            "nextId": null,
+            "scopeId": "target:1"
+          },
+          "n:375f83196e506783dc4ae0ab01060ec79083f7b5d3844cedb29614921b48adde": {
+            "id": "n:375f83196e506783dc4ae0ab01060ec79083f7b5d3844cedb29614921b48adde",
+            "sourceOpcode": "dfr0022_readGrayscale",
+            "reviewedRuleId": "c3:dfr0022_readGrayscale:v1",
+            "fields": {
+              "PIN": {
+                "value": "A1",
+                "sourceType": "string"
+              }
+            },
+            "inputs": {},
+            "nextId": null,
+            "scopeId": "target:1"
+          },
+          "n:879a4860ea0648e99ddac38843f765070d31b8aaeadbe8b79addc4174ae98a40": {
+            "id": "n:879a4860ea0648e99ddac38843f765070d31b8aaeadbe8b79addc4174ae98a40",
+            "sourceOpcode": "text",
+            "reviewedRuleId": "c3:text:v1",
+            "fields": {
+              "TEXT": {
+                "value": "0",
+                "sourceType": "text"
+              }
+            },
+            "inputs": {},
+            "nextId": null,
+            "scopeId": "target:1"
+          },
+          "n:22fc723c71b5fe28a87f06c070d1e1e1a9942550e52c6be17cf7b20f842a369e": {
+            "id": "n:22fc723c71b5fe28a87f06c070d1e1e1a9942550e52c6be17cf7b20f842a369e",
+            "sourceOpcode": "sen0114_readMoisture",
+            "reviewedRuleId": "c3:sen0114_readMoisture:v1",
+            "fields": {
+              "PIN": {
+                "value": "A2",
+                "sourceType": "string"
+              }
+            },
+            "inputs": {},
+            "nextId": null,
+            "scopeId": "target:1"
+          },
+          "n:79645e6fc8fa290d907dfa5d9f62d375293a402b30afc4a1cda54f1221126e4f": {
+            "id": "n:79645e6fc8fa290d907dfa5d9f62d375293a402b30afc4a1cda54f1221126e4f",
+            "sourceOpcode": "text",
+            "reviewedRuleId": "c3:text:v1",
+            "fields": {
+              "TEXT": {
+                "value": "0",
+                "sourceType": "text"
+              }
+            },
+            "inputs": {},
+            "nextId": null,
+            "scopeId": "target:1"
+          },
+          "n:23a03ef184888ebb13fc880146620a515a0c502b6220ba558d8ce5d1f200b126": {
+            "id": "n:23a03ef184888ebb13fc880146620a515a0c502b6220ba558d8ce5d1f200b126",
+            "sourceOpcode": "dfr0076_readFlameSensor",
+            "reviewedRuleId": "c3:dfr0076_readFlameSensor:v1",
+            "fields": {
+              "PIN": {
+                "value": "A3",
+                "sourceType": "string"
+              }
+            },
+            "inputs": {},
+            "nextId": null,
+            "scopeId": "target:1"
+          },
+          "n:ab199e41edc364cf5395ba246a6496f9c0e2f6887957afe19c2ccaa1f05f5f8d": {
+            "id": "n:ab199e41edc364cf5395ba246a6496f9c0e2f6887957afe19c2ccaa1f05f5f8d",
+            "sourceOpcode": "text",
+            "reviewedRuleId": "c3:text:v1",
+            "fields": {
+              "TEXT": {
+                "value": "0",
+                "sourceType": "text"
+              }
+            },
+            "inputs": {},
+            "nextId": null,
+            "scopeId": "target:1"
+          },
+          "n:962286414ab784ab6b54f1b5f420ae00ccde3cd3d127262d4db3764bbbe9fdb8": {
+            "id": "n:962286414ab784ab6b54f1b5f420ae00ccde3cd3d127262d4db3764bbbe9fdb8",
+            "sourceOpcode": "arduino_serial_serialPrint",
+            "reviewedRuleId": "c3:arduino_serial_serialPrint:v1",
+            "fields": {
+              "EOL": {
+                "value": "warp",
+                "sourceType": "string"
+              }
+            },
+            "inputs": {
+              "VALUE": {
+                "valueId": "n:23a03ef184888ebb13fc880146620a515a0c502b6220ba558d8ce5d1f200b126",
+                "shadowId": "n:ab199e41edc364cf5395ba246a6496f9c0e2f6887957afe19c2ccaa1f05f5f8d",
+                "kind": "value",
+                "expectedTypeIds": [
+                  "number",
+                  "string",
+                  "boolean"
+                ]
+              }
+            },
+            "nextId": null,
+            "scopeId": "target:1"
+          },
+          "n:e6fcac93d2f78efa57b3234244f193c3bb637852fde5df8ccddf6cba789d0ac9": {
+            "id": "n:e6fcac93d2f78efa57b3234244f193c3bb637852fde5df8ccddf6cba789d0ac9",
+            "sourceOpcode": "arduino_serial_serialPrint",
+            "reviewedRuleId": "c3:arduino_serial_serialPrint:v1",
+            "fields": {
+              "EOL": {
+                "value": "warp",
+                "sourceType": "string"
+              }
+            },
+            "inputs": {
+              "VALUE": {
+                "valueId": "n:22fc723c71b5fe28a87f06c070d1e1e1a9942550e52c6be17cf7b20f842a369e",
+                "shadowId": "n:79645e6fc8fa290d907dfa5d9f62d375293a402b30afc4a1cda54f1221126e4f",
+                "kind": "value",
+                "expectedTypeIds": [
+                  "number",
+                  "string",
+                  "boolean"
+                ]
+              }
+            },
+            "nextId": "n:962286414ab784ab6b54f1b5f420ae00ccde3cd3d127262d4db3764bbbe9fdb8",
+            "scopeId": "target:1"
+          },
+          "n:f8a98b92eec87efd69ae52b6d97f3c53980515491bee15b474b332aad3a8fdf7": {
+            "id": "n:f8a98b92eec87efd69ae52b6d97f3c53980515491bee15b474b332aad3a8fdf7",
+            "sourceOpcode": "arduino_serial_serialPrint",
+            "reviewedRuleId": "c3:arduino_serial_serialPrint:v1",
+            "fields": {
+              "EOL": {
+                "value": "warp",
+                "sourceType": "string"
+              }
+            },
+            "inputs": {
+              "VALUE": {
+                "valueId": "n:375f83196e506783dc4ae0ab01060ec79083f7b5d3844cedb29614921b48adde",
+                "shadowId": "n:879a4860ea0648e99ddac38843f765070d31b8aaeadbe8b79addc4174ae98a40",
+                "kind": "value",
+                "expectedTypeIds": [
+                  "number",
+                  "string",
+                  "boolean"
+                ]
+              }
+            },
+            "nextId": "n:e6fcac93d2f78efa57b3234244f193c3bb637852fde5df8ccddf6cba789d0ac9",
+            "scopeId": "target:1"
+          },
+          "n:3701a01c4860184d1ab64b44824a343e1f334421fa23b1c78bb281f18568b321": {
+            "id": "n:3701a01c4860184d1ab64b44824a343e1f334421fa23b1c78bb281f18568b321",
+            "sourceOpcode": "arduino_serial_serialPrint",
+            "reviewedRuleId": "c3:arduino_serial_serialPrint:v1",
+            "fields": {
+              "EOL": {
+                "value": "warp",
+                "sourceType": "string"
+              }
+            },
+            "inputs": {
+              "VALUE": {
+                "valueId": "n:74ff1c01f931c2cf13442f4507bcde81e1e5c2a810b5f751f5458b03f68599ab",
+                "shadowId": "n:ba64d587317624f4f2d98242533163d31b47a8aa5619b7624aa8e673093479c7",
+                "kind": "value",
+                "expectedTypeIds": [
+                  "number",
+                  "string",
+                  "boolean"
+                ]
+              }
+            },
+            "nextId": "n:f8a98b92eec87efd69ae52b6d97f3c53980515491bee15b474b332aad3a8fdf7",
+            "scopeId": "target:1"
+          },
+          "n:c5ee393947a59e7a900fee2d7944bc66545782783bbdbeadb474e476d16f6de5": {
+            "id": "n:c5ee393947a59e7a900fee2d7944bc66545782783bbdbeadb474e476d16f6de5",
+            "sourceOpcode": "arduino_serial_serialPrint",
+            "reviewedRuleId": "c3:arduino_serial_serialPrint:v1",
+            "fields": {
+              "EOL": {
+                "value": "warp",
+                "sourceType": "string"
+              }
+            },
+            "inputs": {
+              "VALUE": {
+                "valueId": "n:a31651108c4dac4f3b5b864850a76cf25a64af339da6e36b430e9b614d41360f",
+                "shadowId": "n:deab9294a92ce05a037b77abd2aa9b4b9effe0ae03f3e495626ec26cb6293624",
+                "kind": "value",
+                "expectedTypeIds": [
+                  "number",
+                  "string",
+                  "boolean"
+                ]
+              }
+            },
+            "nextId": "n:3701a01c4860184d1ab64b44824a343e1f334421fa23b1c78bb281f18568b321",
+            "scopeId": "target:1"
+          },
+          "n:65131b160cf3bb1d21f0a9a1c5c7fd66a77024009ed5a662903c193cbdd94c1e": {
+            "id": "n:65131b160cf3bb1d21f0a9a1c5c7fd66a77024009ed5a662903c193cbdd94c1e",
+            "sourceOpcode": "arduino_serial_serialPrint",
+            "reviewedRuleId": "c3:arduino_serial_serialPrint:v1",
+            "fields": {
+              "EOL": {
+                "value": "warp",
+                "sourceType": "string"
+              }
+            },
+            "inputs": {
+              "VALUE": {
+                "valueId": "n:fea2dc108c3bfbdf21aea283544897a88bbff0ebaa19d00cba6e37984505ca6c",
+                "shadowId": "n:3fb75fc389a01c4bafa2dbfd0e4b4617ecc047117ae49b889b3dbc156131b7b6",
+                "kind": "value",
+                "expectedTypeIds": [
+                  "number",
+                  "string",
+                  "boolean"
+                ]
+              }
+            },
+            "nextId": "n:c5ee393947a59e7a900fee2d7944bc66545782783bbdbeadb474e476d16f6de5",
+            "scopeId": "target:1"
+          },
+          "n:40b7ca8e52ca697cb6236b7b96672c3ba373abc439113fa912c75c08e048b6a8": {
+            "id": "n:40b7ca8e52ca697cb6236b7b96672c3ba373abc439113fa912c75c08e048b6a8",
+            "sourceOpcode": "procedures_call",
+            "reviewedRuleId": "c3:procedures_call:v1",
+            "fields": {},
+            "inputs": {
+              "ARG0": {
+                "valueId": null,
+                "shadowId": "n:5a93a7a1c82a0b28fd0b829aefc98ce8a85b73048ba4edbcc80d054fd8a3d20c",
+                "kind": "value",
+                "expectedTypeIds": [
+                  "string"
+                ]
+              }
+            },
+            "nextId": "n:65131b160cf3bb1d21f0a9a1c5c7fd66a77024009ed5a662903c193cbdd94c1e",
+            "scopeId": "target:1",
+            "procedureKey": "p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea"
+          },
+          "n:9418efee9593da64afcd69fa899898ccc1815254ca679a4cf7f5dfcb71743086": {
+            "id": "n:9418efee9593da64afcd69fa899898ccc1815254ca679a4cf7f5dfcb71743086",
+            "sourceOpcode": "data_addtolist",
+            "reviewedRuleId": "c3:data_addtolist:v1",
+            "fields": {},
+            "inputs": {
+              "ITEM": {
+                "valueId": "n:deb77feb0252b520f7861b5140bb4c40c4fe6e70ec80c45cf69c795b4f0a8e16",
+                "shadowId": "n:238a8c8cd6f84a91df594d222fe9b85271a8f656ca7e6599fefadb56caab4250",
+                "kind": "value",
+                "expectedTypeIds": [
+                  "string"
+                ]
+              }
+            },
+            "nextId": "n:40b7ca8e52ca697cb6236b7b96672c3ba373abc439113fa912c75c08e048b6a8",
+            "scopeId": "target:1",
+            "symbolKey": "s:4ddaf4eae91b25443d4786f7d022e1616d24743ac43ef4d88b8c316a6b8124d7"
+          },
+          "n:4b69ff7de8bebf51bf385b2346746a65bce76aa82e238903d506fe200c89ada8": {
+            "id": "n:4b69ff7de8bebf51bf385b2346746a65bce76aa82e238903d506fe200c89ada8",
+            "sourceOpcode": "data_setStringto",
+            "reviewedRuleId": "c3:data_setStringto:v1",
+            "fields": {},
+            "inputs": {
+              "VALUE": {
+                "valueId": "n:95b6bb887c6856b00d6cddb6e66fa1354c0015c657b8fa3469d9f70c90051fb0",
+                "shadowId": "n:9983568789fdcc3bdca0a6fe874771a40f5f4179511a03ce1521f1d62b9f628d",
+                "kind": "value",
+                "expectedTypeIds": [
+                  "number",
+                  "string"
+                ]
+              }
+            },
+            "nextId": "n:9418efee9593da64afcd69fa899898ccc1815254ca679a4cf7f5dfcb71743086",
+            "scopeId": "target:1",
+            "symbolKey": "s:3ff19fa61f1adb530d51ba0eeb854f0ee60324ade2ddc49ee892309607cb3b59"
+          },
+          "n:7b1fd177081a20d34158b084a89ca35759f6dc5ce7c7899d1af85e885198d460": {
+            "id": "n:7b1fd177081a20d34158b084a89ca35759f6dc5ce7c7899d1af85e885198d460",
+            "sourceOpcode": "arduino_serial_serialBegin",
+            "reviewedRuleId": "c3:arduino_serial_serialBegin:v1",
+            "fields": {
+              "VALUE": {
+                "value": "9600",
+                "sourceType": "string"
+              }
+            },
+            "inputs": {},
+            "nextId": "n:4b69ff7de8bebf51bf385b2346746a65bce76aa82e238903d506fe200c89ada8",
+            "scopeId": "target:1"
+          },
+          "n:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea": {
+            "id": "n:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea",
+            "sourceOpcode": "procedures_definition",
+            "reviewedRuleId": "c3:procedures_definition:v1",
+            "fields": {},
+            "inputs": {},
+            "nextId": null,
+            "scopeId": "procedure:p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea",
+            "procedureKey": "p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea"
+          },
+          "n:58c027c7c4d4c3c3a85eecdbb6ef474fdcec730c73122e47e67158e77a4ad038": {
+            "id": "n:58c027c7c4d4c3c3a85eecdbb6ef474fdcec730c73122e47e67158e77a4ad038",
+            "sourceOpcode": "argument_reporter_string_number",
+            "reviewedRuleId": "c3:argument_reporter_string_number:v1",
+            "fields": {},
+            "inputs": {},
+            "nextId": null,
+            "scopeId": "procedure:p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea",
+            "symbolKey": "a:05223f148c62a36bd16d8a95f6f49b689b703ab951ae917dda8160359d1dc977"
+          },
+          "n:553c730c7f18397fdfc245c0fb81cb03e3606047e6f79d02787262a5aa564507": {
+            "id": "n:553c730c7f18397fdfc245c0fb81cb03e3606047e6f79d02787262a5aa564507",
+            "sourceOpcode": "text",
+            "reviewedRuleId": "c3:text:v1",
+            "fields": {
+              "TEXT": {
+                "value": "",
+                "sourceType": "text"
+              }
+            },
+            "inputs": {},
+            "nextId": null,
+            "scopeId": "procedure:p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea"
+          },
+          "n:ad73649270b6a8bf87e7f13f69a6ea5593e9dd8f50e587dc26d6d9323367985f": {
+            "id": "n:ad73649270b6a8bf87e7f13f69a6ea5593e9dd8f50e587dc26d6d9323367985f",
+            "sourceOpcode": "arduino_serial_serialPrint",
+            "reviewedRuleId": "c3:arduino_serial_serialPrint:v1",
+            "fields": {
+              "EOL": {
+                "value": "warp",
+                "sourceType": "string"
+              }
+            },
+            "inputs": {
+              "VALUE": {
+                "valueId": "n:58c027c7c4d4c3c3a85eecdbb6ef474fdcec730c73122e47e67158e77a4ad038",
+                "shadowId": "n:553c730c7f18397fdfc245c0fb81cb03e3606047e6f79d02787262a5aa564507",
+                "kind": "value",
+                "expectedTypeIds": [
+                  "number",
+                  "string",
+                  "boolean"
+                ]
+              }
+            },
+            "nextId": null,
+            "scopeId": "procedure:p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea"
+          }
+        },
+        "procedures": [
+          {
+            "key": "p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea",
+            "scopeId": "procedure:p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea",
+            "displayName": "输出 %s",
+            "sourceProcCode": "输出 %s",
+            "arguments": [
+              {
+                "symbolKey": "a:05223f148c62a36bd16d8a95f6f49b689b703ab951ae917dda8160359d1dc977",
+                "type": {
+                  "id": "string"
+                }
+              }
+            ],
+            "returnType": null,
+            "bodyId": "n:ad73649270b6a8bf87e7f13f69a6ea5593e9dd8f50e587dc26d6d9323367985f"
+          }
+        ],
+        "roots": [
+          {
+            "nodeId": "n:7b1fd177081a20d34158b084a89ca35759f6dc5ce7c7899d1af85e885198d460",
+            "phase": "setup",
+            "order": 0
+          },
+          {
+            "nodeId": "n:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea",
+            "phase": "procedure",
+            "order": 2
+          }
+        ],
+        "packages": [
+          {
+            "sourceId": "arduino",
+            "version": null,
+            "sourceSha256": null,
+            "reviewedRegistryId": "4fef413e76eabb8036c25bf3682610e228888346f6ad3cb99e08014cdfe30466"
+          },
+          {
+            "sourceId": "mindplusCppCore",
+            "version": null,
+            "sourceSha256": null,
+            "reviewedRegistryId": "4fef413e76eabb8036c25bf3682610e228888346f6ad3cb99e08014cdfe30466"
+          },
+          {
+            "sourceId": "dfr0022",
+            "version": null,
+            "sourceSha256": null,
+            "reviewedRegistryId": "4fef413e76eabb8036c25bf3682610e228888346f6ad3cb99e08014cdfe30466"
+          },
+          {
+            "sourceId": "sen0114",
+            "version": null,
+            "sourceSha256": null,
+            "reviewedRegistryId": "4fef413e76eabb8036c25bf3682610e228888346f6ad3cb99e08014cdfe30466"
+          },
+          {
+            "sourceId": "dfr0076",
+            "version": null,
+            "sourceSha256": null,
+            "reviewedRegistryId": "4fef413e76eabb8036c25bf3682610e228888346f6ad3cb99e08014cdfe30466"
+          }
+        ]
+      },
+      "locations": {
+        "n:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea": {
+          "targetIndex": 1,
+          "blockId": "sensor-definition",
+          "opcode": "procedures_definition"
+        },
+        "n:ad73649270b6a8bf87e7f13f69a6ea5593e9dd8f50e587dc26d6d9323367985f": {
+          "targetIndex": 1,
+          "blockId": "sensor-proc-print",
+          "opcode": "arduino_serial_serialPrint"
+        },
+        "n:26b3bafa24a18dbf6e3483595680db672b570dad76dfab36d195abbc60302457": {
+          "targetIndex": 1,
+          "blockId": "sensor-hat",
+          "opcode": "event_whenarduinobegin"
+        },
+        "n:7b1fd177081a20d34158b084a89ca35759f6dc5ce7c7899d1af85e885198d460": {
+          "targetIndex": 1,
+          "blockId": "ccraft-import-0",
+          "opcode": "arduino_serial_serialBegin"
+        },
+        "n:4b69ff7de8bebf51bf385b2346746a65bce76aa82e238903d506fe200c89ada8": {
+          "targetIndex": 1,
+          "blockId": "sensor-set",
+          "opcode": "data_setStringto"
+        },
+        "n:95b6bb887c6856b00d6cddb6e66fa1354c0015c657b8fa3469d9f70c90051fb0": {
+          "targetIndex": 1,
+          "blockId": "sensor-substring",
+          "opcode": "operator_textsrobotseven"
+        },
+        "n:036616b326271d2d6611e823c4ba7ddca3239043fcd2e884965e1028e7cf7572": {
+          "targetIndex": 1,
+          "blockId": "sensor-substring",
+          "opcode": "operator_textsrobotseven",
+          "input": "STRING1"
+        },
+        "n:b2e1dc37c231d4dd3e549176dd2d39c483e1c7aa41888241afd96ee5480fae09": {
+          "targetIndex": 1,
+          "blockId": "sensor-substring",
+          "opcode": "operator_textsrobotseven",
+          "input": "STRING2"
+        },
+        "n:c84202b6b0284d5193d1729f1bd57a77fe97e713aae90e51a1d4bcc037712f2b": {
+          "targetIndex": 1,
+          "blockId": "sensor-substring",
+          "opcode": "operator_textsrobotseven",
+          "input": "STRING3"
+        },
+        "n:9983568789fdcc3bdca0a6fe874771a40f5f4179511a03ce1521f1d62b9f628d": {
+          "targetIndex": 1,
+          "blockId": "sensor-set",
+          "opcode": "data_setStringto",
+          "input": "VALUE"
+        },
+        "n:9418efee9593da64afcd69fa899898ccc1815254ca679a4cf7f5dfcb71743086": {
+          "targetIndex": 1,
+          "blockId": "sensor-add",
+          "opcode": "data_addtolist"
+        },
+        "n:deb77feb0252b520f7861b5140bb4c40c4fe6e70ec80c45cf69c795b4f0a8e16": {
+          "targetIndex": 1,
+          "blockId": "sensor-value",
+          "opcode": "data_string"
+        },
+        "n:238a8c8cd6f84a91df594d222fe9b85271a8f656ca7e6599fefadb56caab4250": {
+          "targetIndex": 1,
+          "blockId": "sensor-add",
+          "opcode": "data_addtolist",
+          "input": "ITEM"
+        },
+        "n:40b7ca8e52ca697cb6236b7b96672c3ba373abc439113fa912c75c08e048b6a8": {
+          "targetIndex": 1,
+          "blockId": "sensor-call",
+          "opcode": "procedures_call"
+        },
+        "n:5a93a7a1c82a0b28fd0b829aefc98ce8a85b73048ba4edbcc80d054fd8a3d20c": {
+          "targetIndex": 1,
+          "blockId": "sensor-call",
+          "opcode": "procedures_call",
+          "input": "ARG0"
+        },
+        "n:65131b160cf3bb1d21f0a9a1c5c7fd66a77024009ed5a662903c193cbdd94c1e": {
+          "targetIndex": 1,
+          "blockId": "print0",
+          "opcode": "arduino_serial_serialPrint"
+        },
+        "n:fea2dc108c3bfbdf21aea283544897a88bbff0ebaa19d00cba6e37984505ca6c": {
+          "targetIndex": 1,
+          "blockId": "NyKPN$^N_wMN8XV??T]G",
+          "opcode": "dfr0022_readGrayscale"
+        },
+        "n:3fb75fc389a01c4bafa2dbfd0e4b4617ecc047117ae49b889b3dbc156131b7b6": {
+          "targetIndex": 1,
+          "blockId": "print0",
+          "opcode": "arduino_serial_serialPrint",
+          "input": "VALUE"
+        },
+        "n:c5ee393947a59e7a900fee2d7944bc66545782783bbdbeadb474e476d16f6de5": {
+          "targetIndex": 1,
+          "blockId": "print1",
+          "opcode": "arduino_serial_serialPrint"
+        },
+        "n:a31651108c4dac4f3b5b864850a76cf25a64af339da6e36b430e9b614d41360f": {
+          "targetIndex": 1,
+          "blockId": "X3}E#jCWfPm?HyF31Sm7",
+          "opcode": "sen0114_readMoisture"
+        },
+        "n:deab9294a92ce05a037b77abd2aa9b4b9effe0ae03f3e495626ec26cb6293624": {
+          "targetIndex": 1,
+          "blockId": "print1",
+          "opcode": "arduino_serial_serialPrint",
+          "input": "VALUE"
+        },
+        "n:3701a01c4860184d1ab64b44824a343e1f334421fa23b1c78bb281f18568b321": {
+          "targetIndex": 1,
+          "blockId": "print2",
+          "opcode": "arduino_serial_serialPrint"
+        },
+        "n:74ff1c01f931c2cf13442f4507bcde81e1e5c2a810b5f751f5458b03f68599ab": {
+          "targetIndex": 1,
+          "blockId": "#rK]mvSrRMxh;6r*/z+K",
+          "opcode": "dfr0076_readFlameSensor"
+        },
+        "n:ba64d587317624f4f2d98242533163d31b47a8aa5619b7624aa8e673093479c7": {
+          "targetIndex": 1,
+          "blockId": "print2",
+          "opcode": "arduino_serial_serialPrint",
+          "input": "VALUE"
+        },
+        "n:f8a98b92eec87efd69ae52b6d97f3c53980515491bee15b474b332aad3a8fdf7": {
+          "targetIndex": 1,
+          "blockId": "print3",
+          "opcode": "arduino_serial_serialPrint"
+        },
+        "n:375f83196e506783dc4ae0ab01060ec79083f7b5d3844cedb29614921b48adde": {
+          "targetIndex": 1,
+          "blockId": "copied-NyKPN$^N_wMN8XV??T]G",
+          "opcode": "dfr0022_readGrayscale"
+        },
+        "n:879a4860ea0648e99ddac38843f765070d31b8aaeadbe8b79addc4174ae98a40": {
+          "targetIndex": 1,
+          "blockId": "print3",
+          "opcode": "arduino_serial_serialPrint",
+          "input": "VALUE"
+        },
+        "n:e6fcac93d2f78efa57b3234244f193c3bb637852fde5df8ccddf6cba789d0ac9": {
+          "targetIndex": 1,
+          "blockId": "print4",
+          "opcode": "arduino_serial_serialPrint"
+        },
+        "n:22fc723c71b5fe28a87f06c070d1e1e1a9942550e52c6be17cf7b20f842a369e": {
+          "targetIndex": 1,
+          "blockId": "copied-X3}E#jCWfPm?HyF31Sm7",
+          "opcode": "sen0114_readMoisture"
+        },
+        "n:79645e6fc8fa290d907dfa5d9f62d375293a402b30afc4a1cda54f1221126e4f": {
+          "targetIndex": 1,
+          "blockId": "print4",
+          "opcode": "arduino_serial_serialPrint",
+          "input": "VALUE"
+        },
+        "n:962286414ab784ab6b54f1b5f420ae00ccde3cd3d127262d4db3764bbbe9fdb8": {
+          "targetIndex": 1,
+          "blockId": "print5",
+          "opcode": "arduino_serial_serialPrint"
+        },
+        "n:23a03ef184888ebb13fc880146620a515a0c502b6220ba558d8ce5d1f200b126": {
+          "targetIndex": 1,
+          "blockId": "copied-#rK]mvSrRMxh;6r*/z+K",
+          "opcode": "dfr0076_readFlameSensor"
+        },
+        "n:ab199e41edc364cf5395ba246a6496f9c0e2f6887957afe19c2ccaa1f05f5f8d": {
+          "targetIndex": 1,
+          "blockId": "print5",
+          "opcode": "arduino_serial_serialPrint",
+          "input": "VALUE"
+        },
+        "n:58c027c7c4d4c3c3a85eecdbb6ef474fdcec730c73122e47e67158e77a4ad038": {
+          "targetIndex": 1,
+          "blockId": "sensor-proc-arg",
+          "opcode": "argument_reporter_string_number"
+        },
+        "n:553c730c7f18397fdfc245c0fb81cb03e3606047e6f79d02787262a5aa564507": {
+          "targetIndex": 1,
+          "blockId": "sensor-proc-print",
+          "opcode": "arduino_serial_serialPrint",
+          "input": "VALUE"
+        }
+      },
+      "ignored": []
+    },
+    "result": {
+      "ok": true,
+      "schemaVersion": 1,
+      "source": {
+        "documentId": 3,
+        "editVersion": 261,
+        "pageId": "page1",
+        "pageEditRevision": 3,
+        "adapterId": "ccraft-mindplus-cpp-canonical",
+        "definitionSetSha256": "4fef413e76eabb8036c25bf3682610e228888346f6ad3cb99e08014cdfe30466"
+      },
+      "board": {
+        "sourceId": "arduino",
+        "profileId": "uno-avr",
+        "registryVersion": "mindplus-app585-c3-v1"
+      },
+      "namingRule": "ccraft-symbol-id-naming-v1",
+      "entryPoint": "sketch.ino",
+      "files": [
+        {
+          "path": "sketch.ino",
+          "language": "cpp",
+          "content": "/*!\n * MindPlus\n * uno\n * \n */\n#include <Arduino.h>\n#include <DFString.h>\n#include <SimpleList.h>\n\n// Dynamic variables\nString mind_s_symbol_801df57b8349a46c4df0;\nSimpleList<String> mind_l_symbol_283414ad3a43851da706;\n// Function declaration\nvoid DF_s_3b90bb878a233403a7fd(String mind_s_symbol_ced7feba0b6327144272);\n\n\n// Main program start\nvoid setup() {\n\tmind_s_symbol_801df57b8349a46c4df0 = \"\";\n\tSerial.begin(9600);\nmind_s_symbol_801df57b8349a46c4df0 = (dfstring.substring(\"hello\",0,1,0,3));\nmind_l_symbol_283414ad3a43851da706.push_back(mind_s_symbol_801df57b8349a46c4df0);\nDF_s_3b90bb878a233403a7fd(\"中文\");\nSerial.println(analogRead(A1));\nSerial.println(analogRead(A2));\nSerial.println(analogRead(A3));\nSerial.println(analogRead(A1));\nSerial.println(analogRead(A2));\nSerial.println(analogRead(A3));\n}\nvoid loop() {\t\n\n}\n\n// Custom function\nvoid DF_s_3b90bb878a233403a7fd(String mind_s_symbol_ced7feba0b6327144272) {\n\tSerial.println(mind_s_symbol_ced7feba0b6327144272);\n}\n",
+          "sizeBytes": 977,
+          "sha256": "d687d9ae852610e7ae3ffcdf3a14bc98cc47eb59325496402768446e868e17fb"
+        }
+      ],
+      "dependencies": [
+        {
+          "id": "arduino-core",
+          "version": null,
+          "sourceSha256": null,
+          "resolution": "unresolved",
+          "requiredBy": [
+            "profile:uno-avr"
+          ]
+        },
+        {
+          "id": "SimpleList",
+          "version": null,
+          "sourceSha256": null,
+          "resolution": "unresolved",
+          "requiredBy": [
+            "symbol",
+            "n:9418efee9593da64afcd69fa899898ccc1815254ca679a4cf7f5dfcb71743086"
+          ]
+        },
+        {
+          "id": "DFString",
+          "version": null,
+          "sourceSha256": null,
+          "resolution": "unresolved",
+          "requiredBy": [
+            "n:95b6bb887c6856b00d6cddb6e66fa1354c0015c657b8fa3469d9f70c90051fb0"
+          ]
+        }
+      ],
+      "diagnostics": [
+        {
+          "severity": "warning",
+          "code": "DEPENDENCY_UNRESOLVED",
+          "message": "Native resource not resolved by this pure generator: arduino-core",
+          "dependencyId": "arduino-core"
+        },
+        {
+          "severity": "warning",
+          "code": "DEPENDENCY_UNRESOLVED",
+          "message": "Native resource not resolved by this pure generator: SimpleList",
+          "dependencyId": "SimpleList"
+        },
+        {
+          "severity": "warning",
+          "code": "DEPENDENCY_UNRESOLVED",
+          "message": "Native resource not resolved by this pure generator: DFString",
+          "dependencyId": "DFString"
+        }
+      ],
+      "nodeSpans": [
+        {
+          "nodeId": "n:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea",
+          "sourceOpcode": "procedures_definition",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:7b1fd177081a20d34158b084a89ca35759f6dc5ce7c7899d1af85e885198d460",
+          "sourceOpcode": "arduino_serial_serialBegin",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:7b1fd177081a20d34158b084a89ca35759f6dc5ce7c7899d1af85e885198d460",
+          "sourceOpcode": "arduino_serial_serialBegin",
+          "startUtf16": 399,
+          "endUtf16": 418,
+          "exact": true,
+          "path": "sketch.ino",
+          "lineStart": 20,
+          "lineEnd": 20
+        },
+        {
+          "nodeId": "n:95b6bb887c6856b00d6cddb6e66fa1354c0015c657b8fa3469d9f70c90051fb0",
+          "sourceOpcode": "operator_textsrobotseven",
+          "startUtf16": 52,
+          "endUtf16": 73,
+          "exact": true,
+          "path": "sketch.ino",
+          "lineStart": 7,
+          "lineEnd": 7
+        },
+        {
+          "nodeId": "n:95b6bb887c6856b00d6cddb6e66fa1354c0015c657b8fa3469d9f70c90051fb0",
+          "sourceOpcode": "operator_textsrobotseven",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:4b69ff7de8bebf51bf385b2346746a65bce76aa82e238903d506fe200c89ada8",
+          "sourceOpcode": "data_setStringto",
+          "startUtf16": 419,
+          "endUtf16": 494,
+          "exact": true,
+          "path": "sketch.ino",
+          "lineStart": 21,
+          "lineEnd": 21
+        },
+        {
+          "nodeId": "n:deb77feb0252b520f7861b5140bb4c40c4fe6e70ec80c45cf69c795b4f0a8e16",
+          "sourceOpcode": "data_string",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:9418efee9593da64afcd69fa899898ccc1815254ca679a4cf7f5dfcb71743086",
+          "sourceOpcode": "data_addtolist",
+          "startUtf16": 74,
+          "endUtf16": 97,
+          "exact": true,
+          "path": "sketch.ino",
+          "lineStart": 8,
+          "lineEnd": 8
+        },
+        {
+          "nodeId": "n:9418efee9593da64afcd69fa899898ccc1815254ca679a4cf7f5dfcb71743086",
+          "sourceOpcode": "data_addtolist",
+          "startUtf16": 74,
+          "endUtf16": 97,
+          "exact": true,
+          "path": "sketch.ino",
+          "lineStart": 8,
+          "lineEnd": 8
+        },
+        {
+          "nodeId": "n:9418efee9593da64afcd69fa899898ccc1815254ca679a4cf7f5dfcb71743086",
+          "sourceOpcode": "data_addtolist",
+          "startUtf16": 495,
+          "endUtf16": 576,
+          "exact": true,
+          "path": "sketch.ino",
+          "lineStart": 22,
+          "lineEnd": 22
+        },
+        {
+          "nodeId": "n:40b7ca8e52ca697cb6236b7b96672c3ba373abc439113fa912c75c08e048b6a8",
+          "sourceOpcode": "procedures_call",
+          "startUtf16": 577,
+          "endUtf16": 609,
+          "exact": true,
+          "path": "sketch.ino",
+          "lineStart": 23,
+          "lineEnd": 23
+        },
+        {
+          "nodeId": "n:fea2dc108c3bfbdf21aea283544897a88bbff0ebaa19d00cba6e37984505ca6c",
+          "sourceOpcode": "dfr0022_readGrayscale",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:65131b160cf3bb1d21f0a9a1c5c7fd66a77024009ed5a662903c193cbdd94c1e",
+          "sourceOpcode": "arduino_serial_serialPrint",
+          "startUtf16": 399,
+          "endUtf16": 418,
+          "exact": true,
+          "path": "sketch.ino",
+          "lineStart": 20,
+          "lineEnd": 20
+        },
+        {
+          "nodeId": "n:65131b160cf3bb1d21f0a9a1c5c7fd66a77024009ed5a662903c193cbdd94c1e",
+          "sourceOpcode": "arduino_serial_serialPrint",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:a31651108c4dac4f3b5b864850a76cf25a64af339da6e36b430e9b614d41360f",
+          "sourceOpcode": "sen0114_readMoisture",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:c5ee393947a59e7a900fee2d7944bc66545782783bbdbeadb474e476d16f6de5",
+          "sourceOpcode": "arduino_serial_serialPrint",
+          "startUtf16": 399,
+          "endUtf16": 418,
+          "exact": true,
+          "path": "sketch.ino",
+          "lineStart": 20,
+          "lineEnd": 20
+        },
+        {
+          "nodeId": "n:c5ee393947a59e7a900fee2d7944bc66545782783bbdbeadb474e476d16f6de5",
+          "sourceOpcode": "arduino_serial_serialPrint",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:74ff1c01f931c2cf13442f4507bcde81e1e5c2a810b5f751f5458b03f68599ab",
+          "sourceOpcode": "dfr0076_readFlameSensor",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:3701a01c4860184d1ab64b44824a343e1f334421fa23b1c78bb281f18568b321",
+          "sourceOpcode": "arduino_serial_serialPrint",
+          "startUtf16": 399,
+          "endUtf16": 418,
+          "exact": true,
+          "path": "sketch.ino",
+          "lineStart": 20,
+          "lineEnd": 20
+        },
+        {
+          "nodeId": "n:3701a01c4860184d1ab64b44824a343e1f334421fa23b1c78bb281f18568b321",
+          "sourceOpcode": "arduino_serial_serialPrint",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:375f83196e506783dc4ae0ab01060ec79083f7b5d3844cedb29614921b48adde",
+          "sourceOpcode": "dfr0022_readGrayscale",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:f8a98b92eec87efd69ae52b6d97f3c53980515491bee15b474b332aad3a8fdf7",
+          "sourceOpcode": "arduino_serial_serialPrint",
+          "startUtf16": 399,
+          "endUtf16": 418,
+          "exact": true,
+          "path": "sketch.ino",
+          "lineStart": 20,
+          "lineEnd": 20
+        },
+        {
+          "nodeId": "n:f8a98b92eec87efd69ae52b6d97f3c53980515491bee15b474b332aad3a8fdf7",
+          "sourceOpcode": "arduino_serial_serialPrint",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:22fc723c71b5fe28a87f06c070d1e1e1a9942550e52c6be17cf7b20f842a369e",
+          "sourceOpcode": "sen0114_readMoisture",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:e6fcac93d2f78efa57b3234244f193c3bb637852fde5df8ccddf6cba789d0ac9",
+          "sourceOpcode": "arduino_serial_serialPrint",
+          "startUtf16": 399,
+          "endUtf16": 418,
+          "exact": true,
+          "path": "sketch.ino",
+          "lineStart": 20,
+          "lineEnd": 20
+        },
+        {
+          "nodeId": "n:e6fcac93d2f78efa57b3234244f193c3bb637852fde5df8ccddf6cba789d0ac9",
+          "sourceOpcode": "arduino_serial_serialPrint",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:23a03ef184888ebb13fc880146620a515a0c502b6220ba558d8ce5d1f200b126",
+          "sourceOpcode": "dfr0076_readFlameSensor",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:962286414ab784ab6b54f1b5f420ae00ccde3cd3d127262d4db3764bbbe9fdb8",
+          "sourceOpcode": "arduino_serial_serialPrint",
+          "startUtf16": 399,
+          "endUtf16": 418,
+          "exact": true,
+          "path": "sketch.ino",
+          "lineStart": 20,
+          "lineEnd": 20
+        },
+        {
+          "nodeId": "n:962286414ab784ab6b54f1b5f420ae00ccde3cd3d127262d4db3764bbbe9fdb8",
+          "sourceOpcode": "arduino_serial_serialPrint",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:ad73649270b6a8bf87e7f13f69a6ea5593e9dd8f50e587dc26d6d9323367985f",
+          "sourceOpcode": "arduino_serial_serialPrint",
+          "startUtf16": 399,
+          "endUtf16": 418,
+          "exact": true,
+          "path": "sketch.ino",
+          "lineStart": 20,
+          "lineEnd": 20
+        },
+        {
+          "nodeId": "n:ad73649270b6a8bf87e7f13f69a6ea5593e9dd8f50e587dc26d6d9323367985f",
+          "sourceOpcode": "arduino_serial_serialPrint",
+          "startUtf16": 919,
+          "endUtf16": 970,
+          "exact": true,
+          "path": "sketch.ino",
+          "lineStart": 37,
+          "lineEnd": 37
+        },
+        {
+          "nodeId": "n:7b1fd177081a20d34158b084a89ca35759f6dc5ce7c7899d1af85e885198d460",
+          "sourceOpcode": "arduino_serial_serialBegin",
+          "startUtf16": 399,
+          "endUtf16": 418,
+          "exact": true,
+          "path": "sketch.ino",
+          "lineStart": 20,
+          "lineEnd": 20
+        },
+        {
+          "nodeId": "n:4b69ff7de8bebf51bf385b2346746a65bce76aa82e238903d506fe200c89ada8",
+          "sourceOpcode": "data_setStringto",
+          "startUtf16": 419,
+          "endUtf16": 494,
+          "exact": true,
+          "path": "sketch.ino",
+          "lineStart": 21,
+          "lineEnd": 21
+        },
+        {
+          "nodeId": "n:95b6bb887c6856b00d6cddb6e66fa1354c0015c657b8fa3469d9f70c90051fb0",
+          "sourceOpcode": "operator_textsrobotseven",
+          "startUtf16": 457,
+          "endUtf16": 492,
+          "exact": true,
+          "path": "sketch.ino",
+          "lineStart": 21,
+          "lineEnd": 21
+        },
+        {
+          "nodeId": "n:036616b326271d2d6611e823c4ba7ddca3239043fcd2e884965e1028e7cf7572",
+          "sourceOpcode": "text",
+          "startUtf16": 476,
+          "endUtf16": 483,
+          "exact": true,
+          "path": "sketch.ino",
+          "lineStart": 21,
+          "lineEnd": 21
+        },
+        {
+          "nodeId": "n:b2e1dc37c231d4dd3e549176dd2d39c483e1c7aa41888241afd96ee5480fae09",
+          "sourceOpcode": "math_number",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:c84202b6b0284d5193d1729f1bd57a77fe97e713aae90e51a1d4bcc037712f2b",
+          "sourceOpcode": "math_number",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:9418efee9593da64afcd69fa899898ccc1815254ca679a4cf7f5dfcb71743086",
+          "sourceOpcode": "data_addtolist",
+          "startUtf16": 495,
+          "endUtf16": 576,
+          "exact": true,
+          "path": "sketch.ino",
+          "lineStart": 22,
+          "lineEnd": 22
+        },
+        {
+          "nodeId": "n:deb77feb0252b520f7861b5140bb4c40c4fe6e70ec80c45cf69c795b4f0a8e16",
+          "sourceOpcode": "data_string",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:40b7ca8e52ca697cb6236b7b96672c3ba373abc439113fa912c75c08e048b6a8",
+          "sourceOpcode": "procedures_call",
+          "startUtf16": 577,
+          "endUtf16": 609,
+          "exact": true,
+          "path": "sketch.ino",
+          "lineStart": 23,
+          "lineEnd": 23
+        },
+        {
+          "nodeId": "n:5a93a7a1c82a0b28fd0b829aefc98ce8a85b73048ba4edbcc80d054fd8a3d20c",
+          "sourceOpcode": "text",
+          "startUtf16": 603,
+          "endUtf16": 607,
+          "exact": true,
+          "path": "sketch.ino",
+          "lineStart": 23,
+          "lineEnd": 23
+        },
+        {
+          "nodeId": "n:65131b160cf3bb1d21f0a9a1c5c7fd66a77024009ed5a662903c193cbdd94c1e",
+          "sourceOpcode": "arduino_serial_serialPrint",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:fea2dc108c3bfbdf21aea283544897a88bbff0ebaa19d00cba6e37984505ca6c",
+          "sourceOpcode": "dfr0022_readGrayscale",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:c5ee393947a59e7a900fee2d7944bc66545782783bbdbeadb474e476d16f6de5",
+          "sourceOpcode": "arduino_serial_serialPrint",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:a31651108c4dac4f3b5b864850a76cf25a64af339da6e36b430e9b614d41360f",
+          "sourceOpcode": "sen0114_readMoisture",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:3701a01c4860184d1ab64b44824a343e1f334421fa23b1c78bb281f18568b321",
+          "sourceOpcode": "arduino_serial_serialPrint",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:74ff1c01f931c2cf13442f4507bcde81e1e5c2a810b5f751f5458b03f68599ab",
+          "sourceOpcode": "dfr0076_readFlameSensor",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:f8a98b92eec87efd69ae52b6d97f3c53980515491bee15b474b332aad3a8fdf7",
+          "sourceOpcode": "arduino_serial_serialPrint",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:375f83196e506783dc4ae0ab01060ec79083f7b5d3844cedb29614921b48adde",
+          "sourceOpcode": "dfr0022_readGrayscale",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:e6fcac93d2f78efa57b3234244f193c3bb637852fde5df8ccddf6cba789d0ac9",
+          "sourceOpcode": "arduino_serial_serialPrint",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:22fc723c71b5fe28a87f06c070d1e1e1a9942550e52c6be17cf7b20f842a369e",
+          "sourceOpcode": "sen0114_readMoisture",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:962286414ab784ab6b54f1b5f420ae00ccde3cd3d127262d4db3764bbbe9fdb8",
+          "sourceOpcode": "arduino_serial_serialPrint",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:23a03ef184888ebb13fc880146620a515a0c502b6220ba558d8ce5d1f200b126",
+          "sourceOpcode": "dfr0076_readFlameSensor",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        },
+        {
+          "nodeId": "n:ad73649270b6a8bf87e7f13f69a6ea5593e9dd8f50e587dc26d6d9323367985f",
+          "sourceOpcode": "arduino_serial_serialPrint",
+          "startUtf16": 919,
+          "endUtf16": 970,
+          "exact": true,
+          "path": "sketch.ino",
+          "lineStart": 37,
+          "lineEnd": 37
+        },
+        {
+          "nodeId": "n:58c027c7c4d4c3c3a85eecdbb6ef474fdcec730c73122e47e67158e77a4ad038",
+          "sourceOpcode": "argument_reporter_string_number",
+          "startUtf16": 0,
+          "endUtf16": 973,
+          "exact": false,
+          "path": "sketch.ino",
+          "lineStart": 1,
+          "lineEnd": 39
+        }
+      ],
+      "symbols": [
+        {
+          "symbolKey": "s:3ff19fa61f1adb530d51ba0eeb854f0ee60324ade2ddc49ee892309607cb3b59",
+          "scopeId": "global",
+          "displayName": "消息",
+          "typeId": "string",
+          "cppName": "mind_s_symbol_801df57b8349a46c4df0"
+        },
+        {
+          "symbolKey": "s:4ddaf4eae91b25443d4786f7d022e1616d24743ac43ef4d88b8c316a6b8124d7",
+          "scopeId": "global",
+          "displayName": "记录",
+          "typeId": "list-string",
+          "cppName": "mind_l_symbol_283414ad3a43851da706"
+        },
+        {
+          "symbolKey": "a:05223f148c62a36bd16d8a95f6f49b689b703ab951ae917dda8160359d1dc977",
+          "scopeId": "procedure:p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea",
+          "displayName": "内容",
+          "typeId": "string",
+          "cppName": "mind_s_symbol_ced7feba0b6327144272"
+        }
+      ],
+      "procedures": [
+        {
+          "procedureKey": "p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea",
+          "displayName": "输出 %s",
+          "cppName": "DF_s_3b90bb878a233403a7fd"
+        }
+      ]
+    }
+  },
+  "dialogs": [
+    "此 Mind+ 文件包含多个页面，选择要打开的页面，其余页面将完整保全。请输入编号：\n1. 实时模式\n2. 上传模式\n3. Python 模式",
+    "此 Mind+ 文件包含多个页面，选择要打开的页面，其余页面将完整保全。请输入编号：\n1. 实时模式\n2. 上传模式\n3. Python 模式",
+    "当前项目有未保存的更改。放弃更改并继续吗？",
+    "当前项目有未保存的更改。放弃更改并继续吗？"
+  ],
+  "errors": [],
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/ports"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/hardware/serial/clients"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/serial/devices"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/capabilities"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/ports"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/toolchains"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/hardware/link/health"
+    }
+  ],
+  "parentRequests": [
+    {
+      "method": "GET",
+      "path": "/api/v1/custom-modules"
+    }
+  ],
+  "physicalOpens": 0,
+  "boundary": "Actual authentication-build App in guest mode, captured final original GUI/React/VM and production Worker. Explicit derived MP fixtures, native library card clicks and flyout pointer drags/PIN dropdowns; native Blockly serialization/copy/connections/undo-redo. Complete C1 OB export/reimport/raw/media retention. No camera/microphone, project execution, serial, compiler, EngineHost job or real API/service. Host receives these actual final capture/IR/program/snapshot files separately."
+}

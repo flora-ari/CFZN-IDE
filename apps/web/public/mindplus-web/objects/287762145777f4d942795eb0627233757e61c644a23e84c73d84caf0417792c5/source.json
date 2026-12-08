@@ -1,0 +1,34 @@
+{
+	"id": "voiceRecognition1",
+	"version": "0.0.1",
+	"name": {
+		"zh-cn": "语音识别播报模块(SU03T)",
+		"en": "Voice Recognition Module (SU03T)"
+	},
+	"description": {
+		"zh-cn": "SU03T 串口语音识别与播报模块",
+		"en": "SU03T serial voice recognition and broadcast module"
+	},
+	"cover": "cover.png",
+	"author": "DFRobot",
+	"compatibilityId": "人生莫回忆-su03t-thirdex",
+	"feature": [
+		"function"
+	],
+	"isDevice": false,
+	"sku": "",
+	"main": "main.js",
+	"libraryConfig": [],
+	"supportDevices": {
+		"dev-DFRobot-handpyEsp32": "^0.0.1",
+		"dev-DFRobot-arduinoUno": "^0.0.1",
+		"dev-DFRobot-arduinoNano": "^0.0.1",
+		"dev-DFRobot-arduinoMega2560": "^0.0.1",
+		"dev-DFRobot-firebeetleEsp32": "^0.0.1",
+		"dev-DFRobot-firebeetleEsp32E": "^0.0.1"
+	},
+	"mode": "upload",
+	"meta": {
+		"extVersion": "0.1"
+	}
+}

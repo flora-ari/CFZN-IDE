@@ -1,3 +1,7 @@
+.cfzn-cpp-status{flex:none;max-height:40%;overflow:auto;padding:6px 8px;border-bottom:1px solid #d7e1ea;font-size:12px}
+.cfzn-cpp-status p{margin:4px 0}.cfzn-cpp-status button,.cfzn-cpp-status select{font:inherit;margin:2px;max-width:100%}
+.cfzn-cpp-status [role=alert] button{display:block;color:#b42318;white-space:normal;text-align:left}
+.cfzn-cpp-types{display:grid;gap:4px}.cfzn-cpp-types>label{display:flex;justify-content:space-between;align-items:center;gap:8px;overflow-wrap:anywhere}
 [data-cfzn-current-device] { color: #fff; font-weight: 700; }
 .cfzn-mode-controls { display: flex; align-items: center; gap: 2px; position: relative; white-space: nowrap; padding: 0 5px; }
 .cfzn-mode-controls button { padding: 7px 8px; color: #fff; background: transparent; border: 1px solid #ffffff70; border-radius: 4px; font: inherit; font-weight: 700; cursor: pointer; }

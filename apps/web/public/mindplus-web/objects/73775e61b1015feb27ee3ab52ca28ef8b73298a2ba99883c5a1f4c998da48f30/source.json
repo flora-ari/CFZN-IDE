@@ -1,0 +1,34 @@
+{
+  "id": "HuskyLensPro",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "HUSKYLENS教育版",
+    "en": "HUSKYLENS EDU"
+  },
+  "description": {
+    "zh-cn": "使用HUSKYLENS直连电脑，学习AI人工智能基础知识.",
+    "en": "Connecting HUSKYLENS directly to a computer for learning fundamental AI and artificial intelligence concepts."
+  },
+  "cover": "_images/HUSKYLENS(edu).png",
+  "author": "DFRobot",
+  "feature": [
+    "functionalModule"
+  ],
+  "supportDevices": {},
+  "isSupportStage": true,
+  "compatibilityId": "huskyLensPro",
+  "sku": "SEN0336",
+  "protocol": "serial",
+  "main": "main.js",
+  "isDevice": false,
+  "mode": "Scratch",
+  "supportMode": [
+    "online"
+  ],
+  "supportPlatforms": [
+    "win"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

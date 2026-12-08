@@ -1,0 +1,34 @@
+{
+    "id": "RFIDModule",
+    "version": "1.0.3",
+    "name": {
+        "zh-cn": "Gravity：RFID射频感应模块",
+        "en": "RFID sensor module"
+    },
+    "description": {
+        "zh-cn": "Gravity：RFID射频感应模块采用高集成NFC通信芯片，支持多种NFC协议，包括NFCIP-1、NFCIP-2以及ISO/IEC 14443A、14443B和15693。",
+        "en": "Gravity：RFID Radio Frequency Sensing Module incorporates a highly integrated NFC communication chip supporting multiple NFC protocols, including NFCIP-1, NFCIP-2, as well as ISO/IEC 14443A, 14443B, and 15693."
+    },
+    "cover": "cover.png",
+    "author": "DFRobot",
+    "compatibilityId": "zrz-rfid-module-thirdex",
+    "feature": [
+        "function"
+    ],
+    "isDevice": false,
+    "sku": "",
+    "main": "main.js",
+    "libraryConfig": [
+        "DFRobot_Mindplus_Multiplexer@1.0.0"
+    ],
+    "supportDevices": {
+        "dev-DFRobot-unihikerK10": "^0.0.1",
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-handpyEsp32": "^0.0.1",
+        "dev-DFRobot-microbitV2": "^0.0.1"
+    },
+    "mode": "upload",
+    "meta": {
+        "extVersion": "0.1"
+    }
+}

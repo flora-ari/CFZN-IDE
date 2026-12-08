@@ -1,0 +1,26 @@
+{
+  "id": "testmqtt",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "test-MQTT",
+    "en": "test-MQTT"
+  },
+  "description": {
+    "zh-cn": "ESP32 Wi-Fi 与 Easy IoT MQTT",
+    "en": "ESP32 Wi-Fi and Easy IoT MQTT"
+  },
+  "author": "zhhhc",
+  "compatibilityId": "",
+  "cover": "cover.png",
+  "isDevice": false,
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [],
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  },
+  "supportDevices": {
+    "dev-DFRobot-Esp32": "^0.0.2"
+  }
+}

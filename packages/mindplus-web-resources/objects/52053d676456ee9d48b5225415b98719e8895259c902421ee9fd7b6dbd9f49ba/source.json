@@ -1,0 +1,27 @@
+{
+  "id": "EMFiveTrackerV3",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "五路循迹V3模块",
+    "en": "Five tracker sensor V3"
+  },
+  "description": {
+    "zh-cn": "五路循迹V3模块",
+    "en": ""
+  },
+  "cover": "cover.png",
+  "author": "Emakefun",
+  "feature": ["sensor"],
+  "isDevice": false,
+  "compatibilityId": "emakefun-em_five_tracker_v3-thirdex",
+  "sku": "",
+  "libraryConfig": [],
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload"
+}

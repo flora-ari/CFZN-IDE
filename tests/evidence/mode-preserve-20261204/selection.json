@@ -1,0 +1,23 @@
+{
+  "result": "PASS",
+  "real": "bundled VM/blocks + actual HardwareController/HardwareSession/ModeController",
+  "network": "injected fake GET only",
+  "missingPrompts": [
+    "主板未选择；串口未选择",
+    "串口未选择"
+  ],
+  "stopCalls": 3,
+  "preservedBlockDigest": "4d7c23e0272ec8b2a44a535b167408d80b24ad58f56753e2de3e26fbe654962f",
+  "closedExplicitOSPortAccepted": true,
+  "calls": [
+    {
+      "path": "/capabilities",
+      "method": "GET"
+    },
+    {
+      "path": "/ports",
+      "method": "GET"
+    }
+  ],
+  "scope": "controller and raw VM, not mounted original GUI or native alert integration"
+}

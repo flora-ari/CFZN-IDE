@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "trees": [
+    {
+      "mode": "upload",
+      "kind": "device",
+      "resourceId": "dev-DFRobot-arduinoUno@0.0.7",
+      "archive": {
+        "url": "https://resource.mindplus.top/mindplus/upload/devices/dev-DFRobot-arduinoUno@0.0.7.zip",
+        "sizeBytes": 144377,
+        "sha256": "2a04e731190b2c8dab644f54bb8b9cfecfa4d8ad78da2dca41347514f66237fe"
+      },
+      "members": [
+        {
+          "path": "_images/ArduinoUno.png",
+          "sizeBytes": 125275,
+          "sha256": "9dfc5b1bd35e3e74734de0f05e4b2bbb206f1a1b3e232bbc9773bd58ab060021"
+        },
+        {
+          "path": "config.json",
+          "sizeBytes": 996,
+          "sha256": "5a987a6e2e4ffdc90e03682806b651d71fd50b2127ea537b64fa68b6aa13390a"
+        },
+        {
+          "path": "main.js",
+          "sizeBytes": 90826,
+          "sha256": "9a4d36443ae75d929f8d9e30dcd56a38b17a48cfbd85442887753db524f283b6"
+        }
+      ],
+      "libraryPaths": [],
+      "configMatches": true,
+      "mainMatches": true,
+      "recipe": "complete-zip-nondirectory-members-path-size-sha256-v1"
+    },
+    {
+      "mode": "upload",
+      "kind": "device",
+      "resourceId": "dev-DFRobot-firebeetleEsp32E@0.0.7",
+      "archive": {
+        "url": "https://resource.mindplus.top/mindplus/upload/devices/dev-DFRobot-firebeetleEsp32E@0.0.7.zip",
+        "sizeBytes": 112032,
+        "sha256": "40199b0ea557d6c7cfe333992c3f81e3fce2491b1da9cdba3ef26aab998fc938"
+      },
+      "members": [
+        {
+          "path": "_images/esp32-e.png",
+          "sizeBytes": 100012,
+          "sha256": "0ad2aed16145d9c66c09a7a55c3a0629c4dace4df6949dae9b328d887202164b"
+        },
+        {
+          "path": "config.json",
+          "sizeBytes": 1104,
+          "sha256": "5d6ba55db646d689b68c9dbdf47f410c89034266b5db0bad414e98c85f9f1f93"
+        },
+        {
+          "path": "main.js",
+          "sizeBytes": 63485,
+          "sha256": "c762c960e9d9ebc81c8832c1e62adb2b538a199f85f3d7a0eaec7510f176f4ae"
+        }
+      ],
+      "libraryPaths": [],
+      "configMatches": true,
+      "mainMatches": true,
+      "recipe": "complete-zip-nondirectory-members-path-size-sha256-v1"
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0027@0.0.3",
+      "archive": {
+        "url": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0027@0.0.3.zip",
+        "sizeBytes": 120215,
+        "sha256": "8bf86e6d6be2188326ba6b34dc4d9e4f97b6db3569db62ff47287571cfd9917b"
+      },
+      "members": [
+        {
+          "path": "_images/DFR0027.png",
+          "sizeBytes": 112932,
+          "sha256": "842a25a5781ab8894245ed9700a62df25c93259980cebc35df6922df673049c2"
+        },
+        {
+          "path": "config.json",
+          "sizeBytes": 1133,
+          "sha256": "c9b6cb6b53c40268679abd5b7d5d194d49206a8f0d82d803b8a0d867e8270992"
+        },
+        {
+          "path": "main.js",
+          "sizeBytes": 32152,
+          "sha256": "6fbf2fa1c1a301f527aac455eb808843f685ae11a09370d4818cfa1061bfb6c8"
+        }
+      ],
+      "libraryPaths": [],
+      "configMatches": true,
+      "mainMatches": true,
+      "recipe": "complete-zip-nondirectory-members-path-size-sha256-v1"
+    },
+    {
+      "mode": "realtime",
+      "kind": "device",
+      "resourceId": "dev-DFRobot-arduinoUno@0.0.3",
+      "archive": {
+        "url": "https://resource.mindplus.top/mindplus/realtime/devices/dev-DFRobot-arduinoUno@0.0.3.zip",
+        "sizeBytes": 201970,
+        "sha256": "681edbb34ae871448764d795a60cf8f02ba058fe84b4927df7882470bebd19f0"
+      },
+      "members": [
+        {
+          "path": "config.json",
+          "sizeBytes": 919,
+          "sha256": "84d64af06f5a7ebae8a44a4f93eb67f5856131762413898e45e9fa68c3140137"
+        },
+        {
+          "path": "firmware/firmata.hex",
+          "sizeBytes": 72756,
+          "sha256": "81101dd89fc2ed71967a543b1c2d75236801c2703fccbad829cfabcfca13b93a"
+        },
+        {
+          "path": "images/ArduinoUno.png",
+          "sizeBytes": 125275,
+          "sha256": "9dfc5b1bd35e3e74734de0f05e4b2bbb206f1a1b3e232bbc9773bd58ab060021"
+        },
+        {
+          "path": "main.js",
+          "sizeBytes": 219273,
+          "sha256": "be180caa01e804213948449beee57c2dcd5f47d60a2c43d10276e2f0c06015ee"
+        }
+      ],
+      "libraryPaths": [],
+      "configMatches": true,
+      "mainMatches": true,
+      "recipe": "complete-zip-nondirectory-members-path-size-sha256-v1"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+    "id": "SEN0137",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "DHT11/22温湿度传感器",
+        "en": "DHT11/22 Temperature and Humidity Sensor"
+    },
+    "description": {
+        "zh-cn": "DHT11/22温湿度传感器",
+        "en": "DHT11/22 Temperature and Humidity Sensor"
+    },
+    "cover": "images/DFR0067.png",
+    "author": "DFRobot",
+    "feature": [
+        "sensor"
+    ],
+    "supportDevices": {
+        "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+        "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-arduinoNano": "^0.0.1",
+        "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+        "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1"
+    },
+    "isSupportStage": false,
+    "compatibilityId": "dhtTHSensor",
+    "sku": "DFR0067|SEN0137",
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64",
+        "macos-arm64"
+    ],
+    "isDevice": false,
+    "main": "main.js",
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

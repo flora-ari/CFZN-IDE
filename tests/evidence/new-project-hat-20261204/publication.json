@@ -1,0 +1,50 @@
+{
+  "result": "PASS",
+  "at": "2026-12-04T08:36:44.647Z",
+  "release": "20261204T082722Z-653a6b31",
+  "apiPort": 9113,
+  "installationExit": 0,
+  "usedLatestConcurrentRelease": true,
+  "ownOlderCandidate": "20261204T082319Z-653a6b31",
+  "olderCandidateCancelledBeforeUpload": true,
+  "sourceHashes": {
+    "apps/web/src/openblock.ts": "0bf49f2831a62b9f2bc721f213ebe818087887354460216449363b85047c1fc6",
+    "apps/web/src/editor-archive.ts": "c1c0f77be65eafb2a17ee2ab9c15b063fcfdcba96835dc3c072b69bef9d57815"
+  },
+  "checks": [
+    {
+      "check": "latest-html",
+      "rootCacheControl": "no-cache",
+      "editorCacheControl": "no-cache"
+    },
+    {
+      "check": "compiled-asset",
+      "path": "/assets/app-hwydauJW.js",
+      "bytes": 35028,
+      "sha256": "14595d161d08d32117824abb0436978c8aa9773e0b6eda956f9f328b551000e3"
+    },
+    {
+      "check": "compiled-asset",
+      "path": "/assets/editor-CFKJ1oq9.js",
+      "bytes": 271415,
+      "sha256": "07e2c6bcfb1f5d153c3121439edaa1c7992388a733724d33ab2c1ae42b71d9ee"
+    },
+    {
+      "check": "compiled-asset",
+      "path": "/assets/protocol-B4fCTMbD.js",
+      "bytes": 17402,
+      "sha256": "c7b63749efa1adaaed5c39971c66e0c90d9f6ab068ba803817788bac4d03b595"
+    },
+    {
+      "check": "health",
+      "status": "ok",
+      "auth": "maker",
+      "storage": "minio"
+    },
+    {
+      "check": "case-catalog-unchanged",
+      "version": "ecf7d0ff7410647fad1c2324e714996a7a867377e2d21bda95f97cee056d9587",
+      "items": 192
+    }
+  ]
+}

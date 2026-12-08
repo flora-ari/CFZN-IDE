@@ -1,0 +1,21 @@
+{
+    "id": "makeymakey",
+    "author": "liliang",
+    "version": "0.0.1",
+    "name": {
+        "zh-cn": "Makey Makey 实体按键板",
+        "en": "Makey Makey"
+    },
+    "description": {
+        "zh-cn": "把实物变成按键：Makey Makey 通过 USB 模拟键盘，让水果、黏土、铅笔线等导电物体触发按键事件。",
+        "en": "Turn everyday objects into keys. Makey Makey emulates a USB keyboard, so conductive objects trigger key events."
+    },
+    "cover": "cover.png",
+    "isDevice": false,
+    "mode": "realtime",
+    "main": "main.js",
+    "isSupportStage": true,
+    "meta": {
+        "runtimeVersion": "0.0.1"
+    }
+}

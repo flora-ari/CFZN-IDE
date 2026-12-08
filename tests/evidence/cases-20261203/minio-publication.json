@@ -1,0 +1,19 @@
+{
+  "observer": "root actual server publisher and post-deployment SSH inspection",
+  "mode": "publish",
+  "version": "38835ef447056b82a013c884790c57abb4ff1a744e81fd5572535b88e985b463",
+  "caseCount": 192,
+  "variantCount": 298,
+  "uniqueAssets": 486,
+  "uploaded": 486,
+  "reused": 0,
+  "indexUploaded": true,
+  "projectMaxBytes": 134217728,
+  "nginxBodyLimit": "129m",
+  "release": "20261203T065757Z-653a6b31",
+  "apiPort": 9113,
+  "service": "active",
+  "productionNode": "24.14.0",
+  "temporaryImportDirectoryRemoved": true,
+  "persistentBackup": "/home/wwwroot/cfzn-ide/backups/ccraft-case-import-20261203T070553Z/"
+}

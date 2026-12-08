@@ -1,0 +1,30 @@
+{
+  "id": "expansion",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "乐高积木扩展板",
+    "en": "Building Block Expansion Board"
+  },
+  "description": {
+    "zh-cn": "为M10 & K10 & microbit设计的乐高扩展板，可连接小颗粒积木件",
+    "en": "For microbit and K10 to connect small particle building blocks"
+  },
+  "author": "drobotnyx",
+  "cover": "./_images/featured.png",
+  "main": "main.js",
+  "isDevice": false,
+  "compatibilityId": "drobot_nyx-expansion-thirdex",
+  "sku": "",
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1"
+  },
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

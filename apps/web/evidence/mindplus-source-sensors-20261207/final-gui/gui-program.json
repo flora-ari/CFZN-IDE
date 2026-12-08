@@ -1,0 +1,660 @@
+{
+  "ok": true,
+  "schemaVersion": 1,
+  "source": {
+    "documentId": 2,
+    "editVersion": 2,
+    "pageId": "page1",
+    "pageEditRevision": 0,
+    "adapterId": "ccraft-mindplus-cpp-canonical",
+    "definitionSetSha256": "4fef413e76eabb8036c25bf3682610e228888346f6ad3cb99e08014cdfe30466"
+  },
+  "board": {
+    "sourceId": "arduino",
+    "profileId": "uno-avr",
+    "registryVersion": "mindplus-app585-c3-v1"
+  },
+  "namingRule": "ccraft-symbol-id-naming-v1",
+  "entryPoint": "sketch.ino",
+  "files": [
+    {
+      "path": "sketch.ino",
+      "language": "cpp",
+      "content": "/*!\n * MindPlus\n * uno\n * \n */\n#include <Arduino.h>\n#include <DFString.h>\n#include <SimpleList.h>\n\n// Dynamic variables\nString mind_s_symbol_801df57b8349a46c4df0;\nSimpleList<String> mind_l_symbol_283414ad3a43851da706;\n// Function declaration\nvoid DF_s_3b90bb878a233403a7fd(String mind_s_symbol_ced7feba0b6327144272);\n\n\n// Main program start\nvoid setup() {\n\tmind_s_symbol_801df57b8349a46c4df0 = \"\";\n\tSerial.begin(9600);\nmind_s_symbol_801df57b8349a46c4df0 = (dfstring.substring(\"hello\",0,1,0,3));\nmind_l_symbol_283414ad3a43851da706.push_back(mind_s_symbol_801df57b8349a46c4df0);\nDF_s_3b90bb878a233403a7fd(\"中文\");\nSerial.println(analogRead(A1));\nSerial.println(analogRead(A2));\nSerial.println(analogRead(A3));\nSerial.println(analogRead(A1));\nSerial.println(analogRead(A2));\nSerial.println(analogRead(A3));\n}\nvoid loop() {\t\n\n}\n\n// Custom function\nvoid DF_s_3b90bb878a233403a7fd(String mind_s_symbol_ced7feba0b6327144272) {\n\tSerial.println(mind_s_symbol_ced7feba0b6327144272);\n}\n",
+      "sizeBytes": 977,
+      "sha256": "d687d9ae852610e7ae3ffcdf3a14bc98cc47eb59325496402768446e868e17fb"
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "arduino-core",
+      "version": null,
+      "sourceSha256": null,
+      "resolution": "unresolved",
+      "requiredBy": [
+        "profile:uno-avr"
+      ]
+    },
+    {
+      "id": "SimpleList",
+      "version": null,
+      "sourceSha256": null,
+      "resolution": "unresolved",
+      "requiredBy": [
+        "symbol",
+        "n:9418efee9593da64afcd69fa899898ccc1815254ca679a4cf7f5dfcb71743086"
+      ]
+    },
+    {
+      "id": "DFString",
+      "version": null,
+      "sourceSha256": null,
+      "resolution": "unresolved",
+      "requiredBy": [
+        "n:95b6bb887c6856b00d6cddb6e66fa1354c0015c657b8fa3469d9f70c90051fb0"
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "DEPENDENCY_UNRESOLVED",
+      "message": "Native resource not resolved by this pure generator: arduino-core",
+      "dependencyId": "arduino-core"
+    },
+    {
+      "severity": "warning",
+      "code": "DEPENDENCY_UNRESOLVED",
+      "message": "Native resource not resolved by this pure generator: SimpleList",
+      "dependencyId": "SimpleList"
+    },
+    {
+      "severity": "warning",
+      "code": "DEPENDENCY_UNRESOLVED",
+      "message": "Native resource not resolved by this pure generator: DFString",
+      "dependencyId": "DFString"
+    }
+  ],
+  "nodeSpans": [
+    {
+      "nodeId": "n:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea",
+      "sourceOpcode": "procedures_definition",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:7b1fd177081a20d34158b084a89ca35759f6dc5ce7c7899d1af85e885198d460",
+      "sourceOpcode": "arduino_serial_serialBegin",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:7b1fd177081a20d34158b084a89ca35759f6dc5ce7c7899d1af85e885198d460",
+      "sourceOpcode": "arduino_serial_serialBegin",
+      "startUtf16": 399,
+      "endUtf16": 418,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 20,
+      "lineEnd": 20
+    },
+    {
+      "nodeId": "n:95b6bb887c6856b00d6cddb6e66fa1354c0015c657b8fa3469d9f70c90051fb0",
+      "sourceOpcode": "operator_textsrobotseven",
+      "startUtf16": 52,
+      "endUtf16": 73,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 7,
+      "lineEnd": 7
+    },
+    {
+      "nodeId": "n:95b6bb887c6856b00d6cddb6e66fa1354c0015c657b8fa3469d9f70c90051fb0",
+      "sourceOpcode": "operator_textsrobotseven",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:4b69ff7de8bebf51bf385b2346746a65bce76aa82e238903d506fe200c89ada8",
+      "sourceOpcode": "data_setStringto",
+      "startUtf16": 419,
+      "endUtf16": 494,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 21,
+      "lineEnd": 21
+    },
+    {
+      "nodeId": "n:deb77feb0252b520f7861b5140bb4c40c4fe6e70ec80c45cf69c795b4f0a8e16",
+      "sourceOpcode": "data_string",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:9418efee9593da64afcd69fa899898ccc1815254ca679a4cf7f5dfcb71743086",
+      "sourceOpcode": "data_addtolist",
+      "startUtf16": 74,
+      "endUtf16": 97,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 8,
+      "lineEnd": 8
+    },
+    {
+      "nodeId": "n:9418efee9593da64afcd69fa899898ccc1815254ca679a4cf7f5dfcb71743086",
+      "sourceOpcode": "data_addtolist",
+      "startUtf16": 74,
+      "endUtf16": 97,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 8,
+      "lineEnd": 8
+    },
+    {
+      "nodeId": "n:9418efee9593da64afcd69fa899898ccc1815254ca679a4cf7f5dfcb71743086",
+      "sourceOpcode": "data_addtolist",
+      "startUtf16": 495,
+      "endUtf16": 576,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 22,
+      "lineEnd": 22
+    },
+    {
+      "nodeId": "n:40b7ca8e52ca697cb6236b7b96672c3ba373abc439113fa912c75c08e048b6a8",
+      "sourceOpcode": "procedures_call",
+      "startUtf16": 577,
+      "endUtf16": 609,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 23,
+      "lineEnd": 23
+    },
+    {
+      "nodeId": "n:8cf3ad4b3615744df29ddfc12170879df093246886f5be26af56d14e0e81800e",
+      "sourceOpcode": "dfr0022_readGrayscale",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:65131b160cf3bb1d21f0a9a1c5c7fd66a77024009ed5a662903c193cbdd94c1e",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "startUtf16": 399,
+      "endUtf16": 418,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 20,
+      "lineEnd": 20
+    },
+    {
+      "nodeId": "n:65131b160cf3bb1d21f0a9a1c5c7fd66a77024009ed5a662903c193cbdd94c1e",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:728255fde895d8211d6b8b10c6d8463a8f40a1512016c7a61a97cefe63248f3c",
+      "sourceOpcode": "sen0114_readMoisture",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:c5ee393947a59e7a900fee2d7944bc66545782783bbdbeadb474e476d16f6de5",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "startUtf16": 399,
+      "endUtf16": 418,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 20,
+      "lineEnd": 20
+    },
+    {
+      "nodeId": "n:c5ee393947a59e7a900fee2d7944bc66545782783bbdbeadb474e476d16f6de5",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:d1ef5eda9a0d38084c424bae40a5f9ca8ea3f8a146e7a801a5a7796e8ea35d65",
+      "sourceOpcode": "dfr0076_readFlameSensor",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:3701a01c4860184d1ab64b44824a343e1f334421fa23b1c78bb281f18568b321",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "startUtf16": 399,
+      "endUtf16": 418,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 20,
+      "lineEnd": 20
+    },
+    {
+      "nodeId": "n:3701a01c4860184d1ab64b44824a343e1f334421fa23b1c78bb281f18568b321",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:484b6b30935c15e5da517696fc5df633f17a6e40cc5a2509b062ad718f98922f",
+      "sourceOpcode": "dfr0022_readGrayscale",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:f8a98b92eec87efd69ae52b6d97f3c53980515491bee15b474b332aad3a8fdf7",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "startUtf16": 399,
+      "endUtf16": 418,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 20,
+      "lineEnd": 20
+    },
+    {
+      "nodeId": "n:f8a98b92eec87efd69ae52b6d97f3c53980515491bee15b474b332aad3a8fdf7",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:037afca9dabe2b5380f498c5b5a726335456f6b3968dc99e9fc73389f901c9d6",
+      "sourceOpcode": "sen0114_readMoisture",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:e6fcac93d2f78efa57b3234244f193c3bb637852fde5df8ccddf6cba789d0ac9",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "startUtf16": 399,
+      "endUtf16": 418,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 20,
+      "lineEnd": 20
+    },
+    {
+      "nodeId": "n:e6fcac93d2f78efa57b3234244f193c3bb637852fde5df8ccddf6cba789d0ac9",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:3fa2f80b3ecabf10a91317f7b89e4746870812f519960cbe42f5c5541543e9f6",
+      "sourceOpcode": "dfr0076_readFlameSensor",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:962286414ab784ab6b54f1b5f420ae00ccde3cd3d127262d4db3764bbbe9fdb8",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "startUtf16": 399,
+      "endUtf16": 418,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 20,
+      "lineEnd": 20
+    },
+    {
+      "nodeId": "n:962286414ab784ab6b54f1b5f420ae00ccde3cd3d127262d4db3764bbbe9fdb8",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:ad73649270b6a8bf87e7f13f69a6ea5593e9dd8f50e587dc26d6d9323367985f",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "startUtf16": 399,
+      "endUtf16": 418,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 20,
+      "lineEnd": 20
+    },
+    {
+      "nodeId": "n:ad73649270b6a8bf87e7f13f69a6ea5593e9dd8f50e587dc26d6d9323367985f",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "startUtf16": 919,
+      "endUtf16": 970,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 37,
+      "lineEnd": 37
+    },
+    {
+      "nodeId": "n:7b1fd177081a20d34158b084a89ca35759f6dc5ce7c7899d1af85e885198d460",
+      "sourceOpcode": "arduino_serial_serialBegin",
+      "startUtf16": 399,
+      "endUtf16": 418,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 20,
+      "lineEnd": 20
+    },
+    {
+      "nodeId": "n:4b69ff7de8bebf51bf385b2346746a65bce76aa82e238903d506fe200c89ada8",
+      "sourceOpcode": "data_setStringto",
+      "startUtf16": 419,
+      "endUtf16": 494,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 21,
+      "lineEnd": 21
+    },
+    {
+      "nodeId": "n:95b6bb887c6856b00d6cddb6e66fa1354c0015c657b8fa3469d9f70c90051fb0",
+      "sourceOpcode": "operator_textsrobotseven",
+      "startUtf16": 457,
+      "endUtf16": 492,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 21,
+      "lineEnd": 21
+    },
+    {
+      "nodeId": "n:036616b326271d2d6611e823c4ba7ddca3239043fcd2e884965e1028e7cf7572",
+      "sourceOpcode": "text",
+      "startUtf16": 476,
+      "endUtf16": 483,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 21,
+      "lineEnd": 21
+    },
+    {
+      "nodeId": "n:b2e1dc37c231d4dd3e549176dd2d39c483e1c7aa41888241afd96ee5480fae09",
+      "sourceOpcode": "math_number",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:c84202b6b0284d5193d1729f1bd57a77fe97e713aae90e51a1d4bcc037712f2b",
+      "sourceOpcode": "math_number",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:9418efee9593da64afcd69fa899898ccc1815254ca679a4cf7f5dfcb71743086",
+      "sourceOpcode": "data_addtolist",
+      "startUtf16": 495,
+      "endUtf16": 576,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 22,
+      "lineEnd": 22
+    },
+    {
+      "nodeId": "n:deb77feb0252b520f7861b5140bb4c40c4fe6e70ec80c45cf69c795b4f0a8e16",
+      "sourceOpcode": "data_string",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:40b7ca8e52ca697cb6236b7b96672c3ba373abc439113fa912c75c08e048b6a8",
+      "sourceOpcode": "procedures_call",
+      "startUtf16": 577,
+      "endUtf16": 609,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 23,
+      "lineEnd": 23
+    },
+    {
+      "nodeId": "n:5a93a7a1c82a0b28fd0b829aefc98ce8a85b73048ba4edbcc80d054fd8a3d20c",
+      "sourceOpcode": "text",
+      "startUtf16": 603,
+      "endUtf16": 607,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 23,
+      "lineEnd": 23
+    },
+    {
+      "nodeId": "n:65131b160cf3bb1d21f0a9a1c5c7fd66a77024009ed5a662903c193cbdd94c1e",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:8cf3ad4b3615744df29ddfc12170879df093246886f5be26af56d14e0e81800e",
+      "sourceOpcode": "dfr0022_readGrayscale",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:c5ee393947a59e7a900fee2d7944bc66545782783bbdbeadb474e476d16f6de5",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:728255fde895d8211d6b8b10c6d8463a8f40a1512016c7a61a97cefe63248f3c",
+      "sourceOpcode": "sen0114_readMoisture",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:3701a01c4860184d1ab64b44824a343e1f334421fa23b1c78bb281f18568b321",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:d1ef5eda9a0d38084c424bae40a5f9ca8ea3f8a146e7a801a5a7796e8ea35d65",
+      "sourceOpcode": "dfr0076_readFlameSensor",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:f8a98b92eec87efd69ae52b6d97f3c53980515491bee15b474b332aad3a8fdf7",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:484b6b30935c15e5da517696fc5df633f17a6e40cc5a2509b062ad718f98922f",
+      "sourceOpcode": "dfr0022_readGrayscale",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:e6fcac93d2f78efa57b3234244f193c3bb637852fde5df8ccddf6cba789d0ac9",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:037afca9dabe2b5380f498c5b5a726335456f6b3968dc99e9fc73389f901c9d6",
+      "sourceOpcode": "sen0114_readMoisture",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:962286414ab784ab6b54f1b5f420ae00ccde3cd3d127262d4db3764bbbe9fdb8",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:3fa2f80b3ecabf10a91317f7b89e4746870812f519960cbe42f5c5541543e9f6",
+      "sourceOpcode": "dfr0076_readFlameSensor",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    },
+    {
+      "nodeId": "n:ad73649270b6a8bf87e7f13f69a6ea5593e9dd8f50e587dc26d6d9323367985f",
+      "sourceOpcode": "arduino_serial_serialPrint",
+      "startUtf16": 919,
+      "endUtf16": 970,
+      "exact": true,
+      "path": "sketch.ino",
+      "lineStart": 37,
+      "lineEnd": 37
+    },
+    {
+      "nodeId": "n:58c027c7c4d4c3c3a85eecdbb6ef474fdcec730c73122e47e67158e77a4ad038",
+      "sourceOpcode": "argument_reporter_string_number",
+      "startUtf16": 0,
+      "endUtf16": 973,
+      "exact": false,
+      "path": "sketch.ino",
+      "lineStart": 1,
+      "lineEnd": 39
+    }
+  ],
+  "symbols": [
+    {
+      "symbolKey": "s:3ff19fa61f1adb530d51ba0eeb854f0ee60324ade2ddc49ee892309607cb3b59",
+      "scopeId": "global",
+      "displayName": "消息",
+      "typeId": "string",
+      "cppName": "mind_s_symbol_801df57b8349a46c4df0"
+    },
+    {
+      "symbolKey": "s:4ddaf4eae91b25443d4786f7d022e1616d24743ac43ef4d88b8c316a6b8124d7",
+      "scopeId": "global",
+      "displayName": "记录",
+      "typeId": "list-string",
+      "cppName": "mind_l_symbol_283414ad3a43851da706"
+    },
+    {
+      "symbolKey": "a:05223f148c62a36bd16d8a95f6f49b689b703ab951ae917dda8160359d1dc977",
+      "scopeId": "procedure:p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea",
+      "displayName": "内容",
+      "typeId": "string",
+      "cppName": "mind_s_symbol_ced7feba0b6327144272"
+    }
+  ],
+  "procedures": [
+    {
+      "procedureKey": "p:20b6aff199383a0727ccfeccfeb5cfbd8b60d6b7596f74ee391ba5e4ae825dea",
+      "displayName": "输出 %s",
+      "cppName": "DF_s_3b90bb878a233403a7fd"
+    }
+  ]
+}

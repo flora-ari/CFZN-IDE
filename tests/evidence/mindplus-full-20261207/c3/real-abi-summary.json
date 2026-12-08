@@ -1,0 +1,27 @@
+[
+  {
+    "path": "D:/Mind+/examples/arduinounoR3/Arduino/09.Obloq物联网.sb3",
+    "sha": "99e1b33179863b005afb7cdc03ed002b3f5c20902fab46d18e9b4821b9dc2523",
+    "variableTupleLengths": [
+      2
+    ],
+    "counts": {
+      "data_setStringto": 1,
+      "data_string": 2
+    },
+    "nonEmptyArgumentMutations": 0
+  },
+  {
+    "path": "D:/Mind+/examples/esp32s3bit/Arduino/5 呼吸灯 - Breathing light.mp",
+    "sha": "fb2916ffc0bdd02a1c5c8eb506b100fd2928cb5aa6d9300171d83c62603f3157",
+    "variableTupleLengths": [
+      2
+    ],
+    "counts": {
+      "procedures_definition": 6,
+      "procedures_prototype": 6,
+      "procedures_call": 6
+    },
+    "nonEmptyArgumentMutations": 0
+  }
+]

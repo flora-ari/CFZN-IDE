@@ -1,0 +1,15 @@
+{
+  "result": "PASS focused routing",
+  "freezeSha256": "33f5305162a6eea85138e6664db9f6f8a34a3a1811ca1903b46d9adba0a265c1",
+  "products": 2,
+  "testFiles": 2,
+  "executedTests": 2,
+  "skipped": 0,
+  "typecheck": "developer freeze evidence exit0, not independently rerun whole project",
+  "boundaries": [
+    "Actual full ExtensionAdapter/SourceHost/original VM, empty graph and metadata/empty XML observer",
+    "Failure injected after actual deserialize; clean legacy backup restored",
+    "Arbitrary C-prefix identity rejected; no broad prefix bypass",
+    "No GUI/full field-media recovery/SDK/hardware"
+  ]
+}

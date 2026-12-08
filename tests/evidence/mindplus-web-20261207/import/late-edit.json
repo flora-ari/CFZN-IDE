@@ -1,0 +1,21 @@
+{
+  "result": "REPRODUCED late-edit window",
+  "appSha256": "7b9523480084a3338ab9bba4d87f8c51c3594734bcd256f9170998a99401daa7",
+  "events": [
+    "GET_PROJECT_JSON",
+    "confirm",
+    "GET_PROJECT_JSON",
+    "LOAD_PROJECT",
+    "receive",
+    "detach"
+  ],
+  "confirmAt": {
+    "dirty": false,
+    "editVersion": 1
+  },
+  "loadAt": {
+    "dirty": true,
+    "editVersion": 2
+  },
+  "boundary": "Actual App function + real Uno archive normalization, fake bridge only; no browser or product edits"
+}

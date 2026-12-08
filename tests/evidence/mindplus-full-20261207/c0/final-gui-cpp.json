@@ -1,0 +1,10 @@
+{
+  "result": "PASS",
+  "cppSha256": "706742a1d8fe9c3fbbe780da6bf69cc746ed7c946a8e56c65aa6fcb7128870e1",
+  "bytes": 346,
+  "adcReads": 2,
+  "comparisonReads": 1,
+  "emptyTextZero": true,
+  "guiResult": "PASS",
+  "source": "Frontend final bundle GUI, independently reviewed report and asserted C++ text; not test-branch browser execution"
+}

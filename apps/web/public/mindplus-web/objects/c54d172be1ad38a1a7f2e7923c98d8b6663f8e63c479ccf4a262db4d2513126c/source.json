@@ -1,0 +1,31 @@
+{
+  "id": "DFR0229",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "SD读卡器模块",
+    "en": "SD card reader module"
+  },
+  "description": {
+    "zh-cn": "MicroSD卡 读卡器模块",
+    "en": "MicroSD card reader module"
+  },
+  "cover": "_images/DFR0229.png",
+  "author": "DFRobot",
+  "feature": [
+    "function"
+  ],
+  "isDevice": false,
+  "compatibilityId": "sdcard",
+  "sku": "DFR0229",
+  "libraryConfig": [
+    "DFRobot_Mindplus_SD@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

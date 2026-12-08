@@ -1,0 +1,29 @@
+{
+  "id": "ds1302",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "DS1302实时时钟",
+    "en": "DS1302 RTC"
+  },
+  "description": {
+    "zh-cn": "低成本实时时钟模块",
+    "en": "Low-cost real-time clock module"
+  },
+  "cover": "cover.png",
+  "author": "DFRobot",
+  "isDevice": false,
+  "compatibilityId": "liliang-ds1302-thirdex",
+  "libraryConfig": [],
+  "sku": "",
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}

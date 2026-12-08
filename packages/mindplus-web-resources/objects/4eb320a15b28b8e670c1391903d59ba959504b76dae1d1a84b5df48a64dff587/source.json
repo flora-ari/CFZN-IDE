@@ -1,0 +1,23 @@
+{
+    "id": "emmp3",
+    "version": "0.0.1",
+    "name": {
+        "zh-cn": "MP3语音播报模块",
+        "en": "MP3"
+    },
+    "description": {
+        "zh-cn": "用于控制GD5800 MP3语音播报模块",
+        "en": "Control the GD5800 MP3 voice playback module"
+    },
+    "author": "eamkefun",
+    "cover": "cover.png",
+    "main": "main.js",
+    "mode": "upload",
+    "isDevice": false,
+    "compatibilityId": "eamkefun-em_mp3-thirdex",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-handpyEsp32": "^0.0.1"
+    }
+}

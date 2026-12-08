@@ -1,0 +1,29 @@
+{
+	"id": "esp32Servo",
+	"version": "0.1.0",
+	"name": {
+		"zh-cn": "舵机控制",
+		"en": "Servo Control"
+	},
+	"description": {
+		"zh-cn": "控制舵机转动",
+		"en": "Control servo angle"
+	},
+	"cover": "cover.png",
+	"author": "DFRobot",
+	"compatibilityId": "liliang-esp32servo-thirdex",
+	"feature": [
+		"function"
+	],
+	"isDevice": false,
+	"sku": "",
+	"main": "main.js",
+	"libraryConfig": [],
+	"supportDevices": {
+		"dev-DFRobot-unihikerK10": "^0.0.1"
+	},
+	"mode": "upload",
+	"meta": {
+		"extVersion": "0.1"
+	}
+}

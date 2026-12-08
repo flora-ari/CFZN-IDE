@@ -1,0 +1,44 @@
+{
+    "id": "IICScan",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "IIC地址扫描",
+        "en": "I2C Scan"
+    },
+    "description": {
+        "zh-cn": "扫描当前所有接到IIC接口上设备地址",
+        "en": "Scan all device addresses that connected to I2C interface"
+    },
+    "cover": "images/iicscan.jpg",
+    "author": "DFRobot",
+    "feature": [
+        "functionalModule"
+    ],
+    "supportDevices": {
+        "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+        "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+        "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+        "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+        "dev-DFRobot-microbitV2": "^0.0.1",
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+        "dev-DFRobot-arduinoNano": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+        "dev-DFRobot-Pico": "^0.0.1"
+    },
+    "isSupportStage": false,
+    "compatibilityId": "IICScan",
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64",
+        "macos-arm64"
+    ],
+    "isDevice": false,
+    "main": "main.js",
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

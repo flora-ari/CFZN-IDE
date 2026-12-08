@@ -1,0 +1,1932 @@
+{
+  "schemaVersion": 1,
+  "scope": "Precise append inputs only; old source-lock/catalog and products untouched",
+  "planSha256": "870e094ff40183194bee71a6d5e8c00ed43c458261abfcf5dc0a2b4f358ef997",
+  "resultSha256": "6e7ee992646fefa2468b9ac11e9bbdb2d3f2b2c973adf5dbf11a0a0aab04fb4f",
+  "previousSourceLockSha256": "49d01df76c78993fb0eb3b73d6eed44dbbee7822b697ec670bb1ff3284cb8bc7",
+  "collected": [
+    {
+      "mode": "upload",
+      "kind": "device",
+      "resourceId": "dev-DFRobot-microbitV2@0.0.3",
+      "config": {
+        "sha256": "67b57d88ae3e0e3764d3240734eef617cf1845a4757814bd71369af11997bcef",
+        "bytes": 1036,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/67b57d88ae3e0e3764d3240734eef617cf1845a4757814bd71369af11997bcef/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/devices/dev-DFRobot-microbitV2@0.0.3/config.json"
+      },
+      "main": {
+        "sha256": "de1c5649c38a1d56f3845443a98f2d972f09ed91245e4f8ed858baf35a4a041a",
+        "bytes": 146808,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/de1c5649c38a1d56f3845443a98f2d972f09ed91245e4f8ed858baf35a4a041a/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/devices/dev-DFRobot-microbitV2@0.0.3/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "device",
+      "resourceId": "dev-DFRobot-unihikerK10@0.0.1",
+      "config": {
+        "sha256": "7ead5b0c5b8d691f41cb0f0bbf099c63c25386f3a540987159961e1585f00517",
+        "bytes": 1022,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/7ead5b0c5b8d691f41cb0f0bbf099c63c25386f3a540987159961e1585f00517/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/devices/dev-DFRobot-unihikerK10@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "ebbf89bead03481b06bde1c24092f19d64c79961a95b0410d296d47d94070c04",
+        "bytes": 182923,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/ebbf89bead03481b06bde1c24092f19d64c79961a95b0410d296d47d94070c04/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/devices/dev-DFRobot-unihikerK10@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-Actuator@0.0.2",
+      "config": {
+        "sha256": "c603c11e5804f7032c699f76b74d4a64be0c8614bd272de1dc6bfb56590478e0",
+        "bytes": 1351,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/c603c11e5804f7032c699f76b74d4a64be0c8614bd272de1dc6bfb56590478e0/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-Actuator@0.0.2/config.json"
+      },
+      "main": {
+        "sha256": "7f47a8db0686b6236f66aa2a498b87ef3b1b2aab9d33996a18d74ab290cfc50d",
+        "bytes": 35876,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/7f47a8db0686b6236f66aa2a498b87ef3b1b2aab9d33996a18d74ab290cfc50d/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-Actuator@0.0.2/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0022@0.0.1",
+      "config": {
+        "sha256": "11066e07cafe59f73e6bc20f5b30c7090b66e3d6413f78b122c9d4dcf960ae51",
+        "bytes": 1128,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/11066e07cafe59f73e6bc20f5b30c7090b66e3d6413f78b122c9d4dcf960ae51/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0022@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "c46a6e8fe532394c92c24606d038b60c5f521c0d44e5a93fcd912aa9b522e2ad",
+        "bytes": 28898,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/c46a6e8fe532394c92c24606d038b60c5f521c0d44e5a93fcd912aa9b522e2ad/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0022@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0026@0.0.2",
+      "config": {
+        "sha256": "a16b97ca3b8877f029a20167abb46e78652536f7e044165a757f945d95fde0cc",
+        "bytes": 1099,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/a16b97ca3b8877f029a20167abb46e78652536f7e044165a757f945d95fde0cc/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0026@0.0.2/config.json"
+      },
+      "main": {
+        "sha256": "b03a080f550777480523fdc86b56a02bcff72898b4ee9ac7d1c3c61550791fd2",
+        "bytes": 29417,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/b03a080f550777480523fdc86b56a02bcff72898b4ee9ac7d1c3c61550791fd2/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0026@0.0.2/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0028@0.0.2",
+      "config": {
+        "sha256": "1f67aead439788c474680587a8466f129b51c085e04bb74e66a67f681ed059f4",
+        "bytes": 1165,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/1f67aead439788c474680587a8466f129b51c085e04bb74e66a67f681ed059f4/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0028@0.0.2/config.json"
+      },
+      "main": {
+        "sha256": "0907b6b1a5e6ef0d1b23f7a1c9c301f8134f8192762cbc1c7805edd1910089fc",
+        "bytes": 36109,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/0907b6b1a5e6ef0d1b23f7a1c9c301f8134f8192762cbc1c7805edd1910089fc/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0028@0.0.2/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0029@0.0.2",
+      "config": {
+        "sha256": "89f17b644746a45bff8f0732100d8ff51e296aaa15259011de04c78293093003",
+        "bytes": 1129,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/89f17b644746a45bff8f0732100d8ff51e296aaa15259011de04c78293093003/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0029@0.0.2/config.json"
+      },
+      "main": {
+        "sha256": "140ec7be4ecbaa069e6e4d79b757d76a68910e8a1dc5d9e28e5c737f8691f38a",
+        "bytes": 32831,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/140ec7be4ecbaa069e6e4d79b757d76a68910e8a1dc5d9e28e5c737f8691f38a/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0029@0.0.2/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0030@0.0.2",
+      "config": {
+        "sha256": "64bb4915d0c29b664396fbe4ab3f123affc669041af15538cfa6b38d74527a60",
+        "bytes": 1149,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/64bb4915d0c29b664396fbe4ab3f123affc669041af15538cfa6b38d74527a60/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0030@0.0.2/config.json"
+      },
+      "main": {
+        "sha256": "1d60cf01f46228ad01758090ff63540b9cd334854c9e35eabe060b18bd4221e4",
+        "bytes": 32791,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/1d60cf01f46228ad01758090ff63540b9cd334854c9e35eabe060b18bd4221e4/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0030@0.0.2/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0033@0.0.2",
+      "config": {
+        "sha256": "70ea460dce1582181637ad1831090e5614aa98266081e49c07886bde473b5497",
+        "bytes": 1132,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/70ea460dce1582181637ad1831090e5614aa98266081e49c07886bde473b5497/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0033@0.0.2/config.json"
+      },
+      "main": {
+        "sha256": "ec07dce0f6785c6699ddfab1dc3f4e53c62d32ee5e9407c555d1bbfb3b3e0dd1",
+        "bytes": 29439,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/ec07dce0f6785c6699ddfab1dc3f4e53c62d32ee5e9407c555d1bbfb3b3e0dd1/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0033@0.0.2/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0034@0.0.2",
+      "config": {
+        "sha256": "203c5e56d74746d28d425e8b8e1aa66851937967db1de1802f6d74da64d48355",
+        "bytes": 1089,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/203c5e56d74746d28d425e8b8e1aa66851937967db1de1802f6d74da64d48355/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0034@0.0.2/config.json"
+      },
+      "main": {
+        "sha256": "578eec21384b34b60aca43c8c3e191e6ded83e52c51e8c9a3fe94a064966f0b1",
+        "bytes": 30688,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/578eec21384b34b60aca43c8c3e191e6ded83e52c51e8c9a3fe94a064966f0b1/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0034@0.0.2/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0052@0.0.2",
+      "config": {
+        "sha256": "c487d3943d246b599af0ca88f8e7e12059f4c06b52686ba6a7fea5bc0f39ba1c",
+        "bytes": 1164,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/c487d3943d246b599af0ca88f8e7e12059f4c06b52686ba6a7fea5bc0f39ba1c/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0052@0.0.2/config.json"
+      },
+      "main": {
+        "sha256": "a49b0bbf0ba3973b2270599a517ebe1f465d6f4cf329420f0c7d5657b14fb858",
+        "bytes": 31903,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/a49b0bbf0ba3973b2270599a517ebe1f465d6f4cf329420f0c7d5657b14fb858/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0052@0.0.2/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0058@0.0.2",
+      "config": {
+        "sha256": "e9d374748c4b34bec0bb61c40fc16a324ae37caa2e021f6ee10ba8bc2165ba0d",
+        "bytes": 1161,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/e9d374748c4b34bec0bb61c40fc16a324ae37caa2e021f6ee10ba8bc2165ba0d/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0058@0.0.2/config.json"
+      },
+      "main": {
+        "sha256": "2542fa11249b39c210c0966e3a670beeb3f2a58069c8800bf9224a62fd28d3cf",
+        "bytes": 31695,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/2542fa11249b39c210c0966e3a670beeb3f2a58069c8800bf9224a62fd28d3cf/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0058@0.0.2/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0061@0.0.2",
+      "config": {
+        "sha256": "7fa1a5b750f36f854dbd0c7b606e0211d13f4a4b1113582e89a1022ea19a5093",
+        "bytes": 1164,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/7fa1a5b750f36f854dbd0c7b606e0211d13f4a4b1113582e89a1022ea19a5093/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0061@0.0.2/config.json"
+      },
+      "main": {
+        "sha256": "71a818f62a132a610766eee28ea778f69e3181a73947276082e56a8a8613f2b3",
+        "bytes": 36887,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/71a818f62a132a610766eee28ea778f69e3181a73947276082e56a8a8613f2b3/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0061@0.0.2/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0063@0.0.2",
+      "config": {
+        "sha256": "0725db3c345dc8bcd45b0fb55429538ec5bac2eddd2b46ed7db94c21956e0adb",
+        "bytes": 1196,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/0725db3c345dc8bcd45b0fb55429538ec5bac2eddd2b46ed7db94c21956e0adb/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0063@0.0.2/config.json"
+      },
+      "main": {
+        "sha256": "d5f803bf5f1f24875b6093cda5104fe4505fc482cecd87c559748f9e910d77fa",
+        "bytes": 28227,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/d5f803bf5f1f24875b6093cda5104fe4505fc482cecd87c559748f9e910d77fa/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0063@0.0.2/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0076@0.0.2",
+      "config": {
+        "sha256": "c5023baf0aba5368884b3abafec28b7273aa14c0c678730b6323ad7f29ce0876",
+        "bytes": 1130,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/c5023baf0aba5368884b3abafec28b7273aa14c0c678730b6323ad7f29ce0876/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0076@0.0.2/config.json"
+      },
+      "main": {
+        "sha256": "093864e7de29af4afc0e6af86a503a40e89818b2cba9a68bd8b0821d31bfab92",
+        "bytes": 29427,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/093864e7de29af4afc0e6af86a503a40e89818b2cba9a68bd8b0821d31bfab92/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0076@0.0.2/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0117@0.0.2",
+      "config": {
+        "sha256": "989e97902f68a51ac3ff5d92e0d53400cad051cdec6438f239a4020c8090e031",
+        "bytes": 1219,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/989e97902f68a51ac3ff5d92e0d53400cad051cdec6438f239a4020c8090e031/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0117@0.0.2/config.json"
+      },
+      "main": {
+        "sha256": "5f62c7cbd5c7c36729fbf07b2bac2e94e30ad822a8d122f236d371159777f125",
+        "bytes": 33310,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/5f62c7cbd5c7c36729fbf07b2bac2e94e30ad822a8d122f236d371159777f125/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0117@0.0.2/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0143@0.0.1",
+      "config": {
+        "sha256": "43c9a16de0aef1272b6532b4a2a4ad6d19bbfc519089ebbb18b9bc77207025dc",
+        "bytes": 1104,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/43c9a16de0aef1272b6532b4a2a4ad6d19bbfc519089ebbb18b9bc77207025dc/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0143@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "85aaffc771f039267115dc21f2a8cbe7092c6b8569c2697bbd2cc31f59d00d2d",
+        "bytes": 24713,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/85aaffc771f039267115dc21f2a8cbe7092c6b8569c2697bbd2cc31f59d00d2d/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0143@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0151@0.0.1",
+      "config": {
+        "sha256": "a487a9993410907d7d360e82b35683c2df9d7c99d9626bea5255c61f24c0dbaf",
+        "bytes": 1153,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/a487a9993410907d7d360e82b35683c2df9d7c99d9626bea5255c61f24c0dbaf/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0151@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "e98697eda55e5d86ae723110085f25b3543781c1605991362110664ca80913f3",
+        "bytes": 27355,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/e98697eda55e5d86ae723110085f25b3543781c1605991362110664ca80913f3/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0151@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0469@0.0.1",
+      "config": {
+        "sha256": "295cb2cb6f7defae3413a29037b566efe59303171634779bc0f80fa7bb91414a",
+        "bytes": 1387,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/295cb2cb6f7defae3413a29037b566efe59303171634779bc0f80fa7bb91414a/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0469@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "0f8f7fff4d1bc2d6e19b4151828634cd627e33ee38643392fd1ba0aacd694a2e",
+        "bytes": 27087,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/0f8f7fff4d1bc2d6e19b4151828634cd627e33ee38643392fd1ba0aacd694a2e/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0469@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0486@0.0.3",
+      "config": {
+        "sha256": "770f48d03438668f4bc88a46390919a35316b2822b574986f7890966fc363c95",
+        "bytes": 1226,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/770f48d03438668f4bc88a46390919a35316b2822b574986f7890966fc363c95/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0486@0.0.3/config.json"
+      },
+      "main": {
+        "sha256": "de438f75d4db8c702bc4d51842dc41176b886bf2eac4cba8cc23034796e35102",
+        "bytes": 163544,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/de438f75d4db8c702bc4d51842dc41176b886bf2eac4cba8cc23034796e35102/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0486@0.0.3/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0486@0.0.5",
+      "config": {
+        "sha256": "a37d870cdb0844052484954585065c91da694bd2f3628a3901f359b891ebf2f7",
+        "bytes": 1428,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/a37d870cdb0844052484954585065c91da694bd2f3628a3901f359b891ebf2f7/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0486@0.0.5/config.json"
+      },
+      "main": {
+        "sha256": "d515cee78a2d0420fd48437e9692f60fc2760dee14260a1b0e9987a1a3e2028f",
+        "bytes": 162319,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/d515cee78a2d0420fd48437e9692f60fc2760dee14260a1b0e9987a1a3e2028f/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0486@0.0.5/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0552@0.0.1",
+      "config": {
+        "sha256": "8cebac05acc8e1161950fbf8bf026c8ce6dc1cc1200c62174be0c0848ffcfcad",
+        "bytes": 1431,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/8cebac05acc8e1161950fbf8bf026c8ce6dc1cc1200c62174be0c0848ffcfcad/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0552@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "a0f04bb0c8d67253ab553fa3b1040b5ab5f6df0db3478c2ddf7c6c9fbd92d7f0",
+        "bytes": 33182,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/a0f04bb0c8d67253ab553fa3b1040b5ab5f6df0db3478c2ddf7c6c9fbd92d7f0/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0552@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0553@0.0.1",
+      "config": {
+        "sha256": "0aade0dc8ea73bb62fd9633db14a7fa813ed3e819671b123ddb92933f29a22ae",
+        "bytes": 1449,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/0aade0dc8ea73bb62fd9633db14a7fa813ed3e819671b123ddb92933f29a22ae/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0553@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "65d3e70a131f4af75159919898b33f0457b28ab55a5a29a6f72e5b5da0de4539",
+        "bytes": 30345,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/65d3e70a131f4af75159919898b33f0457b28ab55a5a29a6f72e5b5da0de4539/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0553@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0576@0.0.1",
+      "config": {
+        "sha256": "906021dee4593337dc9f4c46707af1e60655859a8934d8001b2f01083adfedc9",
+        "bytes": 1303,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/906021dee4593337dc9f4c46707af1e60655859a8934d8001b2f01083adfedc9/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0576@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "200467a85b3aab8b6705edbe3cc9edf60bd9faf75a52231b94846851be41ad7a",
+        "bytes": 19536,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/200467a85b3aab8b6705edbe3cc9edf60bd9faf75a52231b94846851be41ad7a/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0576@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0645@0.0.2",
+      "config": {
+        "sha256": "b6580db5510f1bd49dd4411c35f5e95ad4d6e5f8f9b82603cf051bdb5fb8dbaf",
+        "bytes": 1354,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/b6580db5510f1bd49dd4411c35f5e95ad4d6e5f8f9b82603cf051bdb5fb8dbaf/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0645@0.0.2/config.json"
+      },
+      "main": {
+        "sha256": "e717ef3ec04137cf54af10fe49c1d84cb6f5b49f80722d68d4920bdc27360484",
+        "bytes": 36881,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/e717ef3ec04137cf54af10fe49c1d84cb6f5b49f80722d68d4920bdc27360484/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0645@0.0.2/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0760@0.0.2",
+      "config": {
+        "sha256": "8daebe68deee217919d0331adf118a8b894a085cf6a9b7f1deefe1629bd83d3a",
+        "bytes": 1237,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/8daebe68deee217919d0331adf118a8b894a085cf6a9b7f1deefe1629bd83d3a/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0760@0.0.2/config.json"
+      },
+      "main": {
+        "sha256": "f686cfcb85b394e62fb7705dd496cccff33977ed62c005f82b2b389de2906a8c",
+        "bytes": 44185,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/f686cfcb85b394e62fb7705dd496cccff33977ed62c005f82b2b389de2906a8c/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0760@0.0.2/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-DFR0991@0.0.1",
+      "config": {
+        "sha256": "b85e9ddb63c8b3f52976d67581fee74224f739b24474fb5915de13127c33e128",
+        "bytes": 1177,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/b85e9ddb63c8b3f52976d67581fee74224f739b24474fb5915de13127c33e128/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0991@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "a5d0ae213ee57560f7def20d1ec9da4e21be65ae949555ed9d286426bbecb823",
+        "bytes": 19192,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/a5d0ae213ee57560f7def20d1ec9da4e21be65ae949555ed9d286426bbecb823/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0991@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-KIT0176@0.0.1",
+      "config": {
+        "sha256": "35d64de273e000b22c10f57e19d855fdf1d1a61bfefa1638988bd75e2c78ad68",
+        "bytes": 1169,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/35d64de273e000b22c10f57e19d855fdf1d1a61bfefa1638988bd75e2c78ad68/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-KIT0176@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "b68a77efdf73aeb46bc2cc918303847cbd334732999a3755ee89f8ba4e6b51eb",
+        "bytes": 14932,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/b68a77efdf73aeb46bc2cc918303847cbd334732999a3755ee89f8ba4e6b51eb/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-KIT0176@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-SEN0018@0.0.1",
+      "config": {
+        "sha256": "4fbc0a44430082c810bd0935e553abd3bf8873d419efb73f52e7bcfde7c87be1",
+        "bytes": 1119,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/4fbc0a44430082c810bd0935e553abd3bf8873d419efb73f52e7bcfde7c87be1/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0018@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "97c6fc3c7e30f2a28bd229867305d4c679c35970e92631f17d92266a99c72a47",
+        "bytes": 32355,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/97c6fc3c7e30f2a28bd229867305d4c679c35970e92631f17d92266a99c72a47/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0018@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-SEN0114@0.0.2",
+      "config": {
+        "sha256": "2a32c97c80b879d078974c9bc0c5685c070330481087250b194229ecbfb45e9e",
+        "bytes": 1153,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/2a32c97c80b879d078974c9bc0c5685c070330481087250b194229ecbfb45e9e/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0114@0.0.2/config.json"
+      },
+      "main": {
+        "sha256": "37d5ced6f2297b2266e9601adb9176fedf5b128065c26eb162b72525cda26f11",
+        "bytes": 31199,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/37d5ced6f2297b2266e9601adb9176fedf5b128065c26eb162b72525cda26f11/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0114@0.0.2/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-SEN0121@0.0.2",
+      "config": {
+        "sha256": "44960b6826ec8cb8f4e164ff141accc63ffe2754ee62c23a32b15130b8b7b93a",
+        "bytes": 1089,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/44960b6826ec8cb8f4e164ff141accc63ffe2754ee62c23a32b15130b8b7b93a/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0121@0.0.2/config.json"
+      },
+      "main": {
+        "sha256": "8cd8de2daad257ecfd0c05ad80be3677e27fe85c75fbe7fca34c56e60b4062fb",
+        "bytes": 30983,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/8cd8de2daad257ecfd0c05ad80be3677e27fe85c75fbe7fca34c56e60b4062fb/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0121@0.0.2/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-SEN0132@0.0.1",
+      "config": {
+        "sha256": "4eedd41e9a5c56b21d8b8dd25518d683b177454bcfe4c7491cccf4b5cb125256",
+        "bytes": 1113,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/4eedd41e9a5c56b21d8b8dd25518d683b177454bcfe4c7491cccf4b5cb125256/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0132@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "864e4c0b93c1978630a8374af9eeaca206fbc30bd0812f61358652bc7ac31fa1",
+        "bytes": 41801,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/864e4c0b93c1978630a8374af9eeaca206fbc30bd0812f61358652bc7ac31fa1/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0132@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-SEN0204@0.0.1",
+      "config": {
+        "sha256": "180fc88c9ac2b961387d0bb246da536bd93b841f2047e7b82cc7f1bb22e84d4b",
+        "bytes": 1098,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/180fc88c9ac2b961387d0bb246da536bd93b841f2047e7b82cc7f1bb22e84d4b/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0204@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "9bd3049a55b6eab8e8f30e68896218a278a70711097370de99c56002b602204a",
+        "bytes": 19715,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/9bd3049a55b6eab8e8f30e68896218a278a70711097370de99c56002b602204a/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0204@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-SEN0206@0.0.2",
+      "config": {
+        "sha256": "895a182123a078f0de3ebf355430ffcaa0663c92eeed8f4a2b2373be7c42dd33",
+        "bytes": 1475,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/895a182123a078f0de3ebf355430ffcaa0663c92eeed8f4a2b2373be7c42dd33/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0206@0.0.2/config.json"
+      },
+      "main": {
+        "sha256": "b9d9bb8f42a00fad344decf86334f4cbc4e497d35df08475c821593fa8d1d8bf",
+        "bytes": 28085,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/b9d9bb8f42a00fad344decf86334f4cbc4e497d35df08475c821593fa8d1d8bf/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0206@0.0.2/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-SEN0224@0.0.1",
+      "config": {
+        "sha256": "425f66936def9ab3d958f0ada56003c1b3ce0a7acd1abd33b78f144acc13116f",
+        "bytes": 1425,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/425f66936def9ab3d958f0ada56003c1b3ce0a7acd1abd33b78f144acc13116f/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0224@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "c264025b95e1f679a8df7ec6a3aeaa07a47103e7202f8fad42cc6949a888d02e",
+        "bytes": 25648,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/c264025b95e1f679a8df7ec6a3aeaa07a47103e7202f8fad42cc6949a888d02e/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0224@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-SEN0226@0.0.1",
+      "config": {
+        "sha256": "87d9bac3a22789a45be66e7cf90a9b34614a022bdab49c91236f1ae5f045b21a",
+        "bytes": 1168,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/87d9bac3a22789a45be66e7cf90a9b34614a022bdab49c91236f1ae5f045b21a/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0226@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "b22515a66cfe8737d97004f467715ec6f30021ab096ab5f4b263af4e2bd3c07f",
+        "bytes": 28824,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/b22515a66cfe8737d97004f467715ec6f30021ab096ab5f4b263af4e2bd3c07f/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0226@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-SEN0228@0.0.1",
+      "config": {
+        "sha256": "2b62cf1bd022d65a088af5f2a2fc1ea5bd3db268c26dbb2f9e39afda38925927",
+        "bytes": 1196,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/2b62cf1bd022d65a088af5f2a2fc1ea5bd3db268c26dbb2f9e39afda38925927/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0228@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "d3080b9232d6c6e1212381ca65c2657b030d4fee5f582f286f158fd3ad71151d",
+        "bytes": 16055,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/d3080b9232d6c6e1212381ca65c2657b030d4fee5f582f286f158fd3ad71151d/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0228@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-SEN0236@0.0.1",
+      "config": {
+        "sha256": "becbb1b4538e4db4327483e672c874a2f018592c5fb7476aee3cc6f9a9546525",
+        "bytes": 1351,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/becbb1b4538e4db4327483e672c874a2f018592c5fb7476aee3cc6f9a9546525/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0236@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "dda3737b9992f5db7ea55ff9450aa47dd63c6511de5738c3db97d117dceb19a6",
+        "bytes": 37687,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/dda3737b9992f5db7ea55ff9450aa47dd63c6511de5738c3db97d117dceb19a6/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0236@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-SEN0245@0.0.1",
+      "config": {
+        "sha256": "d5fb321d59147f016a37ae94ed045601c4d7a422c80f34b712f2c6e8b64f6b2d",
+        "bytes": 1406,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/d5fb321d59147f016a37ae94ed045601c4d7a422c80f34b712f2c6e8b64f6b2d/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0245@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "d32598278604031277caa030fd6dfa04a9d5d99aea9b0f8872852b3ddc163157",
+        "bytes": 24180,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/d32598278604031277caa030fd6dfa04a9d5d99aea9b0f8872852b3ddc163157/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0245@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-SEN0248@0.0.1",
+      "config": {
+        "sha256": "df90fb4745e4b9ea738cbaf84edfda6ef0d90c5e1ce8a18787cab8c8fda873ed",
+        "bytes": 1491,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/df90fb4745e4b9ea738cbaf84edfda6ef0d90c5e1ce8a18787cab8c8fda873ed/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0248@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "0beb0cb4f482f75ec91941bccfe7e9a9a38970fdd084d342eb4b35faed5d32a6",
+        "bytes": 28856,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/0beb0cb4f482f75ec91941bccfe7e9a9a38970fdd084d342eb4b35faed5d32a6/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0248@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-SEN0250@0.0.1",
+      "config": {
+        "sha256": "b5a39502d565375e4a67ba68f83a4b04120311fdb4d046455cd9312b2a3b975c",
+        "bytes": 1458,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/b5a39502d565375e4a67ba68f83a4b04120311fdb4d046455cd9312b2a3b975c/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0250@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "b144230c87d97b183aa945fb2c90ed8b0ee848c8cf5d47e3c5a13da69d132be1",
+        "bytes": 30775,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/b144230c87d97b183aa945fb2c90ed8b0ee848c8cf5d47e3c5a13da69d132be1/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0250@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-SEN0251@0.0.1",
+      "config": {
+        "sha256": "fbd71dc8509cee4756f87cd05d3f4a08fa76377e7b6ec4cdf8ca5e2985b89948",
+        "bytes": 1444,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/fbd71dc8509cee4756f87cd05d3f4a08fa76377e7b6ec4cdf8ca5e2985b89948/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0251@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "a1457abd50f9ea336acd9061f130659f84782e7e525db73bb665de6a7443bfca",
+        "bytes": 28035,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/a1457abd50f9ea336acd9061f130659f84782e7e525db73bb665de6a7443bfca/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0251@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-sen0253@0.0.1",
+      "config": {
+        "sha256": "6ad71eeeae73c9d2be75ed262e6133056323da6c4383e9210824dd8fa1ce2431",
+        "bytes": 1222,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/6ad71eeeae73c9d2be75ed262e6133056323da6c4383e9210824dd8fa1ce2431/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0253@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "f40f0d3ca069c405fa678f3381edb55c218928529d31e1c1d5467fc445aedac0",
+        "bytes": 42681,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/f40f0d3ca069c405fa678f3381edb55c218928529d31e1c1d5467fc445aedac0/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0253@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-sen0290@0.0.1",
+      "config": {
+        "sha256": "349589b2bcfdbffe6ef1214b5efdbf77b68467d9a48a576871e550c3dadc11d9",
+        "bytes": 835,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/349589b2bcfdbffe6ef1214b5efdbf77b68467d9a48a576871e550c3dadc11d9/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0290@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "e8ecae653b181e89f3eb6c9dfb5307025b53e55d86d3a1d5aeec207202d7a2bb",
+        "bytes": 32219,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/e8ecae653b181e89f3eb6c9dfb5307025b53e55d86d3a1d5aeec207202d7a2bb/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0290@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-sen0291@0.0.2",
+      "config": {
+        "sha256": "146bbcb4876448af7452ff22e21a53d37fb9337a546086c1402bfca3487567b2",
+        "bytes": 1322,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/146bbcb4876448af7452ff22e21a53d37fb9337a546086c1402bfca3487567b2/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0291@0.0.2/config.json"
+      },
+      "main": {
+        "sha256": "ba417f3ae4c519b84903dc387c8869ad6be4ae061d410ad4450d9f9a40b2261e",
+        "bytes": 27660,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/ba417f3ae4c519b84903dc387c8869ad6be4ae061d410ad4450d9f9a40b2261e/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0291@0.0.2/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-SEN0304@0.0.1",
+      "config": {
+        "sha256": "e22c6a6cecc5218805ff6f76520ac2efd468e512bea2e68c814dee1e50e237f4",
+        "bytes": 1388,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/e22c6a6cecc5218805ff6f76520ac2efd468e512bea2e68c814dee1e50e237f4/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0304@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "32d0d3c1e41e2d8e3525a2466c2ab5fee536ce91736a34fa8b4806bbe7ff594a",
+        "bytes": 26193,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/32d0d3c1e41e2d8e3525a2466c2ab5fee536ce91736a34fa8b4806bbe7ff594a/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0304@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-sen0315@0.0.2",
+      "config": {
+        "sha256": "8f691b815cd9a97c0dbd4babc8d7043571f1359909f8878c30851d47bf7802b5",
+        "bytes": 1241,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/8f691b815cd9a97c0dbd4babc8d7043571f1359909f8878c30851d47bf7802b5/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0315@0.0.2/config.json"
+      },
+      "main": {
+        "sha256": "c57ae21da4d28ac3f5b2b222596094181c52abed974f1dab3a32b3fd9c331152",
+        "bytes": 19375,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/c57ae21da4d28ac3f5b2b222596094181c52abed974f1dab3a32b3fd9c331152/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0315@0.0.2/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-sen0318@0.0.1",
+      "config": {
+        "sha256": "5e9c7578e06d169dd44e7e6906cbdb27e88e0fc9c94efaef5b444f3cdc02b31e",
+        "bytes": 1120,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/5e9c7578e06d169dd44e7e6906cbdb27e88e0fc9c94efaef5b444f3cdc02b31e/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0318@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "496ed8ee35419915b24ef52a95322a79a4e3e617a087b2961f135c8175436c32",
+        "bytes": 17001,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/496ed8ee35419915b24ef52a95322a79a4e3e617a087b2961f135c8175436c32/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0318@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-SEN0321@0.0.1",
+      "config": {
+        "sha256": "452bf938d8c9a032629019644730ab5c3323c2752d26fdebf716edf60f779204",
+        "bytes": 1155,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/452bf938d8c9a032629019644730ab5c3323c2752d26fdebf716edf60f779204/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0321@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "96c223583a0631927e18f770711ea2ffbe0a0b19bc2ad54733fb52b5636de158",
+        "bytes": 12335,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/96c223583a0631927e18f770711ea2ffbe0a0b19bc2ad54733fb52b5636de158/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0321@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-sen0359@0.0.1",
+      "config": {
+        "sha256": "0550dcc16f4b23ebed3e4478975d25aa3e4c9d58ed2767cb5651dcc59adf49c4",
+        "bytes": 1143,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/0550dcc16f4b23ebed3e4478975d25aa3e4c9d58ed2767cb5651dcc59adf49c4/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0359@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "496930c1e43cf10beb42160f1ac59d4a1d5b8d981b3cd13513e0ae6775168bef",
+        "bytes": 24958,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/496930c1e43cf10beb42160f1ac59d4a1d5b8d981b3cd13513e0ae6775168bef/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0359@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-sen0364@0.0.1",
+      "config": {
+        "sha256": "cc44d53d004e41d1dcab18b83ac809cae0280b728af32849b804f0e17286768d",
+        "bytes": 1187,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/cc44d53d004e41d1dcab18b83ac809cae0280b728af32849b804f0e17286768d/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0364@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "048f30bf0c1b4bda8e818ffb4e380f5d72c99ec08f21d57801ad51411bf3d07e",
+        "bytes": 15753,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/048f30bf0c1b4bda8e818ffb4e380f5d72c99ec08f21d57801ad51411bf3d07e/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0364@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-SEN0376@0.0.1",
+      "config": {
+        "sha256": "8d592f510e03aa1ac7856e3a0419cea2669286fdbc41409990e51335f0d4ec73",
+        "bytes": 1169,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/8d592f510e03aa1ac7856e3a0419cea2669286fdbc41409990e51335f0d4ec73/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0376@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "672d5b3c77c131147c0b66bd8287d21f9a099335a4d799455c2e4e538147c481",
+        "bytes": 14157,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/672d5b3c77c131147c0b66bd8287d21f9a099335a4d799455c2e4e538147c481/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0376@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-SEN0497@0.0.1",
+      "config": {
+        "sha256": "7259b6cb1275344bdbf9e755bc9feaf327a718f91b77f038e39aa4480863d1b9",
+        "bytes": 1133,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/7259b6cb1275344bdbf9e755bc9feaf327a718f91b77f038e39aa4480863d1b9/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0497@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "4a313fa27a739ffd8c12e25b5bbec5209c51e4db12f9cca421d42452df958c44",
+        "bytes": 12427,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/4a313fa27a739ffd8c12e25b5bbec5209c51e4db12f9cca421d42452df958c44/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0497@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-sen0514@0.0.1",
+      "config": {
+        "sha256": "3fd731f133d046f3c32c58b6145c465b0b1dec4fc65581b6c988f2d2062c3abc",
+        "bytes": 1266,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/3fd731f133d046f3c32c58b6145c465b0b1dec4fc65581b6c988f2d2062c3abc/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0514@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "4babd4e6c8b8aac1c8d3dbdfc6ec615793761c9ad75c981d9f4628169919652f",
+        "bytes": 21049,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/4babd4e6c8b8aac1c8d3dbdfc6ec615793761c9ad75c981d9f4628169919652f/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0514@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-SEN0517@0.0.1",
+      "config": {
+        "sha256": "ed54b15bed08c8c0d7c1a936b2663c1ea771b4624b12e1e0279840738df3ca8a",
+        "bytes": 1211,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/ed54b15bed08c8c0d7c1a936b2663c1ea771b4624b12e1e0279840738df3ca8a/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0517@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "117c27206c7c33cc92f0d98afbc06b95232433b94ee06244ac4bb02657fbb723",
+        "bytes": 12474,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/117c27206c7c33cc92f0d98afbc06b95232433b94ee06244ac4bb02657fbb723/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0517@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-SEN0638@0.1.8",
+      "config": {
+        "sha256": "8291e84f11a467c2a6a360f504e448b6574712c3792aa5343e24ff8597609fe3",
+        "bytes": 1001,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/8291e84f11a467c2a6a360f504e448b6574712c3792aa5343e24ff8597609fe3/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0638@0.1.8/config.json"
+      },
+      "main": {
+        "sha256": "562a9ed8e59c54955daa874dcf1e4be2443f0cd89d8f007a2373b5be24b6c0a1",
+        "bytes": 169884,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/562a9ed8e59c54955daa874dcf1e4be2443f0cd89d8f007a2373b5be24b6c0a1/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0638@0.1.8/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-DFRobot-tcs34725@0.0.1",
+      "config": {
+        "sha256": "bebf066cbf50ae8ba20f7ebd7289953ee80e52a3a6c7b20aa7c12c0fc2e8f736",
+        "bytes": 1286,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/bebf066cbf50ae8ba20f7ebd7289953ee80e52a3a6c7b20aa7c12c0fc2e8f736/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-tcs34725@0.0.1/config.json"
+      },
+      "main": {
+        "sha256": "29729239b26f0ddc5ed7e5c1a7e5d7b2fd3ddc7fc184d9ea02b91573155375cc",
+        "bytes": 22857,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/29729239b26f0ddc5ed7e5c1a7e5d7b2fd3ddc7fc184d9ea02b91573155375cc/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-tcs34725@0.0.1/main.js"
+      }
+    },
+    {
+      "mode": "upload",
+      "kind": "extension",
+      "resourceId": "ext-drobotnyx-expansion@0.0.4",
+      "config": {
+        "sha256": "4475fac5d0c1deba31168bc478b8f56f043bea25c90b0ed0bed131c2358892be",
+        "bytes": 756,
+        "mediaType": "application/json",
+        "path": "/mindplus-web/objects/4475fac5d0c1deba31168bc478b8f56f043bea25c90b0ed0bed131c2358892be/source.json",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-drobotnyx-expansion@0.0.4/config.json"
+      },
+      "main": {
+        "sha256": "5283acac83aea1b584eb5d6adeab9a510a50cdabdd599ac487161a44e3f008d6",
+        "bytes": 83631,
+        "mediaType": "application/javascript",
+        "path": "/mindplus-web/objects/5283acac83aea1b584eb5d6adeab9a510a50cdabdd599ac487161a44e3f008d6/bundle.js",
+        "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-drobotnyx-expansion@0.0.4/main.js"
+      }
+    }
+  ],
+  "localObjects": [
+    {
+      "sha256": "67b57d88ae3e0e3764d3240734eef617cf1845a4757814bd71369af11997bcef",
+      "bytes": 1036,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/devices/dev-DFRobot-microbitV2@0.0.3/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/devices/dev-DFRobot-microbitV2@0.0.3/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "7ead5b0c5b8d691f41cb0f0bbf099c63c25386f3a540987159961e1585f00517",
+      "bytes": 1022,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/devices/dev-DFRobot-unihikerK10@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/devices/dev-DFRobot-unihikerK10@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "c603c11e5804f7032c699f76b74d4a64be0c8614bd272de1dc6bfb56590478e0",
+      "bytes": 1351,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-Actuator@0.0.2/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-Actuator@0.0.2/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "7f47a8db0686b6236f66aa2a498b87ef3b1b2aab9d33996a18d74ab290cfc50d",
+      "bytes": 35876,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-Actuator@0.0.2/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-Actuator@0.0.2/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "ebbf89bead03481b06bde1c24092f19d64c79961a95b0410d296d47d94070c04",
+      "bytes": 182923,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/devices/dev-DFRobot-unihikerK10@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/devices/dev-DFRobot-unihikerK10@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "11066e07cafe59f73e6bc20f5b30c7090b66e3d6413f78b122c9d4dcf960ae51",
+      "bytes": 1128,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0022@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0022@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "de1c5649c38a1d56f3845443a98f2d972f09ed91245e4f8ed858baf35a4a041a",
+      "bytes": 146808,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/devices/dev-DFRobot-microbitV2@0.0.3/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/devices/dev-DFRobot-microbitV2@0.0.3/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "c46a6e8fe532394c92c24606d038b60c5f521c0d44e5a93fcd912aa9b522e2ad",
+      "bytes": 28898,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0022@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0022@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "1f67aead439788c474680587a8466f129b51c085e04bb74e66a67f681ed059f4",
+      "bytes": 1165,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0028@0.0.2/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0028@0.0.2/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "b03a080f550777480523fdc86b56a02bcff72898b4ee9ac7d1c3c61550791fd2",
+      "bytes": 29417,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0026@0.0.2/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0026@0.0.2/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "a16b97ca3b8877f029a20167abb46e78652536f7e044165a757f945d95fde0cc",
+      "bytes": 1099,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0026@0.0.2/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0026@0.0.2/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "64bb4915d0c29b664396fbe4ab3f123affc669041af15538cfa6b38d74527a60",
+      "bytes": 1149,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0030@0.0.2/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0030@0.0.2/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "89f17b644746a45bff8f0732100d8ff51e296aaa15259011de04c78293093003",
+      "bytes": 1129,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0029@0.0.2/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0029@0.0.2/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "140ec7be4ecbaa069e6e4d79b757d76a68910e8a1dc5d9e28e5c737f8691f38a",
+      "bytes": 32831,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0029@0.0.2/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0029@0.0.2/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "0907b6b1a5e6ef0d1b23f7a1c9c301f8134f8192762cbc1c7805edd1910089fc",
+      "bytes": 36109,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0028@0.0.2/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0028@0.0.2/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "70ea460dce1582181637ad1831090e5614aa98266081e49c07886bde473b5497",
+      "bytes": 1132,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0033@0.0.2/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0033@0.0.2/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "203c5e56d74746d28d425e8b8e1aa66851937967db1de1802f6d74da64d48355",
+      "bytes": 1089,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0034@0.0.2/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0034@0.0.2/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "1d60cf01f46228ad01758090ff63540b9cd334854c9e35eabe060b18bd4221e4",
+      "bytes": 32791,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0030@0.0.2/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0030@0.0.2/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "578eec21384b34b60aca43c8c3e191e6ded83e52c51e8c9a3fe94a064966f0b1",
+      "bytes": 30688,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0034@0.0.2/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0034@0.0.2/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "ec07dce0f6785c6699ddfab1dc3f4e53c62d32ee5e9407c555d1bbfb3b3e0dd1",
+      "bytes": 29439,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0033@0.0.2/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0033@0.0.2/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "c487d3943d246b599af0ca88f8e7e12059f4c06b52686ba6a7fea5bc0f39ba1c",
+      "bytes": 1164,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0052@0.0.2/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0052@0.0.2/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "a49b0bbf0ba3973b2270599a517ebe1f465d6f4cf329420f0c7d5657b14fb858",
+      "bytes": 31903,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0052@0.0.2/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0052@0.0.2/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "7fa1a5b750f36f854dbd0c7b606e0211d13f4a4b1113582e89a1022ea19a5093",
+      "bytes": 1164,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0061@0.0.2/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0061@0.0.2/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "2542fa11249b39c210c0966e3a670beeb3f2a58069c8800bf9224a62fd28d3cf",
+      "bytes": 31695,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0058@0.0.2/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0058@0.0.2/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "e9d374748c4b34bec0bb61c40fc16a324ae37caa2e021f6ee10ba8bc2165ba0d",
+      "bytes": 1161,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0058@0.0.2/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0058@0.0.2/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "71a818f62a132a610766eee28ea778f69e3181a73947276082e56a8a8613f2b3",
+      "bytes": 36887,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0061@0.0.2/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0061@0.0.2/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "0725db3c345dc8bcd45b0fb55429538ec5bac2eddd2b46ed7db94c21956e0adb",
+      "bytes": 1196,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0063@0.0.2/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0063@0.0.2/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "d5f803bf5f1f24875b6093cda5104fe4505fc482cecd87c559748f9e910d77fa",
+      "bytes": 28227,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0063@0.0.2/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0063@0.0.2/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "c5023baf0aba5368884b3abafec28b7273aa14c0c678730b6323ad7f29ce0876",
+      "bytes": 1130,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0076@0.0.2/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0076@0.0.2/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "989e97902f68a51ac3ff5d92e0d53400cad051cdec6438f239a4020c8090e031",
+      "bytes": 1219,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0117@0.0.2/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0117@0.0.2/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "5f62c7cbd5c7c36729fbf07b2bac2e94e30ad822a8d122f236d371159777f125",
+      "bytes": 33310,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0117@0.0.2/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0117@0.0.2/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "43c9a16de0aef1272b6532b4a2a4ad6d19bbfc519089ebbb18b9bc77207025dc",
+      "bytes": 1104,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0143@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0143@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "85aaffc771f039267115dc21f2a8cbe7092c6b8569c2697bbd2cc31f59d00d2d",
+      "bytes": 24713,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0143@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0143@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "093864e7de29af4afc0e6af86a503a40e89818b2cba9a68bd8b0821d31bfab92",
+      "bytes": 29427,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0076@0.0.2/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0076@0.0.2/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "a487a9993410907d7d360e82b35683c2df9d7c99d9626bea5255c61f24c0dbaf",
+      "bytes": 1153,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0151@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0151@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "295cb2cb6f7defae3413a29037b566efe59303171634779bc0f80fa7bb91414a",
+      "bytes": 1387,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0469@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0469@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "e98697eda55e5d86ae723110085f25b3543781c1605991362110664ca80913f3",
+      "bytes": 27355,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0151@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0151@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "0f8f7fff4d1bc2d6e19b4151828634cd627e33ee38643392fd1ba0aacd694a2e",
+      "bytes": 27087,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0469@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0469@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "770f48d03438668f4bc88a46390919a35316b2822b574986f7890966fc363c95",
+      "bytes": 1226,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0486@0.0.3/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0486@0.0.3/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "a37d870cdb0844052484954585065c91da694bd2f3628a3901f359b891ebf2f7",
+      "bytes": 1428,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0486@0.0.5/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0486@0.0.5/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "8cebac05acc8e1161950fbf8bf026c8ce6dc1cc1200c62174be0c0848ffcfcad",
+      "bytes": 1431,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0552@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0552@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "de438f75d4db8c702bc4d51842dc41176b886bf2eac4cba8cc23034796e35102",
+      "bytes": 163544,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0486@0.0.3/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0486@0.0.3/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "0aade0dc8ea73bb62fd9633db14a7fa813ed3e819671b123ddb92933f29a22ae",
+      "bytes": 1449,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0553@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0553@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "65d3e70a131f4af75159919898b33f0457b28ab55a5a29a6f72e5b5da0de4539",
+      "bytes": 30345,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0553@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0553@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "a0f04bb0c8d67253ab553fa3b1040b5ab5f6df0db3478c2ddf7c6c9fbd92d7f0",
+      "bytes": 33182,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0552@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0552@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "906021dee4593337dc9f4c46707af1e60655859a8934d8001b2f01083adfedc9",
+      "bytes": 1303,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0576@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0576@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "d515cee78a2d0420fd48437e9692f60fc2760dee14260a1b0e9987a1a3e2028f",
+      "bytes": 162319,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0486@0.0.5/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0486@0.0.5/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "b6580db5510f1bd49dd4411c35f5e95ad4d6e5f8f9b82603cf051bdb5fb8dbaf",
+      "bytes": 1354,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0645@0.0.2/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0645@0.0.2/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "200467a85b3aab8b6705edbe3cc9edf60bd9faf75a52231b94846851be41ad7a",
+      "bytes": 19536,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0576@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0576@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "a988bcb8ac96bdef4b08dfc153a3d7a3fc1f70b7055578cbbc08a45eab3cbb56",
+      "bytes": 13390,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0715@0.0.2/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0715@0.0.2/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "e717ef3ec04137cf54af10fe49c1d84cb6f5b49f80722d68d4920bdc27360484",
+      "bytes": 36881,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0645@0.0.2/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0645@0.0.2/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "8daebe68deee217919d0331adf118a8b894a085cf6a9b7f1deefe1629bd83d3a",
+      "bytes": 1237,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0760@0.0.2/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0760@0.0.2/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "b85e9ddb63c8b3f52976d67581fee74224f739b24474fb5915de13127c33e128",
+      "bytes": 1177,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0991@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0991@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "a5d0ae213ee57560f7def20d1ec9da4e21be65ae949555ed9d286426bbecb823",
+      "bytes": 19192,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0991@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0991@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "f686cfcb85b394e62fb7705dd496cccff33977ed62c005f82b2b389de2906a8c",
+      "bytes": 44185,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-DFR0760@0.0.2/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-DFR0760@0.0.2/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "35d64de273e000b22c10f57e19d855fdf1d1a61bfefa1638988bd75e2c78ad68",
+      "bytes": 1169,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-KIT0176@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-KIT0176@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "4fbc0a44430082c810bd0935e553abd3bf8873d419efb73f52e7bcfde7c87be1",
+      "bytes": 1119,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0018@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0018@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "b68a77efdf73aeb46bc2cc918303847cbd334732999a3755ee89f8ba4e6b51eb",
+      "bytes": 14932,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-KIT0176@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-KIT0176@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "97c6fc3c7e30f2a28bd229867305d4c679c35970e92631f17d92266a99c72a47",
+      "bytes": 32355,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0018@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0018@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "2a32c97c80b879d078974c9bc0c5685c070330481087250b194229ecbfb45e9e",
+      "bytes": 1153,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0114@0.0.2/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0114@0.0.2/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "37d5ced6f2297b2266e9601adb9176fedf5b128065c26eb162b72525cda26f11",
+      "bytes": 31199,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0114@0.0.2/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0114@0.0.2/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "44960b6826ec8cb8f4e164ff141accc63ffe2754ee62c23a32b15130b8b7b93a",
+      "bytes": 1089,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0121@0.0.2/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0121@0.0.2/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "4eedd41e9a5c56b21d8b8dd25518d683b177454bcfe4c7491cccf4b5cb125256",
+      "bytes": 1113,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0132@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0132@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "8cd8de2daad257ecfd0c05ad80be3677e27fe85c75fbe7fca34c56e60b4062fb",
+      "bytes": 30983,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0121@0.0.2/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0121@0.0.2/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "180fc88c9ac2b961387d0bb246da536bd93b841f2047e7b82cc7f1bb22e84d4b",
+      "bytes": 1098,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0204@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0204@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "864e4c0b93c1978630a8374af9eeaca206fbc30bd0812f61358652bc7ac31fa1",
+      "bytes": 41801,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0132@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0132@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "9bd3049a55b6eab8e8f30e68896218a278a70711097370de99c56002b602204a",
+      "bytes": 19715,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0204@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0204@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "895a182123a078f0de3ebf355430ffcaa0663c92eeed8f4a2b2373be7c42dd33",
+      "bytes": 1475,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0206@0.0.2/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0206@0.0.2/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "b9d9bb8f42a00fad344decf86334f4cbc4e497d35df08475c821593fa8d1d8bf",
+      "bytes": 28085,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0206@0.0.2/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0206@0.0.2/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "425f66936def9ab3d958f0ada56003c1b3ce0a7acd1abd33b78f144acc13116f",
+      "bytes": 1425,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0224@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0224@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "87d9bac3a22789a45be66e7cf90a9b34614a022bdab49c91236f1ae5f045b21a",
+      "bytes": 1168,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0226@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0226@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "c264025b95e1f679a8df7ec6a3aeaa07a47103e7202f8fad42cc6949a888d02e",
+      "bytes": 25648,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0224@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0224@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "2b62cf1bd022d65a088af5f2a2fc1ea5bd3db268c26dbb2f9e39afda38925927",
+      "bytes": 1196,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0228@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0228@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "d3080b9232d6c6e1212381ca65c2657b030d4fee5f582f286f158fd3ad71151d",
+      "bytes": 16055,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0228@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0228@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "becbb1b4538e4db4327483e672c874a2f018592c5fb7476aee3cc6f9a9546525",
+      "bytes": 1351,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0236@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0236@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "d5fb321d59147f016a37ae94ed045601c4d7a422c80f34b712f2c6e8b64f6b2d",
+      "bytes": 1406,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0245@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0245@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "dda3737b9992f5db7ea55ff9450aa47dd63c6511de5738c3db97d117dceb19a6",
+      "bytes": 37687,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0236@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0236@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "b22515a66cfe8737d97004f467715ec6f30021ab096ab5f4b263af4e2bd3c07f",
+      "bytes": 28824,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0226@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0226@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "df90fb4745e4b9ea738cbaf84edfda6ef0d90c5e1ce8a18787cab8c8fda873ed",
+      "bytes": 1491,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0248@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0248@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "d32598278604031277caa030fd6dfa04a9d5d99aea9b0f8872852b3ddc163157",
+      "bytes": 24180,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0245@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0245@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "b5a39502d565375e4a67ba68f83a4b04120311fdb4d046455cd9312b2a3b975c",
+      "bytes": 1458,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0250@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0250@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "fbd71dc8509cee4756f87cd05d3f4a08fa76377e7b6ec4cdf8ca5e2985b89948",
+      "bytes": 1444,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0251@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0251@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "0beb0cb4f482f75ec91941bccfe7e9a9a38970fdd084d342eb4b35faed5d32a6",
+      "bytes": 28856,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0248@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0248@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "b144230c87d97b183aa945fb2c90ed8b0ee848c8cf5d47e3c5a13da69d132be1",
+      "bytes": 30775,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0250@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0250@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "a1457abd50f9ea336acd9061f130659f84782e7e525db73bb665de6a7443bfca",
+      "bytes": 28035,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0251@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0251@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "6ad71eeeae73c9d2be75ed262e6133056323da6c4383e9210824dd8fa1ce2431",
+      "bytes": 1222,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-sen0253@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0253@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "349589b2bcfdbffe6ef1214b5efdbf77b68467d9a48a576871e550c3dadc11d9",
+      "bytes": 835,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-sen0290@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0290@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "e8ecae653b181e89f3eb6c9dfb5307025b53e55d86d3a1d5aeec207202d7a2bb",
+      "bytes": 32219,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-sen0290@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0290@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "f40f0d3ca069c405fa678f3381edb55c218928529d31e1c1d5467fc445aedac0",
+      "bytes": 42681,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-sen0253@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0253@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "146bbcb4876448af7452ff22e21a53d37fb9337a546086c1402bfca3487567b2",
+      "bytes": 1322,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-sen0291@0.0.2/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0291@0.0.2/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "e22c6a6cecc5218805ff6f76520ac2efd468e512bea2e68c814dee1e50e237f4",
+      "bytes": 1388,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0304@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0304@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "ba417f3ae4c519b84903dc387c8869ad6be4ae061d410ad4450d9f9a40b2261e",
+      "bytes": 27660,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-sen0291@0.0.2/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0291@0.0.2/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "32d0d3c1e41e2d8e3525a2466c2ab5fee536ce91736a34fa8b4806bbe7ff594a",
+      "bytes": 26193,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0304@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0304@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "8f691b815cd9a97c0dbd4babc8d7043571f1359909f8878c30851d47bf7802b5",
+      "bytes": 1241,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-sen0315@0.0.2/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0315@0.0.2/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "5e9c7578e06d169dd44e7e6906cbdb27e88e0fc9c94efaef5b444f3cdc02b31e",
+      "bytes": 1120,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-sen0318@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0318@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "c57ae21da4d28ac3f5b2b222596094181c52abed974f1dab3a32b3fd9c331152",
+      "bytes": 19375,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-sen0315@0.0.2/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0315@0.0.2/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "452bf938d8c9a032629019644730ab5c3323c2752d26fdebf716edf60f779204",
+      "bytes": 1155,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0321@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0321@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "496ed8ee35419915b24ef52a95322a79a4e3e617a087b2961f135c8175436c32",
+      "bytes": 17001,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-sen0318@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0318@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "96c223583a0631927e18f770711ea2ffbe0a0b19bc2ad54733fb52b5636de158",
+      "bytes": 12335,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0321@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0321@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "0550dcc16f4b23ebed3e4478975d25aa3e4c9d58ed2767cb5651dcc59adf49c4",
+      "bytes": 1143,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-sen0359@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0359@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "cc44d53d004e41d1dcab18b83ac809cae0280b728af32849b804f0e17286768d",
+      "bytes": 1187,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-sen0364@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0364@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "496930c1e43cf10beb42160f1ac59d4a1d5b8d981b3cd13513e0ae6775168bef",
+      "bytes": 24958,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-sen0359@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0359@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "7259b6cb1275344bdbf9e755bc9feaf327a718f91b77f038e39aa4480863d1b9",
+      "bytes": 1133,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0497@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0497@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "8d592f510e03aa1ac7856e3a0419cea2669286fdbc41409990e51335f0d4ec73",
+      "bytes": 1169,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0376@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0376@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "048f30bf0c1b4bda8e818ffb4e380f5d72c99ec08f21d57801ad51411bf3d07e",
+      "bytes": 15753,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-sen0364@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0364@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "672d5b3c77c131147c0b66bd8287d21f9a099335a4d799455c2e4e538147c481",
+      "bytes": 14157,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0376@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0376@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "4a313fa27a739ffd8c12e25b5bbec5209c51e4db12f9cca421d42452df958c44",
+      "bytes": 12427,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0497@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0497@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "3fd731f133d046f3c32c58b6145c465b0b1dec4fc65581b6c988f2d2062c3abc",
+      "bytes": 1266,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-sen0514@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0514@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "4babd4e6c8b8aac1c8d3dbdfc6ec615793761c9ad75c981d9f4628169919652f",
+      "bytes": 21049,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-sen0514@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-sen0514@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "ed54b15bed08c8c0d7c1a936b2663c1ea771b4624b12e1e0279840738df3ca8a",
+      "bytes": 1211,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0517@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0517@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "117c27206c7c33cc92f0d98afbc06b95232433b94ee06244ac4bb02657fbb723",
+      "bytes": 12474,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0517@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0517@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "8291e84f11a467c2a6a360f504e448b6574712c3792aa5343e24ff8597609fe3",
+      "bytes": 1001,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0638@0.1.8/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0638@0.1.8/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "4475fac5d0c1deba31168bc478b8f56f043bea25c90b0ed0bed131c2358892be",
+      "bytes": 756,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-drobotnyx-expansion@0.0.4/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-drobotnyx-expansion@0.0.4/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "29729239b26f0ddc5ed7e5c1a7e5d7b2fd3ddc7fc184d9ea02b91573155375cc",
+      "bytes": 22857,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-tcs34725@0.0.1/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-tcs34725@0.0.1/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "bebf066cbf50ae8ba20f7ebd7289953ee80e52a3a6c7b20aa7c12c0fc2e8f736",
+      "bytes": 1286,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-tcs34725@0.0.1/config.json",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-tcs34725@0.0.1/config.json",
+      "mediaType": "application/json"
+    },
+    {
+      "sha256": "5283acac83aea1b584eb5d6adeab9a510a50cdabdd599ac487161a44e3f008d6",
+      "bytes": 83631,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-drobotnyx-expansion@0.0.4/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-drobotnyx-expansion@0.0.4/main.js",
+      "mediaType": "application/javascript"
+    },
+    {
+      "sha256": "562a9ed8e59c54955daa874dcf1e4be2443f0cd89d8f007a2373b5be24b6c0a1",
+      "bytes": 169884,
+      "localFile": ".runtime/mindplus-web-20261207/version-sources/upload/extensions/ext-DFRobot-SEN0638@0.1.8/main.js",
+      "sourceUrl": "https://resource.mindplus.top/mindplus/upload/extensions/ext-DFRobot-SEN0638@0.1.8/main.js",
+      "mediaType": "application/javascript"
+    }
+  ]
+}

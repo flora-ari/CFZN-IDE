@@ -1,0 +1,172 @@
+{
+  "scope": "Static source/data only; no original factory/CLI/network/hardware execution.",
+  "inputs": [
+    {
+      "path": ".runtime/mindplus-web-backend-20261207/modules/upload-98-205586.js",
+      "sha256": "5b1475a76185e6ed3f5f32069001ad301dba048f96ca070a63d95b837c39ac05"
+    },
+    {
+      "path": ".runtime/mindplus-web-backend-20261207/modules/upload-116-258883.js",
+      "sha256": "08ed0a8b442ef062b19ab504f71bcbf959e275b6b6fbdf3ac7b66e64082f5f97"
+    },
+    {
+      "path": ".runtime/mindplus-web-backend-20261207/modules/upload-157-4059438.js",
+      "sha256": "a1de521be6b162bc66d15011e9e409d034c724e44804f16c250a7c9d8c39e2f3"
+    },
+    {
+      "path": ".runtime/mindplus-web-backend-20261207/modules/upload-1322-14208539.js",
+      "sha256": "309e2d2bc71304591b6d7e8fbfa4178c0ee06d3abef02dd8a3182be211c05cd5"
+    }
+  ],
+  "spans": [
+    {
+      "moduleId": 98,
+      "file": ".runtime/mindplus-web-backend-20261207/modules/upload-98-205586.js",
+      "name": "W",
+      "startUtf16": 26202,
+      "endUtf16": 27890,
+      "absoluteStartUtf16": 231788,
+      "sha256": "22b2e5b8a62e614e7884a21d3351bd130a75d6cb0cbe26352e706255cf504876"
+    },
+    {
+      "moduleId": 98,
+      "file": ".runtime/mindplus-web-backend-20261207/modules/upload-98-205586.js",
+      "name": "V",
+      "startUtf16": 27891,
+      "endUtf16": 29126,
+      "absoluteStartUtf16": 233477,
+      "sha256": "ca1166c83119b6a58726b1f245291b92f4cb20ada94fe9ec0096382dfaa15416"
+    },
+    {
+      "moduleId": 98,
+      "file": ".runtime/mindplus-web-backend-20261207/modules/upload-98-205586.js",
+      "name": "downloadDevice",
+      "startUtf16": 36101,
+      "endUtf16": 36520,
+      "absoluteStartUtf16": 241687,
+      "sha256": "9926978a1c2bb057a1ca615d6d5562dd6ae0a2f501ec95d10b5de79cac7bc892"
+    },
+    {
+      "moduleId": 98,
+      "file": ".runtime/mindplus-web-backend-20261207/modules/upload-98-205586.js",
+      "name": "getExtensionConfigDataById",
+      "startUtf16": 36520,
+      "endUtf16": 37048,
+      "absoluteStartUtf16": 242106,
+      "sha256": "793cee7bef9c6a75ea572b9e58d1349f6ec270f30cf81b9536dbc371c06bec0a"
+    },
+    {
+      "moduleId": 98,
+      "file": ".runtime/mindplus-web-backend-20261207/modules/upload-98-205586.js",
+      "name": "downloadExtension",
+      "startUtf16": 37570,
+      "endUtf16": 38003,
+      "absoluteStartUtf16": 243156,
+      "sha256": "2db2aa00cae14dac5701bb998a7e0b1be9f52ea768047067edeba243b831c118"
+    },
+    {
+      "moduleId": 116,
+      "file": ".runtime/mindplus-web-backend-20261207/modules/upload-116-258883.js",
+      "name": "p",
+      "startUtf16": 3121,
+      "endUtf16": 3869,
+      "absoluteStartUtf16": 262004,
+      "sha256": "3144d5e503f97f8c05d15342ea863019de59fb46d266e55c937817f7aac94bd1"
+    },
+    {
+      "moduleId": 157,
+      "file": ".runtime/mindplus-web-backend-20261207/modules/upload-157-4059438.js",
+      "name": "A",
+      "startUtf16": 179,
+      "endUtf16": 1445,
+      "absoluteStartUtf16": 4059617,
+      "sha256": "bf6cbca363b9a236173dcd66132a542be86478ff8a69a445d27ddd95a7975785"
+    },
+    {
+      "moduleId": 1322,
+      "file": ".runtime/mindplus-web-backend-20261207/modules/upload-1322-14208539.js",
+      "name": "ah",
+      "startUtf16": 475166,
+      "endUtf16": 485635,
+      "absoluteStartUtf16": 14683705,
+      "sha256": "419e7c902e396114ea40a37c56129ddcccb513f4114014632b7d6679ae93d2e8"
+    }
+  ],
+  "rawCatalogSha256": "56baf5c2882728d189d317dde026eea4f07ee0a2330b32618df8ad8ce4858434",
+  "versions": [
+    {
+      "rawRowIndex": 251,
+      "version": "0.0.1",
+      "libraryConfig": [
+        "DFRobot_Mindplus_edgeTrigging@1.0.0"
+      ],
+      "supportDevices": {
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+        "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+        "dev-DFRobot-piPico": "^0.0.1",
+        "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+        "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+        "dev-DFRobot-arduinoNano": "^0.0.1",
+        "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+        "dev-DFRobot-arduinoMega2560": "^0.0.1",
+        "dev-DFRobot-microbitV2": "^0.0.1"
+      },
+      "sourceRowSha256": "abe878eb37eac8ee9a2846c5fc3200d8d90d39816c3b8d406d188a60b7a56461"
+    },
+    {
+      "rawRowIndex": 646,
+      "version": "0.0.3",
+      "libraryConfig": [
+        "DFRobot_Mindplus_edgeTrigging@1.0.0",
+        "DFRobot_Mindplus_Libraries@1.0.1"
+      ],
+      "supportDevices": {
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-piPico": "^0.0.1",
+        "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+        "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+        "dev-DFRobot-unihikerK10": "^0.0.1",
+        "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+        "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+        "dev-DFRobot-arduinoNano": "^0.0.1",
+        "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+        "dev-DFRobot-arduinoMega2560": "^0.0.1",
+        "dev-DFRobot-microbitV2": "^0.0.1"
+      },
+      "sourceRowSha256": "7b96c93e3d49a7cf86aba03b6103f8117d8d8d8db6ad5ed62099a435bb637b5a"
+    },
+    {
+      "rawRowIndex": 651,
+      "version": "0.0.2",
+      "libraryConfig": [
+        "DFRobot_Mindplus_edgeTrigging@1.0.0",
+        "DFRobot_Mindplus_Libraries@1.0.1"
+      ],
+      "supportDevices": {
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-piPico": "^0.0.1",
+        "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+        "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+        "dev-DFRobot-unihikerK10": "^0.0.1",
+        "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+        "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+        "dev-DFRobot-arduinoNano": "^0.0.1",
+        "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+        "dev-DFRobot-arduinoMega2560": "^0.0.1",
+        "dev-DFRobot-microbitV2": "^0.0.1"
+      },
+      "sourceRowSha256": "b9a80f39f2499b9398116c30998d6ac443273cebd467896221cc1747156a738c"
+    }
+  ],
+  "conclusions": {
+    "freshSelectorVersion": "0.0.3",
+    "downloadedOrLoadedVersionPreference": true,
+    "supportDevicesCaretIsNotStandardSemver": true,
+    "boardThenModuleLastRequestedLibrary": "DFRobot_Mindplus_Libraries@1.0.1",
+    "globalEffectiveInstalledVersion": "UNPROVEN: CLI same-name install semantics and prior local history are not fixed by browser source",
+    "installsHaveNoCrossResourceGlobalMutex": true,
+    "guardAtInvestigation": "Initial contract rejected conflicting versions; root subsequently superseded it before package source freeze",
+    "currentPolicy": "Preserve original board/module order, all install requests and exact dependency closure; effective private name version follows ordered selection with explicit provenance"
+  }
+}

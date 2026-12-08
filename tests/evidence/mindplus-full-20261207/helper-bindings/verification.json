@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "candidateSha256": "9528f79167b52dd61ebfde51972e32a33e64f30cb0c4f265b551df3b524a4954",
+  "candidateFiles": 208,
+  "promotedSources": 9,
+  "baselineFiles": 200,
+  "nativeFiles": 14,
+  "sourceSpans": 51,
+  "tests": 12,
+  "strictNoEmit": true,
+  "boundary": "isolated helper channels, not board-qualified programs; no GUI/native compiler/hardware"
+}

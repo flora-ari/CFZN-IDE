@@ -1,0 +1,13 @@
+{
+  "result": "PASS static cover increment",
+  "freeze": "e9451b8047c68d9569dec9048d97cc9a130a82c900fbf3b55d82bb41a9277334",
+  "files": 1531,
+  "coverAssociations": 523,
+  "uniqueBodies": 417,
+  "imageBytes": 70324043,
+  "pngNamedJpegAssociations": 11,
+  "independentMagicDimensions": true,
+  "sourceLockBytesUnchanged": true,
+  "tests": 16,
+  "boundary": "offline SHA/header dimensions; no HTTP/full pixel decode/GUI/runtime"
+}

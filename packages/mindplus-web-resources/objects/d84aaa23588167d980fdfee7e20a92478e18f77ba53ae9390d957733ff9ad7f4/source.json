@@ -1,0 +1,22 @@
+{
+    "id": "kubitasr",
+    "version": "0.0.5",
+    "name": {
+        "zh-cn": "机器狗套装",
+        "en": "Robot Dog Kit"
+    },
+    "description": {
+        "zh-cn": "机器狗套装",
+        "en": "Robot Dog Kit extension for ESP32"
+    },
+    "author": "kubit",
+    "cover": "cover.png",
+    "main": "main.js",
+    "mode": "upload",
+    "isDevice": false,
+    "compatibilityId": "kubit-asr-thirdex",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-handpyEsp32": "^0.0.1"
+    }
+}

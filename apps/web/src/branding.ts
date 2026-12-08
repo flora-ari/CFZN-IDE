@@ -1,6 +1,8 @@
 export const DEFAULT_PROJECT_TITLE = 'gui.gui.defaultProjectTitle';
 const english = {
   'gui.menuBar.wiki': 'Website',
+  'gui.menuBar.tutorialsLibrary': 'Examples',
+  'gui.tipsLibrary.tutorials': 'Choose an Example',
   'gui.alerts.lostPeripheralConnection': 'CCraft lost connection to {extensionName}.',
   'gui.unsupportedBrowser.notRecommended': 'CCraft does not support this browser version. Please update to a supported version of Chrome, Firefox, Edge, or Safari.',
   'gui.unsupportedBrowser.description': 'CCraft does not support this browser. Please use a supported version of Chrome, Firefox, Edge, or Safari.',
@@ -14,11 +16,13 @@ const english = {
   'gui.telemetryOptIn.optOutText': 'Do not share CCraft usage data',
 };
 type BrandId = keyof typeof english;
-const safetyIds: BrandId[] = ['gui.menuBar.wiki', 'gui.connection.unavailable.installscratchlink', 'gui.crashMessage.description',
+const safetyIds: BrandId[] = ['gui.menuBar.wiki', 'gui.menuBar.tutorialsLibrary', 'gui.tipsLibrary.tutorials', 'gui.connection.unavailable.installscratchlink', 'gui.crashMessage.description',
   'gui.telemetryOptIn.label', 'gui.telemetryOptIn.body1', 'gui.telemetryOptIn.optInText', 'gui.telemetryOptIn.optOutText'];
 const localized: Record<string, Partial<Record<BrandId, string>>> = {
   'zh-cn': {
     'gui.menuBar.wiki': '官网',
+    'gui.menuBar.tutorialsLibrary': '案例',
+    'gui.tipsLibrary.tutorials': '选择一个案例',
     'gui.alerts.lostPeripheralConnection': 'CCraft与{extensionName}的连接已断开。',
     'gui.unsupportedBrowser.notRecommended': 'CCraft不支持当前浏览器版本，请升级到受支持的 Chrome、Firefox、Edge 或 Safari。',
     'gui.unsupportedBrowser.description': 'CCraft不支持当前浏览器，请使用受支持的 Chrome、Firefox、Edge 或 Safari。',
@@ -33,6 +37,8 @@ const localized: Record<string, Partial<Record<BrandId, string>>> = {
   },
   'zh-tw': {
     'gui.menuBar.wiki': '官網',
+    'gui.menuBar.tutorialsLibrary': '案例',
+    'gui.tipsLibrary.tutorials': '選擇一個案例',
     'gui.alerts.lostPeripheralConnection': 'CCraft 與 {extensionName} 的連線中斷。',
     'gui.unsupportedBrowser.notRecommended': 'CCraft不支援目前的瀏覽器版本，請升級至支援的 Chrome、Firefox、Edge 或 Safari。',
     'gui.unsupportedBrowser.description': 'CCraft不支援目前的瀏覽器，請使用支援的 Chrome、Firefox、Edge 或 Safari。',

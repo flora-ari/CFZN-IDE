@@ -1,0 +1,10 @@
+{
+  "result": "PASS",
+  "active": "D:\\CFZN\\CFZN-IDE\\packages\\mindplus-web-resources",
+  "history": "D:\\CFZN\\CFZN-IDE\\.runtime\\qa\\mindplus-web-resources-r3\\r2-active-package",
+  "files": 1531,
+  "sourceFreezeSha256": "e9451b8047c68d9569dec9048d97cc9a130a82c900fbf3b55d82bb41a9277334",
+  "codeSourceLockSha256": "3ba0a3f57a0917f70d39f39916ee62c2fae2d663a4cadf65045491863fbeff0a",
+  "catalog": "1809898196feb46b2ecd94838ff2d8d6fcec14b42941940309f9f973a074cc0c",
+  "boundary": "Exact frozen R3 promoted; full R2 retained. No front-end/ABI source, public output or SDK changed."
+}

@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 1,
+  "scope": "只读静态源证据及设计；非全量兼容完成/运行验收。原始root清单与上轮证据均未覆盖。",
+  "offsetUnits": "0-based UTF-16 code units; sha256 hashes each UTF-8 fragment",
+  "legacyRenderer": {
+    "path": ".runtime/mindplus-sensor-20261207/shipped/dist__chunks__d499c0b3eabcd3c5bbad.chunk.js",
+    "bytes": 60021929,
+    "sha256": "8474711b476369ea3b3ceec5e51df9f40930b88b40704f48632a22d50c2cb213"
+  },
+  "modernBundle": {
+    "path": ".runtime/mindplus-board-selection-20261126/main.d8c89955.chunk.js",
+    "bytes": 15096826,
+    "sha256": "cf38db76a2536009779256943bfd3c4c59c68256bc12a9b74dcf4926f0907f9d"
+  },
+  "rootInventory": {
+    "path": ".runtime/mindplus-full-20261207",
+    "sources": 1161,
+    "candidateUnits": 685,
+    "parseUnknowns": 98,
+    "coverageNote": "candidateUnits是按定义/生成器候选选取的静态单位，不是所有文件引擎/运行时函数，也不是可运行能力数"
+  },
+  "nativeMembers": [
+    {
+      "asar": "D:/Mind+/resources/app.asar",
+      "member": "src-main/cacheSb3.js",
+      "bytes": 27540,
+      "sha256": "9a5a27cf27dbec03eb112050181a25fe7c6f4b2b8836a8fae394485957af232a"
+    },
+    {
+      "asar": "D:/Mind+/resources/app.asar",
+      "member": "src-main/childprocess.js",
+      "bytes": 418913,
+      "sha256": "ecb3249734bf4fa81e0f98df9475b093dddbcfa7b80351744e1c23a88521852f"
+    },
+    {
+      "asar": "D:/Mind+/resources/app.asar",
+      "member": "dist/static/child_worker/python-env/python-env.js",
+      "bytes": 12878,
+      "sha256": "36c524876ae1741b025a2221a97d08ec8dd91eeda65c0e94386ce27864510bd7",
+      "environmentSource": "const fs = require('fs');\nconst os = require('os');\nconst path = require('path');\nconst child_process = require('child_process');\n//const request = require(\"request\");\nconst compressing = require('compressing');\nconst stream = require('stream');\nconst util = require('util');\n\nconst platform = os.platform()\nconst arch = os.arch()\n// 'arm'、'arm64'、'ia32'、'mips'、'mipsel'、'ppc'、'ppc64'、's390'、's390x'、以及 'x64'\nconst isWin = platform.match(/win32/i)\nconst isLinux = navigator.appVersion.match(/linux/i)\nconst isMac = platform.match(/darwin/i)\n\nclass PythonOperate {\n    constructor(pythonVersion){\n        this.pythonVersion = pythonVersion;\n        this.homedir = path.resolve(os.homedir(), \"./Documents/mindplus-py\");\n        this.userdir = path.resolve(os.homedir(), \"./Documents/mindplus-py/user\");\n        this.versionBit = 64;\n        // python与pip在系统中的指定位置\n        if (isWin) {\n            this.setPythonVersionWithBit();\n        } else {\n            this.python = path.resolve(os.homedir(), `./Documents/mindplus-py/environment/Python${this.pythonVersion}-${this.versionBit}/bin/${isMac ? 'python3' : 'python'}`);\n            this.pip = path.resolve(os.homedir(), `./Documents/mindplus-py/environment/Python${this.pythonVersion}-${this.versionBit}/bin/pip`);\n        }\n        this._file = path.resolve(os.homedir(), `./Documents/mindplus-py/environment/Python${this.pythonVersion}-${this.versionBit}/Scripts/.cache-file.py`);\n        // this.pipsource = '';\n        this.listData={json: {}, arr: []};\n        if(isWin){\n            this.defaultApp = [\n                'f2py.exe',\n             ",
+      "executionSource": "executeCommand (command, ctx, message) {\n        // console.log('command===', command);\n        let base_command = command;\n        return new Promise((resolve, reject)=>{\n            child_process.exec(base_command, (err,res)=>{\n                if(err){\n                    reject(err);\n                    console.log('err==', err);\n                }else{\n                    resolve(res);\n                }\n            })\n        })\n    }\n\n     // 解压文件\n    unZipFile (path, name, callback){\n        // console.log(path, path.replace(/(.zip|.7z)$/gi, ''));\n        name = name ?  path.replace(name, '') : path.replace(/(.zip|.7z)$/gi, '')\n        console.log('namenamename==', name);\n        return new Promise((resolve, reject)=>{\n                compressing.zip.uncompress(path, name)\n           "
+    }
+  ],
+  "sources": [
+    {
+      "path": "apps/api/src/projects/project-archive.validator.ts",
+      "bytes": 5105,
+      "sha256": "a1a2909f006a1da07b737bdbac1ee90794de7ca883b190b1445f94ce52041aa4"
+    },
+    {
+      "path": "apps/api/src/projects/projects.controller.ts",
+      "bytes": 5354,
+      "sha256": "fc76b40ba7d86b8e0099d6e79241e97082eb379f6200519c30e380de083bcc48"
+    },
+    {
+      "path": "apps/api/src/ide/projects.controller.ts",
+      "bytes": 5662,
+      "sha256": "fc16e74516bcc9d65686c669bdd60f89d082b34608e56c5e3d8806a83b409ec6"
+    },
+    {
+      "path": "apps/api/src/hardware/app.ts",
+      "bytes": 5562,
+      "sha256": "5d3e6cc37cecb3c07d29917f8357f61f4840c87a44b543697824a089329e8b34"
+    },
+    {
+      "path": "apps/api/src/hardware/config.ts",
+      "bytes": 4281,
+      "sha256": "8d0099e5c6ea7744eed0a8eb5bca04121b763a79587766d2a1f7ca23469eee26"
+    },
+    {
+      "path": "apps/api/src/hardware/types.ts",
+      "bytes": 1163,
+      "sha256": "1c24fd112cc4bc92cec773f41e218a0a15455ce4e4ae626a0522c13dab57ecc8"
+    },
+    {
+      "path": "apps/api/src/hardware/executor.ts",
+      "bytes": 18296,
+      "sha256": "5eb31193c5fd89402cc95fee3b34334fe19a11fd963d5baae0b570b5fcae9051"
+    },
+    {
+      "path": "apps/api/src/arduino-libraries/library-index.ts",
+      "bytes": 7914,
+      "sha256": "c489f3e574cb390e9d6c6d7c08de8e437afb30dc04e1d3e5422661aa26a73ce8"
+    },
+    {
+      "path": "apps/api/src/arduino-libraries/library-input.ts",
+      "bytes": 1620,
+      "sha256": "7b2664bfe7a408c1de7913cef2d0ec712fe33dcf51fe16dd311b324faa23c6b8"
+    },
+    {
+      "path": "D:/CFZN/CCraft Link/vendor/hardware-service/src/hardware/types.ts",
+      "bytes": 1163,
+      "sha256": "1c24fd112cc4bc92cec773f41e218a0a15455ce4e4ae626a0522c13dab57ecc8"
+    },
+    {
+      "path": "D:/CFZN/CCraft Link/vendor/hardware-service/src/hardware/executor.ts",
+      "bytes": 19208,
+      "sha256": "f546d1904054efd5fc2601ad736e38034a3e636b05c5ba04f7b90f173c67d2fb"
+    },
+    {
+      "path": "D:/CFZN/CCraft Link/runtime/toolchain-catalog.cjs",
+      "bytes": 2542,
+      "sha256": "5a4e532ce9caf312d742b596e7ddab9f0121f7b1cdbb68731a514dffc0f7956b"
+    },
+    {
+      "path": "D:/CFZN/CCraft Link/runtime/link-service.cjs",
+      "bytes": 6895,
+      "sha256": "ca5476c4321db2cc77cf5519ebf74eb5c6818f92de414171618674c84b442c24"
+    }
+  ],
+  "snippets": [
+    {
+      "id": "legacy-load",
+      "sourcePath": ".runtime/mindplus-sensor-20261207/shipped/dist__chunks__d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 7109887,
+      "endUtf16": 7112722,
+      "sha256": "02b307d9537fcbfc1fa1221363d35a22b74cbd914fedb10f94a0d940fb11442b",
+      "source": "key: \"loadProject\",\n    value: function loadProject(input, num, isLoadProject) {\n      var _this2 = this;\n      this.runtime.setCurrentSb3Version('');\n      this.runtime.setCurrentSb3Page(NaN);\n      if ((0, _typeof2.default)(input) === 'object' && !(input instanceof ArrayBuffer) && !ArrayBuffer.isView(input)) {\n        // If the input is an object and not any ArrayBuffer\n        // or an ArrayBuffer view (this includes all typed arrays and DataViews)\n        // turn the object into a JSON string, because we suspect\n        // this is a project.json as an object\n        // validate expects a string or buffer as input\n        // TODO not sure if we need to check that it also isn't a data view\n        input = JSON.stringify(input);\n      }\n      var validationPromise = new Promise(function (resolve, reject) {\n        // The second argument of false below indicates to the validator that the\n        // input should be parsed/validated as an entire project (and not a single sprite)\n        validate(input, false, function (error, res, valid) {\n          if (error) return reject(error);\n          resolve({\n            input: res,\n            valid: valid\n          });\n        });\n      }).catch(function (error) {\n        // try {\n        //     const sb1 = new SB1File(input);\n        //     const json = sb1.json;\n        //     json.projectVersion = 2;\n        //     return Promise.resolve([json, sb1.zip]);\n        // } catch (sb1Error) {\n        //     if (sb1Error instanceof ValidationError) {\n        //         // The input does not validate as a Scratch 1 file.\n        //     } else {\n        //         // The project appears to be a Scratch 1 file but it\n        //         // could not be successfully translated into a Scratch 2\n        //         // project.\n        //         console.log(\"sb1Error===\", sb1Error);\n        //         return Promise.reject(sb1Error);\n        //     }\n        // }\n        // Throw original error since the input does not appear to be\n        // an SB1File.\n        return Promise.reject(error);\n      });\n      return validationPromise.then(function (result) {\n        var validatedInput = result.input;\n        var valid = result.valid;\n        return _this2.deserializeProject(validatedInput[0], validatedInput[1], valid, num, isLoadProject);\n      }).catch(function (error) {\n        console.log(\"err===\", error);\n        // Intentionally rejecting here (want errors to be handled by caller)\n        if (error.hasOwnProperty('validationError')) {\n          return Promise.reject(JSON.stringify(error));\n        }\n        return Promise.reject(error);\n      });\n    }\n    /**\n     * 获取保存的页面信息\n     * 要和离线版保存的页面信息兼容\n     * 如果没有保存的页面信息，要根据保存的block判断当前是在解释执行还是上传执行\n     * @param {object} projectJSON projectJSON\n     * @returns {number} 0 为解释执行, 1 为上传执行\n     */\n  }, {\n    "
+    },
+    {
+      "id": "legacy-all-pages",
+      "sourcePath": ".runtime/mindplus-sensor-20261207/shipped/dist__chunks__d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 7117357,
+      "endUtf16": 7119198,
+      "sha256": "4c197d07d1effea10d4eb5db10f60659857df2927ce8bf46b253d723a5b5fe3c",
+      "source": "key: \"getJSON\",\n    value: function getJSON(num) {\n      var asset = this.runtime.storage.getStore(\"page\".concat(num));\n      if (asset && asset.data) {\n        return JSON.parse(asset.data);\n      } else {\n        return JSON.parse(this.getDefaultJSON(num));\n      }\n    }\n    /**\n     * 返回每个页面的json\n     * @returns {string} 获取新的json结构\n     */\n  }, {\n    key: \"toJSONForAll\",\n    value: (function () {\n      var _toJSONForAll = (0, _asyncToGenerator2.default)( /*#__PURE__*/_regenerator.default.mark(function _callee(num, returnObj, isAutoSave) {\n        var json0, json1, json2, json;\n        return _regenerator.default.wrap(function _callee$(_context) {\n          while (1) switch (_context.prev = _context.next) {\n            case 0:\n              _context.next = 2;\n              return this.cacheProject(false, isAutoSave);\n            case 2:\n              // 更新当前页面项目到storage缓存\n              json0 = this.getJSON(0);\n              json1 = this.getJSON(1);\n              json2 = this.getJSON(2);\n              json = {\n                page0: json0,\n                page1: json1,\n                page2: json2,\n                pageIndex: num\n              };\n              if (!returnObj) {\n                _context.next = 8;\n                break;\n              }\n              return _context.abrupt(\"return\", json);\n            case 8:\n              return _context.abrupt(\"return\", JSON.stringify(json));\n            case 9:\n            case \"end\":\n              return _context.stop();\n          }\n        }, _callee, this);\n      }));\n      function toJSONForAll(_x, _x2, _x3) {\n        return _toJSONForAll.apply(this, arguments);\n      }\n      return toJSONForAll;\n    }()\n    /**\n     * 因为只分析实时模式的content，那上传模式的资源（svg...）就不能保存到sb3\n     * 将上传模式的角色改为实时模式的角色，不改变blocks信息\n     * @param {*} json2 上传模式json\n     */\n    )\n  }, {\n    "
+    },
+    {
+      "id": "legacy-full-save",
+      "sourcePath": ".runtime/mindplus-sensor-20261207/shipped/dist__chunks__d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 7123175,
+      "endUtf16": 7127910,
+      "sha256": "a71e54d0d4d35bf58d217631418e9ca83e8a1f8f0fc5b274a4a547049ad19afc",
+      "source": "key: \"saveProjectSb3FromJson\",\n    value: (function () {\n      var _saveProjectSb3FromJson = (0, _asyncToGenerator2.default)( /*#__PURE__*/_regenerator.default.mark(function _callee2() {\n        var _this4 = this;\n        var type,\n          isNewProject,\n          isMindPlusCustom,\n          content,\n          dialogContent,\n          cb,\n          pageIndex,\n          projectJson,\n          projectJson0,\n          projectJson1,\n          projectJson2,\n          saveThirdAndResolve,\n          jsonStr,\n          _args2 = arguments;\n        return _regenerator.default.wrap(function _callee2$(_context2) {\n          while (1) switch (_context2.prev = _context2.next) {\n            case 0:\n              type = _args2.length > 0 && _args2[0] !== undefined ? _args2[0] : '.mp';\n              isNewProject = _args2.length > 1 && _args2[1] !== undefined ? _args2[1] : false;\n              _context2.next = 4;\n              return this.isMindPlusProject();\n            case 4:\n              isMindPlusCustom = _context2.sent;\n              if (!(type === '.sb3' && (isNewProject || !isMindPlusCustom))) {\n                _context2.next = 7;\n                break;\n              }\n              return _context2.abrupt(\"return\", this.saveProjectScratchFromJson(isMindPlusCustom));\n            case 7:\n              if (!this.runtime.isRefreshExdepo) {\n                _context2.next = 9;\n                break;\n              }\n              return _context2.abrupt(\"return\", Promise.reject('正在刷新用户库，请稍后保存'));\n            case 9:\n              // 正在刷新三方库，禁止保存\n              content = null;\n              dialogContent = this.runtime.dfrobotAlert(this.runtime.l10nTranslate.translate(_customDialog.default.prompt), this.runtime.l10nTranslate.translate(_customDialog.default.isSaving), {\n                timeout: 100000,\n                zIndex: 9999999\n              });\n              cb = function cb() {\n                if (dialogContent.deleteFunc) {\n                  dialogContent.deleteFunc(dialogContent);\n                }\n              };\n              pageIndex = this.runtime.manageProduct.product.getPageIndex(); // let soundDescs = serializeSounds(this.runtime);\n              // let costumeDescs = serializeCostumes(this.runtime);\n              _context2.next = 15;\n              return this.toJSONForAll(pageIndex, true);\n            case 15:\n              projectJson = _context2.sent;\n              projectJson0 = projectJson.page0;\n              projectJson1 = projectJson.page1;\n              projectJson2 = projectJson.page2;\n              saveThirdAndResolve = function saveThirdAndResolve(zip, resolve, reject) {\n                var promises = [];\n                promises.push(_this4.saveOnePageThirdExt(zip, projectJson0, 0));\n                promises.push(_this4.saveOnePageThirdExt(zip, projectJson1, 1));\n                promises.push(_this4.saveOnePageThirdExt(zip, projectJson2, 2));\n                Promise.all(promises).then(function () {\n                  zip.generateAsync({\n                    type: 'blob',\n                    compression: 'DEFLATE',\n                    compressionOptions: {\n                      level: 6 // Tradeoff between best speed (1) and best compression (9)\n                    }\n                  }).then(function (content) {\n                    resolve({\n                      content: content,\n                      cb: cb\n                    });\n                  });\n                }).catch(function (e) {\n                  cb();\n                  reject(e);\n                });\n              };\n              jsonStr = JSON.stringify(projectJson);\n              return _context2.abrupt(\"return\", this.saveValidate(jsonStr).then(function (res) {\n                var zip = new JSZip();\n                return new Promise(function (resolve, reject) {\n                  serializeCacheAssets(_this4.runtime, projectJson).then(function (descs) {\n                    zip.file('project.json', jsonStr);\n                    _this4._addFileDescsToZip(descs, zip);\n                    // console.log(\"descs====\", descs);\n                    saveThirdAndResolve(zip, resolve, reject);\n                  }).catch(function (e) {\n                    reject(e);\n                  });\n                });\n              }).catch(function (err) {\n                console.error(\"validate==err\", err);\n                cb();\n                return Promise.reject(err);\n              }));\n            case 22:\n            case \"end\":\n              return _context2.stop();\n          }\n        }, _callee2, this);\n      }));\n      function saveProjectSb3FromJson() {\n        return _saveProjectSb3FromJson.apply(this, arguments);\n      }\n      return saveProjectSb3FromJson;\n    }())\n  }, {\n    "
+    },
+    {
+      "id": "legacy-page-cache",
+      "sourcePath": ".runtime/mindplus-sensor-20261207/shipped/dist__chunks__d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 7137387,
+      "endUtf16": 7140988,
+      "sha256": "b6d2890d507d02c52db8facf38b4a56aa238eb8cabe534ee84d5e9901b66bad5",
+      "source": "key: \"cacheProjectJson\",\n    value: function cacheProjectJson(page, json, pageKey) {\n      json = json || this.getDefaultJSON(page);\n      this.runtime.storage.storeFor('Project', 'JSON', json, \"page\".concat(page), pageKey);\n    }\n    /**\n     *\n     * @param {*} isUpdate 非切换页面，只更新storage当前缓存的当前页面\n     */\n  }, {\n    key: \"cacheProject\",\n    value: (function () {\n      var _cacheProject = (0, _asyncToGenerator2.default)( /*#__PURE__*/_regenerator.default.mark(function _callee5(isChangePage, isAutoSave) {\n        var _this7 = this;\n        var pageIndex, info, pyList, json, zip;\n        return _regenerator.default.wrap(function _callee5$(_context5) {\n          while (1) switch (_context5.prev = _context5.next) {\n            case 0:\n              if (isChangePage) {\n                this.runtime.setIsChangePage(true);\n              }\n              pageIndex = this.runtime.manageProduct.product.getPageIndex();\n              this.runtime.storage.clearAllStore(pageIndex);\n              info = this.getPageInfo(pageIndex);\n              if (!(pageIndex === 2 && this.runtime.storage.modelsManager)) {\n                _context5.next = 9;\n                break;\n              }\n              _context5.next = 7;\n              return this.runtime.storage.modelsManager.cachePy(isChangePage, isAutoSave);\n            case 7:\n              pyList = _context5.sent;\n              info.pyList = pyList;\n            case 9:\n              json = this.toJSON(info); //@temporary====================\n              if (!isChangePage) {\n                _context5.next = 15;\n                break;\n              }\n              zip = new JSZip();\n              _context5.next = 14;\n              return this.saveOnePageThirdExt(zip, json, pageIndex).catch(function (e) {\n                return console.error(e);\n              });\n            case 14:\n              if (Object.keys(zip.files).length) {\n                this.runtime.storage.storeFor('ZIPOBJ', 'zip', zip, 'forUserEx');\n              }\n            case 15:\n              //@temporary====================\n\n              this.assets.forEach(function (asset) {\n                _this7.runtime.storage.storeFor(asset.assetType, asset.dataFormat, asset.data, asset.assetId);\n              });\n              this.cacheProjectJson(pageIndex, json);\n            case 17:\n            case \"end\":\n              return _context5.stop();\n          }\n        }, _callee5, this);\n      }));\n      function cacheProject(_x5, _x6) {\n        return _cacheProject.apply(this, arguments);\n      }\n      return cacheProject;\n    }()\n    /*\n     * get all assets with two page program\n     */\n    )\n  }, {\n    key: \"getAllAssets\",\n    value: function getAllAssets(projectJSON) {\n      var assets = {};\n      // const vmAssets = this.assets;\n      if (!projectJSON.targets && projectJSON.pageIndex !== undefined) {\n        var page = Object.keys(projectJSON).filter(function (key) {\n          return (0, _util.startsWith)(key, 'page');\n        });\n        var i = 0;\n        while (i < page.length) {\n          this._getSrcArr(projectJSON[page[i]].targets, assets);\n          if (projectJSON[page[i]].pageInfo && projectJSON[page[i]].pageInfo.pyList) {\n            projectJSON[page[i]].pageInfo.pyList.forEach(function (l) {\n              var md5ext = \"\".concat(l.assetId, \".\").concat(l.dataFormat);\n              assets[md5ext] = Object.assign({\n                md5ext: md5ext\n              }, l);\n            });\n          }\n          i++;\n        }\n      } else {\n        this._getSrcArr(projectJSON.targets, assets);\n      }\n      return assets;\n    }\n  }, {\n    "
+    },
+    {
+      "id": "legacy-deserialize",
+      "sourcePath": ".runtime/mindplus-sensor-20261207/shipped/dist__chunks__d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 7145622,
+      "endUtf16": 7150232,
+      "sha256": "9d6e5ac5fa063e6df9c737d3d4ad1186bc3fe66a7de63b9944243b9c2320cd14",
+      "source": "key: \"deserializeProject\",\n    value: function deserializeProject(projectJSON, zip, valid, num, isLoadProject) {\n      var _this8 = this;\n      // Clear the current runtime\n      this.clear();\n      this.runtime.deleteAllBlock();\n      this.runtime.clearVariable();\n      this.runtime.clearPenSkin();\n      this.runtime.clearBlock();\n      if (zip) {\n        this.runtime.storage.clearAllStore();\n      }\n      // this.extensionManager.clearExtension();\n      this.emitTargetsUpdate(true, 2);\n      var runtime = this.runtime;\n      var jsonPageIndex = this.getPageIndex(projectJSON);\n      if (isLoadProject) {\n        this.updateUI(num, jsonPageIndex || 0);\n      }\n      var tempProjectJSON = this.analysisProjectJSON(projectJSON, isLoadProject, num);\n      // set current open sb3 version\n      if (tempProjectJSON.version) {\n        var version = tempProjectJSON.versionTimestamp ? \"\".concat(tempProjectJSON.version, \"-\").concat(tempProjectJSON.versionTimestamp) : tempProjectJSON.version;\n        this.runtime.setCurrentSb3Version(version);\n      }\n      var language = '';\n      if (tempProjectJSON) {\n        language = this.getProjectLanguage(tempProjectJSON, jsonPageIndex) || '';\n        if (language) {\n          this.runtime.manageProduct.product.setProductLanguage(language, true);\n        }\n        var tabIndex = tempProjectJSON.pageInfo && tempProjectJSON.pageInfo.tagIndex;\n        this.runtime.manageProduct.product.setPythonTagPageIndex(tabIndex);\n      }\n      var deserializePromise = function deserializePromise() {\n        var projectVersion = tempProjectJSON.projectVersion;\n        if (projectVersion === 2) {\n          return sb2.deserialize(tempProjectJSON, runtime, false, zip);\n        }\n        if (projectVersion === 3) {\n          return sb3.deserialize(tempProjectJSON, runtime, zip, false, num);\n        }\n        return Promise.reject('Unable to verify Scratch Project version.');\n      };\n      var self = this;\n      var deserializePyFilePromise = function deserializePyFilePromise() {\n        // const list = tempProjectJSON.pageInfo && tempProjectJSON.pageInfo.pyList;\n        if (isLoadProject || jsonPageIndex === 2) {\n          return deserializeFilesToStorage(self, zip, projectJSON, valid, jsonPageIndex);\n        } else {\n          return Promise.resolve();\n        }\n      };\n      //@temporary============\n      var shouldCacheZipForUserEx = function shouldCacheZipForUserEx() {\n        if (isLoadProject) {\n          return _this8.cacheZipForUserEx(projectJSON, zip, jsonPageIndex);\n        }\n        return Promise.resolve();\n      };\n      //@temporary============\n\n      return deserializePyFilePromise().then(function () {\n        return shouldCacheZipForUserEx();\n      }).then(function () {\n        return deserializePromise();\n      }).then(function (_ref) {\n        var targets = _ref.targets,\n          extensions = _ref.extensions;\n        // console.log(\"storage===\", storage);\n        return _this8.installTargets(targets, extensions, true, {\n          tempProjectJSON: tempProjectJSON,\n          zip: zip,\n          isLoadProject: isLoadProject,\n          jsonPageIndex: jsonPageIndex,\n          curPageIndex: num,\n          language: language\n        }).catch(function (error) {\n          return Promise.reject(error);\n        });\n      });\n    }\n  }, {\n    key: \"cacheZipForUserEx\",\n    value: function cacheZipForUserEx(projectJSON, zip, jsonPageIndex) {\n      var _this9 = this;\n      var hasPageUserEx = function hasPageUserEx(num) {\n        if (projectJSON[\"page\".concat(num)] && projectJSON[\"page\".concat(num)].thirdExtensions && projectJSON[\"page\".concat(num)].thirdExtensions.length) {\n          return true;\n        }\n        return false;\n      };\n      var cacheZipToStorage = function cacheZipToStorage(num) {\n        _this9.runtime.storage.storeFor('ZIPOBJ', 'zip', zip, 'forUserEx-all', \"page\".concat(num));\n      };\n      if (jsonPageIndex == 0) {\n        if (hasPageUserEx(1)) {\n          cacheZipToStorage(1);\n        }\n        if (hasPageUserEx(2)) {\n          cacheZipToStorage(2);\n        }\n      } else if (jsonPageIndex == 1) {\n        if (hasPageUserEx(0)) {\n          cacheZipToStorage(0);\n        }\n        if (hasPageUserEx(2)) {\n          cacheZipToStorage(2);\n        }\n      } else if (jsonPageIndex == 2) {\n        if (hasPageUserEx(1)) {\n          cacheZipToStorage(1);\n        }\n        if (hasPageUserEx(0)) {\n          cacheZipToStorage(0);\n        }\n      }\n      return Promise.resolve();\n    }\n    /**\n     * 更新UI界面信息\n     * 切换页面，修改编辑框代码，编程语言等\n     * @param {object} projectJSON projectJSON\n     */\n  }, {\n    "
+    },
+    {
+      "id": "legacy-python-assets",
+      "sourcePath": ".runtime/mindplus-sensor-20261207/shipped/dist__chunks__d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 17083792,
+      "endUtf16": 17086730,
+      "sha256": "a835f838863bdaf5c2c1af40f705e1382bcec0c7b86f9e9edfef8c2f1b06b0e1",
+      "source": "function deserializeFilesToStorage(vm, zip, projectJSON, valid, jsonPageIndex) {\n  if (!valid) return Promise.resolve();\n  return Promise.all(Object.keys(valid).map(function (page) {\n    if (valid[page] && projectJSON[\"page\".concat(page)]) {\n      return deserializeOneProject(vm.runtime, zip, projectJSON[\"page\".concat(page)], page, jsonPageIndex);\n    } else {\n      vm.cacheProjectJson(page);\n      return Promise.resolve();\n    }\n  }));\n};\nvar getPicAssetType = function getPicAssetType(storage, dataFormat) {\n  var assetType = null;\n  var costumeFormat = dataFormat.toLowerCase();\n  if (costumeFormat === 'svg') {\n    assetType = storage.AssetType.ImageVector;\n  } else if (['png', 'bmp', 'jpeg', 'jpg', 'gif'].indexOf(costumeFormat) >= 0) {\n    assetType = storage.AssetType.ImageBitmap;\n  } else {\n    console.log(\"Unexpected file format for costume: \".concat(costumeFormat));\n  }\n  return assetType;\n};\nvar deserializeOneProject = function deserializeOneProject(runtime, zip, projectJSON, pageIndex, curPage) {\n  var list = [];\n  var storage = runtime.storage;\n  if (curPage !== pageIndex) {\n    projectJSON.targets.forEach(function (t) {\n      t.sounds.map(function (s) {\n        s.assetType = storage.AssetType.Sound;\n      });\n      t.costumes.map(function (s) {\n        s.assetType = getPicAssetType(storage, s.dataFormat);\n      });\n      list = list.concat(t.sounds).concat(t.costumes);\n    });\n    list.push({\n      assetType: 'Project',\n      dataFormat: 'JSON',\n      data: JSON.stringify(projectJSON),\n      assetId: 'page' + pageIndex,\n      fileName: 'project.json'\n    });\n  }\n  if (projectJSON.pageInfo && projectJSON.pageInfo.pyList) {\n    list = list.concat(projectJSON.pageInfo.pyList);\n  }\n  return Promise.all(list.map(function (file) {\n    return deserializeFile(file, runtime, zip, pageIndex);\n  }));\n};\nvar deserializeFile = function deserializeFile(file, runtime, zip, pageIndex) {\n  var fileName = file.fileName,\n    assetType = file.assetType,\n    dataFormat = file.dataFormat,\n    assetId = file.assetId;\n  assetType = assetType;\n  dataFormat = dataFormat || 'py';\n  var storage = runtime.storage;\n  if (!storage) {\n    console.log('No storage module present; cannot load costume asset: ', fileName);\n    return Promise.resolve(null);\n  }\n  if (assetType === 'Project') {\n    storage.storeFor(assetType, dataFormat, file.data, assetId, \"page\".concat(pageIndex));\n    return Promise.resolve(null);\n  }\n  var asset = storage.getStore(assetId);\n  if (asset) {\n    return Promise.resolve(null);\n  }\n  if (!zip) {\n    // Zip will not be provided if loading project json from server\n    return Promise.resolve(null);\n  }\n  var md5ext = \"\".concat(assetId, \".\").concat(dataFormat);\n  var fileSource = zip.file(md5ext);\n  if (!fileSource) {\n    console.log(\"Could not find file associated with the name \".concat(md5ext, \" .\"));\n    return Promise.resolve(null);\n  }\n  return fileSource.async('uint8array').then(fu"
+    },
+    {
+      "id": "legacy-thirdex-save",
+      "sourcePath": ".runtime/mindplus-sensor-20261207/shipped/dist__chunks__d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 17319421,
+      "endUtf16": 17322850,
+      "sha256": "479660f1aa7632432755a99f39ced49bf18f0fa8b99a754ad2012518fcef5fe7",
+      "source": "function saveThirdExtensions(_x12, _x13, _x14) {\n  return _saveThirdExtensions.apply(this, arguments);\n}\nfunction _saveThirdExtensions() {\n  _saveThirdExtensions = (0, _asyncToGenerator2.default)(/*#__PURE__*/_regenerator.default.mark(function _callee19(language, zip, thirdExs) {\n    var localeExtension, extensions, arr, i, it, addOneEx, zipFile;\n    return _regenerator.default.wrap(function _callee19$(_context20) {\n      while (1) switch (_context20.prev = _context20.next) {\n        case 0:\n          zipFile = function _zipFile(basePath, f, zip, exURL, dirName) {\n            return new Promise(/*#__PURE__*/function () {\n              var _ref9 = (0, _asyncToGenerator2.default)(/*#__PURE__*/_regenerator.default.mark(function _callee18(resolve, reject) {\n                var filePath, src, des, libP, content, zipPath;\n                return _regenerator.default.wrap(function _callee18$(_context19) {\n                  while (1) switch (_context19.prev = _context19.next) {\n                    case 0:\n                      filePath = path.join(basePath, f);\n                      if (!endsWith(filePath, '.zip')) {\n                        _context19.next = 25;\n                        break;\n                      }\n                      src = path.join(basePath, \"\".concat(dirName, \"/libraries\"));\n                      des = path.join(basePath, \"\".concat(dirName, \"/temp.zip\"));\n                      libP = path.join(src, 'libraries.zip');\n                      _context19.next = 7;\n                      return _fsutil.default.existsASync(libP);\n                    case 7:\n                      if (!_context19.sent) {\n                        _context19.next = 10;\n                        break;\n                      }\n                      _context19.next = 10;\n                      return _fsutil.default.unlinkASync(libP).catch(function (e) {\n                        return reject(e);\n                      });\n                    case 10:\n                      _context19.next = 12;\n                      return _fsutil.default.existsASync(src);\n                    case 12:\n                      if (!_context19.sent) {\n                        _context19.next = 22;\n                        break;\n                      }\n                      _context19.next = 15;\n                      return _fsutil.default.readdirASync(src);\n                    case 15:\n                      if (!_context19.sent.length) {\n                        _context19.next = 19;\n                        break;\n                      }\n                      (0, _zip.compressZip)(src, des).then(/*#__PURE__*/function () {\n                        var _ref10 = (0, _asyncToGenerator2.default)(/*#__PURE__*/_regenerator.default.mark(function _callee17(content) {\n                          var zipPath;\n                          return _regenerator.default.wrap(function _callee17$(_context18) {\n                            while (1) switch (_context18.prev = _context18.next) {\n                              case 0:\n                                _context18.next = 2;\n                                return _fsutil.default.existsASync(des);\n                              case 2:\n                                if (!_context18.sent) {\n                                  _context18.next = 11;\n                                  break;\n                                }\n                                _context18.prev = 3;\n             "
+    },
+    {
+      "id": "legacy-thirdex-install",
+      "sourcePath": ".runtime/mindplus-sensor-20261207/shipped/dist__chunks__d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 20175275,
+      "endUtf16": 20176900,
+      "sha256": "173b45e96762e41c58bea80f01206e8c1e3e75e6717d84808bb9e7dfbd756b48",
+      "source": "installProjectZipModule\",\n    value: function installProjectZipModule(depo, extensionLanguage, loadModule, zip, vm, promiseError) {\n      var basePath = '';\n      return (0, _zipParser.getZipAllFiles)(null, depo, zip, depo.extensionURL, true).then(function () {\n        basePath = (0, _index.getBasePath)(depo.extensionURL);\n        var vm = _wrapVm.default.getVm();\n        if (promiseError.error) {\n          return Promise.resolve();\n        }\n        return (0, _index.writeExtensions)(depo, basePath, true, vm.runtime.isChangePage).then(function () {\n          return Promise.resolve();\n        }).catch(/*#__PURE__*/function () {\n          var _ref2 = (0, _asyncToGenerator2.default)(/*#__PURE__*/_regenerator.default.mark(function _callee2(e) {\n            return _regenerator.default.wrap(function _callee2$(_context2) {\n              while (1) switch (_context2.prev = _context2.next) {\n                case 0:\n                  _context2.next = 2;\n                  return (0, _index.deleteFolderRecursive)((0, _index.getBasePathTemp)(depo.extensionURL)).catch(function (e1) {\n                    return Promise.reject(e);\n                  });\n                case 2:\n                  return _context2.abrupt(\"return\", Promise.reject(e));\n                case 3:\n                case \"end\":\n                  return _context2.stop();\n              }\n            }, _callee2);\n          }));\n          return function (_x2) {\n            return _ref2.apply(this, arguments);\n          };\n        }());\n      }).then(function () {\n        if (promiseError.error) {\n          return Promise.resolve();\n        }\n    "
+    },
+    {
+      "id": "legacy-thirdex-eval",
+      "sourcePath": ".runtime/mindplus-sensor-20261207/shipped/dist__chunks__d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 8648551,
+      "endUtf16": 8649280,
+      "sha256": "7de7f9a733954dc82c58623c10ffd000395dd21cce49194ae759e46b8c8a373f",
+      "source": "key: \"evalAndParseToBlockinfo\",\n    value: function evalAndParseToBlockinfo(extensionURL, content, isRefresh, author, version) {\n      var extension;\n      try {\n        extension = eval(content);\n      } catch (e) {\n        console.log(\"eval Error\", e);\n        return Promise.reject(\"\\u89E3\\u6790\\u6587\\u4EF6\\u51FA\\u9519\\uFF0C\\u8BF7\\u68C0\\u67E5\\u6587\\u4EF6\\u8BED\\u6CD5\\u662F\\u5426\\u6B63\\u786E\");\n      }\n      var extensionClass = extension.default ? extension.default : extension;\n      var extensionInstance = this.constructorExtensionObj(extensionClass, extensionURL, isRefresh, author, version);\n      return Promise.resolve({\n        extensions: extensionInstance,\n        blockInfo: extensionInstance.getInfo()\n      });\n"
+    },
+    {
+      "id": "legacy-native-builder",
+      "sourcePath": ".runtime/mindplus-sensor-20261207/shipped/dist__chunks__d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 4978807,
+      "endUtf16": 4980950,
+      "sha256": "a5a5533b478184ce1c94783df08337935e1678a75e8a6ab516d02964f9ad025e",
+      "source": "key: \"arduinoBuiler\",\n    value: function arduinoBuiler(libs) {\n      var _this6 = this;\n      this.setProgress(18);\n      return new Promise( /*#__PURE__*/function () {\n        var _ref2 = (0, _asyncToGenerator2.default)( /*#__PURE__*/_regenerator.default.mark(function _callee2(resolve, reject) {\n          var exe, cmd;\n          return _regenerator.default.wrap(function _callee2$(_context2) {\n            while (1) switch (_context2.prev = _context2.next) {\n              case 0:\n                exe = _this6.arduinoBuilerPath;\n                cmd = _this6.cmd(_this6.generateCmdline).slice(0);\n                libs && libs.forEach(function (item) {\n                  cmd.splice(cmd.indexOf('-built-in-libraries'), 0, '-libraries', item);\n                });\n                if (_this6.child) {\n                  _this6.child.kill(\"SIGINT\");\n                  _this6.child.removeAllListeners('exit');\n                  _this6.child.stdout.removeAllListeners('data');\n                  _this6.child.stderr.removeAllListeners('data');\n                }\n                _this6.emit('message', \"\".concat(exe, \" \").concat(cmd.join(' '), \"\\n\"));\n                // console.log(\"arduinoBuiler message=====\",`${exe} ${cmd.join(' ')}\\n`)\n                _this6.child = _this6.runtime.childProcess.spawn(exe, cmd);\n                _this6.child.stdout.on('data', function (data) {\n                  // this.emit('message', this.bufferToGbk(data));\n                });\n                _this6.child.stderr.on('data', function (data) {\n                  _this6.emit('message', _this6.bufferToGbk(data));\n                });\n                _this6.child.on('exit', function (code) {\n                  if (code === 0) {\n                    resolve();\n                  } else {\n                    reject();\n                  }\n                  _this6.child = null;\n                });\n              case 9:\n              case \"end\":\n                return _context2.stop();\n            }\n          }, _callee2);\n        }));\n        return function (_x3, _x4) {\n          return _ref2.apply(this, arguments);\n        };\n      }());\n    }\n  }, {\n    key"
+    },
+    {
+      "id": "legacy-cpp-operator-registration",
+      "sourcePath": ".runtime/mindplus-sensor-20261207/shipped/dist__chunks__d499c0b3eabcd3c5bbad.chunk.js",
+      "startUtf16": 20805340,
+      "endUtf16": 20806100,
+      "sha256": "86c6331cf71c42602a3a57e60b2381e22c5456d516b3ad3fac7fcbad6c80b10d",
+      "source": "s.ORDER_ASSIGNMENT = 14; // = *= /= ~/= %= += -= <<= >>= &= ^= |=\n    _this.ORDER_NONE = 99; // (...)\n    _this.DEF_FUNC_NAME = _this.FUNCTION_NAME_PLACEHOLDER_;\n    /** 注释添加位置 */\n    _this.COMMENT_POS_FRONT = 0; // 添加到代码前一行\n    _this.COMMENT_POS_BACK = 1; // 添加到代码后一行\n    _this.COMMENT_POS_LEFT = 2; // 添加到代码左边\n    _this.COMMENT_POS_RIGHT = 3; // 添加到代码右边\n    _this.extensions = {\n      control: _control.default,\n      operator: _operator.default,\n      data: _data.default,\n      procedures: _procedures.default\n    }, _this.getOneChineseArr = _fontToBitmap.getOneChineseArr;\n    _this.getChineseCode = _fontToBitmap.getChineseCode;\n    _this.encodeToGb2312 = _fontToBitmap.encodeToGb2312;\n    _this.decodeFromGb2312 = _fontToBitmap.decodeFromGb2312;\n    ret"
+    },
+    {
+      "id": "modern-mode-map",
+      "sourcePath": ".runtime/mindplus-board-selection-20261126/main.d8c89955.chunk.js",
+      "startUtf16": 2400,
+      "endUtf16": 2990,
+      "sha256": "b4bafee8bbbf5e2a7e52c7b9e1718801669ebeea8eb167d8fbf538e9f7033a32",
+      "source": "ERVER\",h);const g=\"realtime\"===r,m=\"upload\"===r,_=\"micropython-block\"===r,f=\"micropython-code\"===r,R=\"python-block\"===r,C=\"python-code\"===r,I=\"2.0.7\",N=\"\".concat(T,\"/link/Mind+_Link-win.exe\"),b=\"\".concat(T,\"/link/Mind+_Link-mac_arm64.dmg\"),M=\"\".concat(T,\"/link/Mind+_Link-mac_x64.dmg\"),D={realtime:\"mpcode\",upload:\"mpcode\",\"python-block\":\"mpcode\",\"micropython-block\":\"mpcode\"},y={realtime:[\"sb3\",\"mpcode\",\"mp\"],upload:[\"sb3\",\"mpcode\",\"mp\"],\"python-block\":[\"sb3\",\"mpcode\",\"mp\"],\"micropython-block\":[\"sb3\",\"mpcode\",\"mp\"]}},function(e,t,n){\"use strict\";n.d(t,\"a\",function(){return l});var o=n("
+    },
+    {
+      "id": "modern-old-file-migration",
+      "sourcePath": ".runtime/mindplus-board-selection-20261126/main.d8c89955.chunk.js",
+      "startUtf16": 6538500,
+      "endUtf16": 6540130,
+      "sha256": "07c5bf69b763662364101dc7cc4fd8e6cf8aae6c100cfbde7c348f840049c8c1",
+      "source": "rn n.value}return null}checkIsOldVersionProject(e){return!e.meta||!e.meta.hasOwnProperty(\"refactorVersion\")}getProjectDataJSONfromIndex(e){if(void 0!==e.pageIndex){const t=this.runtime.getCodeModeIndex();if(e[\"page\".concat(t)])return Object.assign({},e[\"page\".concat(t)]);throw{type:\"MODE_NOT_FOUND_ERROR\",mode:this.runtime.getCodeMode()}}return e}async getIncompatibilityExtensions(e,t){const n=t.getCodeMode().toUpperCase();let o=[];e.targets.map(e=>{o=o.concat(Object.values(e.blocks).map(e=>e.opcode))});e.extensions;let a=o.filter(e=>e&&e.includes(\".\"));a=[...new Set(a)];const i=u(t,\"alterPara\",e),r=e.version?e.version:\"before\";(\"before\"===r||r<\"1.6.0\")&&(a=a.map(e=>d.motorbitOpcodeChange(e,n))),a=a.map(e=>{if(null===i)return e;let t=i[e]||{};return t.hasOwnProperty(\"opcode\")?t.opcode:e}),(\"before\"===r||r<\"1.5.6\")&&(a=a.map(e=>d.otherOpcodeChange(e))),a=a.map(e=>e.split(\".\")[0]),a=[...new Set(a)];let s=await this.runtime.extAssetManager.refreshDeviceList(),l=await this.runtime.extAssetManager.refreshExtensionList(),c=[...Object.values(s),...Object.values(l)];const S=new Set;return c.forEach(e=>{Object.values(e).forEach(e=>{S.add(e.compatibilityId)})}),a.filter(e=>!S.has(e))}deserializeProject(e,t){this.clear(),\"undefined\"!==typeof performance&&performance.mark(\"scratch-vm-deserialize-start\");const o=this.runtime;let a=!1;return(async()=>{let i=e;if(a=!!t&&this.checkIsOldVersionProject(i),a){i=this.getProjectDataJSONfromIndex(i);const e=await this.getIncompatibilityExtensions(i,o);if(e.length)throw{type:\"COMPATIBILITY_ERROR\",unsupportList:e}}const r=i.projectVersion||3;if(2===r){return n(456).deserialize("
+    },
+    {
+      "id": "modern-save",
+      "sourcePath": ".runtime/mindplus-board-selection-20261126/main.d8c89955.chunk.js",
+      "startUtf16": 6541260,
+      "endUtf16": 6541920,
+      "sha256": "d1f6d283e7daf6b152cf8ae1cc396700b3dc4c5cca287ed96c39a3e37bfad94a",
+      "source": "saveProjectSb3(){const e=s(this.runtime),t=l(this.runtime);let n=[];this.runtime.projectAssetManager&&(n=this.runtime.projectAssetManager.getProjectAssets().map(e=>({fileName:e.md5ext,fileContent:e.buffer})));const o=new c,a=this.toJSON();o.file(\"project.json\",a);const i={appInfo:{id:this.runtime.codeMode,version:this.version}};return o.file(\"config.json\",JSON.stringify(i)),this._addFileDescsToZip(e.concat(t,n),o),o.generateAsync({type:\"blob\",mimeType:\"application/x.scratch.sb3\",compression:\"DEFLATE\",compressionOptions:{level:6}})}}},function(e,t,n){let o;o=\"undefined\"===typeof TextEncoder?n(473).TextEncoder:TextEncoder;const a=n(60),i=n(413),r=n(40).B"
+    },
+    {
+      "id": "modern-assets",
+      "sourcePath": ".runtime/mindplus-board-selection-20261126/main.d8c89955.chunk.js",
+      "startUtf16": 4158890,
+      "endUtf16": 4160910,
+      "sha256": "f37541d23e415b579a9879faa748f0a0a2861c3df6203e7006667c56b8d380f4",
+      "source": "toJSON());e.renderer&&!t&&r.forEach((e,t)=>{e.layerOrder=i[t]});const s=r.map(e=>x(e,o));if(t)return s[0];n.targets=s,n.monitors=e.getMonitorState().valueSeq().map(e=>{const t={id:e.id,mode:e.mode,opcode:e.opcode,params:e.params,spriteName:e.spriteName,value:e.value,width:e.width,height:e.height,x:e.x,y:e.y,visible:e.visible};return\"list\"!==e.mode&&(t.sliderMin=e.sliderMin,t.sliderMax=e.sliderMax,t.isDiscrete=e.isDiscrete),t});const l=e.deviceManager.getCurrentDeviceId();l&&-1===Array.from(o).indexOf(l)&&o.add(\"\".concat(l,\"@\").concat(e.deviceManager.getCurrentDeviceVersion())),n.extensions=Array.from(o),e.getCustomCode&&(n.code=e.getCustomCode()),e.projectAssetManager&&(n.assets=e.projectAssetManager.getProjectAssets().map(e=>({name:e.name,assetId:e.assetId,md5ext:e.md5ext,blockId:e.blockId})));const u=Object.create(null);return u.semver=\"3.0.0\",u.vm=c.version,e.origin&&(u.origin=e.origin),u.refactorVersion=!0,u.agent=\"none\",\"undefined\"!==typeof navigator&&(u.agent=navigator.userAgent),n.meta=u,n},deserialize:async function(e,t,n,o,a){let i=null,r=null,s=null;const l={extensionIDs:new Set(e.extensions||[]),extensionURLs:new Map};if(a){r=await t.extAssetManager.refreshDeviceList(),s=await t.extAssetManager.refreshExtensionList(),i={deviceConfigList:r,extensionConfigList:s};const n=await function(e,t){const n=t.extensions||[];if(0===n.length||!e)return null;for(let o=0;o<Object.values(e).length;o++){const t=Object.values(e)[o];for(let e=0;e<Object.values(t).length;e++){const o=Object.values(t)[e];if(n.includes(o.compatibilityId))return o}}return null}(r,e);n&&l.extensionIDs.add(n.deviceIdWithVersion)}if(e.meta&&e.meta.origin?t.origin=e.meta.origin:t.origin=null,e.code&&t.setCustomCode&&t.setCustomCode(e.code),t.projectAssetManager&&e.assets){const o=e.assets.map(e=>I(e,t,n).then(n=>t.projectAssetManager.addAssetFile({name:e.name,assetId:e.assetId,buffer:n,blockId:e.blockId})));await Promise.all(o)}let c=e;o||\"UPLOAD\"!==t.getCodeMode().toUpperCase()||(c=function(e){const t={};for(let n=0;"
+    },
+    {
+      "id": "modern-load-guard",
+      "sourcePath": ".runtime/mindplus-board-selection-20261126/main.d8c89955.chunk.js",
+      "startUtf16": 14809800,
+      "endUtf16": 14811900,
+      "sha256": "70f97bf23f1317fbb02806734416980f5094851d72e2a6f7ff2a52c241c9bc1f",
+      "source": ").pop()||\"\",t=MO(e);if(!t)throw{type:\"FILE_EXTENSION_ERROR\"};return Ar.b.readFile(n,{encoding:\"base64\"}).then(async e=>{if(e=(e=>{const t=window.atob(e),n=t.length,o=new Uint8Array(n);for(let a=0;a<n;++a)o[a]=t.charCodeAt(a);return o})(e),t===u.u[u.p]){var o,a,i;const t=await Os.a.loadAsync(e),n=await(null===(o=t.file(\"config.json\"))||void 0===o?void 0:o.async(\"string\"));if(!n)throw{type:\"MODE_NOT_FOUND_ERROR\"};let r=null;try{r=JSON.parse(n)}catch(s){throw{type:\"MODE_NOT_FOUND_ERROR\"}}if((null===(a=r)||void 0===a||null===(i=a.appInfo)||void 0===i?void 0:i.id)!==u.p)throw{type:\"MODE_NOT_FOUND_ERROR\"}}else{if(!await DO(e,t))throw{type:\"MODE_NOT_FOUND_ERROR\"}}return r=n,e})}:async()=>{if(IO){const i=await IO.dialog.showOpenDialog({title:a.formatMessage(CO.loadProject),properties:[\"openFile\"],filters:[{name:\"Upload Project\",extensions:u.v[u.p]}]});if(i.canceled||0===i.filePaths.length)return;const s=i.filePaths[0],l=s.split(/[\\\\/]/).pop()||\"\",c=MO(l);if(!c)throw{type:\"FILE_EXTENSION_ERROR\"};let d=await IO.fs.readFile(s);if(d instanceof Uint8Array!==!0&&(d=new Uint8Array(d)),c===u.u[u.p]){var e,t,n;const a=await Os.a.loadAsync(d),i=await(null===(e=a.file(\"config.json\"))||void 0===e?void 0:e.async(\"string\"));if(!i)throw{type:\"MODE_NOT_FOUND_ERROR\"};let r=null;try{r=JSON.parse(i)}catch(o){throw{type:\"MODE_NOT_FOUND_ERROR\"}}if((null===(t=r)||void 0===t||null===(n=t.appInfo)||void 0===n?void 0:n.id)!==u.p)throw{type:\"MODE_NOT_FOUND_ERROR\"}}else{if(!await DO(d,c))throw{type:\"MODE_NOT_FOUND_ERROR\"}}return r=s,d}return new Promise((e,t)=>{let n,o=new FileReader;o.onload=()=>{e([o.result,n.name])};let a=document.createElement(\"input\");a.accept=u.v[u.p].map(e=>\".\".concat(e)).join(\",\"),a.style=\"display: none;\",a.type=\"file\",a.onchange=t=>{const a=t.target;a.files?(n=a.files[0],o.readAsArrayBuffer(n)):e(null)},document.body.appendChild(a),a.click()}).then(async e=>{if(!e)return;const t=MO(e[1]);if(!t)throw{type:\"FILE_EXTENSION_ERROR\"};if(t===u.u[u.p]){var n,o,a;const t=await Os.a.loadAsync(e[0]),r=await(null===(n=t.file(\"config.json\"))||void 0===n?void 0:n.async(\"string\"));if(!r)"
+    },
+    {
+      "id": "modern-old-python-nested",
+      "sourcePath": ".runtime/mindplus-board-selection-20261126/main.d8c89955.chunk.js",
+      "startUtf16": 14812200,
+      "endUtf16": 14813600,
+      "sha256": "075ddf6eeb1f3fcb683059067f1ff357351b8879c488a3c69eb7e42c1fedf6e4",
+      "source": "],e[0]})},s().catch(e=>{let t=o(e);if(he.a.error(t,3e3),i)return Promise.reject(e)}).then(t=>t?(e(g(\"loading\")),e(ln()),Se.a.loadProject(t).then(()=>t)):t).then(async e=>{if(u.i&&r.endsWith(\".mp\")&&e){var t,n,o,a,i;const r=await Os.a.loadAsync(e),c=await(null===(t=r.file(\"project.json\"))||void 0===t?void 0:t.async(\"string\"));if(!c)return;let u=null;try{u=JSON.parse(c)}catch(l){return}const d=null===(n=u)||void 0===n||null===(o=n.page2)||void 0===o||null===(a=o.pageInfo)||void 0===a||null===(i=a.pyList)||void 0===i?void 0:i[0];if(d){var s;const e=await(null===(s=r.file(\"\".concat(d.assetId,\".\").concat(d.dataFormat)))||void 0===s?void 0:s.async(\"uint8array\").catch(e=>null));if(!e)return;const t=await Os.a.loadAsync(e);return Promise.all(Object.keys(t.files).map(async e=>{if(t.files[e].dir)return;const n=await t.files[e].async(\"uint8array\").catch(console.log);n&&Se.a.runtime.projectAssetManager.addAssetFile({name:e,buffer:n}).catch(console.log)}))}}}).then(()=>{if(e(g(!1)),!r)return;if(e(I()),IO){const t=r;r=IO.path.basename(t),IO.addLocalRecentProject(t),t.endsWith(\".sb3\")||t.endsWith(\".mp\")||e(f(t))}const n=mO(t,r);e(h(n))}).then(()=>{}).catch(t=>{console.log(\"\\u52a0\\u8f7d\\u51fa\\u9519\",t),e(m(t));let n=o(t);if(he.a.error(n,3e3),i)return Promise.reject(t)})}},vO=()=>{const{isLogin:e}=Object(S.d)(bl),t=Object(d.a)(),n=Object(S.c)(),{locale:o}=Object(S.d)(Hn.d);return()=>{const a=Ob"
+    },
+    {
+      "id": "modern-native-dependencies",
+      "sourcePath": ".runtime/mindplus-board-selection-20261126/main.d8c89955.chunk.js",
+      "startUtf16": 166050,
+      "endUtf16": 167750,
+      "sha256": "38fb73947fe0a1ecb9d5800187f5fab5ec5102db5319e2ef737ea45f5cc8f1c0",
+      "source": "v__WEBPACK_IMPORTED_MODULE_3__.g||!config_env__WEBPACK_IMPORTED_MODULE_3__.l)&&t.isDevice&&t.boardConfig){if(antd__WEBPACK_IMPORTED_MODULE_2__.a.info({content:redux_intl_intlSlice__WEBPACK_IMPORTED_MODULE_5__.b.formatMessage({id:\"gui.testExtensions.installingBoard\",defaultMessage:\"\\u6b63\\u5728\\u5b89\\u88c5\\u4e3b\\u677f...\"}),duration:0,key:\"installingBoard\"}),t.boardConfig&&t.boardConfig.boardsURL&&await Object(_link_adapter_arduinoCli__WEBPACK_IMPORTED_MODULE_7__.a)(t.boardConfig.boardsURL).then(()=>Object(_link_adapter_arduinoCli__WEBPACK_IMPORTED_MODULE_7__.e)()),t.boardConfig&&t.boardConfig.board){var r;const e=t.boardConfig.board.split(\":\").slice(0,2).join(\":\");await Object(_link_adapter_arduinoCli__WEBPACK_IMPORTED_MODULE_7__.c)(e,null===(r=t.boardConfig)||void 0===r?void 0:r.version)}antd__WEBPACK_IMPORTED_MODULE_2__.a.destroy(\"installingBoard\")}if(t.libraryConfig&&config_env__WEBPACK_IMPORTED_MODULE_3__.e){console.log(\"install library ...\"),antd__WEBPACK_IMPORTED_MODULE_2__.a.info({content:redux_intl_intlSlice__WEBPACK_IMPORTED_MODULE_5__.b.formatMessage({id:\"gui.testExtensions.installingLibrary\",defaultMessage:\"\\u6b63\\u5728\\u4e0b\\u8f7d\\u5e93...\"}),duration:0,key:\"installingLibrary\"});for(let e of t.libraryConfig)try{await Object(_link_adapter_arduinoCli__WEBPACK_IMPORTED_MODULE_7__.d)(e)}catch(s){return antd__WEBPACK_IMPORTED_MODULE_2__.a.destroy(\"installingLibrary\"),antd__WEBPACK_IMPORTED_MODULE_2__.a.error(redux_intl_intlSlice__WEBPACK_IMPORTED_MODULE_5__.b.formatMessage({id:\"gui.testExtensions.installLibraryError\",defaultMessage:\"\\u5e93\\u5b89\\u88c5\\u5931\\u8d25, \\u8bf7\\u68c0\\u67e5 libraryConfig \\u662f\\u5426\\u914d\\u7f6e\\u6b63\\u786e\"})),Promise.reject()}console.log"
+    }
+  ],
+  "confirmedGaps": [
+    "旧多页整体存储不同于当前选页后单页规范化",
+    "公共项目validator不能直接接收无根targets的原mp多页JSON",
+    "本机build输入是单code字符串且源码最多1MiB，没有多文件/项目资源输入",
+    "当前两源码树DeviceId/PROFILES固定五设备；Link受控catalog要求五profile",
+    "native库只能来自profile固定库路径或官方Arduino索引name/version引用",
+    "本机job仅build/upload，不提供原Python进程、MicroPython文件/firmware或远程运行语义",
+    "2.x代码模式文件引擎与动态设备包全量尚未由1.xASAR清单证明"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "result": "PASS",
+  "catalogCount": 340,
+  "deleted": 0,
+  "uniqueCostumeSoundAssets": 1025,
+  "indexCommit": "26f581454463f40aea94c95b6617163378bbea29",
+  "missing": 0,
+  "responses": [
+    {
+      "name": "809d9b47347a6af2860e7a3a35bce057.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "cors": "*",
+      "bytes": 62926,
+      "sha256": "fd571722a4ccfac705c28aaef6e6310bbd346929b440878c20cbc0ec484e9956"
+    },
+    {
+      "name": "60f720956ab1840431dcf0616ce98f14.png",
+      "status": 200,
+      "type": "image/png",
+      "cors": "*",
+      "bytes": 17727,
+      "sha256": "693fe225ad8640229980f26659989564c841e793694dcb98110c5399b302b9c4"
+    },
+    {
+      "name": "83a9787d4cb6f3b7632b4ddfebf74367.wav",
+      "status": 200,
+      "type": "audio/wav",
+      "cors": "*",
+      "bytes": 560,
+      "sha256": "fb8c18242813d8763cccf5f6077daf44b672d0088f5d3688cca29d621b4959cc"
+    }
+  ],
+  "vm": 178,
+  "blockly": 15,
+  "callback": {
+    "actualExtractedHandler": true,
+    "fakeVM": true,
+    "added": "Abby",
+    "activated": 1
+  },
+  "spriteLibraryModuleUnchanged": true,
+  "scope": "actual public index and three assets; in-memory GUI hook and selection handler verification; no build/browser/real VM addSprite"
+}

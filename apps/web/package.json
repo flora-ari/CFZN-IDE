@@ -9,9 +9,10 @@
   "scripts": {
     "postinstall": "npm run prepare:openblock",
     "prepare:openblock": "node scripts/prepare-openblock.mjs",
-    "predev": "npm run prepare:openblock",
+    "prepare:mindplus-web": "node scripts/prepare-mindplus-web.mjs",
+    "predev": "npm run prepare:openblock && npm run prepare:mindplus-web",
     "dev": "vite",
-    "prebuild": "npm run prepare:openblock",
+    "prebuild": "npm run prepare:openblock && npm run prepare:mindplus-web",
     "build": "tsc --noEmit && vite build",
     "typecheck": "tsc --noEmit",
     "test": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test test/*.test.ts"

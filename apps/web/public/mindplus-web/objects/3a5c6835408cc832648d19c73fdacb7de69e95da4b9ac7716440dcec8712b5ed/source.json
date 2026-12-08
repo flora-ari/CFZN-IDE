@@ -1,0 +1,37 @@
+{
+  "id": "VEML6075",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "VEML6075 紫外线传感器",
+    "en": " VEML6075 UV sensor "
+  },
+  "description": {
+    "zh-cn": "能够检测出UVA和UVB强度",
+    "en": "Ability to detect UVA and UVB strength"
+  },
+  "cover": "_images/veml6075.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "compatibilityId": "nick-dfrobot_veml6075-thirdex",
+  "sku": "",
+  "supportDevices": {
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

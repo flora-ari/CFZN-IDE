@@ -1,0 +1,36 @@
+{
+  "id": "SHT30",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "SHT30温湿度传感器",
+    "en": "SHT30"
+  },
+  "description": {
+    "zh-cn": "能够测量环境温湿度的变化",
+    "en": "Be able to measure the change of ambient temperature and humidity"
+  },
+  "cover": "_images/SHT30.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "compatibilityId": "jeffzhang-sht30-thirdex",
+  "sku": "",
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

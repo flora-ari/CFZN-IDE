@@ -1,0 +1,36 @@
+{
+    "id": "BOS0045",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "超声波距离传感器",
+        "en": "Ultrasonic Distance Sensor"
+    },
+    "description": {
+        "zh-cn": "模拟距离传感器，检测范围2cm~1m",
+        "en": "Analog distance sensor, detection range 2cm~1m"
+    },
+    "cover": "images/BOS0045.jpg",
+    "author": "DFRobot",
+    "feature": [
+        "sensor"
+    ],
+    "supportDevices": {
+        "dev-DFRobot-calliopeMini": "^0.0.1",
+        "dev-DFRobot-calliopeMini3": "^0.0.1"
+    },
+    "isSupportStage": false,
+    "compatibilityId": "bos0045",
+    "sku": "BOS0045",
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64",
+        "macos-arm64"
+    ],
+    "isDevice": false,
+    "main": "main.js",
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

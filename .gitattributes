@@ -1,0 +1,3 @@
+# Preserve the bytes covered by Mind+ source/resource SHA-256 manifests.
+/packages/** -text
+/apps/web/public/mindplus-web/** -text

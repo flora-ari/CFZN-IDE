@@ -1,0 +1,40 @@
+{
+  "id": "TEL0118TEL0126",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "OBLOQ物联网模块",
+    "en": "OBLOQ IoT Module"
+  },
+  "description": {
+    "zh-cn": "通过Wi-Fi接收和发送物联网信息",
+    "en": "A Wi-Fi to Serial device"
+  },
+  "cover": "_images/9214ae8107b5f6820d2352ab482163a2.png",
+  "author": "DFRobot",
+  "feature": [
+    "communication"
+  ],
+  "isDevice": false,
+  "libraryConfig": [
+    "DFRobot_Mindplus_WiFi_IoT_Module@1.0.0"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1"
+  },
+  "compatibilityId": "obloq",
+  "sku": "TEL0118|TEL0126",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

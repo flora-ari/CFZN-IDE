@@ -1,0 +1,40 @@
+{
+  "id": "Speech",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "语音识别V0.0.6",
+    "en": "Offline Speech Recognition V0.0.6"
+  },
+  "description": {
+    "zh-cn": "V0.0.6, 支持 YFROBOT: 离线语音识别模块。",
+    "en": "V0.0.6, Support YFROBOT: Offline Speech Recognition Module."
+  },
+  "cover": "_images/featured.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.1"
+  },
+  "compatibilityId": "yfrobot-yfrobot_speech-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

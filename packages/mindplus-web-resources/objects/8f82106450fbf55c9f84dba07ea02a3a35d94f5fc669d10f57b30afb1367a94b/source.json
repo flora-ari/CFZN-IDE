@@ -1,0 +1,26 @@
+{
+    "id": "motordriverboard",
+    "version": "0.0.4",
+    "name": {
+        "zh-cn": "电机驱动板",
+        "en": "MotorDriverBoard"
+    },
+    "description": {
+        "zh-cn": "专门针对Arduino Uno(兼容Mega2560)机器人，电机驱动，多路舵机控制而研发的一款多功能电机驱动扩展板。",
+        "en": "Specially for Arduino Uno (compatible with Mega2560) robot, motor drive, and multi-channel servo control."
+    },
+    "author": "emakefun",
+    "cover": "cover.png",
+    "isDevice": false,
+    "compatibilityId": "emakefun-motordriverboard-thirdex",
+    "sku": "",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-arduinoNano": "^0.0.1",
+        "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+        "dev-DFRobot-arduinoMega2560": "^0.0.1"
+    },
+    "main": "main.js",
+    "mode": "upload"
+}

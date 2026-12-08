@@ -1,0 +1,31 @@
+{
+  "id": "MBT0034",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "自然主题扩展板V2.0",
+    "en": "micro:NaturalScience"
+  },
+  "description": {
+    "zh-cn": "集成丰富自然环境相关传感器的microbit学习产品",
+    "en": "Micro:Micro:bit learning product integrating abundant natural environment related sensors"
+  },
+  "cover": "_images/MBT0034.png",
+  "author": "DFRobot",
+  "feature": [
+    "shield"
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_MicroNaturalV2@1.0.1"
+  ],
+  "compatibilityId": "microNaturalScienceV2",
+  "sku": "MBT0034",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

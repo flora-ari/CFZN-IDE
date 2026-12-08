@@ -1,0 +1,49 @@
+{
+  "id": "dfrobotKitRob0116",
+  "version": "0.0.5",
+  "name": {
+    "zh-cn": "Vortex",
+    "en": "Vortex"
+  },
+  "description": {
+    "zh-cn": "DFRobot出品的Vortex教育机器人",
+    "en": "Vortex educational robot from DFRobot"
+  },
+  "author": "DFRobot",
+  "cover": "./_images/vortex.png",
+  "main": "main.js",
+  "boardConfig": {
+    "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json",
+    "board": "mindplus:avr:uno",
+    "fqbn": "",
+    "version": "0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_Libraries@1.0.0",
+    "DFRobot_Mindplus_SimpleList@1.0.0",
+    "DFRobot_Mindplus_DFString@1.0.0",
+    "DFRobot_Mindplus_VortexRGB@1.0.1",
+    "DFRobot_Mindplus_VortexRGBOld@1.0.1",
+    "DFRobot_Mindplus_VortexMp3@1.0.0",
+    "DFRobot_Mindplus_VortexMp3Old@1.0.0",
+    "DFRobot_Mindplus_VortexProximitySensor@1.0.0",
+    "DFRobot_Mindplus_VortexProximitySensorOld@1.0.0",
+    "DFRobot_Mindplus_VortexDance@1.0.1",
+    "DFRobot_Mindplus_VortexDanceOld@1.0.1"
+  ],
+  "supportPlatforms": [
+    "win",
+    "web",
+    "macos-x64",
+    "macos-arm64",
+    "linux-x64",
+    "linux-arm64"
+  ],
+  "isDevice": true,
+  "compatibilityId": "vortex",
+  "sku": "ROB0116",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "MBT0042",
+  "version": "0.0.4",
+  "name": {
+    "zh-cn": "虾米扩展板",
+    "en": "micro:Xia Mi Expansion Board"
+  },
+  "description": {
+    "zh-cn": "基于microbit开发的多功能编程教育扩展板",
+    "en": "The micro:A micro:bit-based multi-shieldal expansion board for programming education"
+  },
+  "cover": "_images/MBT0042.png",
+  "author": "DFRobot",
+  "feature": [
+    "shield"
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_SSD1306@1.0.2",
+    "DFRobot_Mindplus_NeoPixel@1.0.1",
+    "DFRobot_Mindplus_IRremote@1.0.0",
+    "DFRobot_Mindplus_XiaMi@1.0.1"
+  ],
+  "compatibilityId": "xiamiboard",
+  "sku": "MBT0042",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

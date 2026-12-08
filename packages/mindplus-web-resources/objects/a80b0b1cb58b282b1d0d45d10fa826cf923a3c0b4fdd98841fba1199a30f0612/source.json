@@ -1,0 +1,40 @@
+{
+  "id": "telloEsp32",
+  "version": "0.0.6",
+  "name": {
+    "zh-cn": "RoboMaster TT(ESP32)",
+    "en": "RoboMaster TT(ESP32)"
+  },
+  "description": {
+    "zh-cn": "搭载大疆顶尖飞控算法的教育无人机，极强的安全性与稳定性",
+    "en": "Educational drone with DJI top flight control algorithms, safe & stable"
+  },
+  "author": "DFRobot",
+  "cover": "./_images/telloEsp32.png",
+  "main": "main.js",
+  "boardConfig": {
+    "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json",
+    "board": "mindplus:esp32:telloesp32",
+    "fqbn": "mindplus:esp32:telloesp32:PSRAM=disabled,PartitionScheme=minimal,CPUFreq=240,FlashMode=dio,FlashFreq=80,FlashSize=2M,UploadSpeed=1500000,DebugLevel=none",
+    "version": "0.0.4"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_RMTT_Libs@1.0.0",
+    "DFRobot_Mindplus_DFString@1.0.0",
+    "DFRobot_Mindplus_SimpleList@1.0.0"
+  ],
+  "supportPlatforms": [
+    "win",
+    "web",
+    "macos-x64",
+    "macos-arm64",
+    "linux-x64",
+    "linux-arm64"
+  ],
+  "isDevice": true,
+  "compatibilityId": "telloesp32",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

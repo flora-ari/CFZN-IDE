@@ -72,6 +72,7 @@ export function nativeHardware(link: CCraftLink, vm: any, source: () => Hardware
   });
   localSerial.setReadyGuard(() => hardware.ensureLinkReady(false));
   hardware.setMutationGuard(mutationGuard);
+  hardware.setSelectionPrompt(message => window.alert(message));
   const terminalModel = new TerminalModel(session, () => !hardware.protocolRequested && !source().realtime);
   // Capture the original transport constructor without opening a connection or altering VM code.
   const OriginalSocket = vm.runtime.getScratchLinkSocket('BLE').constructor;
@@ -127,18 +128,22 @@ export function nativeHardware(link: CCraftLink, vm: any, source: () => Hardware
     await session.close(); vm.disconnectPeripheral(source().deviceId); return hardware.snapshot();
   };
   const openProgress = async () => {
+    hardware.assertDocumentIdle();
+    hardware.requireSelection(false);
     if (!hardware.toolchains.busy) await hardware.ensureLinkReady();
+    uploadProgress.showSettings();
     dispatchModal('uploadProgress'); void hardware.refresh();
   };
   const devicePanel = new SerialDevicePanel(hardware, serialSources, connect, disconnect);
   const uploadProgress = new UploadProgressModel(hardware);
-  const start = async (upload: boolean) => {
-    await hardware.ensureLinkReady();
-    dispatchModal('uploadProgress');
-    return uploadProgress.start(upload);
+  const start = async (upload: boolean, jobOnly = true) => {
+    hardware.assertDocumentIdle();
+    hardware.requireSelection(true);
+    try { return await uploadProgress.start(upload, jobOnly); }
+    finally { dispatchModal('uploadProgress'); }
   };
   const nativeUpload = () => {
-    void start(true).catch(() => undefined);
+    void start(true).catch(() => { /* The opened job view presents the model's startup failure. */ });
   };
   let refreshedInstance: string | undefined;
   let wasMissing = link.state.status === 'missing';
@@ -169,7 +174,7 @@ export function nativeHardware(link: CCraftLink, vm: any, source: () => Hardware
   function renderProgress(R: any, Modal: any, props: any) {
     Progress ??= makeUploadProgressView(R, uploadProgress);
     return R.createElement(Modal, { className: 'cfzn-hardware-modal cfzn-upload-modal', headerClassName: 'cfzn-upload-header', contentLabel: '编译与上传', id: 'uploadProgress', onRequestClose: props.oncloseUploadProgress },
-      R.createElement(Progress, { start, onClose: props.oncloseUploadProgress, downloadUrl,
+      R.createElement(Progress, { start: (upload: boolean) => start(upload, false), onClose: props.oncloseUploadProgress, downloadUrl,
         openBoardLibrary: () => { props.oncloseUploadProgress(); dispatchModal('deviceLibrary'); } }));
   }
   return { hardware, session, terminalModel, openConnect, disconnect, openProgress, nativeUpload, start, renderConnection, renderProgress,

@@ -1,0 +1,40 @@
+{
+  "id": "CCS811",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "CCS811空气质量传感器",
+    "en": " CCS811 "
+  },
+  "description": {
+    "zh-cn": "可测量CO2、TVOC，适用于空气测量应用",
+    "en": " CCS811 Measurable CO2, TVOC"
+  },
+  "cover": "_images/CCS811.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_User_CCS811@1.0.0"
+  ],
+  "compatibilityId": "nick-dfrobot_ccs811-thirdex",
+  "sku": "",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

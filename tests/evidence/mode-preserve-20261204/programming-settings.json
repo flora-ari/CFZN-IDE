@@ -1,0 +1,32 @@
+{
+  "result": "PASS",
+  "actual": "nativeHardware alert wiring, modeUi and renderUploadProgress callbacks",
+  "renderer": "React static render to obtain actual callbacks, not browser/native GUI mount",
+  "prompts": [
+    "主板未选择；串口未选择",
+    "主板未选择",
+    "主板未选择",
+    "主板未选择；串口未选择",
+    "串口未选择",
+    "主板未选择"
+  ],
+  "network": [
+    {
+      "url": "http://forbidden.test/capabilities",
+      "method": "GET"
+    },
+    {
+      "url": "http://forbidden.test/ports",
+      "method": "GET"
+    }
+  ],
+  "modeControls": {
+    "programmingSettingsButtons": 1,
+    "uploadModeDuplicates": 0,
+    "missingBoardAlert": true,
+    "boardWithoutPortOpensSettings": true,
+    "onlyFakeGets": true
+  },
+  "missingButtonsClickable": true,
+  "sourceUnchanged": true
+}

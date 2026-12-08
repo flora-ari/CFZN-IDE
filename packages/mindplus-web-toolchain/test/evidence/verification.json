@@ -1,0 +1,68 @@
+{
+  "result": "PASS",
+  "node": "v26.13.1",
+  "sourceFreezeSha256": "44948d159fc98ef10cc7fa526b7a95b37d01626cbb012e66c1fd8b070077aa8f",
+  "checks": [
+    {
+      "name": "component",
+      "args": [
+        "--test",
+        "packages/mindplus-web-toolchain/test/pure.test.mjs",
+        "packages/mindplus-web-toolchain/test/flow.test.mjs"
+      ],
+      "exitCode": 0,
+      "signal": null,
+      "stdoutSha256": "105b64fcf8681116d26017c0c8965290fe954502bf1fbccc33587471ca383549",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reusedFromUnchangedInputs": "9714a007f417d783d9eb808b5e6e0475f17b3b625ea5aa322815acb7aa3b41cb"
+    },
+    {
+      "name": "declarations",
+      "args": [
+        "apps/web/node_modules/typescript/bin/tsc",
+        "-p",
+        "packages/mindplus-web-toolchain/tsconfig.json"
+      ],
+      "exitCode": 0,
+      "signal": null,
+      "stdoutSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reusedFromUnchangedInputs": "9714a007f417d783d9eb808b5e6e0475f17b3b625ea5aa322815acb7aa3b41cb"
+    },
+    {
+      "name": "source-freeze",
+      "args": [
+        "packages/mindplus-web-toolchain/tools/freeze.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "signal": null,
+      "stdoutSha256": "052196764c6f72fd2790638450631bdb9f8784a290d9e29ffb7712f0597847ec",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "staticInputs": {
+    "result": "PASS",
+    "error": null,
+    "resources": 464,
+    "treeCount": 4,
+    "treeMembers": 13
+  },
+  "scope": "Actual bridge/client/ownership/CLI authorization and ordinary filesystem; fake resource archive bodies, unzip boundary and CLI runner. No archive SHA/GCC/hardware proof.",
+  "fixtures": 15,
+  "fixtureCleanup": "PASS",
+  "prohibitedActions": {
+    "realCli": 0,
+    "sdkDownloads": 0,
+    "serialPorts": 0,
+    "user3002": 0,
+    "hardwareUploads": 0
+  },
+  "developmentNotes": [
+    "Initial mutable-caller test accidentally mutated an intentionally frozen identity helper; fixture now copies caller identity first.",
+    "ZIP local CRC/size cross-check was added after an actual negative fixture exposed the missing consistency check.",
+    "First native flow fixture returned exitCode where native runCommand contract requires code; only that fixture was corrected.",
+    "Original blanket version-conflict proposal was formally superseded before source freeze; ordered install and unique effective private-library tests now cover real Uno+DFR0027.",
+    "Initial final input audit caught the upstream source-lock concurrently expanding from 464 to 523 rows; byte-exact original 49d01...bc7 snapshot is now self-contained. Runtime/test/type bytes were unchanged, so static-only audit explicitly reused their passing checks."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "result": "PASS",
+  "file": "apps/web/evidence/mindplus-document-c1-20261207/edited-complete.ob",
+  "sha256": "8c6ed718cbc9a3460160096033434d267725d882207e9e5a6486a4c0a3035902",
+  "bytes": 189097,
+  "actualValidator": true,
+  "anonymousBytesExact": true,
+  "accountFakeObjectBytesExact": true,
+  "downgradeBlockedBoth": true,
+  "boundary": "Actual frontend session-produced archive, actual API validator/localstore/account store with temporary SQLite and fake objects; not HTTP/browser authentication or real MinIO."
+}

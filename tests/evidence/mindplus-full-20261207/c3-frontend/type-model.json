@@ -1,0 +1,10 @@
+{
+  "result": "PASS",
+  "actualTypeEditor": true,
+  "actualDocumentSession": true,
+  "eventForwardUndoRedo": true,
+  "persistedType": true,
+  "sourceUnchanged": true,
+  "staleDocumentEventRejected": true,
+  "boundary": "Actual editor/session with controlled Events.Abstract queue and VM target facade; not real Blockly workspace/UI undo stack or browser execution"
+}

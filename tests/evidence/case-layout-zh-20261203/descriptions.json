@@ -1,0 +1,48 @@
+{
+  "result": "PASS",
+  "baseVersion": "38835ef447056b82a013c884790c57abb4ff1a744e81fd5572535b88e985b463",
+  "covered": 101,
+  "untouchedEmpty": 91,
+  "minChars": 32,
+  "maxChars": 50,
+  "duplicateIds": 0,
+  "promotionUrls": 0,
+  "samples": [
+    {
+      "id": "scratch-12785898",
+      "title": "Cloud Platformer Multiplayer Fun v1.42",
+      "chinese": "用方向键移动与跳跃，贴墙后持续按上键尝试蹬墙跳；空格可使用已获得的特殊能力。"
+    },
+    {
+      "id": "scratch-944565612",
+      "title": "Roblox Clicker",
+      "chinese": "点击赚取游戏内虚拟币，购买升级和增益道具，解锁成就；重生可提高后续收益倍率。"
+    },
+    {
+      "id": "scratch-46587498",
+      "title": "Scratcharia v2.8.3",
+      "chinese": "用 WASD 移动，鼠标挖掘、放置或攻击，按 E 管理背包与合成，探索泰拉瑞亚风格的世界。"
+    },
+    {
+      "id": "scratch-568479962",
+      "title": "Roblox Clicker #Games #All",
+      "chinese": "通过点击积累游戏内虚拟币，体验商店升级与数值成长，还可使用作品提供的兑换码。"
+    },
+    {
+      "id": "scratch-930523177",
+      "title": "Roblox Blade Ball - Roblox",
+      "chinese": "用方向键或 WASD 移动，球靠近时按 F、空格或点击将其挡回，赚取金币解锁并使用能力。"
+    },
+    {
+      "id": "scratch-378507713",
+      "title": "Cloud Platformer Multiplayer Fun v1.42 #2",
+      "chinese": "用方向键跑跳，收集能力并探索平台路线；按 A 查看成就，解锁帽子后可点击图标换装。"
+    }
+  ],
+  "comparedIndex": {
+    "path": ".runtime/case-descriptions-20261203/index.zh.json",
+    "sha256": "ecf7d0ff7410647fad1c2324e714996a7a867377e2d21bda95f97cee056d9587",
+    "otherFieldsDeepEqual": true,
+    "publicDTOProjectionMatches": true
+  }
+}

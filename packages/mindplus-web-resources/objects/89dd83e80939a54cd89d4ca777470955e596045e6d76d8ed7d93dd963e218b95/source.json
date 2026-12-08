@@ -1,0 +1,22 @@
+{
+  "id": "TTSLive",
+  "author": "wyh",
+  "version": "2.0.0",
+  "name": {
+    "zh-cn": "离线语音合成",
+    "en": "Offline Text to Speech"
+  },
+  "description": {
+    "zh-cn": "使用Web Speech API和系统安装的语音朗读文本。",
+    "en": "Read text with the Web Speech API and installed system voices."
+  },
+  "cover": "cover.png",
+  "isDevice": false,
+  "main": "main.js",
+  "mode": "realtime",
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  },
+  "isSupportStage": true,
+  "compatibilityId": "wyh-tts-live-thirdex"
+}

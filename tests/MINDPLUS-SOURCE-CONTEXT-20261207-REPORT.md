@@ -1,0 +1,11 @@
+# SourceContext独立验收（2026-12-07）
+
+结论：冻结组件范围PASS，可继续已审sink/driver接缝；不代表完整graph、GUI或native编译通过。
+
+verification SHA384ea093483050a2ab30f1e1abf53b0896eb44dfb3d7debf267d15df120ba0fa与15冻结文件逐项匹配，core/program/modules既有冻结文件摘要保持（未重跑旧全套）。独立13针对测试、只读source --check（38原方法）、strict noEmit与sink草案声明检查全部通过。
+
+覆盖原key的Object整数序/覆盖位置、第三方tuple身份/builtin共享域、header/event/main/thread路由、live array.item、函数原返回与对象保留、return/code分离、非法handle失败锁存、缺header及预算完整失败；真实collector登记并非空stub。保留FireBeetle owner原大小写行为与sourceBoard/hostProfile分离。
+
+独立额外两generation实例的constant/moduleState.serial互不泄漏，输入snapshot后续修改不污染捕获版本。重新用冻结module/core实际driver生成Blink207B，与冻结sketch.ino逐字节相同，SHA02f698f5a91bf4b313934eb6a45a57a2dba18c00cc203c3c2a081e40c7b1c01c。未运行写文件export脚本，未编译/烧录。证据tests/evidence/mindplus-full-20261207/context/verification.json。
+
+这是SourceContext独立工厂与局部driver证据，C3-SINK草案尚非实际整程序接入证明。原init/finish来源与38函数身份由source复现/测试核实，无原factory/bootstrap执行或VM补丁。依赖仍unresolved，不用空实现装作资源供应；native实际SDK编译由主控另协调。

@@ -1,0 +1,39 @@
+{
+    "id": "calliopeMini",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "CALLIOPE mini",
+        "en": "CALLIOPE mini"
+    },
+    "description": {
+        "zh-cn": "把作品连接到实体世界",
+        "en": "Get creative and start coding!"
+    },
+    "author": "DFRobot",
+    "cover": "./images/colliope.png",
+    "main": "main.js",
+    "boardConfig": {
+        "boardsURL": "https://resource.mindplus.top/mindplus/package/package_mindplus_index.json",
+        "board": "mindplus:nRF5:BBCmicrobit",
+        "version": "0.0.1"
+    },
+    "firmware": {
+        "online": "./firmware/firmata.hex"
+    },
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64",
+        "macos-arm64"
+    ],
+    "isDevice": true,
+    "compatibilityId": "calliope",
+    "sku": "DFR0840",
+    "feature": [
+        "board"
+    ],
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

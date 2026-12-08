@@ -1,0 +1,28 @@
+{
+  "result": "PASS path/size/provided hashes",
+  "stats": {
+    "D:/Mind+/resources/app.asar.unpacked": {
+      "files": 185,
+      "js": 19,
+      "python": 7,
+      "projects": 0,
+      "withoutHash": 89
+    },
+    "D:/Mind+/resources/static": {
+      "files": 397,
+      "js": 19,
+      "python": 8,
+      "projects": 0,
+      "withoutHash": 296
+    },
+    "D:/Mind+/examples": {
+      "files": 263,
+      "js": 0,
+      "python": 5,
+      "projects": 250,
+      "withoutHash": 3
+    }
+  },
+  "providedHashesVerified": 457,
+  "boundary": "Separate companion filesystem roots, not missing ASAR headers; null hashes only size verified, no code execution or semantics"
+}

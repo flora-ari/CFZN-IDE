@@ -1,0 +1,23 @@
+{
+    "id": "yfrobotespone",
+    "version": "3.0.4",
+    "name": {
+        "zh-cn": "ESPONEV3",
+        "en": "ESPONEV3"
+    },
+    "description": {
+        "zh-cn": "ESPONEV3 主控板：电机驱动、按键、电压读取、OLED显示。V3.0.2",
+        "en": "ESPONEV3 main control board: Motor drive, keys, voltage reading, OLED display. V3.0.2"
+    },
+    "author": "YFROBOT",
+    "cover": "cover.png",
+    "isDevice": false,
+    "compatibilityId": "yfrobot-yfrobot_espone-thirdex",
+    "sku": "",
+    "libraryConfig": ["DFRobot_Mindplus_U8g2@1.0.0"],
+    "supportDevices": {
+        "dev-DFRobot-firebeetleEsp32E": "^0.0.1"
+    },
+    "main": "main.js",
+    "mode": "upload"
+}

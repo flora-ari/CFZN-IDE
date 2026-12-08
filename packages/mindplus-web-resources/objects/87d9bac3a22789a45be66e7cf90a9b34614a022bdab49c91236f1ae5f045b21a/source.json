@@ -1,0 +1,45 @@
+{
+  "id": "SEN0226",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "BMP280温度传感器",
+    "en": "micro:BMP280 Temperature Sensor"
+  },
+  "description": {
+    "zh-cn": "检测温度、大气压",
+    "en": "BMP280 barometric pressure sensor for temperature and barometric measurement"
+  },
+  "cover": "_images/SEN0226.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_BMP280@1.0.0"
+  ],
+  "compatibilityId": "bmpTSensor",
+  "sku": "SEN0226",
+  "main": "main.js",
+  "mode": "Arduino",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

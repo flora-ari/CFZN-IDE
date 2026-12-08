@@ -1,0 +1,14 @@
+{
+  "result": "PASS scoped v2 consistency",
+  "units": 664,
+  "unitHashesVerified": 664,
+  "declarations": 3756,
+  "generators": 3434,
+  "unknownReasons": {
+    "dynamic-opcode": 19,
+    "dynamic-blockly-definition": 1
+  },
+  "sourceLocationsEqualV1": true,
+  "boundary": "ASAR-only inventory consistency; not complete installation/unpacked/active palette coverage",
+  "originalSourceSlicesVerified": 664
+}

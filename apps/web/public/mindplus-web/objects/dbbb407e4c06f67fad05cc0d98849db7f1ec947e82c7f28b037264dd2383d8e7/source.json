@@ -1,0 +1,37 @@
+{
+  "id": "AS7341",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "可见光谱传感器",
+    "en": "VisibleSpectrumSensor"
+  },
+  "description": {
+    "zh-cn": "测量可见光光谱，识别光谱颜色",
+    "en": "Measure the visible spectrum and identify the spectral color"
+  },
+  "cover": "_images/AS7341.png",
+  "author": "DFRobot",
+  "feature": [
+    ""
+  ],
+  "isDevice": false,
+  "compatibilityId": "jeffzhang-as7341-thirdex",
+  "sku": "",
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-handpyEsp32": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1"
+  },
+  "main": "main.js",
+  "mode": "upload",
+  "supportPlatforms": [
+    "win",
+    "web"
+  ],
+  "meta": {
+    "extVersion": "0.0.1"
+  }
+}

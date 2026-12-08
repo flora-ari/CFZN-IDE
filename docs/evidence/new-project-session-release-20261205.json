@@ -1,0 +1,32 @@
+{
+  "result": "PASS",
+  "release": "20261205T013036Z-653a6b31",
+  "installationExit": 0,
+  "apiPort": 9113,
+  "archiveSha256": "9238ea70fc428f1cbc07f01dc474d0b166563a7065d2cc95c844b45fe8489371",
+  "scope": "Only new-project hardware preservation and new-document source initialization; other scenarios deferred.",
+  "publicAssets": [
+    {"path":"/assets/editor-MZ7ekixf.js","bytes":273429,"sha256":"2df665021138c098472fdb65493911e676b6c46799fcea2bf70c76f81132c970","matchedStage":true},
+    {"path":"/assets/app-BZSrtZmh.js","bytes":35028,"sha256":"dce32a71057f8584cb79e0b87d0527bbcb3c6cc557d5c67b07a889293a2ff383","matchedStage":true},
+    {"path":"/assets/editor-CBqXWfkj.css","bytes":44513,"sha256":"43eb26da6766012a303ceba440f277272283b1a70745783d593eaa389ca4be4a","matchedStage":true},
+    {"path":"/openblock-vendor/openblock-gui.9f35751e67a99737.js","bytes":17568283,"sha256":"9f35751e67a99737daf5b70611801744cd52e9cbf2de4fe1844de77a1d618f50","matchedStage":true},
+    {"path":"/assets/protocol-B4fCTMbD.js","bytes":17402,"sha256":"c7b63749efa1adaaed5c39971c66e0c90d9f6ab068ba803817788bac4d03b595","matchedStage":true}
+  ],
+  "health": {"status":"ok","storage":"minio","auth":"maker"},
+  "editorHtml": {"referencesFinalEditor":true,"cacheControl":"no-cache"},
+  "api": {"files":55,"changedFromPreviousProduction":0},
+  "caseCatalog": {"version":"ecf7d0ff7410647fad1c2324e714996a7a867377e2d21bda95f97cee056d9587","items":192},
+  "sourceHashes": {
+    "apps/web/src/openblock.ts":"2f4c838437997e1791cbfc92d6629fcfab2d693e33a9692622655332240bd81e",
+    "apps/web/src/extensions/adapter.ts":"51412c3259c035e51562b24201a15df54e3228455f7666e7f9a945b487da1056",
+    "apps/web/src/extensions/toolbox-presentation.ts":"012337ac8f679b36bfc8746b66c785197aac7c2c1ffc3bcff298075439b42004",
+    "apps/web/src/editor-archive.ts":"c1c0f77be65eafb2a17ee2ab9c15b063fcfdcba96835dc3c072b69bef9d57815"
+  },
+  "checklistSha256":"105b45292322baf8c8793ff7657c784920817822e6e07dd00768a35832b20d12",
+  "sourceFreezeStable":true,
+  "guiEvidence":"apps/web/evidence/new-project-session-20261205/gui-new-project.json",
+  "independentReport":"tests/NEW-PROJECT-SESSION-20261205-REPORT.md",
+  "guiChecks": {"board":"ESP32","connectedNewCases":4,"uploadHatCount":1,"realtimeHatCount":0,"sameSession":true,"opensBeforeExplicitDisconnect":1,"closesBeforeExplicitDisconnect":0,"disconnectedNewDidNotReconnect":true,"pageErrors":0},
+  "hardwareBoundary":"Real GUI/React/Redux/VM with fake local RPC; no physical serial, project execution, compile or upload.",
+  "priorCandidate":{"release":"20261205T012137Z-653a6b31","uploaded":false,"published":false,"reason":"GUI found stale manual source after realtime new; fixed before final build."}
+}

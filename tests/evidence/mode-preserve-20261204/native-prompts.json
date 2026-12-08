@@ -1,0 +1,15 @@
+{
+  "result": "PASS",
+  "actual": "nativeHardware alert wiring, createModeViews and renderUploadProgress callbacks",
+  "renderer": "React static render to obtain actual callbacks, not browser/native GUI mount",
+  "prompts": [
+    "主板未选择；串口未选择",
+    "主板未选择",
+    "主板未选择",
+    "主板未选择；串口未选择",
+    "串口未选择"
+  ],
+  "network": [],
+  "missingButtonsClickable": true,
+  "sourceUnchanged": true
+}

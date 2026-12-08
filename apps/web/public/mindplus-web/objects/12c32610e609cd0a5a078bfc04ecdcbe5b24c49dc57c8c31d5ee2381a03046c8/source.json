@@ -1,0 +1,31 @@
+{
+  "id": "hss77pl",
+  "version": "0.0.1",
+  "name": {
+    "zh-cn": "语音合成",
+    "en": "Speech Synthesis"
+  },
+  "description": {
+    "zh-cn": "语音合成",
+    "en": "Speech Synthesis"
+  },
+  "author": "JNCKSongShu",
+  "compatibilityId": "嘉年创客-松鼠-hs_s77_pl-thirdex",
+  "cover": "cover.png",
+  "isDevice": false,
+  "sku": "",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [],
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  },
+  "supportDevices": {
+    "dev-DFRobot-arduinoUno": "^0.0.3",
+    "dev-DFRobot-arduinoNano": "^0.0.3",
+    "dev-DFRobot-handpyEsp32": "^0.0.3",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.3",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.3",
+    "dev-DFRobot-microbitV2": "^0.0.4"
+  }
+}

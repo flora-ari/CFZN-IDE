@@ -1,0 +1,29 @@
+{
+    "id": "dfr1231",
+    "version": "1.0.2",
+    "name": {
+        "zh-cn": "行空板IO扩展板",
+        "en": "IO Extender for UNIHIKER"
+    },
+    "description": {
+        "zh-cn": "DFR1231: 专为行空板设计的IO扩展板，可提供更多模拟量和PWM接口",
+        "en": "DFR1231: Provides more analog and PWM interfaces."
+    },
+    "author": "cx",
+    "cover": "cover.png",
+    "isDevice": false,
+    "compatibilityId": "cx-dfr1231-thirdex",
+    "sku": "DFR1231",
+    "libraryConfig": [ ],
+    "supportDevices": {
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-handpyEsp32": "^0.0.1",
+        "dev-DFRobot-microbitV2": "^0.0.1",
+        "dev-DFRobot-unihikerK10": "^0.0.1"
+    },
+    "main": "main.js",
+    "mode": "upload",
+    "meta": {
+        "runtimeVersion": "0.0.1"
+    }
+}

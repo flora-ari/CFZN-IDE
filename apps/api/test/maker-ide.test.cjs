@@ -14,6 +14,7 @@ const { createApp } = require('../dist/app.js');
 const { ApiError } = require('../dist/common/api-error.js');
 const { MakerAccounts } = require('../dist/ide/maker.js');
 const { MinioProjectObjects } = require('../dist/ide/objects.js');
+const { readIdeConfig, MAX_IDE_ARCHIVE_BYTES } = require('../dist/ide/config.js');
 
 const MIME = 'application/x.openblock.ob';
 const AUTH = '/ide/auth/';
@@ -53,7 +54,7 @@ async function fixture(t, limits = {}) {
       stateDir: join(dataDir, 'authenticated'), publicOrigin: 'https://ide.example',
       portalOrigin: 'https://maker.example', makerBaseUrl: 'http://127.0.0.1:8801',
       makerHost: 'maker.example', sessionSecret: 'test secret used for fixture only and at least 32 bytes',
-      maxBytes: 64 * 1024 ** 2, quotaBytes: 1024 ** 3, maxCount: 200, ticketTtl: 90,
+      maxBytes: 128 * 1024 ** 2, quotaBytes: 1024 ** 3, maxCount: 200, ticketTtl: 90,
       ...limits,
     },
     makerFetch: async (url, options) => {
@@ -296,8 +297,8 @@ test('protected projects stay account-scoped and retain the committed archive th
   assert.equal(f.store.size, 0);
 });
 
-test('64 MiB archives pass POST and PUT, and one extra byte fails without changing them', async (t) => {
-  const limit = 64 * 1024 ** 2;
+test('128 MiB archives pass POST and PUT, and one extra byte fails without changing them or quota', async (t) => {
+  const limit = 128 * 1024 ** 2;
   const f = await fixture(t, { quotaBytes: limit });
   const one = bearer(await (await f.login('one')).json());
   const overhead = (await archive('boundary', 0)).length;
@@ -312,4 +313,21 @@ test('64 MiB archives pass POST and PUT, and one extra byte fails without changi
   await error(await create(f, await archive('extra project'), one), 413, 'STORAGE_QUOTA_EXCEEDED');
   assert.equal((await overwrite(f, project.id, exact, one)).status, 200);
   assert.equal(f.store.size, 1);
+});
+
+test('IDE_PROJECT_MAX_BYTES defaults to 128 MiB, caps at 128 MiB and retains explicit lower limits and quota', () => {
+  const env = { IDE_AUTH_MODE: 'maker', IDE_PUBLIC_ORIGIN: 'https://ide.example',
+    IDE_MAKER_BASE_URL: 'https://maker.example', IDE_SESSION_SECRET: 'fixture-secret-at-least-32-bytes-long',
+    IDE_MINIO_ENDPOINT: 'http://127.0.0.1:19000', IDE_MINIO_BUCKET: 'fixture',
+    IDE_MINIO_ACCESS_KEY: 'unused', IDE_MINIO_SECRET_KEY: 'unused' };
+  const configured = readIdeConfig('/fixture', env);
+  assert.equal(MAX_IDE_ARCHIVE_BYTES, 134217728);
+  assert.equal(configured.maxBytes, 134217728);
+  assert.equal(configured.quotaBytes, 1024 ** 3);
+  assert.equal(configured.maxCount, 200);
+  assert.equal(readIdeConfig('/fixture', { ...env, IDE_PROJECT_MAX_BYTES: '134217728' }).maxBytes, 134217728);
+  assert.equal(readIdeConfig('/fixture', { ...env, IDE_PROJECT_MAX_BYTES: '67108864' }).maxBytes, 67108864);
+  for (const value of ['134217729', '0', '-1', '1.5', 'NaN']) {
+    assert.throws(() => readIdeConfig('/fixture', { ...env, IDE_PROJECT_MAX_BYTES: value }), /IDE_PROJECT_MAX_BYTES/);
+  }
 });

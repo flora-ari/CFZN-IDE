@@ -1,0 +1,24 @@
+{
+    "id": "espmotor",
+    "version": "0.0.4",
+    "name": {
+        "zh-cn": "电机扩展板",
+        "en": "ESP Motor"
+    },
+    "description": {
+        "zh-cn": "电机扩展板，支持伺服舵机、直流电机和步进电机控制",
+        "en": "ESP Motor expansion board for servo, DC motor and stepper motor control"
+    },
+    "author": "nick",
+    "email": "619104402@qq.com",
+    "cover": "cover.png",
+    "isDevice": false,
+    "compatibilityId": "nick-esp_motor-thirdex",
+    "sku": "DFR0548",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-handpyEsp32": "^0.0.1"
+    },
+    "main": "main.js",
+    "mode": "upload"
+}

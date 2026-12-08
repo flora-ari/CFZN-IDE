@@ -1,0 +1,28 @@
+{
+    "id": "emsmartfarm",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "Emakefun智慧农场",
+        "en": "Emakefun smart farm"
+    },
+    "description": {
+        "zh-cn": "Emakefun智慧农场库",
+        "en": "Emakefun smart farm"
+    },
+    "author": "emakefun",
+    "license": "MIT",
+    "cover": "cover.png",
+    "main": "main.js",
+    "mode": "upload",
+    "isDevice": false,
+    "compatibilityId": "emakefun-em_smart_farm-thirdex",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-microbitV2": "^0.0.1",
+        "dev-DFRobot-unihikerK10": "^0.0.1",
+        "dev-DFRobot-handpyEsp32": "^0.0.1"
+    },
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

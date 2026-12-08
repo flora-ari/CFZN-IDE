@@ -1,0 +1,34 @@
+{
+  "id": "DFR0548",
+  "version": "0.0.2",
+  "name": {
+    "zh-cn": "motor:bit",
+    "en": "motor:bit"
+  },
+  "description": {
+    "zh-cn": "micro:bit 电机舵机专用扩展板",
+    "en": "Motor:bit motor and servo expansion board."
+  },
+  "cover": "_images/DFR0548.png",
+  "author": "DFRobot",
+  "feature": [
+    "shield"
+  ],
+  "isDevice": false,
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Microbit_Motor@1.0.0"
+  ],
+  "compatibilityId": "motorbit",
+  "sku": "DFR0548",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

@@ -1,0 +1,22 @@
+{
+    "id": "k10mimoasr",
+    "version": "0.0.6",
+    "name": {
+        "zh-cn": "K10 MiMo语音识别与合成",
+        "en": "K10 MiMo ASR and TTS"
+    },
+    "description": {
+        "zh-cn": "行空板K10调用MiMo进行语音识别和非流式语音合成。",
+        "en": "Use MiMo on UNIHIKER K10 for speech recognition and non-streaming speech synthesis."
+    },
+    "author": "mengchangfeng",
+    "cover": "cover.png",
+    "main": "main.js",
+    "mode": "upload",
+    "isDevice": false,
+    "compatibilityId": "mengchangfeng-k10_mimo_asr-thirdex",
+    "libraryConfig": [],
+    "supportDevices": {
+        "dev-DFRobot-unihikerK10": "^0.0.1"
+    }
+}

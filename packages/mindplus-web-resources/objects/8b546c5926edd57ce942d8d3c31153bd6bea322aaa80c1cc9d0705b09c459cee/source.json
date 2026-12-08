@@ -1,0 +1,46 @@
+{
+    "id": "Steer",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "舵机模块",
+        "en": "Micro Servo"
+    },
+    "description": {
+        "zh-cn": "可以在0～180度间转动到指定角度位置",
+        "en": "Can be rotated to a specified angle position within the range of 0 to 180 degrees."
+    },
+    "cover": "images/375a91d9fe9a545489b235e884bedf31.png",
+    "author": "DFRobot",
+    "feature": [
+        "actuator"
+    ],
+    "supportDevices": {
+        "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+        "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+        "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+        "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+        "dev-DFRobot-microbitV2": "^0.0.1",
+        "dev-DFRobot-arduinoUno": "^0.0.1",
+        "dev-DFRobot-arduinoNano": "^0.0.1",
+        "dev-DFRobot-handpyEsp32": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32": "^0.0.1",
+        "dev-DFRobot-firebeetleEsp32E": "^0.0.1",
+        "dev-DFRobot-calliopeMini": "^0.0.1",
+        "dev-DFRobot-calliopeMini3": "^0.0.1"
+    },
+    "isSupportStage": false,
+    "compatibilityId": "steer",
+    "sku": "DFR0006",
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64",
+        "macos-arm64"
+    ],
+    "isDevice": false,
+    "main": "main.js",
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

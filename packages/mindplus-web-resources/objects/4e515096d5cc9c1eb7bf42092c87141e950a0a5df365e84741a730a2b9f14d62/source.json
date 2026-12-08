@@ -1,0 +1,29 @@
+{
+	"id": "motorControl",
+	"version": "0.0.1",
+	"name": {
+		"zh-cn": "nano 6电机驱动板",
+		"en": "Nano 6 motor drive board"
+	},
+	"description": {
+		"zh-cn": "使用DRV8833驱动电机 六通道",
+		"en": "Using DRV8833 to drive six channels of motor."
+	},
+	"cover": "cover.png",
+	"author": "DFRobot",
+	"compatibilityId": "bvydmss-motorcontrol01-thirdex",
+	"feature": [
+		"function"
+	],
+	"isDevice": false,
+	"sku": "",
+	"main": "main.js",
+	"libraryConfig": [],
+	"supportDevices": {
+		"dev-DFRobot-arduinoNano": "^0.0.1"
+	},
+	"mode": "upload",
+	"meta": {
+		"extVersion": "0.1"
+	}
+}

@@ -1,0 +1,42 @@
+{
+  "id": "DFR0051",
+  "version": "0.0.3",
+  "name": {
+    "zh-cn": "模拟电压检测模块",
+    "en": "Analog Voltage Divider"
+  },
+  "description": {
+    "zh-cn": "测量25V以下的直流（DC）电压",
+    "en": "Detect voltage(DC) from 0.0245V to 25V"
+  },
+  "cover": "_images/DFR0051.png",
+  "author": "DFRobot",
+  "feature": [
+    "sensor"
+  ],
+  "supportDevices": {
+    "dev-DFRobot-dfrobotKitRob0135": "^0.0.1",
+    "dev-DFRobot-dfrobotKitEdu0047": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0147": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRob0148": "^0.0.1",
+    "dev-DFRobot-dfrobotKitRobt0137": "^0.0.1",
+    "dev-DFRobot-microbitV2": "^0.0.1",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.1",
+    "dev-DFRobot-arduinoUno": "^0.0.1",
+    "dev-DFRobot-arduinoNano": "^0.0.1",
+    "dev-DFRobot-arduinoMega2560": "^0.0.1",
+    "dev-DFRobot-unihikerK10": "^0.0.1",
+    "dev-DFRobot-piPico": "^0.0.1"
+  },
+  "libraryConfig": [
+    "DFRobot_Mindplus_Libraries@1.0.1"
+  ],
+  "compatibilityId": "dfr0051",
+  "isDevice": false,
+  "sku": "DFR0051",
+  "main": "main.js",
+  "mode": "upload",
+  "meta": {
+    "extVersion": "0.1"
+  }
+}

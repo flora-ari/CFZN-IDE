@@ -1,0 +1,36 @@
+{
+    "id": "BOS0016",
+    "version": "0.0.3",
+    "name": {
+        "zh-cn": "高亮LED模块",
+        "en": "Ultra-Bright LED"
+    },
+    "description": {
+        "zh-cn": "白色发光模块",
+        "en": "White light emitting module."
+    },
+    "cover": "images/d0f4360c61b3f96745cf1406f1419643.jpg",
+    "author": "DFRobot",
+    "feature": [
+        "display"
+    ],
+    "supportDevices": {
+        "dev-DFRobot-calliopeMini": "^0.0.1",
+        "dev-DFRobot-calliopeMini3": "^0.0.1"
+    },
+    "isSupportStage": false,
+    "compatibilityId": "bos0016",
+    "sku": "BOS0016",
+    "supportPlatforms": [
+        "win",
+        "web",
+        "macos-x64",
+        "macos-arm64"
+    ],
+    "isDevice": false,
+    "main": "main.js",
+    "mode": "realtime",
+    "meta": {
+        "runtimeVersion": "0.0.2"
+    }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "yfrobotlinefollowsensori2c",
+  "version": "1.0.0",
+  "name": {
+    "zh-cn": "智能巡线传感器",
+    "en": "Smart Line Follow Sensor"
+  },
+  "description": {
+    "zh-cn": "支持YFROBOT 巡线传感器、智能巡线传感器。",
+    "en": "Supports YFROBOT line follow sensors."
+  },
+  "author": "yfrobot",
+  "compatibilityId": "yfrobot-yfrobot_linefollowsensor_i2c-thirdex",
+  "cover": "cover.png",
+  "isDevice": false,
+  "sku": "YFROBOT",
+  "main": "main.js",
+  "mode": "upload",
+  "libraryConfig": [],
+  "supportDevices": {    
+    "dev-DFRobot-arduinoUno": "^0.0.3",
+    "dev-DFRobot-arduinoNano": "^0.0.3",
+    "dev-DFRobot-arduinoMega2560": "^0.0.3",
+    "dev-DFRobot-arduinoLeonardo": "^0.0.3",
+    "dev-DFRobot-microbitV2": "^0.0.4",
+    "dev-DFRobot-piPico": "^0.0.3",
+    "dev-DFRobot-handpyEsp32": "^0.0.3",
+    "dev-DFRobot-firebeetleEsp32": "^0.0.3",
+    "dev-DFRobot-firebeetleEsp32E": "^0.0.3",
+    "dev-DFRobot-firebeetleEsp8266": "^0.0.3",
+    "dev-DFRobot-unihikerK10": "^0.0.7",
+    "dev-DFRobot-Esp32": "^0.0.2",
+    "dev-DFRobot-Esp32C3": "^0.0.2",
+    "dev-DFRobot-Esp32S3": "^0.0.2",
+    "dev-DFRobot-handpyESP32S3": "^0.0.2"
+    
+  },
+  "meta": {
+    "runtimeVersion": "0.0.1"
+  }
+}
